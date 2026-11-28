@@ -1,5 +1,125 @@
 [
  {
+  "id": "foot-edition-20261128-2000",
+  "univers": "foot",
+  "format": "edition",
+  "moment": "soir",
+  "label": "JT 20 h",
+  "titre": "La Pastille Foot - Samedi 28 novembre, 20 heures",
+  "accroche": "Lens relève la tête, Man United chute encore, bonsoir à tous.",
+  "duree": 131,
+  "date": "2026-11-28T22:10+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "foot-edition-20261128-2000.mp4",
+  "editorial_revision": "court-v1",
+  "edition_at": "2026-11-28T20:00:00+01:00",
+  "source_start": "2026-11-28T12:00:00+01:00",
+  "source_end": "2026-11-28T20:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-b8484f47b3493342f1e4e1",
+    "titre": "Real Madrid - Alavés : le Real peut revenir à hauteur du Barça en Liga",
+    "publishedAt": "2026-11-28T17:38:00Z",
+    "createdAt": "2026-11-28T18:20:58Z",
+    "references": [
+     {
+      "nom": "RMC Sport",
+      "url": "https://rmcsport.bfmtv.com/football/liga/direct-real-madrid-alaves-suivez-le-match-de-la-14e-journee-de-liga-avec-kylian-mbappe-en-live_LS-202611280332.html"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-d93b49a42a2a77f18bff4a",
+    "titre": "Lens s'impose 5-2 à Angers et retrouve le chemin de la victoire",
+    "publishedAt": "2026-11-28T18:19:11Z",
+    "createdAt": "2026-11-28T18:20:54Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a6878852191521537331-lens-florian-sotoca-tres-soulage-apres-la-victoire-contre-angers"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-b544f13d1778de89438577",
+    "titre": "OL : Bidstrup forfait, Duranville absent et Openda sur le banc face à Monaco",
+    "publishedAt": "2026-11-28T17:35:41Z",
+    "createdAt": "2026-11-28T17:41:09Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a6761223150509698404-ol-deux-absences-confirmees-face-a-monaco"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-2c60be8c83e8608e222a87",
+    "titre": "Premier League : Manchester United humilié à Old Trafford par Brentford (0-4)",
+    "publishedAt": "2026-11-28T16:53:57Z",
+    "createdAt": "2026-11-28T17:21:08Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a9125339455161785605-premier-league-nouvelle-humiliation-pour-mauricio-pochettino-et-manchester-united-face-a-brentford-0-4"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-a7adfe7f59b09e16a6b04b",
+    "titre": "Barça : Rodri et Christensen de retour pour le déplacement à La Corogne",
+    "publishedAt": "2026-11-28T17:12:51Z",
+    "createdAt": "2026-11-28T17:21:03Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a100007230652200430-barcelone-rodri-est-tres-proche-dun-retour"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-ede2ae41b3db5cfb63eefd",
+    "titre": "Man United battu par Brentford : Damsgaard et Ouattara décisifs",
+    "publishedAt": "2026-11-28T16:55:01Z",
+    "createdAt": "2026-11-28T17:01:10Z",
+    "references": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-ad4af45d78a5afdc9e748c",
+    "titre": "Japon : Sébastien Haller brille avec Hiroshima, 4 buts en 12 matchs",
+    "publishedAt": "2026-11-28T16:58:54Z",
+    "createdAt": "2026-11-28T17:01:06Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a1834728034009386975-hiroshima-sebastien-haller-est-en-train-de-tout-dechirer-au-japon"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-699869abb65e63ba57fb1b",
+    "titre": "Bundesliga : le Bayern accroché à Hambourg, Kimmich expulsé et Karl blessé",
+    "publishedAt": "2026-11-28T16:28:16Z",
+    "createdAt": "2026-11-28T16:41:00Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a4827905688955515428-bundesliga-le-bayern-cale-a-hambourg-mais-perd-kimmich-et-karl-schalke-en-prend-8"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "actus-edition-20261128-1300",
   "univers": "actus",
   "format": "edition",
@@ -12903,126 +13023,6 @@
      {
       "nom": "Foot Mercato",
       "url": "https://www.footmercato.net/a1883696281009272298-barca-la-reaction-a-chaud-de-pedri-apres-la-defaite-face-au-real-madrid"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "actus-edition-20261026-0700",
-  "univers": "actus",
-  "format": "edition",
-  "moment": "matin",
-  "label": "JT 07 h",
-  "titre": "La Pastille Actus - Édition du matin, lundi 26 octobre",
-  "accroche": "Bonjour à tous, voici les brèves importantes de ce lundi matin.",
-  "duree": 163,
-  "date": "2026-10-26T07:16+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "actus-edition-20261026-0700.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-10-26T07:00:00+01:00",
-  "source_start": "2026-10-25T19:00:00+01:00",
-  "source_end": "2026-10-26T07:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-bfc8f55571d5e44b93e034",
-    "titre": "Israël : les électeurs appelés aux urnes pour des législatives sous tension",
-    "publishedAt": "2026-10-26T04:47:58Z",
-    "createdAt": "2026-10-26T05:13:07Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/israel/l-article-a-lire-pour-comprendre-les-enjeux-des-elections-legislatives-cruciales-en-israel_8228218.html#xtor=RSS-3-[lestitres]"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-5189aa0d5d22a825bee5a1",
-    "titre": "« L'Héritage » de Jonathan Littell, un roman sur un fonctionnaire devenu rouage d'un État policier",
-    "publishedAt": "2026-10-26T05:00:04Z",
-    "createdAt": "2026-10-26T05:13:04Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/livres/la-rentree-litteraire/l-heritage-de-jonathan-littell-plongee-kafkaienne-au-c-ur-des-rouages-d-une-technocratie-totalitaire_8250952.html#xtor=RSS-3-%5Bgeneral%5D"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-ce70010f439f7a35d676e5",
-    "titre": "Bulgarie : Iliana Iotova en tête du premier tour de la présidentielle",
-    "publishedAt": "2026-10-25T19:31:53Z",
-    "createdAt": "2026-10-26T04:13:18Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/en-bulgarie-la-presidente-sortante-partisane-du-dialogue-avec-moscou-arrive-legerement-en-tete-du-premier-tour_8253469.html#xtor=RSS-3-%5Bgeneral%5D"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-3baf0441bdc423e1ac84e4",
-    "titre": "Mobilisation sociale : étudiants, lycéens et syndicats poursuivent leur action",
-    "publishedAt": "2026-10-25T19:59:57Z",
-    "createdAt": "2026-10-26T04:13:13Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/gilets-jaunes-syndicats-lyceens-la-mobilisation-sociale-est-elle-partie-pour-durer_8253490.html#xtor=RSS-3-[lestitres]"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-72deaf05fedb41f304d64a",
-    "titre": "BFMTV dénonce des accusations de LFI sur des propos racistes à l'antenne",
-    "publishedAt": "2026-10-25T19:53:25Z",
-    "createdAt": "2026-10-26T03:11:56Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/medias/bfmtv-denonce-une-campagne-de-denigrement-apres-des-accusations-de-lfi-qui-reprochent-a-la-chaine-de-propager-des-propos-racistes_8253499.html#xtor=RSS-3-[lestitres]"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-507711a0da9d3fe24dcd91",
-    "titre": "Projet de loi « vandales paieront » : syndicats et opposition dénoncent une atteinte au droit de manifester",
-    "publishedAt": "2026-10-25T19:57:40Z",
-    "createdAt": "2026-10-26T03:11:52Z",
-    "references": [
-     {
-      "nom": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/oct/25/macrons-vandals-pay-bill-puts-right-to-protest-at-risk"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-42f4887cdc443597827f69",
-    "titre": "Sénégal : nouveau bras de fer entre le gouvernement et le Pastef sur la loi de finances rectificative",
-    "publishedAt": "2026-10-25T22:58:07Z",
-    "createdAt": "2026-10-26T02:36:51Z",
-    "references": [
-     {
-      "nom": "RFI",
-      "url": "https://www.rfi.fr/fr/afrique/20261025-s%C3%A9n%C3%A9gal-un-nouveau-bras-de-fer-annonc%C3%A9-%C3%A0-l-assembl%C3%A9e-nationale-entre-le-gouvernement-et-le-pastef"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-42d85cae5971e48bcf8eba",
-    "titre": "Un coureur légèrement blessé par la chute d’un arbre sur le marathon de Lille",
-    "publishedAt": "2026-10-26T02:06:24Z",
-    "createdAt": "2026-10-26T02:36:48Z",
-    "references": [
-     {
-      "nom": "20 Minutes",
-      "url": "https://www.20minutes.fr/faits_divers/faits-divers-lille/4257405-20261026-homme-blesse-chute-arbre-parcours-marathon-lille?at_medium=display&at_campaign=149"
      }
     ]
    }
