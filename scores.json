@@ -872,28 +872,15 @@
    ]
   },
   {
-   "id": 565874,
+   "id": 565868,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "HSV",
-   "ext": "Bayern",
+   "dom": "SC Paderborn",
+   "ext": "Schalke",
    "statut": "FINISHED",
    "score": [
-    0,
-    0
-   ]
-  },
-  {
-   "id": 565867,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Mainz",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
+    8,
     1
    ]
   },
@@ -911,16 +898,29 @@
    ]
   },
   {
-   "id": 565868,
+   "id": 565867,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Schalke",
+   "dom": "Mainz",
+   "ext": "Union Berlin",
    "statut": "FINISHED",
    "score": [
-    8,
+    2,
     1
+   ]
+  },
+  {
+   "id": 565874,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "HSV",
+   "ext": "Bayern",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    0
    ]
   },
   {
@@ -1028,32 +1028,6 @@
    ]
   },
   {
-   "id": 559617,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Mans",
-   "ext": "Lille",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559614,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "PSG",
-   "ext": "Lorient",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 559620,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -1073,6 +1047,32 @@
    "sport": "foot",
    "dom": "Le Havre",
    "ext": "Strasbourg",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559617,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Mans",
+   "ext": "Lille",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559614,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "PSG",
+   "ext": "Lorient",
    "statut": "TIMED",
    "score": [
     null,
@@ -1652,6 +1652,6 @@
    ]
   }
  ],
- "maj": "2026-11-28T18:31:00Z",
- "verifie": "2026-11-28T18:31:00Z"
+ "maj": "2026-11-28T18:34:56Z",
+ "verifie": "2026-11-28T18:34:56Z"
 }
