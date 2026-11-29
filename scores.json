@@ -469,29 +469,16 @@
    ]
   },
   {
-   "id": 565874,
+   "id": 565866,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "HSV",
-   "ext": "Bayern",
+   "dom": "1. FC Köln",
+   "ext": "Elversberg",
    "statut": "FINISHED",
    "score": [
-    0,
+    5,
     0
-   ]
-  },
-  {
-   "id": 565867,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Mainz",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
    ]
   },
   {
@@ -508,15 +495,41 @@
    ]
   },
   {
-   "id": 565866,
+   "id": 565867,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "1. FC Köln",
-   "ext": "Elversberg",
+   "dom": "Mainz",
+   "ext": "Union Berlin",
    "statut": "FINISHED",
    "score": [
-    5,
+    2,
+    1
+   ]
+  },
+  {
+   "id": 565874,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "HSV",
+   "ext": "Bayern",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 560652,
+   "date": "2026-11-28T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
+   "score": [
+    3,
     0
    ]
   },
@@ -531,19 +544,6 @@
    "score": [
     0,
     4
-   ]
-  },
-  {
-   "id": 560652,
-   "date": "2026-11-28T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Coventry City",
-   "statut": "FINISHED",
-   "score": [
-    3,
-    0
    ]
   },
   {
@@ -625,32 +625,6 @@
    ]
   },
   {
-   "id": 559614,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "PSG",
-   "ext": "Lorient",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
-   "id": 559617,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Mans",
-   "ext": "Lille",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 559613,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -674,6 +648,32 @@
    "score": [
     4,
     1
+   ]
+  },
+  {
+   "id": 559617,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Mans",
+   "ext": "Lille",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 559614,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "PSG",
+   "ext": "Lorient",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    0
    ]
   },
   {
@@ -1002,25 +1002,12 @@
    ]
   },
   {
-   "id": 560660,
+   "id": 560661,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560657,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
+   "dom": "Crystal Palace",
+   "ext": "Hull City",
    "statut": "TIMED",
    "score": [
     null,
@@ -1041,12 +1028,25 @@
    ]
   },
   {
-   "id": 560661,
+   "id": 560657,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Hull City",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560660,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
    "statut": "TIMED",
    "score": [
     null,
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T06:17:11Z",
- "verifie": "2026-11-29T06:17:11Z"
+ "maj": "2026-11-29T06:21:06Z",
+ "verifie": "2026-11-29T06:21:06Z"
 }
