@@ -495,19 +495,6 @@
    ]
   },
   {
-   "id": 565867,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Mainz",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 565874,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -518,6 +505,19 @@
    "score": [
     0,
     0
+   ]
+  },
+  {
+   "id": 565867,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Mainz",
+   "ext": "Union Berlin",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
    ]
   },
   {
@@ -651,19 +651,6 @@
    ]
   },
   {
-   "id": 559617,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Mans",
-   "ext": "Lille",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 559614,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -674,6 +661,19 @@
    "score": [
     2,
     0
+   ]
+  },
+  {
+   "id": 559617,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Mans",
+   "ext": "Lille",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
    ]
   },
   {
@@ -737,7 +737,7 @@
    "ext": "Nets",
    "statut": "IN_PLAY",
    "score": [
-    65,
+    66,
     82
    ]
   },
@@ -751,7 +751,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    1
+    2
    ]
   },
   {
@@ -1028,12 +1028,12 @@
    ]
   },
   {
-   "id": 560657,
+   "id": 560660,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
    "statut": "TIMED",
    "score": [
     null,
@@ -1041,12 +1041,12 @@
    ]
   },
   {
-   "id": 560660,
+   "id": 560657,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
    "statut": "TIMED",
    "score": [
     null,
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T00:27:52Z",
- "verifie": "2026-11-29T00:27:52Z"
+ "maj": "2026-11-29T00:31:47Z",
+ "verifie": "2026-11-29T00:31:47Z"
 }
