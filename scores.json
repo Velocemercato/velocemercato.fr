@@ -469,32 +469,6 @@
    ]
   },
   {
-   "id": 565868,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Schalke",
-   "statut": "FINISHED",
-   "score": [
-    8,
-    1
-   ]
-  },
-  {
-   "id": 565866,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "1. FC Köln",
-   "ext": "Elversberg",
-   "statut": "FINISHED",
-   "score": [
-    5,
-    0
-   ]
-  },
-  {
    "id": 565874,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -521,15 +495,28 @@
    ]
   },
   {
-   "id": 560652,
-   "date": "2026-11-28T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565868,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Coventry City",
+   "dom": "SC Paderborn",
+   "ext": "Schalke",
    "statut": "FINISHED",
    "score": [
-    3,
+    8,
+    1
+   ]
+  },
+  {
+   "id": 565866,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "1. FC Köln",
+   "ext": "Elversberg",
+   "statut": "FINISHED",
+   "score": [
+    5,
     0
    ]
   },
@@ -544,6 +531,19 @@
    "score": [
     0,
     4
+   ]
+  },
+  {
+   "id": 560652,
+   "date": "2026-11-28T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
+   "score": [
+    3,
+    0
    ]
   },
   {
@@ -625,32 +625,6 @@
    ]
   },
   {
-   "id": 559613,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Havre",
-   "ext": "Strasbourg",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    3
-   ]
-  },
-  {
-   "id": 559620,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Nice",
-   "ext": "Troyes",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    1
-   ]
-  },
-  {
    "id": 559614,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -673,6 +647,32 @@
    "statut": "FINISHED",
    "score": [
     2,
+    1
+   ]
+  },
+  {
+   "id": 559613,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Havre",
+   "ext": "Strasbourg",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 559620,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Nice",
+   "ext": "Troyes",
+   "statut": "FINISHED",
+   "score": [
+    4,
     1
    ]
   },
@@ -943,10 +943,10 @@
    "sport": "foot",
    "dom": "Udinese",
    "ext": "Fiorentina",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    0
    ]
   },
   {
@@ -956,10 +956,10 @@
    "sport": "foot",
    "dom": "Everton",
    "ext": "Liverpool",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -969,10 +969,10 @@
    "sport": "foot",
    "dom": "Valencia",
    "ext": "Osasuna",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -982,10 +982,10 @@
    "sport": "foot",
    "dom": "Auxerre",
    "ext": "Marseille",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    0,
+    2
    ]
   },
   {
@@ -995,49 +995,10 @@
    "sport": "foot",
    "dom": "Sassuolo",
    "ext": "Napoli",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560659,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Brighton Hove",
-   "ext": "Newcastle",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560661,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Hull City",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560657,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1047,10 +1008,49 @@
    "sport": "foot",
    "dom": "Sunderland",
    "ext": "Tottenham",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    0,
+    2
+   ]
+  },
+  {
+   "id": 560657,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 560659,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Brighton Hove",
+   "ext": "Newcastle",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 560661,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Crystal Palace",
+   "ext": "Hull City",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    3
    ]
   },
   {
@@ -1060,10 +1060,10 @@
    "sport": "foot",
    "dom": "Freiburg",
    "ext": "RB Leipzig",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    2,
+    2
    ]
   },
   {
@@ -1073,10 +1073,10 @@
    "sport": "foot",
    "dom": "Deportivo",
    "ext": "Barça",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    5
    ]
   },
   {
@@ -1086,10 +1086,10 @@
    "sport": "foot",
    "dom": "Toulouse",
    "ext": "Stade Rennais",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    3,
+    2
    ]
   },
   {
@@ -1099,10 +1099,10 @@
    "sport": "foot",
    "dom": "Hoffenheim",
    "ext": "Augsburg",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    4
    ]
   },
   {
@@ -1112,10 +1112,10 @@
    "sport": "foot",
    "dom": "Arsenal",
    "ext": "Man City",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    2,
+    2
    ]
   },
   {
@@ -1125,10 +1125,10 @@
    "sport": "foot",
    "dom": "Roma",
    "ext": "Monza",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    3,
+    0
    ]
   },
   {
@@ -1138,10 +1138,10 @@
    "sport": "foot",
    "dom": "Celta",
    "ext": "Villarreal",
-   "statut": "TIMED",
+   "statut": "PAUSED",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -1151,10 +1151,10 @@
    "sport": "nfl",
    "dom": "Bengals",
    "ext": "Saints",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    6,
+    0
    ]
   },
   {
@@ -1164,10 +1164,10 @@
    "sport": "nfl",
    "dom": "Colts",
    "ext": "Giants",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    7,
+    3
    ]
   },
   {
@@ -1177,10 +1177,10 @@
    "sport": "nfl",
    "dom": "Dolphins",
    "ext": "Jets",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    3
    ]
   },
   {
@@ -1190,10 +1190,10 @@
    "sport": "nfl",
    "dom": "Vikings",
    "ext": "Falcons",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    14,
+    0
    ]
   },
   {
@@ -1203,10 +1203,10 @@
    "sport": "nfl",
    "dom": "Jaguars",
    "ext": "Titans",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    7,
+    7
    ]
   },
   {
@@ -1216,10 +1216,10 @@
    "sport": "nfl",
    "dom": "Texans",
    "ext": "Ravens",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    3,
+    7
    ]
   },
   {
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T06:28:56Z",
- "verifie": "2026-11-29T06:28:56Z"
+ "maj": "2026-11-29T18:31:52Z",
+ "verifie": "2026-11-29T18:31:52Z"
 }
