@@ -1,38 +1,39 @@
-Passage du 2026-11-29 15:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 32 gardees.
+Passage du 2026-11-29 16:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 34 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 32 articles conservés et 26 flashs existants.
+Départ : 34 articles conservés et 28 flashs existants.
 RSS Foot National / LIGUE_2 : 7 actualités récentes.
-RSS Foot National / NATIONAL : 7 actualités récentes.
-RSS RMC Sport / FRANCE : 26 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 19 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
-RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS Foot Mercato / INTERNATIONAL : 44 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 31 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 3 actualités récentes.
-RSS Foot01 / FRANCE : 43 actualités récentes.
-RSS BBC Sport / FEMININ : 3 actualités récentes.
-RSS RMC Sport / BLEUS : 0 actualités récentes.
-RSS franceinfo / FRANCE : 8 actualités récentes.
-RSS Foot Amateur / NATIONAL : 9 actualités récentes.
-RSS The Guardian / ETRANGER : 1 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / NATIONAL : 5 actualités récentes.
 RSS Foot National / LIGUE_1 : 14 actualités récentes.
-223 titres collectés, 27 nouveaux liens, quota 2.
+RSS Foot National / NATIONAL : 7 actualités récentes.
+RSS Foot National / NATIONAL : 5 actualités récentes.
+RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 18 actualités récentes.
+RSS RMC Sport / FRANCE : 26 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 33 actualités récentes.
+RSS Foot Mercato / INTERNATIONAL : 44 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 3 actualités récentes.
+RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS BBC Sport / FEMININ : 3 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot01 / FRANCE : 43 actualités récentes.
+RSS franceinfo / FRANCE : 8 actualités récentes.
+RSS Foot Amateur / NATIONAL : 3 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 10 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+224 titres collectés, 30 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : BBC Sport - Bellingham expulsé à Alavés : il nie avoir simulé
-Brève prête : Foot Mercato - Maroc : le FC Barcelone voudrait recruter Ilyas Hidaoui de l'Académie Mohammed VI
-Bilan : brèves_rédigées=2
-Publié : 2 brèves (total 34). Flash : 28.
+Brève prête : Foot Mercato - Serie A : Naples et Sassuolo se neutralisent sur un match nul 0-0
+Brève ignorée (Foot Mercato) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : BBC Sport - Dewsbury-Hall, pépite d'Everton, peut-il un jour porter le maillot anglais ?
+Bilan : brèves_rédigées=2, non_pertinent=1, rejet_lecture_ou_ia=1, sujet_deja_traite=1
+Publié : 2 brèves (total 36). Flash : 30.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités sourcées visibles en HTML, mises à jour.
-Pages : 34 brèves avec leur propre page, sitemap à jour.
+Pages : 36 brèves avec leur propre page, sitemap à jour.
 Agenda : 89 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 0 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -43,29 +44,29 @@ LaLiga : 15 vidéos lues, 5 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 6 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 3 vidéos de buts gardées.
 Vidéos publiées : 3.
-Fil express : foot 150, actus 200, gaming 69
-L'Est Républicain territoire-de-belfort : 10 titres
+Fil express : actus 200, foot 161, gaming 70
+macommune.info  : 24 titres
+L'Est Républicain territoire-de-belfort : 9 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
 L'Est Républicain haute-saone : 15 titres
-macommune.info  : 24 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
 VM Belfort : 21 titres
-Auvergne-Rhône-Alpes : 81 titres
-Bourgogne-Franche-Comté : 83 titres
-Bretagne : 55 titres
-Centre-Val de Loire : 24 titres
-Corse : 17 titres
-Grand Est : 37 titres
-Hauts-de-France : 31 titres
-Île-de-France : 78 titres
-Normandie : 18 titres
-Nouvelle-Aquitaine : 76 titres
-Occitanie : 75 titres
-Pays de la Loire : 89 titres
-Provence-Alpes-Côte d'Azur : 86 titres
-Outre-mer : 34 titres
+::warning::Auvergne-Rhône-Alpes : flux muet (HTTPError)
+::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
+::warning::Bretagne : flux muet (HTTPError)
+::warning::Centre-Val de Loire : flux muet (HTTPError)
+::warning::Corse : flux muet (HTTPError)
+::warning::Grand Est : flux muet (HTTPError)
+::warning::Hauts-de-France : flux muet (HTTPError)
+::warning::Île-de-France : flux muet (HTTPError)
+::warning::Normandie : flux muet (HTTPError)
+::warning::Nouvelle-Aquitaine : flux muet (HTTPError)
+::warning::Occitanie : flux muet (HTTPError)
+::warning::Pays de la Loire : flux muet (HTTPError)
+::warning::Provence-Alpes-Côte d'Azur : flux muet (HTTPError)
+::warning::Outre-mer : flux muet (HTTPError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/feed/) : flux muet (ParseError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 13 titres
 Foot National : 16 titres
-Foot amateur : ARA 6, BFC 4, BRE 3, COR 3, CVL 8, FR 1, GES 2, NOR 1, OCC 4, PAC 1, PDL 10 — 43 titres
+Foot amateur : FR 1 — 1 titres
