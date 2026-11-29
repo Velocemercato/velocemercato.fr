@@ -1,65 +1,50 @@
 {
- "id": "2026-11-28-16",
- "date": "2026-11-28T16:43:12+01:00",
+ "id": "2026-11-29-16",
+ "date": "2026-11-29T16:44:23+01:00",
  "questions": [
   {
-   "q": "Quel est le classement de l'AS Monaco après 11 journées de Ligue 1 ?",
+   "q": "Combien de matchs Manuel Neuer a-t-il disputés sous le maillot du Bayern Munich ?",
    "choix": [
-    "5e place",
-    "8e place",
-    "11e place",
-    "3e place"
+    "487",
+    "607",
+    "713",
+    "540"
    ],
    "bonne": 1,
-   "explication": "La brève indique que Monaco a reculé jusqu'à la 8e place après 11 journées.",
+   "explication": "Selon franceinfo, Manuel Neuer compte 607 matchs disputés sous le maillot bavarois.",
    "source": {
-    "titre": "Monaco : Filipe Luis s’inquiète pour Paris Brunner, blessé et incertain à Lyon",
-    "id": "rss-v2-6f03cf3e4a208a491db09b"
+    "titre": "Manuel Neuer annonce qu'il devrait prendre sa retraite à l'issue de la saison",
+    "id": "rss-v2-3eff8dd323b3751d696c0b"
    }
   },
   {
-   "q": "Combien de buts Gustavo Varela a-t-il inscrits en 11 matches de Serie A ?",
+   "q": "Combien d'années Anis Doubal a-t-il, et jusqu'à quelle date est-il sous contrat avec l'OM ?",
    "choix": [
-    "7 buts",
-    "9 buts",
-    "11 buts",
-    "13 buts"
+    "Jusqu'en juin 2026",
+    "Jusqu'en juin 2028",
+    "Jusqu'en juin 2030",
+    "Jusqu'en juin 2027"
    ],
-   "bonne": 2,
-   "explication": "Selon la brève, Varela compte 11 buts en 11 matches de championnat, en tête des buteurs.",
+   "bonne": 1,
+   "explication": "Anis Doubal, 20 ans, est sous contrat avec l'OM jusqu'en juin 2028, selon Foot01.",
    "source": {
-    "titre": "Monza : Gustavo Varela, meilleur buteur de Serie A, attire le FC Barcelone et plusieurs grands clubs",
-    "id": "rss-v2-48c0abe445c459cd1b7511"
+    "titre": "L'OM et l'Espérance de Tunis négocient pour le défenseur Anis Doubal",
+    "id": "rss-v2-446fa251bd25b43892867c"
    }
   },
   {
-   "q": "Quel joueur de Valenciennes a inscrit un doublé face au Pays du Valois en Coupe de France ?",
+   "q": "Quel est le nombre de buts d'Elye Wahi sous le maillot niçois ?",
    "choix": [
-    "Thibault Maréchal",
-    "Jean-Clair Todibo",
-    "Warren Zaïre-Emery",
-    "Yassir Zabiri"
+    "12 buts en 25 matchs",
+    "18 buts en 30 matchs",
+    "9 buts en 20 matchs",
+    "21 buts en 35 matchs"
    ],
-   "bonne": 0,
-   "explication": "La brève précise que Thibault Maréchal a inscrit un doublé et marqué le but de la victoire 2-1.",
+   "bonne": 1,
+   "explication": "Selon Foot01, Elye Wahi compte 18 buts en 30 matchs avec le Gym.",
    "source": {
-    "titre": "Coupe de France : le VAFC se qualifie en 32es de finale grâce à Thibault Maréchal face au Pays du Valois",
-    "id": "rss-v2-bc596e692a0d4463b27aeb"
-   }
-  },
-  {
-   "q": "Quel score a donné Columbus face à Inter Miami lors de la victoire qualificative en playoffs MLS ?",
-   "choix": [
-    "1-0",
-    "2-1",
-    "3-0",
-    "4-2"
-   ],
-   "bonne": 0,
-   "explication": "Selon The Guardian, Columbus a battu Miami 1-0 au second match, but de Santi Rodríguez à la 90e+ minute.",
-   "source": {
-    "titre": "Columbus élimine Inter Miami et Messi des playoffs MLS sur un but à la 90e+",
-    "id": "rss-v2-26a075da4a473a5e13293f"
+    "titre": "Nice : Elye Wahi, déjà 18 buts en 30 matchs avec le Gym",
+    "id": "rss-v2-15b8d2a7f5aa4fcb676942"
    }
   }
  ]
