@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-29T17:02:08Z",
+  "maj": "2026-11-29T17:21:42Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -18,12 +18,60 @@
   },
   "titres": [
     {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "Coupe de France: Nantes et Sochaux sont fixés",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2d2REtpWkRGejNJaTdhZ0stWGkxZmRBS2Z0bmNFeXZ4RDFFTTZ0T3FtY1F1ZGQwWl9TeTB1WTFyX0d2SUdnVmNkT3o1QkNBeGlCdDlaZGhVS2dvb3JwSy1BLVFYdnFtMG5iclY3anlmUDh6U0pwcGVGNE11YVpTakEzMFB6M3A0ZTFiRV9jd2ZFZw?oc=5",
+      "s": "Sports.fr",
+      "d": "2026-11-29T17:18:50Z"
+    },
+    {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "VIDÉO. Football. La magie de la Coupe de France : battus, les joueurs de Nueillaubiers font la fête avec la Loire !",
+      "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNOGwzZWg2ZTN6WHFzQnNOdmItZkRlX0NaZ1REYzZDRjVDTzRzQUw0Z3FvZUt3Nzc3ZzJWR1JGcGdJaTBmb2ZTYzJOUC1uRks1bGhra2pJN2ZFY2YxQWpDMnFqVm1ab2lFYjFyNzFkSFJ4Y3d4THFGT084dkdyVUh0RzZIa3AxT3dNOXdka3dRMXpGTmZ2cDBUZHRuV2xucS1fZnF0WEFQcy14czQ3SmU2TUtxNFFqV2dkSXg4WWVCeFpPZ2pLbVNBUVprTzEwVDZWalZ1em5Sa2ZJZ0U1M1lxaUlUUDNLcl85SnVaT2diblR5cnBFRGFTTmZ6aEdGcVBWb2diZlpxdGR5VWdFZE02ZUVMcnYwNDlPcXQzQU9DMEFZdXV6TC1abFZSUWc?oc=5",
+      "s": "Ouest-France",
+      "d": "2026-11-29T17:14:38Z"
+    },
+    {
+      "l": "CVL",
+      "n": "REGIONAL",
+      "t": "Régional 1 : le FA Saint-Symphorien Tours renversé à Chartres",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWhDcks2MU05dTlMcGNaTWNsY2NfV1NLV25FcUM1c3I2NjJrQjVsRGxiYmp3LXpJdVZVTGdUSEFOemhYTVZqTnRuN2VIcjFjRWpBeTVaWWs0OXo3bjVsWTFzWTlLNzJLRF94bFh0T1pTZTNOTXBNbTdDc2JCSXdlMUNpeWppVHlLcF84bG5WUVIyZkpOZ2xFMVdLc1BjVDh6bHVqdEVULTZxTy1qMlo3N0RB?oc=5",
+      "s": "lanouvellerepublique.fr",
+      "d": "2026-11-29T17:10:52Z"
+    },
+    {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "Coupe de France : FC Nantes 3 - 1 Nueillaubiers : Sans trembler, les Canaris se qualifient pour les 32e de finale",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdlJTZFhYR1R6TEFSWVNpdGtHRXBOX1pjWjB6NUpjY2prV2MzLURWT1d5S2VvaENIekpOUFhMVkdrTTJxbnhWak0yMlZCNWF2ZWlkMkZmcm5FRUFid1lOOGZoazV1S1gyVEhrZ3hRaWozY1BheklUYi1FVlBUd2Fld3MyVmY0cUVKZUhUM0lOZDV0X1BXNHZzR3U5eXZhaFNCQW5XaUZXNTdnbXVKdEpJXzBRS2dGZ2RsbUZ6QzI3UGpLRnFiZkp5Wg?oc=5",
+      "s": "Journal Nantes Sport",
+      "d": "2026-11-29T17:10:00Z"
+    },
+    {
+      "l": "FR",
+      "n": "COUPE",
+      "t": "Coupe de France : tous les qualifiés pour les 32es de finale, niveau par niveau",
+      "u": "https://www.foot-national.com/coupe-de-france/coupe-de-france-tous-les-qualifies-pour-les-32es-de-finale-niveau-par-niveau-966254",
+      "s": "Foot National",
+      "d": "2026-11-29T17:05:00Z"
+    },
+    {
       "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France. Programme, diffusion TV, dates, heure… Tout savoir sur le tirage au sort des 32es de finale",
       "u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOZVVEeHllNjNDLVQyS3RvSl84dWRhakFrTkxOVHJDUGR3TVJncFkwenN2LUg1R2x4aHdZSnEwTmtKT3Npd3B0Qk1BZEpPNDN0R2UzQkZPODhpSUFneDJfUHdzek0weDBSMDFGQlZ3Y1NKTEZYcTBpbXgyTGlqU0pzVWlmU0RZZlVzem02cVJtNFcxZGFfRFpHZ0tpWjJaNGNVeVBwQnB4OXczRV8zM2RjbVk2Ukd5Z1JiRHFiYXpZeW50LXBfY3drMmhDendUdkZvbzdnTS1zbHMtSjlpb1JMclRNNy01RGVZSjZXYVNsYkUxZ2tlQUFKMEpHMlR1c1hLN3o0X3M3cDFSZGVNRUJlUmRNMTI0anR0Ui1SaVhYMFktcjJ4ZGc?oc=5",
       "s": "Ouest-France",
       "d": "2026-11-29T16:59:51Z"
+    },
+    {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "DIRECT. Coupe de France : Nueillaubiers parvient à marquer face au FC Nantes mais est éliminé au 8e tour de la compétition",
+      "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObS1pVVpaYkVfQzVYcF9hVG5WVlJLc0pCd3BSTTVFQnVrSFJRNnlsbWtUcTVYWWxkdUVrYkZpbmVhcmdKNFlZLTlod2dfLVY2TTV6UGkyZXFzRE5Ud0hXQWJ1dW51dzhjVERDRXlhWk5YelhNNVA5VWRNdXZ2aTVacEZMWmR3OTRuTzlIY0w0T1U5OXJXNHp1dk9lMThIR2xRSnM5WFNJUGIxczIzWE1MSXVodXB5T3hTRjA5TUcwYmFhOWpDZTVweHdYdVpmXzhkV2EtNjNKTDZiS2Y2U3FwSzlmNDcxU2pfRmJEdFBkN25wRFhFWnRLSnRQZjdzRHhPUllZRmlLcUxBenlmRG84eg?oc=5",
+      "s": "lanouvellerepublique.fr",
+      "d": "2026-11-29T16:56:32Z"
     },
     {
       "l": "PDL",
@@ -48,6 +96,22 @@
       "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLVZtWnpqZE53c2lVcDhTTE9SeWJoVlJqbWFIV3ZTME1NZ0liSVlLSTZZNk9yTHBXX1BCWi1YSlpTX3dHcnB3a1I0c3NXU3VlSUk3YmplZTJVMngxTkV0NzFGU0dVMVBxUEpqYmZXYjA0U1FFQjVSRVY5eC1VRWI2R3dGX0t3Nkp0QmVxYUZQX3B6SmtpNkdfTUtTa284aTBJTEdEUDM5NVNjaEQzNXZSVG1LSml6aUxtdVZqb2dXT25JTUR4aEZGaXB3WEhoY3dxcGJXVTI2T0kwSDJsSE9vRUlRNkhTTXVSRjZNMHdKQzBabUN6SmUwUXFn?oc=5",
       "s": "ici.fr",
       "d": "2026-11-29T16:42:38Z"
+    },
+    {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Coupe de France. Les résultats complets du huitième tour !",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmJqajNMdmRmMzhEVnA3SWZvZEpyLTBFUTk5eWhNbmR2WVg3WVlKSkIzekRJR3JLeGhvZDBYNzU0WHJWV0JsT0NYcHZEVGVZeFU4QkhjZzdnUW9VZWdlRlZWVkZpZk1HTlFsZ3E5LXZFcnFHZUN6bENBUmczVkNDQkNUX1ltcEZ6a0IwTUkzZWI1bFhsUHVR?oc=5",
+      "s": "Foot Amateur",
+      "d": "2026-11-29T16:42:23Z"
+    },
+    {
+      "l": "BRE",
+      "n": "REGIONAL",
+      "t": "Football - Régional 1. La réserve de l’US Granville décroche son premier point, La Ferté-Bagnoles se contente du nul",
+      "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON2ViUmR1MWF4Qm02OFNmdnFWVXRfS0JFejQ0SkJiSkRSY3lyWV9xRkhkQm1nWHhLTDdUNE9FQlpRU0JtMGJUTUd6N0luYjg0S2FybWNkNko4TDhGcV9pMHc1RERsNXJrYjM2N3Jlb051OWtRTDh2Sk5oVWdDMmt4TmI5WlJUTnItZ3NyT3J5T2V6ZlRySnhjVFZ6OGpyWVdKa2RhQ050VUNhTmZ0Q2xFM05MdmNvZzFacUFLdnhqTDhQVjdlMTk3ZC1Idmh5UE5EbTc0S0RFbzhLWk8tZ0xTVFRWdFhHOTlhR1B2bG1Bc2lVV2xVc1dXcTdYUGhQOUczbDV4V015UDk?oc=5",
+      "s": "maville.com",
+      "d": "2026-11-29T16:42:00Z"
     },
     {
       "l": "CVL",
@@ -85,7 +149,7 @@
       "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France. Les résultats complets du 8e tour de la compétition",
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRFBuNHl6dk5aRU16c0g1RHdQQkxrcmgzVnJHcUxuVXRhMDR4YzJxMU9FLUp4T29mMGtlV2R1cHlKNDRGdmU5YWJCRFVxSFRQekFCYlJ2Q25XYVhNdU9EczVYdGJBM0RoaUEzMTdiazM1R1Fuem5CdGw3MFozZ3dmLXpLUHJ6Wlhhc0tyUGluakk5WkVZSVZnWnZ5dDFFUm5OT3A2ZnJ0Z1EwQi1wcUZ1MGtKMllnQUktR2YzSmliUTJ2QlNnUTdZ?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMXZpdEtSNlNSQm82M3VXMUtINVdJNS01S2xhenFWYWZGOG1kbmRqQXV1UkVQQXVoaDFTdWZHbVJVLWZjYkdmRGJIbkdXT0t6OE9kOTAtUUJpRzBSNHFqQ0c4eHMybXBUcmR3RnVTQ1k5cDV3Q0pjcThiVi0tLTBjazExQUtlV0p2T21oQzRYdDY4QWMyREw5U0paclplanpnblc0Qnk3UXluVTFVaTJOSlJ5UTJiMmh2eDItWEtCNjRpSEpKSkE3YUgwRDE?oc=5",
       "s": "maville.com",
       "d": "2026-11-29T16:18:00Z"
     },
@@ -96,14 +160,6 @@
       "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1VXMTU4QlpoVmNkMXBZRFR4Q2xyLXNFbGx5U1NFYk9KSTlrWnd1aU1KbFU4R3E4UjYzSENmTWxFY2Q1VUhkLU84SFl2NmJDdzlwWlhDcTZNNl9MenE2cG5mZUJBUlFMREdoS2U0a21rMHZhRGkyWGFjcEE3M3lsaEF1ZjBEZVZEWDhuR3BkRVlOeUJIak5hOUhnN1Z0LVFBT2FFNnBIMXhvbEJtTUotVGZMbjQ?oc=5",
       "s": "Plein Air",
       "d": "2026-11-29T16:11:00Z"
-    },
-    {
-      "l": "FR",
-      "n": "COUPE",
-      "t": "Coupe de France : tous les qualifiés pour les 32es de finale, niveau par niveau",
-      "u": "https://www.foot-national.com/coupe-de-france/coupe-de-france-tous-les-qualifies-pour-les-32es-de-finale-niveau-par-niveau-966254",
-      "s": "Foot National",
-      "d": "2026-11-29T16:02:00Z"
     },
     {
       "l": "ARA",
@@ -122,6 +178,22 @@
       "d": "2026-11-29T15:43:22Z"
     },
     {
+      "l": "NOR",
+      "n": "REGIONAL",
+      "t": "Football - Régional 1. Coutances victime du réalisme cherbourgeois",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVdEMF9WTnZjZjgwNUN3SmJBMnlGRzZheG9PNDFxTlgtUVRwNUEyU0syRnVMWjJFVzhVVFJ3bk1FbnZxRm16VVFONU4zOXJLYnYzYk9wRTVUZzJORVRsU3BhbTAtT2dCY21yNWp1NUE4b1lNRU9fS2N3WmtoeVVwaUFTNlB6NzV4T1h3WUk1Smc5MktaMXJJTGRGMXhtUWZiTEZoUGl4RGJTWXIyQWNJRlBZbi1ncllEN09VVA?oc=5",
+      "s": "maville.com",
+      "d": "2026-11-29T15:41:00Z"
+    },
+    {
+      "l": "PDL",
+      "n": "AMATEUR",
+      "t": "VIDÉO. Le kop du club de foot du FC Nueillaubiers fait monter l’ambiance au stade de la Beaujoire",
+      "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVnFZaVctY014bFR6a1lzQWIySmlyUjlQS3FZa081UGpvNERqZFd0dFhWWjdSZ0I5NFI0d2tGNXAzZHRXSHNrQVk3bnNjYm1DSEs5a3h4b0pXZlhOZW96eVB4VmY3QkZfS3owckJDb2k5MUdtaTlmLWIxTUNLalRHTnlUUWlwMEtkbmQzZHlQX2xkTVBHWjlVa04tZFhUUUpPbHdiQVI1VU1xSG9qamdBQXVpVlpFWEE4bGlCbmVneTRBbV8wMlhrZGI2VlpObVczTGlpOFplWWVmQ2huNGs0QlJlRmQ1MC1McldhS0JWYkJpbDJDZ2dEd3AyUGdJRVBQcndTM0JtakJGc2FLMHo4dEZSbkdmQ3VTRnAtSnRld2JPQTZT?oc=5",
+      "s": "Ouest-France",
+      "d": "2026-11-29T15:41:00Z"
+    },
+    {
       "l": "ARA",
       "n": "COUPE",
       "t": "Football - Coupe de France. « Il y a un sens, une raison et un message » : Kouadio, capitaine inattendu du FC Annecy",
@@ -136,14 +208,6 @@
       "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPaEZFWThaWi1pN0Y0ZVh5MFpLdUN1MlpjdGg1U2xrUF9HeXplM3NpYVFCbVF1NS1KbWRidDJaYWJQeFA5SUt6ZEp5Nmt2c1BmdmJNWWlLalRXbXpLckVPWnY5V1BkdDBPYTU0eDBmUExwQUxFbGpWQ2p4X1ZlWi10eFI3Wm00MzFwNkZEcDF0Q0ZFZlNrYXJHMmNKLWtOc2huMV9aRlZmS3AybmYtTkZBUWtSWVdJdDJTTnZyTFRqOW96T2hKQ1g5Q3dCaVBhZWQ0RU16QlJmbk1vRkIwNWJkc2xBekxnc1FyZWpMeXMxM0NMaHI0WktDMHFXY3FVTllCNXBUMlE3d3I5Z0FORmhJTG83aVVoSlk0eG1Hb3lpYS1nVVlqUlJuSmtRWWJWeGFlbVdNY2xFckxTMjA?oc=5",
       "s": "Ouest-France",
       "d": "2026-11-29T15:18:44Z"
-    },
-    {
-      "l": "COR",
-      "n": "COUPE",
-      "t": "L'Amiens SC éliminé de la Coupe de France",
-      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3FGcFdDSGdKYjJxTE5wODRJT2p1c3FkdWY3TEtnMkU4Sy11YkNBa1c5UWhNOWZFUzh3cUVaakV1S1FWa2tlWVBCUGptVFVfT2pTcGJBOGE1SHVzNnJ2UzM4aks3dlJsTmNLcEl1S1l3NUxvMVJ1LUF0NDJWRjM4a2RzcnF1dW0wVE9tMVZWdFhsai1SZFFFV1pSUERIRnZWdmwtQWx3?oc=5",
-      "s": "Orange Actualités",
-      "d": "2026-11-29T15:15:31Z"
     },
     {
       "l": "BFC",
@@ -162,12 +226,12 @@
       "d": "2026-11-29T15:11:00Z"
     },
     {
-      "l": "PAC",
+      "l": "PDL",
       "n": "COUPE",
-      "t": "Coupe de France : à la mi-temps, Endoume mène 1-0 face à Fréjus Saint-Raphaël",
-      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dEdG5iaVJSN1p2NnJhV2hLYUtQQ3hvR0xFMUx3MzR3b3Rha1IyaHMwVzBBZm5SQXlFQzZXOXBReW1wTC1rbWdQV09qdWZEc2RVOWowTEVJaXlXcml5ZDlXblk1UHlldVRfMUdXbUNCTm9qRHo3YW1ueF85ZVpvcUVfME1Rbm5RN2N5V3otMGZYX2VDV1l1SXJxajlDN0RhU2FSUDAzMUUtSml5MkttcWRORXkyXzZRRF8wRmI1TWhuWDRXcE9pa0ZzQQ?oc=5",
-      "s": "La Provence",
-      "d": "2026-11-29T15:09:46Z"
+      "t": "Nantes 3-1 Nueillaubiers, Coupe de France : match terminé",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVRWeFdTUHRYUGwwZWc3MXhFeTh3YU85YmMxUlZTVmlua2xYVWg5SU8xZktfWmVHcGNMa3cteEM5dFNBZ2tpeFVzaTVoVkY3STRFZHQ3cTVOWDlGOU1nWFRFdXJyUVEzR2FrM29sc19aeHY3S0p1TF9xMEMteC11cTlKekx0RUJnNzN2QmVYSDMydTFOaWVwSG1OT3ljSjlCcVp0bERB?oc=5",
+      "s": "L'Équipe",
+      "d": "2026-11-29T15:00:00Z"
     },
     {
       "l": "ARA",
@@ -192,14 +256,6 @@
       "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMkwyV3FEMkQ0QkJjNEtNVVlhTHZRMWVqdmszMTdiYW51UEIybEZJcDZBSTJuSjhFNnhjcjY1TDZLcXBQSm9veTJXM3J6MTQ4a0VFdl8zUVZ1MVN1bVlCZEJZaGx5Yi16SVZmdU5wdjJEdGRzMm84cFJDVVl2ZHhFVFdLdmVBRzlwRlZsS216LXlaYkJtejN4Q0dWOGdoTmwyRExzVkpUQU03Rkx0ZjNuRVB2SGo1dnJMcnBtSENwa3dJREN0cElyaGxnVGlyUnhFZVZKbmVTYmxhVnowelZSNGwzUzJiUjc0N0tCRk5vSm5WcWd5?oc=5",
       "s": "Ouest-France",
       "d": "2026-11-29T14:44:21Z"
-    },
-    {
-      "l": "NOR",
-      "n": "REGIONAL",
-      "t": "Football - Régional 1. Coutances victime du réalisme cherbourgeois",
-      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWEVieGE3NFE2UmdfTU9TSGhZVGgyeHAyYnpRM3JfVEpLZ2gyb1NCa3BQRm1qN3lFcmlZWTJ2WTJMX2RFUTZOOVpjT3NmZXZXLTRRM3BNcjJuQlNPaG1KTlhFd3hLMTg4SVh5SktDcGJZdVA4R0pmVmphRjcyS1FSelRNbmRqY0h6UGd4TkRMenZGeE1BNDlZLXpJUW1OQy1INHFDNUxPcE1oNmlid0o2WVM1WG9ZRnd6eENhT3RkMFVodndzRmlVeE9LMGZpd09XdDFRRUx4czFUaXNnOEpxYzZwWW5YdVVob3duUw?oc=5",
-      "s": "Ouest-France",
-      "d": "2026-11-29T14:41:26Z"
     },
     {
       "l": "PDL",
@@ -250,12 +306,12 @@
       "d": "2026-11-29T13:30:02Z"
     },
     {
-      "l": "PDL",
+      "l": "OCC",
       "n": "COUPE",
-      "t": "DIRECT. Coupe de France : Nueillaubiers se déplace chez le FC Nantes pour tenter de créer la surprise",
-      "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObS1pVVpaYkVfQzVYcF9hVG5WVlJLc0pCd3BSTTVFQnVrSFJRNnlsbWtUcTVYWWxkdUVrYkZpbmVhcmdKNFlZLTlod2dfLVY2TTV6UGkyZXFzRE5Ud0hXQWJ1dW51dzhjVERDRXlhWk5YelhNNVA5VWRNdXZ2aTVacEZMWmR3OTRuTzlIY0w0T1U5OXJXNHp1dk9lMThIR2xRSnM5WFNJUGIxczIzWE1MSXVodXB5T3hTRjA5TUcwYmFhOWpDZTVweHdYdVpmXzhkV2EtNjNKTDZiS2Y2U3FwSzlmNDcxU2pfRmJEdFBkN25wRFhFWnRLSnRQZjdzRHhPUllZRmlLcUxBenlmRG84eg?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-11-29T13:22:41Z"
+      "t": "Coupe de France : Benhattab délivre Montpellier ! (Vidéo)",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0FwdlAwNXV4bkVrMzN4MXZwRDZ4YzVaV1hYNmxoSy13NVVDQmdIRHc2RUlONVF6MXRVdjU4NXBEVW5GRFh1TFpnaEhycTIyd19jUUZQc1BNN0trYXhvcUFNT1BoblBuXzRIamoxOWpJT2VaQ0JKWWJ5MGhwUFA0eUlpd1RJdnF3bEhqTnh5NllWSUxNUVZhN2xucDNmcWVUQUE?oc=5",
+      "s": "DZfoot",
+      "d": "2026-11-29T13:03:36Z"
     },
     {
       "l": "CVL",
@@ -338,6 +394,14 @@
       "d": "2026-11-29T11:36:00Z"
     },
     {
+      "l": "OCC",
+      "n": "COUPE",
+      "t": "\"On ne s’attendait pas à autant de monde\" : des milliers de supporters sont venus soutenir le \"Petit Poucet\" de la Coupe de France, au stade Raoul-Barrière, à Béziers",
+      "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNS1FIclQ4UFBwS2lkZ2NEMkdWS2ppbzBWbFRXQ3A3Z0Vvamk5VFA5dVhTWGZ4M21SQl9iUElYck9fdUZhaUI4SXlKX3laRGFGakYxLVJXMmVaYkNiR081UnItajdvYkM4YW5pbXc3d2lYbW5zUHEzRm0xdW83a0JqYjQyVTFXWVdWYld0R0UwSEpnMGhZV3BwWV95c3ozX1VsN1RRY2pRek9fNGZOMDVuWk41cldrUS1McXBDX0VpY1FJZUwyRnRXcjY1bXJvWmgxR3MxdDJ4akZFRkVhMmhHWGZSTHRYajJielpWM3lFaGpfY1pBWjhzRnpwNkJpNHNWNVhYRXRXMC1Nckc0WXdmalBoNVAyYlBnRUZQNFk3MGZ5VEhi?oc=5",
+      "s": "Midi Libre",
+      "d": "2026-11-29T11:09:00Z"
+    },
+    {
       "l": "GES",
       "n": "COUPE",
       "t": "Un match de Coupe de France pendant la trêve : le petit poucet Challans ne veut « pas se cramer » contre Nancy",
@@ -394,6 +458,14 @@
       "d": "2026-11-29T07:32:30Z"
     },
     {
+      "l": "OCC",
+      "n": "COUPE",
+      "t": "L'aventure en coupe de France continue pour le Nîmes Olympique",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLU1EODBqV3dFcXlVdUJYeTl1Wm55UGY4NUtNb0JTZWZhbllpVFAzaWFrRENoenI4dzVkZEM2ckJHSTlReC1lSkQwX09LbExSUXZDZ1ZsS1ZrdW1TZkp4bDhiRUtFa0pabVlxbnhGazJfTXRiaEc0bW1pZjZxMTBJTlpDMVFTZmhSeGZhQTkwX2ZtVGZXNU9LVVZRZHpjZC1EWUExRkxvVEFrQW8tRXM1dHFDLWdneVYxNmpaeGxNaHBxelJITWRB?oc=5",
+      "s": "ici.fr",
+      "d": "2026-11-29T07:32:30Z"
+    },
+    {
       "l": "PDL",
       "n": "COUPE",
       "t": "Coupe de France. FC Nantes - Nueillaubiers : au milieu de terrain, abondance de biens ne nuit pas pour les Canaris",
@@ -408,6 +480,14 @@
       "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT1FpeVhrN0hmbDVFVlpVcDAteVg5aGJhR0hra1pwaVhMcUNZV05qQUpsSlN0UFpNcEN5Q1ZoTUFEWGE0V0FMX2FwTHlmQ1VKR29lSGl3UWRhdzdEZURXMUlkTG0zSlVZWV9RcWdQRXN5YmJya210bWNsajEwYW16VUtpTW8xTldoVndNd3ppdTFwVUp5VE9qdnBIQ3h0NHctdnRIUDliMGE5NXZaZVdHOENkeTBnRDRVd3JxcC13?oc=5",
       "s": "Le Progrès",
       "d": "2026-11-29T07:04:23Z"
+    },
+    {
+      "l": "OCC",
+      "n": "COUPE",
+      "t": "Coupe de France. AFL 1- MHSC 2. Revivez le match",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODAwVHFqWmc3SWVzVkgyd0ZtTHZvNDU5TFZyaUxnX1F2U0VwbENQcTlNejNNSjNxYTROREFRd0Y4WXpBZ3JDSDRFZFQ2RVVvdy1yNnlqWWwtTi0yM2MydFowaUMxTWZWRTZtMDdQUUdMeWFHSk9OVlZMOEY5aGdDcmhfZ3VOWnFWUTRpOFNGODZaSUQ0NUVoQQ?oc=5",
+      "s": "lalozerenouvelle.com",
+      "d": "2026-11-29T07:04:00Z"
     },
     {
       "l": "BRE",
@@ -460,26 +540,10 @@
     {
       "l": "PDL",
       "n": "COUPE",
-      "t": "Nantes – Nueillaubiers : à quelle heure et où voir le match de Coupe de France ?",
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbzNDaFhwVF9hYkwxVTJ0RDVxNXl2dW8ySmZUV0lwWHdsXzlEOEMzZEI3dS1IaVRlQWM0V25jS2phU1NlQjdUaTBTYmRsbzhCUFhUT05rYjM5VXlNamNzZ0xReUQ2a3FNMk1jcWlfbDU2MnFWQzlPbXlHR1BaNHFXYy0zTUpKM2tXWHQ0OVFZTmRMSkNoVFZXOEN5VXVOSHpsNFEta0F0VmkyTUtPeEkzZlk4UWRMQQ?oc=5",
-      "s": "Footeo News",
-      "d": "2026-11-29T05:10:00Z"
-    },
-    {
-      "l": "COR",
-      "n": "COUPE",
       "t": "Coupe de France de football : \"tous derrière Nueil-les-Aubiers\" avant le 8ème tour face à Nantes",
       "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbFNTQ2VxckJmeEF3c2gtSGg1LWdpTUd4VU9fal9nd2syUk1zbVVGcXQ2dWFsQmR5blVkVTc1eDFnbG1ZekxQcGJCMGJSVnIzVzREcWVna0JKNjBjdGRlWTlodXVyUG8zSGlBMzdGY0pDaHpUYm9fT19XMEc1RURPckZkVk5zNFNCSVZnbWtDbU8yczdhNjEzdnQyaHpnZHpzTjA3c0lHblFsaFRfS1Y0QU9kTzlESl85aEwyTWVYclNJWUF3ay16UzlIX0ljRkNtdWNMQ0JWcDNwRnpDSk5OTmZnOWJqQ0lfNFlILW1kWEZuaF9Ob1MyVThiUmVWQkhH?oc=5",
       "s": "ici.fr",
       "d": "2026-11-29T05:00:03Z"
-    },
-    {
-      "l": "PDL",
-      "n": "COUPE",
-      "t": "Nantes-Nueillaubiers : sur quelle chaîne et à quelle heure voir le match de Coupe de France",
-      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGhEQ0F0alBJaG1pUjV2UWs1MXFwaURGdWtSaE1tcS1HczZ6LXNyejZQem83QlJGNkRaRmRHSEJCNm1NNFN2aUFfYTBfcVYwZkFXRlFrSFBjQ25Fd0J5bnBhbFNwckJ3VVVrWFNUSllYd1BIZ1Y3bGt0R005dFJfblJjdlBNeTdSVG1fTEJ4em5zaFQtRk9LM2kyY081V1NHN2w5YXFRT2tyNmRvdHhncjAyN09DaFB3Zkgxa3Z5M1lyZ2pISjNGaGdsYXQ4V18xNG5xV0VfNlJxUQ?oc=5",
-      "s": "Foot National",
-      "d": "2026-11-29T05:00:00Z"
     }
   ]
 }
