@@ -469,32 +469,6 @@
    ]
   },
   {
-   "id": 565874,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "HSV",
-   "ext": "Bayern",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    0
-   ]
-  },
-  {
-   "id": 565867,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Mainz",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 565868,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -521,16 +495,29 @@
    ]
   },
   {
-   "id": 560655,
-   "date": "2026-11-28T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565867,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Man United",
-   "ext": "Brentford",
+   "dom": "Mainz",
+   "ext": "Union Berlin",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 565874,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "HSV",
+   "ext": "Bayern",
    "statut": "FINISHED",
    "score": [
     0,
-    4
+    0
    ]
   },
   {
@@ -544,6 +531,19 @@
    "score": [
     3,
     0
+   ]
+  },
+  {
+   "id": 560655,
+   "date": "2026-11-28T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Man United",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    4
    ]
   },
   {
@@ -625,32 +625,6 @@
    ]
   },
   {
-   "id": 559614,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "PSG",
-   "ext": "Lorient",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
-   "id": 559617,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Mans",
-   "ext": "Lille",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 559613,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -674,6 +648,32 @@
    "score": [
     4,
     1
+   ]
+  },
+  {
+   "id": 559617,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Mans",
+   "ext": "Lille",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 559614,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "PSG",
+   "ext": "Lorient",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    0
    ]
   },
   {
@@ -1002,32 +1002,6 @@
    ]
   },
   {
-   "id": 560660,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
-   ]
-  },
-  {
-   "id": 560657,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    2
-   ]
-  },
-  {
    "id": 560659,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -1051,6 +1025,32 @@
    "score": [
     2,
     3
+   ]
+  },
+  {
+   "id": 560657,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 560660,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    2
    ]
   },
   {
@@ -1167,7 +1167,7 @@
    "statut": "IN_PLAY",
    "score": [
     7,
-    6
+    13
    ]
   },
   {
@@ -1205,7 +1205,7 @@
    "ext": "Titans",
    "statut": "IN_PLAY",
    "score": [
-    7,
+    14,
     7
    ]
   },
@@ -1231,7 +1231,7 @@
    "ext": "Leverkusen",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     0
    ]
   },
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T18:43:41Z",
- "verifie": "2026-11-29T18:43:41Z"
+ "maj": "2026-11-29T18:47:37Z",
+ "verifie": "2026-11-29T18:47:37Z"
 }
