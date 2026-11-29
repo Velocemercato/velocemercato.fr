@@ -1,33 +1,36 @@
-Passage actus du 2026-11-29 21:00 UTC (workflow_dispatch, main)
-Départ : 38 articles conservés et 31 flashs existants.
-RSS franceinfo / ECONOMIE : 16 actualités récentes.
+Passage actus du 2026-11-29 21:30 UTC (workflow_dispatch, main)
+Départ : 39 articles conservés et 32 flashs existants.
 RSS franceinfo / SANTE : 3 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS franceinfo / FRANCE : 27 actualités récentes.
+RSS franceinfo / FRANCE : 28 actualités récentes.
 RSS franceinfo / POLITIQUE : 16 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
 RSS franceinfo / CULTURE : 18 actualités récentes.
 RSS France 24 / INTERNATIONAL : 21 actualités récentes.
-RSS 20 Minutes / FRANCE : 20 actualités récentes.
-RSS franceinfo / TECH : 4 actualités récentes.
+RSS franceinfo / ECONOMIE : 17 actualités récentes.
 RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS Euronews / INTERNATIONAL : 22 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 2 actualités récentes.
-RSS BBC News / INTERNATIONAL : 4 actualités récentes.
+RSS 20 Minutes / FRANCE : 20 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
-206 titres collectés, 105 nouveaux liens, quota 1.
+RSS franceinfo / TECH : 5 actualités récentes.
+RSS BBC News / INTERNATIONAL : 4 actualités récentes.
+RSS Euronews / INTERNATIONAL : 24 actualités récentes.
+RSS The Guardian / INTERNATIONAL : 2 actualités récentes.
+211 titres collectés, 111 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - Ukraine : des frappes russes font deux morts à Zaporijjia et Odessa
-Bilan : brèves_rédigées=1, non_pertinent=2, source_inaccessible_ou_trop_courte=4, sujet_deja_traite=1
-Publié : 1 brèves (total 39). Flash : 32.
+Brève ignorée (Euronews) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - En Ardèche, des habitants sans transports en commun réclament le retour du train
+Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=2
+Publié : 1 brèves (total 40). Flash : 33.
 --- Papiers Sans Galère ---
 Départ : 7 articles conservés et 5 flashs existants.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / JUSTICE : 18 actualités récentes.
+RSS franceinfo / LOGEMENT : 10 actualités récentes.
 RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / IMPOTS : 3 actualités récentes.
-RSS franceinfo / LOGEMENT : 10 actualités récentes.
-RSS franceinfo / JUSTICE : 18 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
 RSS franceinfo / RETRAITE : 10 actualités récentes.
-81 titres collectés, 0 nouveaux liens, quota 1.
-Bilan : 
+81 titres collectés, 1 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Bilan : non_pertinent=1
 Aucune brève de qualité suffisante ; fichiers JSON inchangés.
