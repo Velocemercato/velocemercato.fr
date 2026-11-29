@@ -1,36 +1,10 @@
-Passage du 2026-11-29 18:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 46 gardees.
+Passage du 2026-11-29 19:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 47 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 46 articles conservés et 40 flashs existants.
-RSS Foot National / LIGUE_1 : 15 actualités récentes.
-RSS Foot National / NATIONAL : 8 actualités récentes.
-RSS Foot National / LIGUE_2 : 7 actualités récentes.
-RSS Foot National / NATIONAL : 5 actualités récentes.
-RSS RMC Sport / FRANCE : 30 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 22 actualités récentes.
-RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 34 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 4 actualités récentes.
-RSS BBC Sport / FEMININ : 3 actualités récentes.
-RSS RMC Sport / BLEUS : 0 actualités récentes.
-RSS Foot01 / FRANCE : 43 actualités récentes.
-RSS Foot Amateur / NATIONAL : 10 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS franceinfo / FRANCE : 9 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-238 titres collectés, 26 nouveaux liens, quota 1.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
-  warnings.warn(
-Brève prête : Foot Mercato - AS Rome : Matias Soulé s'offre un doublé face à Monza
-Bilan : brèves_rédigées=1
-Publié : 1 brèves (total 47). Flash : 41.
+Départ : 47 articles conservés et 41 flashs existants.
+Limite de 48 brèves par jour atteinte, aucune nouvelle publication.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Accueil VM : actualités inchangées.
 Pages : 47 brèves avec leur propre page, sitemap à jour.
 Agenda : 89 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 0 vidéos de buts gardées.
@@ -39,32 +13,32 @@ FFF : 15 vidéos lues, 3 vidéos de buts gardées.
 UEFA : 15 vidéos lues, 3 vidéos de buts gardées.
 Premier League : 15 vidéos lues, 2 vidéos de buts gardées.
 LaLiga : 15 vidéos lues, 2 vidéos de buts gardées.
-Serie A : 15 vidéos lues, 5 vidéos de buts gardées.
+Serie A : 15 vidéos lues, 4 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 3 vidéos de buts gardées.
 Vidéos publiées : 6.
-Fil express : actus 200, foot 200, gaming 84
+Fil express : actus 200, foot 200, gaming 85
 macommune.info  : 24 titres
-L'Est Républicain haute-saone : 18 titres
+L'Est Républicain haute-saone : 17 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
 L'Est Républicain territoire-de-belfort : 9 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
 VM Belfort : 32 titres
 Auvergne-Rhône-Alpes : 88 titres
-Bourgogne-Franche-Comté : 48 titres
-Bretagne : 56 titres
-Centre-Val de Loire : 16 titres
-Corse : 25 titres
-Grand Est : 78 titres
+Bourgogne-Franche-Comté : 84 titres
+Bretagne : 55 titres
+Centre-Val de Loire : 26 titres
+Corse : 15 titres
+Grand Est : 37 titres
 Hauts-de-France : 31 titres
-Île-de-France : 78 titres
+::warning::Île-de-France : flux muet (HTTPError)
 Normandie : 17 titres
 Nouvelle-Aquitaine : 32 titres
-Occitanie : 76 titres
+Occitanie : 75 titres
 Pays de la Loire : 87 titres
-Provence-Alpes-Côte d'Azur : 57 titres
+Provence-Alpes-Côte d'Azur : 56 titres
 Outre-mer : 34 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/feed/) : flux muet (ParseError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 14 titres
 Foot National : 16 titres
-Foot amateur : ARA 9, BFC 8, BRE 7, COR 9, CVL 10, FR 2, GES 4, OCC 3, PAC 2, PDL 20 — 74 titres
+Foot amateur : ARA 10, BFC 9, BRE 8, COR 6, CVL 14, FR 2, GES 4, OCC 3, PAC 2, PDL 23 — 81 titres
