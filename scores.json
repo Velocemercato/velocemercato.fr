@@ -495,19 +495,6 @@
    ]
   },
   {
-   "id": 565866,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "1. FC Köln",
-   "ext": "Elversberg",
-   "statut": "FINISHED",
-   "score": [
-    5,
-    0
-   ]
-  },
-  {
    "id": 565868,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -518,6 +505,19 @@
    "score": [
     8,
     1
+   ]
+  },
+  {
+   "id": 565866,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "1. FC Köln",
+   "ext": "Elversberg",
+   "statut": "FINISHED",
+   "score": [
+    5,
+    0
    ]
   },
   {
@@ -651,19 +651,6 @@
    ]
   },
   {
-   "id": 559620,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Nice",
-   "ext": "Troyes",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    1
-   ]
-  },
-  {
    "id": 559613,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -674,6 +661,19 @@
    "score": [
     1,
     3
+   ]
+  },
+  {
+   "id": 559620,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Nice",
+   "ext": "Troyes",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    1
    ]
   },
   {
@@ -1002,19 +1002,6 @@
    ]
   },
   {
-   "id": 560660,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560657,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -1028,12 +1015,12 @@
    ]
   },
   {
-   "id": 560661,
+   "id": 560660,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Hull City",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
    "statut": "TIMED",
    "score": [
     null,
@@ -1047,6 +1034,19 @@
    "sport": "foot",
    "dom": "Brighton Hove",
    "ext": "Newcastle",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560661,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Crystal Palace",
+   "ext": "Hull City",
    "statut": "TIMED",
    "score": [
     null,
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T05:57:32Z",
- "verifie": "2026-11-29T05:57:32Z"
+ "maj": "2026-11-29T06:01:28Z",
+ "verifie": "2026-11-29T06:01:28Z"
 }
