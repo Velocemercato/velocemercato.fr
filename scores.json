@@ -469,32 +469,6 @@
    ]
   },
   {
-   "id": 565866,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "1. FC Köln",
-   "ext": "Elversberg",
-   "statut": "FINISHED",
-   "score": [
-    5,
-    0
-   ]
-  },
-  {
-   "id": 565868,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Schalke",
-   "statut": "FINISHED",
-   "score": [
-    8,
-    1
-   ]
-  },
-  {
    "id": 565867,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -521,16 +495,29 @@
    ]
   },
   {
-   "id": 560652,
-   "date": "2026-11-28T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565866,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Coventry City",
+   "dom": "1. FC Köln",
+   "ext": "Elversberg",
    "statut": "FINISHED",
    "score": [
-    3,
+    5,
     0
+   ]
+  },
+  {
+   "id": 565868,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "SC Paderborn",
+   "ext": "Schalke",
+   "statut": "FINISHED",
+   "score": [
+    8,
+    1
    ]
   },
   {
@@ -544,6 +531,19 @@
    "score": [
     0,
     4
+   ]
+  },
+  {
+   "id": 560652,
+   "date": "2026-11-28T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
+   "score": [
+    3,
+    0
    ]
   },
   {
@@ -625,29 +625,16 @@
    ]
   },
   {
-   "id": 559613,
+   "id": 559614,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Le Havre",
-   "ext": "Strasbourg",
+   "dom": "PSG",
+   "ext": "Lorient",
    "statut": "FINISHED",
    "score": [
-    1,
-    3
-   ]
-  },
-  {
-   "id": 559620,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Nice",
-   "ext": "Troyes",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    1
+    2,
+    0
    ]
   },
   {
@@ -664,16 +651,29 @@
    ]
   },
   {
-   "id": 559614,
+   "id": 559620,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "PSG",
-   "ext": "Lorient",
+   "dom": "Nice",
+   "ext": "Troyes",
    "statut": "FINISHED",
    "score": [
-    2,
-    0
+    4,
+    1
+   ]
+  },
+  {
+   "id": 559613,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Havre",
+   "ext": "Strasbourg",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    3
    ]
   },
   {
@@ -1002,6 +1002,32 @@
    ]
   },
   {
+   "id": 560660,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": 560657,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
    "id": 560661,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -1025,32 +1051,6 @@
    "score": [
     0,
     1
-   ]
-  },
-  {
-   "id": 560657,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    2
-   ]
-  },
-  {
-   "id": 560660,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
    ]
   },
   {
@@ -1125,9 +1125,9 @@
    "sport": "foot",
    "dom": "Roma",
    "ext": "Monza",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    3,
+    4,
     0
    ]
   },
@@ -1167,7 +1167,7 @@
    "statut": "IN_PLAY",
    "score": [
     10,
-    19
+    20
    ]
   },
   {
@@ -1205,7 +1205,7 @@
    "ext": "Titans",
    "statut": "IN_PLAY",
    "score": [
-    14,
+    21,
     7
    ]
   },
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T18:59:23Z",
- "verifie": "2026-11-29T18:59:23Z"
+ "maj": "2026-11-29T19:03:21Z",
+ "verifie": "2026-11-29T19:03:21Z"
 }
