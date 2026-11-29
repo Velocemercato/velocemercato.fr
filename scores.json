@@ -651,19 +651,6 @@
    ]
   },
   {
-   "id": 559614,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "PSG",
-   "ext": "Lorient",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
    "id": 559617,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -674,6 +661,19 @@
    "score": [
     2,
     1
+   ]
+  },
+  {
+   "id": 559614,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "PSG",
+   "ext": "Lorient",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    0
    ]
   },
   {
@@ -724,7 +724,7 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    76,
+    81,
     106
    ]
   },
@@ -764,7 +764,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    1
    ]
   },
   {
@@ -813,10 +813,10 @@
    "sport": "hockey",
    "dom": "Hurricanes",
    "ext": "Senators",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -826,10 +826,10 @@
    "sport": "hockey",
    "dom": "Blues",
    "ext": "Capitals",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    1
    ]
   },
   {
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T00:08:16Z",
- "verifie": "2026-11-29T00:08:16Z"
+ "maj": "2026-11-29T00:12:12Z",
+ "verifie": "2026-11-29T00:12:12Z"
 }
