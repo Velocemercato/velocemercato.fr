@@ -469,19 +469,6 @@
    ]
   },
   {
-   "id": 565874,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "HSV",
-   "ext": "Bayern",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    0
-   ]
-  },
-  {
    "id": 565867,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -495,16 +482,16 @@
    ]
   },
   {
-   "id": 565868,
+   "id": 565874,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Schalke",
+   "dom": "HSV",
+   "ext": "Bayern",
    "statut": "FINISHED",
    "score": [
-    8,
-    1
+    0,
+    0
    ]
   },
   {
@@ -518,6 +505,19 @@
    "score": [
     5,
     0
+   ]
+  },
+  {
+   "id": 565868,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "SC Paderborn",
+   "ext": "Schalke",
+   "statut": "FINISHED",
+   "score": [
+    8,
+    1
    ]
   },
   {
@@ -651,19 +651,6 @@
    ]
   },
   {
-   "id": 559613,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Havre",
-   "ext": "Strasbourg",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    3
-   ]
-  },
-  {
    "id": 559620,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -674,6 +661,19 @@
    "score": [
     4,
     1
+   ]
+  },
+  {
+   "id": 559613,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Havre",
+   "ext": "Strasbourg",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    3
    ]
   },
   {
@@ -1002,19 +1002,6 @@
    ]
   },
   {
-   "id": 560657,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560660,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -1028,12 +1015,12 @@
    ]
   },
   {
-   "id": 560659,
+   "id": 560657,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Brighton Hove",
-   "ext": "Newcastle",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
    "statut": "TIMED",
    "score": [
     null,
@@ -1047,6 +1034,19 @@
    "sport": "foot",
    "dom": "Crystal Palace",
    "ext": "Hull City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560659,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Brighton Hove",
+   "ext": "Newcastle",
    "statut": "TIMED",
    "score": [
     null,
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T05:53:37Z",
- "verifie": "2026-11-29T05:53:37Z"
+ "maj": "2026-11-29T05:57:32Z",
+ "verifie": "2026-11-29T05:57:32Z"
 }
