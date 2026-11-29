@@ -469,32 +469,6 @@
    ]
   },
   {
-   "id": 565867,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Mainz",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
-   "id": 565874,
-   "date": "2026-11-28T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "HSV",
-   "ext": "Bayern",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    0
-   ]
-  },
-  {
    "id": 565868,
    "date": "2026-11-28T14:30:00Z",
    "comp": "Bundesliga",
@@ -521,16 +495,29 @@
    ]
   },
   {
-   "id": 560655,
-   "date": "2026-11-28T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565867,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Man United",
-   "ext": "Brentford",
+   "dom": "Mainz",
+   "ext": "Union Berlin",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 565874,
+   "date": "2026-11-28T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "HSV",
+   "ext": "Bayern",
    "statut": "FINISHED",
    "score": [
     0,
-    4
+    0
    ]
   },
   {
@@ -544,6 +531,19 @@
    "score": [
     3,
     0
+   ]
+  },
+  {
+   "id": 560655,
+   "date": "2026-11-28T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Man United",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    4
    ]
   },
   {
@@ -625,32 +625,6 @@
    ]
   },
   {
-   "id": 559614,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "PSG",
-   "ext": "Lorient",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
-   "id": 559617,
-   "date": "2026-11-28T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Le Mans",
-   "ext": "Lille",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 559613,
    "date": "2026-11-28T19:45:00Z",
    "comp": "Ligue 1",
@@ -673,6 +647,32 @@
    "statut": "FINISHED",
    "score": [
     4,
+    1
+   ]
+  },
+  {
+   "id": 559614,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "PSG",
+   "ext": "Lorient",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": 559617,
+   "date": "2026-11-28T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Le Mans",
+   "ext": "Lille",
+   "statut": "FINISHED",
+   "score": [
+    2,
     1
    ]
   },
@@ -1002,32 +1002,6 @@
    ]
   },
   {
-   "id": 560657,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Bournemouth",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560660,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560659,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -1047,6 +1021,32 @@
    "sport": "foot",
    "dom": "Crystal Palace",
    "ext": "Hull City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560657,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560660,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
    "statut": "TIMED",
    "score": [
     null,
@@ -1678,6 +1678,6 @@
    ]
   }
  ],
- "maj": "2026-11-29T06:01:28Z",
- "verifie": "2026-11-29T06:01:28Z"
+ "maj": "2026-11-29T06:05:23Z",
+ "verifie": "2026-11-29T06:05:23Z"
 }
