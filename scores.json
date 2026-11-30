@@ -508,19 +508,6 @@
    ]
   },
   {
-   "id": 560660,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Tottenham",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
-   ]
-  },
-  {
    "id": 560657,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -530,6 +517,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    2
+   ]
+  },
+  {
+   "id": 560660,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
+   "statut": "FINISHED",
+   "score": [
+    0,
     2
    ]
   },
@@ -904,10 +904,10 @@
    "sport": "basket",
    "dom": "Pistons",
    "ext": "Magic",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     101,
-    105
+    108
    ]
   },
   {
@@ -943,10 +943,10 @@
    "sport": "basket",
    "dom": "Trail Blazers",
    "ext": "Pelicans",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    96,
-    101
+    112,
+    109
    ]
   },
   {
@@ -956,10 +956,10 @@
    "sport": "nfl",
    "dom": "Browns",
    "ext": "Raiders",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    0
+    13,
+    16
    ]
   },
   {
@@ -969,10 +969,10 @@
    "sport": "basket",
    "dom": "Warriors",
    "ext": "Clippers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    105,
+    103
    ]
   },
   {
@@ -982,10 +982,10 @@
    "sport": "basket",
    "dom": "Kings",
    "ext": "Timberwolves",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    98,
+    116
    ]
   },
   {
@@ -1444,6 +1444,6 @@
    ]
   }
  ],
- "maj": "2026-11-30T01:32:13Z",
- "verifie": "2026-11-30T01:32:13Z"
+ "maj": "2026-11-30T09:29:06Z",
+ "verifie": "2026-11-30T09:29:06Z"
 }
