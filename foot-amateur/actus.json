@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-30T21:41:43Z",
+  "maj": "2026-11-30T22:02:20Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -17,6 +17,14 @@
     "OM": "Outre-mer"
   },
   "titres": [
+    {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Saint-Pryvé - US Orléans, le choc des voisins en 32es de finale de la Coupe de France",
+      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR1hvc0dkX1FUQ2ZrSU9hQUtwOE5iV3pYaG5UZWZfSERIcHVrNjByckdlUFMwak1kYmZqQTE5Qk0tcmZzcE1jRXNNWjBTTUdPb1lUelVuaGZab0FnQkFyYWRsV29vV25YMWNiUjJwVHBkYlRXRk9DcHUyd1htaGlkb2o2ZnNJbkp3Yi1VNnpfc3M2aHpsZ2FCTWxzRjBzdmpveXpqaDYzLWoxZU9xUFBEWjRxSFozaGZoNVNqNldSNmFZZ3VfOFFkc21STG1sLV93eDJxMGtQVQ?oc=5",
+      "s": "La République du Centre",
+      "d": "2026-11-30T21:26:00Z"
+    },
     {
       "l": "ARA",
       "n": "COUPE",
@@ -58,7 +66,7 @@
       "d": "2026-11-30T20:03:00Z"
     },
     {
-      "l": "NOR",
+      "l": "OCC",
       "n": "COUPE",
       "t": "Coupe de France. Le tirage des trente-deuxièmes de finale en direct",
       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeUxGbHhYN01WaFZqMDQyVHBzclppTXlOU1dzT3lUWUFRd2pvVnRxbnA5NnZ3THJrM3lPSnMxN20xZ2dacktKSVJQdjZvY2RTbEdwQ3VWWXF1X003MWY3U0E4anpuZDJRaTJGSTJTX2IxY3hpR0w4SjhYd0Vpd3R3OU42bXhjXzVUMVROanVCNzdDMHBtbXU3bTR5ZGZqNVp2TGFiVkczdHNsS2l2?oc=5",
@@ -82,44 +90,12 @@
       "d": "2026-11-30T19:52:43Z"
     },
     {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France. Superbe affiche pour le Sablé FC, qui recevra le Stade Rennais lors des 32es de finale",
-      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV21idmhDWWhvaE52ZTg0NFFPYXkyVFdRUGxoT3ZWS2k4QUU4LWZKRzNGMU9hclNUQlpsSnlTMkdIVDczUjVFZDZyRXFqcW9EWHM4aEhRTGtfZE1sclI4enlCTk15RVJWUFBEdEF0QU9LV1BTaE81REltc0Z0eUtEWGFHaWlzMkliUGpSNXpZUXhzYU9zdWVTYWc5ME05V2dEbjB0eG5JLTJRTklXS3lnWEsxTUVIdUhKQTdldk9iaFB2N2k1N3RaekdVSWlwYVBoem9VSTFBZmtGQWpnZjNHR3Z4eUl5SEdHZVhkNWgyZw?oc=5",
-      "s": "maville.com",
-      "d": "2026-11-30T19:50:00Z"
-    },
-    {
       "l": "GES",
       "n": "COUPE",
       "t": "Football – Coupe de France : un club prestigieux pour le FC Rouen, un piège pour le HAC et QRM",
       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcndyZXRtOW94NFBXbXN0U3kxUS1uVUkwbW8zMENITXB6M3plNGpaQlpUR1lId1BSZW1KRkk5ZzIwamk1RDdkMWhlV0FONWNjbjhhZ0JPNWl6RFU5V0xNQ0xGZlNfWk9sN0dHZXlXeGtQNkdmSE5fSEJ1VVdTbjVvN0JiZ3RnRXBNMjBta2FBWU52T1lkZVJHSG9sNUsycFZldUhJZndadWpxQzB5azdmYzdKdnMwemg5NW1KSEFpa09za3AtdzI2TnVFRU15R3JLSUNN?oc=5",
       "s": "Paris Normandie",
       "d": "2026-11-30T19:49:14Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France. Une L1 pour les Voltigeurs de Châteaubriant, le FC Nantes devra se déplacer chez une L3",
-      "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMWNFeXVVVFhmaFY2dm56ZkZoYU1VR3NyeGRGMUtXX3Q2U0pBTktzVmpoTThqSE1NbXNCbEgxaHRjRWh1VVBGdG84V3VUVWxlaUJCSFVCTDNNLS1SUjVjVXVNSEJwWmhBZTBYS0lsMVVRc3AzdXdLVTMzYzBqTkE4YkU2cDJnYUFva1c3Mkt4eXFwVWV2eE1GQ0E4QndYUTlONG84VkcxSGRfSFZ4VnJacWk2SHlhdG9hRjlBYUtEeVhSeGNyYkluTUppdDRWU0lxbGRDTEJiWEYwUFFuS184RjN0aC12TjU2VzJ4QTRYR0o?oc=5",
-      "s": "maville.com",
-      "d": "2026-11-30T19:43:00Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France : Thaon recevra Quevilly-Rouen, Épinal se déplacera à Chambly",
-      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1hmU0FNTEhTX0VLZmdIZXVvNDhWVVNoR3NUUHhjc2pESmVaMkVSV0lKbm1HQkxtcllKZEhYX1UtSU4yVXVxa0VMWHFiUFJveXpmdGUzQ01vU3hvM2xLRDBPS255WmRmMnZibUY4NFBjeDNWZVcyRzRseUlOVU1XWEVZWXc1TjJRQXJSQlZ3WjhpN1h1ZzBNZllpanlDanlrUXZ1R2MyWjdNTWg1SkxHVA?oc=5",
-      "s": "Vosges TV",
-      "d": "2026-11-30T19:30:52Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France. Les affiches des trente-deuxièmes de finale en direct",
-      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRG50VDZ6YmpJakJsVUd2SzI3Vl9wMThSSmRwaG9Fa29HYUtnZTFrbjVNbks3cnJ1TW5VczFmTE12cGJNdG5yOG9hYm9rTG9Gb2Z4WmREbEF5YnV4UGlJLTNJVHBFblhHY2lLNEg2NEVGNGwxODVLSmxGcENuSDhvaElLcy0xZFdIekVwazctVDdWeUoyMkZwQzE5LUhPRVZ6djY3MnVBTFZxNUtfaDI0LQ?oc=5",
-      "s": "Foot Amateur",
-      "d": "2026-11-30T19:27:04Z"
     },
     {
       "l": "GES",
@@ -178,14 +154,6 @@
       "d": "2026-11-30T19:11:00Z"
     },
     {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France : le tirage au sort des 32es de finale dévoile ses affiches",
-      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXJoNllxZW9adEtSeTVnRmhMYnY2eEZRcXNVei1PTXJaR0cyOWhuaVI4WDdtdmE0eDlGaFU0QS02TmxnOFQ5aFAzM3drZUxyVjJ3Q0hicmFTOUNQV2ZsRm1VZUtnYXdHTDEzWmtrYlh1dmFBUnZQQS11aG85bTJWOVFhQUVtT2kzai1Ja3RlczY3UHpabEhVV1FsbFBsa1hLTlVSc2NMOHVTVEFlcXRGeE5qN09nWEhw0gG4AUFVX3lxTE5Zcmg2WXFlb1p0S1J5NWdGaExidjZ4RlFxc1V6LU9NclpHRzI5aG5pUjhYN212YTR4OUZoVTRBLTZObGc4VDloUDMzd2tlTHJWMndDSGJyYVM5Q1BXZmxGbVVlS2dhd0dMMTNaa2tiWHV2YUFSdlBBLXVobzltMlY5UWFBRW1PaTNqLUlrdGVzNjdQelpsSFVXUWxsUGxrWEtOVVJzY0w4dVNUQWVxdEZ4Tmo3T2dYSHA?oc=5",
-      "s": "Tribuna.com",
-      "d": "2026-11-30T19:09:43Z"
-    },
-    {
       "l": "GES",
       "n": "COUPE",
       "t": "Coupe de France : Reipertswiller défiera Lens en 32es de finale !",
@@ -202,20 +170,12 @@
       "d": "2026-11-30T19:05:45Z"
     },
     {
-      "l": "GES",
+      "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France: le tirage au sort des 32e de finale à suivre en direct",
       "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVRDaWxtMVBGS3VENGNFR2NTTHpXRFBfdEpTc29KSkdZMFQ4ekpud0lKQlhwV3Z5eXpHbFhiNXV3ZW9zZzVEWWFBLVQtSVYzUXh4cERZOTJ1WWJXZ1pkU0pldExrdEE4cEdtbG0tSG9PbEtmTlRzNkJkbmMteXotd25vS1ZjaERFZm9rdzg1OGlVRG8tOG56RGxQTXlSMVU2MTNoSGN3?oc=5",
       "s": "Sports.fr",
       "d": "2026-11-30T19:04:44Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "[Coupe de France] Le RC Lens connaît son groupe pour le tirage au sort avant les 32es de finale",
-      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmpiSW9DRWQtYTBUWVc2REtMY2wwNFB4NDMwVG1RdHgwaW1jWjlWd2J1OVMyZlF0eG1NMFFIcE1mVlN6RHphdlU3RURFSDVyelY5N1Y3MjhOSmdwTkJRN1JTcFY2MW5KYTBHUE5faW5KeE54NjRNenZlVVNuRHA2SktWeHNIMEZ5SGZSTnZ6V09meDV5SFd5Y1JNdUZRQ3dTcVU0RFBqdkVGVFN2X2hrd0hCZVc3VTlqQ2c?oc=5",
-      "s": "Lensois.com",
-      "d": "2026-11-30T19:03:39Z"
     },
     {
       "l": "BRE",
@@ -242,20 +202,12 @@
       "d": "2026-11-30T18:59:50Z"
     },
     {
-      "l": "COR",
+      "l": "NOR",
       "n": "COUPE",
       "t": "Coupe de France de football : un adversaire historique en 32e de finale pour le Havre AC et le FC Rouen",
       "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONFI2eGhfaWE4cEVpazAzRmZteGRkaEJRMkUxTEszZVVnQnlfN3pXMllGdVNRaFpsaVBUVzAtVGhsLTFBWUM1U0JCNHNBbmF4MnlYRlBNNFdROERGWjJONzBEZThFcHkyUGRHZTZXVy0tOHBYM0RoTE9QbDJoWTl4NWpwN1lIaXZhWVphcnJIU015Q3psQTNEanVTS3Zwc2lzRVRwNlYzcnhzM2JOdGhHNW0weTBWeVBkalBRbjBnalRZMWxfa045a2V4cmpvaTJQOThkLV92OEozM2htU1ZTMk9mNUJpSllncDV4QTNQWmliWDBmc0RWZw?oc=5",
       "s": "ici.fr",
       "d": "2026-11-30T18:57:49Z"
-    },
-    {
-      "l": "COR",
-      "n": "COUPE",
-      "t": "Coupe de France de football : découvrez les adversaires des clubs nordistes pour les 32es de finale",
-      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTUh1aTlmNjBybl80QU1UcUJ2ZzNfVmdTNGlkZXRydXAwX2ZBeG82ajJIYmpnNEpzT21DZzlTRXQ0VGYzMDlpS2FNOVJSOEVYQk83Y2pEcGtxbmlXSjhwczFFQ3BqMHRHX29ZNjZjV0xUYTZScXdlcjNqaUljUHNMLXVHS0NsNWxhaVRaR05YRDRFa3g2NzBfMmdBQ1pVdUxsamdwenJiajlEa0FLTHhhTk1YRUc3eElpWGEtSGNYazNBRkY4ejFyWmdFLV9fbkdhMTVDV1JnUE9zYmpMUjVkNzNWbE1aMFlzaGdmb0VBU1BRYURL?oc=5",
-      "s": "ici.fr",
-      "d": "2026-11-30T18:57:27Z"
     },
     {
       "l": "BRE",
@@ -274,7 +226,7 @@
       "d": "2026-11-30T18:55:47Z"
     },
     {
-      "l": "PDL",
+      "l": "CVL",
       "n": "COUPE",
       "t": "Tirage abordable ou piège ? Le Mans FC entrera en lice en Coupe de France avec un déplacement à Lannion",
       "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdmpTckFDZElZT1ZQOWVUNHF2bmZ4VV9xcVhsakV5T2VZd1VrNkg4SmxTb3p1U1RycWNjNFk3M2xEenlJZ0lqc09JQm1FTEpHYUNMOXhtWDFLdFVHREtoVWRPdFR1cW5MQXFJdUs3WUo2MC1JNDlGbklmMXJScHI5dkV2ek5KWVl6bTRyUTBsUU52THBQUnFGUEJEcUJhbnoyemJCanlxOFhiMjNLc0t6Ry03Uk9HQUR3UlZBVGxKZlBNa2lkbmZkbWh6czI0b3ZETG8xM2E5UFZITzF0YnpIdW9INVVVLWFlcnpOYjNjbGM5d2tyLS1LWnlJSjZYbmE4X3F5WmE5UDdNa1lJWVZ0cUl2eGxoU2hqNndvbg?oc=5",
@@ -288,14 +240,6 @@
       "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMFNrWFNoR2ktdHRGbDd5YzNOVHEwLVJ3MjlnM3c5cmdLODJFNVkzSHdoVHVEY1hVUUVnZDJNRUVaX21oSWtlVmxNeEZWUTJHUmk0cEVhamt0MTdDMEU2MUV2cmNhQnlCMGFCbTJXc3prMmFObVFnM2xncnA1VWMwZ2tERTQ5eWJqdnhlSWJMMk9Xb25QcEMxaDhqajdaNkVTazJRQzZqRTNsbEhqZWVJWmMyV0lrWXlJdlI2WlhwLXBFb2xacmNHU1hsY0RhRnJEQzJHWWVjMEE1UnFaSW53NkhrLTFjZDMtVEhUT2Q1VHdSOEE?oc=5",
       "s": "ici.fr",
       "d": "2026-11-30T18:55:30Z"
-    },
-    {
-      "l": "COR",
-      "n": "COUPE",
-      "t": "Coupe de France de football – Un tirage corsé pour les Vosgiens, Épinal et Thaon-les-Vosges fixés sur leur sort",
-      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczlGbG95SWxnaDdMeUxjNm5KX1p4N3FfVFRXOHY1ODlMT0Q2aWxpT2VzdHpVc0Y2WjdzY3pVcU83NGJFcW1IMDVjVVp1T0N5bENJdURIUnlSbC1UMzJZVURYZVZkOV9fSFVuWDM0ZlFBLXA5WmRJNFNZRkpPZkpkX2ZUM0JLUjhiLUsxMW41YUt2Z3lTU2pBWElORmNMQW9JOEM2SzQ5TXdrZkRycGxLUnNFS0xjUk55SXJjVnQwUEticS15RC1FdGZwUW04YlhrNVg0b1JZTUlzdXFUSkRvREFDLXo?oc=5",
-      "s": "Remiremont Vallées",
-      "d": "2026-11-30T18:54:28Z"
     },
     {
       "l": "BRE",
@@ -322,12 +266,36 @@
       "d": "2026-11-30T18:51:00Z"
     },
     {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Coupe de France. Superbe affiche pour le Sablé FC, qui recevra le Stade Rennais lors des 32es de finale",
+      "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMDctV1lHWWlyQUM0dVU4eXFyUk84bXA1VjhpWGJKSXhLREpyVWhzNEx4dHBxN2lEWllSWXJiWEhlNWdzdXRfU3JDekg4SWlyMWpXaHY3dlhhdnRRMlp3TmQtUE5fYkV0VktWZzBXUEktc1JMRW5LOXRWSGFQRkRSXzI1cnhRaW41SUxXaU01ZXl4VUtja0ZUcUlQVzEtUDF4S0JOdHdsZUFkRnBaTFJGTng1OUg0TU9RaFI5RGR6dENfNmFSZThwUTVRVVJIQlRTM3plR1A0NFRTVWZlX1VXMUVuYUR5ejVncmItUk1OdXNfaHNCQWRabVktN3Z3YVBRZmdKOWFZeDZKWFJia3lWR01henVjN0VoN1Nlc2lJN2NaOEU4VHFrQQ?oc=5",
+      "s": "Ouest-France",
+      "d": "2026-11-30T18:50:34Z"
+    },
+    {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Coupe de France : « l’ASSE chez nous, c’est énorme » pour le président de Pontarlier",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTDJDbVo1T1Z1c3RGQzEtTkN5WFNYX3pZT2tYVHM4a1BzeHpyZU9IWFJYYzlscUV5a2NPNEU3eVY4SHA3UWctWTNzSVFjdUtldEU3V0V2LTIyQXUwZDlMOHF1SUs5eV9ST1JTMkc0SU41NEpiZTdjSjB4c0NMaXFvSlctU2VBR1EwZFJpOC14S0sxLWVNa1I5bnFWT2l5U3k0NmM1N0NybTU0MGh1T2VaYmN1OWc?oc=5",
+      "s": "Peuple-Vert.fr",
+      "d": "2026-11-30T18:48:49Z"
+    },
+    {
       "l": "PDL",
       "n": "COUPE",
       "t": "Coupe de France - Le tirage au sort complet des 32èmes de finale de la Coupe de France",
       "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPektjSzlwMlZPTHZ3NS1WQzByUXl0anZWQWd0SXROUTRNbHJxbklEYkF6SUk1bUI2MWcxa3FrMjlHOFZmVzJhLThaZTN5Sm5fdks5YVZBTzlVU1JUOHRRelFZUHhHSnU2VldpdW95TGlTY2VETnIyZnNMNG9JdFlPV0lqUXdGb1FBWFAyMTI1QlFWd0xnWUlyM1plaGZmUGh1cWRuR19VMHZyOTduY05NbVpoYWFiWVZ4dFlfWVBJY1JuQjJ0aDF2aXZMUGt4cDhFQlJOWXhJdmUzUVhzRGc?oc=5",
       "s": "MadeInFoot",
       "d": "2026-11-30T18:45:00Z"
+    },
+    {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "Coupe de France. Une L1 pour les Voltigeurs de Châteaubriant, le FC Nantes devra se déplacer chez une L3",
+      "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOOXNSbzB0Vi1PcE82N0NQS0FBZ3pFWndhM0JmNUZwNjBEaGNrbGRoWlYxUXVDMElRcDRYNWFyMEJoMEhQTkpyTkhySnUzdklYUERKOWRuZDBQMjNteWR5UU12akctUGRBX0EwVjg0M3VJU1RTOGZsOEtVSl9acHBsM2RPaHBXWnNuYlNDTjJ1RjJQclRmNW1vbUZncHhESVVHRVV2Q3ZlZHUtVlE2NF9va2RaeHU1cjZyMDRFbk42TTE2bUlSd2ZrVHRGaDRnTmRkUWZfWmw3MzdqVTFISGdCUEFmaGpzemdjdEVZU0F4bWlCMzhpWGowRjRIWTZJc1lMaWhrSmVfdlIzel96NG9fT2QwTWJZZk5sMGZSU2FhV0pDYW5p?oc=5",
+      "s": "Ouest-France",
+      "d": "2026-11-30T18:43:37Z"
     },
     {
       "l": "PDL",
@@ -362,6 +330,14 @@
       "d": "2026-11-30T18:35:30Z"
     },
     {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Saint-Pryvé/Saint-Hilaire et l’US Orléans s’affronteront en 32es de finale de la Coupe de France",
+      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZjZlX010R3lmOWQyQUhGdHpGdHJ1a0otZEI3ZG5zNzF1SzlqRXFQbktuaDNYVTJoeWRPdUt2TFV5QXV2WW1ybWJQTjNPUUhSUlptYlhEYVM0X1pwRUMwenJXa3loZXVoSEhic2p0bHhicFRJWWRoNW82U0dNd0d6QWF3QkhYanMybWtVU0RjUmdzekdoN0JSR1c2cnlXNEpzWVZvY19WeUltZHY3TXp3QkhMWU9jUVpnYURvMmpMMl9CXzR5OGZWSlNkQ2xKNXZUUkp5SFI5SlZ6ekx2cDV5UHl3NmYyT1laU0VCMDlOSUlHRURycFE?oc=5",
+      "s": "La République du Centre",
+      "d": "2026-11-30T18:34:00Z"
+    },
+    {
       "l": "OCC",
       "n": "COUPE",
       "t": "Coupe de France : le Nîmes Olympique recevra l'AS Cannes en 32emes de finale",
@@ -370,7 +346,15 @@
       "d": "2026-11-30T18:30:38Z"
     },
     {
-      "l": "COR",
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Paris to face Saint-Pierre de Milizac in the Coupe de France round of 64",
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0F6cmZuV21wa0t5VGU4ZzZ3Q29XNlVOMXBpcnQ3SDYzU3NsVWJGcGwzT0M1UDFrYzFMMHItUTVJNElOaUlDaDdFeUl2dDdtUnJlbm1VUVFEVldlNHRJSGdOZGdMbTZlZjhvN0l2NThVbFk5Q3l2WElpeVdNY1J5SmpzZnVFSlREQVFHVnpheTJFYXBqdlJ0SnhIUDdBTHpRdUh6aWFPLTZqeWoyN0twSkt6QUtXRGR0aDBVZlNEX1F2Q0lhX3FCblF3U3Z2X3d1T3c?oc=5",
+      "s": "Paris Saint-Germain",
+      "d": "2026-11-30T18:30:37Z"
+    },
+    {
+      "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France de football : duel 100% Loiret entre l'US Orléans et Saint-Pryvé-Saint-Hilaire en 32e de finale",
       "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNmFOMlZWTW9ySWdINEw0VkV1RlkxQ19vcmpvM19rV0lPZEREcVZvV0NiS3NiMWh0VmUwcW9TM29TTmdwRC1FdFc3ZEd4dDZtYmVkUHFwcGlGZ3U2NWdQeEZ1S2J6Q3hzZmgwa0EyTXYyUGJxcnljUWxjSHBSQ2NJQ3IydXdETXkwVVdJT0tfVjMzYmQzMkszaUpTOUp3QWlvN1VNWHdfUXZ5aGRlTkZiTWVuM3cyT2d0NFpMRkRhd3RkX3NrUnZLS3ZPall6OUhBNjVvSUxULWxFcHRJeFJnejlwbHRPQlc2WTMtUFhMdV9NTUp4djNabTRnVGg4aDkwNTFR?oc=5",
@@ -394,7 +378,7 @@
       "d": "2026-11-30T18:30:00Z"
     },
     {
-      "l": "NOR",
+      "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France: Le tirage au sort des 32e de finale en direct",
       "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlB5SHJRakxHaVltZ0EtWlJXbHFtRWV6dy01U213cmkyM0d4YnJxT0xKaUdVdUJocVVkNzJTV3RWZUw0cXRqenQxT0JyYnE5R2pyMFJ4NlhSMlFyS2Y0ekJQTEtGYzFTTFk0UXhOd2ZmN1lqS1B6ZU1pdW5XUjJCcGdYWGU0a293Y3RhVTE5LVpDcVEtS0JHaTBUT1pmSVlaNV9oTVNOcVg?oc=5",
@@ -434,36 +418,12 @@
       "d": "2026-11-30T18:05:31Z"
     },
     {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France (32e de finale) : Valenciennes - Lille, Lens ira en Alsace face à une R1, une N2 pour Saint-Omer, un tirage de feu, on va se régaler",
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzNxYVFnT2w3azQ4MF9PTlNjdUFuRjhuOGxYQVJ2MWdreGVfd0M5djJhMno0b0ZPa2oyNjFuNEJtTUk0eTlMWHJVVUFsTDlzTEdoOGFWbVR0VnJDX1QwZktVTi1TM2V5YVhMT3g2bE5vQ0lCR05CTjQ0MTRyWWF0cnlmZm9ONjlBY095NUFwbDgya0I2OUhBTGRJTmdjZFNDejJwMDdkTGxRTHAwS2R2dnJ1MGw4dw?oc=5",
-      "s": "La Voix du Nord",
-      "d": "2026-11-30T18:01:08Z"
-    },
-    {
-      "l": "NOR",
+      "l": "PDL",
       "n": "COUPE",
       "t": "Coupe de France : le tirage complet des 32es de finale",
       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXczSEZPUWxfWlNYTVNCcnNhRDVlWnROaUdiRl9WdlJmQ0VjMXNJYmlsbFZ4TmZVOF84QUpJUnh5WGl6MnY0eWxobVdqY0hiMkdXMzAwNGR0Y0pfUWVtbC15akNlWF8zMERsVFp5LVFfbDZtN1MtbWw0U1JVTlFGYUNRdm05eER3Ni1vak1lOW9iSzljb2hUX3Vmb1dzWWhPSVVB?oc=5",
       "s": "Foot Mercato",
       "d": "2026-11-30T17:54:47Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "VIDÉO Coupe de France. Un lob du milieu de terrain et une volée : la qualification spectaculaire du club réunionnais de La Tamponnaise",
-      "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQX05nM2wzZGNtRHFXX05pRlVqYTFCdU1tX3J6Zy1saXUtcHM2ZTh1OFBEV3R4Sm80X1VMSDc0VnVGV1pUc1dqeWkxUDBEVFZoRUo0amJTTTE1NlBnd21KLUl3N0pkTVpZbTRkanZKZkNMcnVGSkZtUnBZTjVLYTZNLTNpSkNTeGxCb2M1RXE1Z2NPTFY0RVpjLTVjUnBYRHJkOWcxSmV3dTJmTVFpQ3hJN2cyT19EdTJTOWlfNmRZMXNvcC1PdGljVm1DRENfSkZZSVZYZEF3TnhOUFFjc2RkNUNGQXFhdnp6QmQtN2RGWGtuQzZpMkVQSXIxVHNkNVpyS29CZG1mSUExdUhwTlBYZ09VM1M2Yk0?oc=5",
-      "s": "maville.com",
-      "d": "2026-11-30T17:49:00Z"
-    },
-    {
-      "l": "COR",
-      "n": "AMATEUR",
-      "t": "TUTTIFOOT avec Gary COULIBALY; interview de Philippe FERRONI et Thibault VALERY Furiani 0-2 Nancy",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uTTNwOG9pWDVYSnlIOU9IbzZwNEVUVmlDNEVqRkRSYi13UlFIT1BuWGU1QlI3Qm5hbGJ5ZkJYUTN1ZlZ4dW5Tcnc3LWdRellwZVFtakJaQkVrS2pwcThGbHkwWGpwOE82cVBYOWpfWnNobFhzNTEyWnlB?oc=5",
-      "s": "a corsica tv",
-      "d": "2026-11-30T17:44:37Z"
     },
     {
       "l": "BRE",
@@ -488,14 +448,6 @@
       "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZ2xCMzVKcDR0U2kwSlhtdlFtejdfQ0xtMHM4R3NHOTZQR3FEN3JLT0JmUnNiWXdHdWQxWGJlUWltS0FEakJFa3E1b3FVRW1La1pxZ2VkdkxZSEVkVGNxMVNMTzhIMDJJSW83SXRFZ25qUV9CY2VMaXFfVXNoUVA1QVpyU0FRdW1SMElCTDlveEF3TV9LcFhqR3pfa1NQR1FZQVJSSmVBY2plUkFOM0x5bjVYZVBJUWhHTlRJaHJVOTFiVTR3VGkybDhHRHFPc09jX0JtdTU1UjhSR3F6YXNvZ0RlQzg5VHlQaEh0dzc2cFRoWno0R1dxMlp5X0ZFYUViUjNBdUc5WEpUeEhhcGx3Z0pwNVA?oc=5",
       "s": "Le Journal du Centre",
       "d": "2026-11-30T16:21:00Z"
-    },
-    {
-      "l": "COR",
-      "n": "AMATEUR",
-      "t": "SEMAINE DU 30 NOVEMBRE AU 6 DÉCEMBRE 2026",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZjNXTGoyaVA1Qk05bHNWYjlxZ2NSWVo3dTZfWGJ6b2pBMmQ2b1h0REE1MFJDYVZtRU0zTHdjYTh4MWtvd2l5Qk1IRnV4cnRzS0tfVnRjMFFBNVAtRUJaM1A0MVk0Ykp4bUsxcnhiVnZLYTNQSy1GbWpVRWs1ajhaUVBRcWhqWTJtQW8tSjZvdlpjRkhFN1Nv?oc=5",
-      "s": "LIGUE MEDITERRANEE DE FOOTBALL",
-      "d": "2026-11-30T16:13:15Z"
     },
     {
       "l": "BRE",
@@ -538,28 +490,12 @@
       "d": "2026-11-30T15:39:32Z"
     },
     {
-      "l": "COR",
-      "n": "FEMININ",
-      "t": "Régional 1 féminines : une défaite 9-0 contre Magny, la dernière place... Les filles du Sporting Schiltigheim dans le dur",
-      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSEdoWGgzRHpERF9kWHdkRWNzWXBCb0s0QzUzZHVWbVdETU83UDJfYlBnVm5UTlFpZHhITFBPSDRTakQ2MTA0OVZwdE9vT0Fna3A3YkVzQk56dl9fVFUybmpMTlVYMF9ESnI4bGNWWFVRTFVvcFN5bG9Za2U3cVdhejBNNWl1VEl5aTgyaVFvYWxmS3FFVnVLYWlFY2FQSnpDMkYyQ0JzLUlHSW83cHptTGRlM1hkOUxrcFlEYmhEU3ZhUmNxRjZNMlhaNHk2czFnWXFTaEtPWDBUYVg1Z1ktQlRlSUhadw?oc=5",
-      "s": "dna.fr",
-      "d": "2026-11-30T15:18:21Z"
-    },
-    {
-      "l": "COR",
+      "l": "OCC",
       "n": "COUPE",
       "t": "Coupe de France : le MHSC laisse la recette du match à l'Avenir Foot Lozère, un geste salué par le club mendois",
       "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT2pMN2V0YzFtdzlIVDlyRzJNeXhEVzVQZU8yY0UybEJBUmJVVTVRTnJOSHBfSkk4cTFRRUYzMWJ0SnhLR0JLcnU2US1YdTRienpFeTh0Z2VsaXk3V0duQ0NHTWpqYmV6d2Q3Z3RvSXFncVhjRFIwa0pBLUtGNkZabzdfZ3FLQWhLR3F5UXlFc3hfSFhaZVp2eWVRbVhvczRSUzNtYlVrTnRZWTZiWkNsT3p0YzM0WjR5UEFfRk82RDZQMFl2clNnNGJ6bHJHUmVMMHphWFppeVA2MDNsVkhYSHV0MHJiTndkdFVn?oc=5",
       "s": "ici.fr",
       "d": "2026-11-30T15:16:30Z"
-    },
-    {
-      "l": "COR",
-      "n": "COUPE",
-      "t": "Football : Coupe de France lundi 30 novembre 2026 sur beIN SPORTS 1 : résumé et diffusions",
-      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRklCUF9jNmNzZkdGRXhnd1Q5dUE0TEl5RlpWY0ZnV243aDJtcXJqeHc2YWZtZEw5NTZNSTBjOVdtemh3TElMQ083WDFFSThJZzRoMVFxQ1lKUHRtVFBnejVSNk1OMU42N2RxMzltRzFiVS1QbTBMVnM5MHRyVTNHcU1ieklhUWJ4b1FhdVpBby1JQWYzNi1LS0FmcXdrUUQyNjRldUpLa2xya25DcmpHM0JZRWhrcFVzVE5DV19uYlg?oc=5",
-      "s": "Programme TV Ouest-France",
-      "d": "2026-11-30T15:11:53Z"
     },
     {
       "l": "PDL",
@@ -568,14 +504,6 @@
       "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHltX3R0RG4zcXI2bHRBd29taDQ1QkpRWm1IT0hDaWwzNll0OXpWZFpKYU1OM0RXYXNWNDVMT1lnUTl5aGhqRXR6VDk2aGs2LW1abXZ2WmVPS0R0MXcwVFNpSGViOElvc1NrS002MGVHbE4xdVQwdW84QjducGprV1FIQTZLVEt2RzUwczhDbnJtMVNv?oc=5",
       "s": "Journal Nantes Sport",
       "d": "2026-11-30T15:10:00Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Coupe de France : seuls deux clubs normands qualifiés pour les 32es de finale",
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2l0OVpndjNuQ2ktYXZ1T3BWMlJOdVFnWFVoVzh3SV9qZTdGTERhdkoyWUc0X3FraFI5TDVaeDQ0UmNjdi14Z3k5X2t6aGtNbHlEMFRiQ1N4Tzh1Vkc3dVVzT1hwWGJRVDBtMm1PcXllRFBpdG5PNnQwYlQxRnBPb2VXQ0xUWUNoQ1E2Y3QtUEQ1ZXpmQ2luRWx0VTIyX3JwWmFpVWZhaVJ2U3R4?oc=5",
-      "s": "LIGUE DE FOOTBALL DE NORMANDIE",
-      "d": "2026-11-30T14:47:53Z"
     },
     {
       "l": "ARA",
@@ -642,12 +570,20 @@
       "d": "2026-11-30T10:13:33Z"
     },
     {
-      "l": "GES",
+      "l": "BRE",
       "n": "COUPE",
       "t": "DIRECT / Coupe de France : suivez le tirage au sort des 32es de finale",
       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGtjVWZIT2h1TW1IeVZMSThJSlZrc0ZNYmlYQ25pYlhxRi1PRWNsS0diYjJZRmVqbW1fQXEyYUw4dHFqSnRBSzlpd1R3Wjl0d2s5NTNYRlcyc1lQOE1TQ2hXdHpOUWFqR1dONEFNbmFLeGF5cVFTUjlFRFk3dVl3MDFYemdYLThhTE9Pa0EweUliaktqQUM5R3NSQ0stT0dadldBM2trX3lQS29Z?oc=5",
       "s": "Alsa'Sports",
       "d": "2026-11-30T09:57:15Z"
+    },
+    {
+      "l": "CVL",
+      "n": "REGIONAL",
+      "t": "Régional 1 : un jeune espoir et un attaquant expérimenté signent au Bourges Moulon",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzRyRUVIYUx5b0Y4TEd6WFoxOUhLMU5PTjN3TmFBS3R3QWZMTHhHdE9EZ3Q0anF2N2h6NjVBajdhMEhkeHh4dFVhT0tmaUZNMXVodjlKLTF0b2VQXzZST2hrY0syV1JpejFMSzJpZVhoY2g2dU53a1JSTk1lTGIwdkhVRGxlekFaMk94NUp3OHFER0RNcmVpbTNXSXNwMjZieFJpM3lHQTNvQlhGVXFHOTczQ2tHeG90QkUzQUp3ODMtcTVGOGJMc0V0TXRPVzA?oc=5",
+      "s": "Le Berry Républicain",
+      "d": "2026-11-30T09:31:00Z"
     },
     {
       "l": "BRE",
@@ -692,14 +628,6 @@
     {
       "l": "NOR",
       "n": "COUPE",
-      "t": "Coupe de France. Sans être flamboyant, mais sans trembler, le FC Nantes assure l’essentiel face au FC Nueillaubiers",
-      "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdnpHVlVNN043Si1odURIQ0NxSXlCaElfbHR6UW1sVFE3WTZ6aWMtUm0tRDNoYzlOZ0RWakkyVTFuN0lYZjVaVnJJMlV1elhHTFdhTW82Mnh3QWVOajd4SVh1MzZhVkFON0s0Mms3RUduckIwU0lvSG1pa3pldDgyZS1teGtZSWFabUxyc1ZJSVhReTF4ZWNLaHdOdVR4cGtEUmtzYWtUV3B4N0xHQVZDNVhGNEJxNmROZ0JDektzNDVZQkFqNVFjb2VLcmdGd3FxRFAxLTlMcWRKSk90V3BWZ3BScEMtWHZJVUY1S3pka1R5akdWNWtFWVlXU2RMQQ?oc=5",
-      "s": "maville.com",
-      "d": "2026-11-30T07:10:00Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
       "t": "SM Caen : les conséquences de son élimination en Coupe de France en quatre points",
       "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1dIMkZpbnVDYlBNZW05ZlhLNlFBNnhad0ttU0U0YnR3VnF2UjREZnVsQ3hxTXhGenVyRTJWTkdtUy1MOERxSHY5ei1UTGRyaEdkNGNsbThURG01cmVZeS1vNENWN1laRldaSl91ZXZfTTlHQk1Nd21aOEltTGdVdWZGRTZfQTY4R01MSHNiZXhrYzROSTByeTRwX2s3OVhpTy1ROUVsM2Q0REU0dG9LWTNVMkQyY3BEcDNnd3l2a2t1OFZ0VGtHdU1XX3U5QQ?oc=5",
       "s": "ici.fr",
@@ -714,7 +642,7 @@
       "d": "2026-11-30T06:47:07Z"
     },
     {
-      "l": "COR",
+      "l": "OCC",
       "n": "COUPE",
       "t": "\"Percutant\" avec le MHSC en Coupe de France, le jeune attaquant Massaoly Diarra en discussion pour un premier contrat professionnel",
       "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWFlaeUdNVnRLc3UzTEh3X1VoZTJjLUZYNjFGUjRYMXdsenV2LVpRcDdqTmVPb1pKMDA5bWU3T3FMZEpzOE9URklvdHZXNllXUGN0UVYzWnFRYThMMkRKOUJJR0VmdmhLeTV0V24xTDVhVG44VGt0TU5hOFZodW9DXzRma29sRlh0R3NNTUJqbE5xMUFOM2hQZHlrX1ZTMEttdmljUFZScW5fT2xvTEM5MHVaQVNWc000bldhTEFkcWowelU5YTRPS0NURkJ0X19uVnFtc1I0TGMzeDNQVWpkaXNtSmFpOG96Q2c5YS1qRVlNeXFYMEU0RFFfdnFEaW5IeWV6Sk5Eam8?oc=5",
@@ -730,7 +658,15 @@
       "d": "2026-11-30T06:25:04Z"
     },
     {
-      "l": "COR",
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "Coupe de France. Sans être flamboyant, mais sans trembler, le FC Nantes assure l’essentiel face au FC Nueillaubiers",
+      "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPLWNxRHNmOGpCWFpLbEtWUHFwRlU4Q2VJa0tGNUY0c00yMTV0UFpLYjZHcXphYzlOWW93M0NrVldQT1plTmJYeU1KMTJ0ZlZnQ3lXV3RnX0tYUHFTZ2V0cU9BM2xqQll6b0dUVk9nVVhiWkc0QXVUTHp2dWtLM2k2QmdkSmVFS1I0M21xTFJIdE01QURabkhnWDZBeXNPM1FFSnI0R09SdWZmSTJIYmJEdXR4Z1Yxa2tEOVR4NU10a0YxYVVEQkU3cEd6UDBpdWczRjhzaDhRN0VQWWFjRGVZLXdrVHFaRUNOR1VibFItRjZMRWZ2aTRyODBNbTFxaU44TndMT2pCTGZCU2pBNVlBeGtjSUZqWTVkc3hNNGxhemotbk82V1pueA?oc=5",
+      "s": "Ouest-France",
+      "d": "2026-11-30T06:10:29Z"
+    },
+    {
+      "l": "CVL",
       "n": "COUPE",
       "t": "L'aventure se poursuit pour l'USO et Saint-Pryvé, tous deux qualifiés en 32e de finale de la Coupe de France de football",
       "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTWFieEdrU29TRDVvLXdsX1V1NHFKS2xKZnk5SkJkeUI0NDg1MEFSWDVBZElUQkFSM2N4Sk51amRaa3pJNGNxVXcySDU1TnJLVnZkVEtaaWlEblNrNkY2TjNWSFBxdTFGUVhSd1FqSmNSZ1dQMlhsVGJVcVh3Z1RiYUYwbVJqUm1YbGtuMTU3RjFrb1VrNDhvekJSeXpPRnVYMVJzTDZkcUJpLUg2WHF0cFNGekk5NXUxNjBEY1ZoWkxvY1JDLUZhVG5tczFQcnVYc3NsdnZnR25pcTV5bzhtaHVPRXJrQmNCZjU1R05BNE5TUG90UEFWa3VJZTlVR1lBWTd4Z0VMZ0ZOWVpTSVRvU093?oc=5",
