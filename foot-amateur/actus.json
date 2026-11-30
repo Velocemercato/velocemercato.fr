@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-30T00:22:20Z",
+  "maj": "2026-11-30T00:42:10Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -98,10 +98,10 @@
       "d": "2026-11-29T20:39:00Z"
     },
     {
-      "l": "BRE",
+      "l": "NOR",
       "n": "REGIONAL",
       "t": "Football. Régional 1 : le Stade castelbourgeois réalise une bonne opération chez la TA Rennes",
-      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMXEzX1ZBcGpjelVXU2QySXdYWjB4UWVFZFptM3FGTmI0emVsYU52NUtBVUJvaHU5NjhncGtqSk82YWxYUThlNXdMcDhCUHJNS19MUUdIb1F4V0gzbnFZUWZTY2dOSDg5UHBJRVEzMk1FX2pXdDlfRTk1anJ3OHVSdjBCSFB6eDlrYlV0TXBHN2VfUDdvWF9UZU96WVJVSDc0R2NxdEtpMDM4ZlprNnNxWFRWX3BYUDVSbHlqQTZjRzctZmpfY19VQmFXN3ViMjFXLVJWaDR5WHhveGIwdEExdG5YWmtEY19wQnM4?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRmk1elBOckNXaXhCaV9HU0ZNeC0ycHlSRzNVWHg5ckhJTDkzUExFbjVRTzBLUHlTdE1ReUNDclI2WUQ4R2hfRVNjeUpMcVBJQlBkNmV2T3p3U1BpSHdQZnI2ejZfTTR5UWRLXzNuNUZQRXVDMm9laGZwUEhSalNfQkhKZ1BBakVjQmNEQWhNZ1dGLWRfTWg1QVREQWJ0QzdVWWVQVXh5NVJfR2RXaUt2NXRPOWU3ZWI4RmE1cGcxcTlzYlVJWEJST3lOUldNaTRlNFdBTUMxTlMzT3RzbjF0bUg1eWkweXNH?oc=5",
       "s": "maville.com",
       "d": "2026-11-29T20:29:00Z"
     },
@@ -252,7 +252,7 @@
     {
       "l": "BFC",
       "n": "COUPE",
-      "t": "Coupe de France : le CA Pontarlier, le Racing Besançon et le FCSM qualifiés en 32e de finale de la compétition",
+      "t": "Coupe de France : le CA Pontarlier, le Racing Besançon et le FCSM qualifiés en 32es de finale de la compétition",
       "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNX25LYzdTSkp1c1lfYW1vU0NiOXhfVngtTTBycXg5aEprWHRDYUJVS3p5ZWh0RHhhdnhwcDZqQWNRSlViblJ6aENfN0hCVUlMclhtWFhEdmwzYkJBOUdFTmQ0b1lwNkxFZWVZRFNCR1ZJR01wNGo2Q01JOTc5UzZCWVVsc1diUUZzSXZpeThVN01fQmN5d2hIaERCNy1YNE5fakRxaHZ5RmswUzJSQlRhMmRfU3BTNW44YXgwUTdSME9rVVZpQ21ieTZmQ2JzS2ppQ2UyQ3czbkRYd3NJa1BwVE5wN21ESFNBT3FJa3NEMGhKbFUySHN6LXFIelNNOEU3Y3BNYTl4TWlfUQ?oc=5",
       "s": "ici.fr",
       "d": "2026-11-29T18:26:15Z"
@@ -322,14 +322,6 @@
       "d": "2026-11-29T17:27:17Z"
     },
     {
-      "l": "GES",
-      "n": "COUPE",
-      "t": "Coupe de France: Nantes et Sochaux sont fixés",
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2d2REtpWkRGejNJaTdhZ0stWGkxZmRBS2Z0bmNFeXZ4RDFFTTZ0T3FtY1F1ZGQwWl9TeTB1WTFyX0d2SUdnVmNkT3o1QkNBeGlCdDlaZGhVS2dvb3JwSy1BLVFYdnFtMG5iclY3anlmUDh6U0pwcGVGNE11YVpTakEzMFB6M3A0ZTFiRV9jd2ZFZw?oc=5",
-      "s": "Sports.fr",
-      "d": "2026-11-29T17:18:50Z"
-    },
-    {
       "l": "PDL",
       "n": "COUPE",
       "t": "VIDÉO. Football. La magie de la Coupe de France : battus, les joueurs de Nueillaubiers font la fête avec la Loire !",
@@ -342,7 +334,7 @@
       "n": "COUPE",
       "t": "Coupe de France. Les résultats du dimanche 29 novembre 2026",
       "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmtreXZHZmxqOUMyblA2aVBrMHhDek9BTXV2R3JFUVgwWUY1SjlHdGx0UncxQzFNYlVlUDVKd0VJRVNJRjhwR21nSVMxeDVxLW10eHBfVm8tRjVGTFFxUnFqaEsxUGwwRlZyc3dYLVNtak9Rbm1lcFE2S21fQmpraFVnYXBCYXZ2MG5sYXhoSEpydEIxUk1PX3VVaw?oc=5",
-      "s": "Foot Amateur",
+      "s": "Ouest-France",
       "d": "2026-11-29T17:11:05Z"
     },
     {
@@ -469,7 +461,7 @@
       "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France. Les résultats complets du 8e tour de la compétition",
-      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcl9FenM0TjZVMDN5NU9aYm5wRTNWalBrM2w2dDkzSDl2VnJ4eXpsdjFoZ2N1czJ4ZHI5QUpNaGNTX0hCSkk1TjdWNHpKN3NsbnJUNVNjMW8yNHktTTEyZUQyaVhjSnNaM2tfbmYyb1B2aVplYll6T0o2U3NtT1lRVHM4UWlCTlA1Z2E2bHVta2FmVE01NFQyaVNIS2NyRjFMUWVnX3NVR2hXbURoQzhtdHBVWmltQk5LRTJXSkhTcHRpRXRsTjBmME9YRQ?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYVpyWTEtMXo3UU9vVGtEdFVoZEtWLUh6bkVJQjVUdjNBT1FmVmZkUjZYWGp5MFUyVGRla3czMm9pTlRpcTVQR05tc1JaUlBDY3NSczc2dV8tTE42VmhuczdYWTRSNVlUY3dybU9hcW9UNXJqb0wwcTI3aXIyRFo0bzJYTkg4M2JLRFBhWEI4UldaLVFSdHJ4a1lYWUNlQ053b3VvNmJkMXY0MWRZZVczWlYxSl9pMXFTR0V4WlFtRXRaNjFuY3FBMi1iQVhGYTFBS0RpVXUwUm4?oc=5",
       "s": "maville.com",
       "d": "2026-11-29T16:18:00Z"
     },
@@ -477,7 +469,7 @@
       "l": "BFC",
       "n": "COUPE",
       "t": "Coupe de France : le Racing Besançon qualifié pour les 32es de finale",
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1VXMTU4QlpoVmNkMXBZRFR4Q2xyLXNFbGx5U1NFYk9KSTlrWnd1aU1KbFU4R3E4UjYzSENmTWxFY2Q1VUhkLU84SFl2NmJDdzlwWlhDcTZNNl9MenE2cG5mZUJBUlFMREdoS2U0a21rMHZhRGkyWGFjcEE3M3lsaEF1ZjBEZVZEWDhuR3BkRVlOeUJIak5hOUhnN1Z0LVFBT2FFNnBIMXhvbEJtTUotVGZMbjQ?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDJSUmo0aGlMN1FiUDJHdFE4bWN0YWVWa1hYNV9haFBhNHF3QzV5eEFpdzJxY2pLOTItYjhxV25xa0dkdTZ5bTFTMmZ5bXpINFFEWHdDTVd3eWdUMkpyY3hmcmd0bEtORl84NEdETUZTYUdfMnVWVUpuWHY4S0tKdGVTTHkwRV81RXhkSWlQTTVWdGkyN2M5V3I4N2tMMHVlT2N4QTBhZG9FWTZZUEZj?oc=5",
       "s": "Plein Air",
       "d": "2026-11-29T16:11:00Z"
     },
@@ -514,14 +506,6 @@
       "d": "2026-11-29T15:41:00Z"
     },
     {
-      "l": "ARA",
-      "n": "COUPE",
-      "t": "Football - Coupe de France. « Il y a un sens, une raison et un message » : Kouadio, capitaine inattendu du FC Annecy",
-      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVNrajVaWU94bmxCeVJyS3RDa2xYTUV3ckhoY1pzWHFqbnpxQ0E1bUl2XzhIVzdDTXVrZDJFWXp4NGMtVl9mNjZhOW16RnY0cVQtU3NtSHotc18zeTFIRjNtbGVwQm1xanlLNEVCRTlpdWxtRko4M21KeUM2RWpfcER2eXU1ZHUza1VCWldSaWZYcGU0Wnd1Z2JVWFJFb01CRDM0WFQ1dnpOd3RndmFzRzZfSS1odEtUT0pGNVdWWVpxUQ?oc=5",
-      "s": "Le Dauphiné Libéré",
-      "d": "2026-11-29T15:23:41Z"
-    },
-    {
       "l": "COR",
       "n": "COUPE",
       "t": "L'Amiens SC éliminé de la Coupe de France",
@@ -541,7 +525,7 @@
       "l": "BFC",
       "n": "COUPE",
       "t": "Coupe de France : Sochaux qualifié aux tirs au but",
-      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVBUTzBKd0J3SFR2aWQ0NnNTQmNHTnB5eVRoY1BYdmxtUlNfd0ktcVpkREExdUNmd1VsZlZxWFg5TFJLMDBMU0I4VDM3Y0tLVVFYMk82VGU2QnFWSDVHbGxZOF9LSnRsRFQ3Szg5Tzg1WG9UZ1ZTZjVHWjBoRGlSUHFyMGt6Q1VsbjNkLVczdnByeFlBVXh1cE9Pdw?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhvaTBuMjNJSDZYRjlkZVpmVkFURGNZMHpicUF3eDFISHRhZVBoWUoxc3F4MDU2SlplS0V4ZUJaaFI4bUI5VnpMcG1XVGVsSDVmNGZzY1NqcnQtaVFGWGFFcUVnY29sRjRjUV90ajNsZ0VCQlFBZDhoejZkeUxvc1dGbVJyUGxxME1US0l4NG5BdG1USWc?oc=5",
       "s": "Plein Air",
       "d": "2026-11-29T15:11:00Z"
     },
@@ -602,6 +586,22 @@
       "d": "2026-11-29T14:09:35Z"
     },
     {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Coupe de France : le programme TV du huitième tour",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFBVMkpLNFpyWHVBMGdjeUxScGZkeXF2RU44UzdPMVBsNnMtX3duSVBVaEZlelFxLUxqeVBESFZldnZsT0NuM21WNHdPRWRfZ1ZtZG1xLTVDZVBOamFkcFdDMWFvUWRqMzBOajdiZEdUN3dLTnlzOXFCTndfMTUtcVZGYXc4SDUzZHljUjdjWTlfUDNjVVY1YkZiTTlpT2x2WlJz?oc=5",
+      "s": "Foot National",
+      "d": "2026-11-29T14:01:19Z"
+    },
+    {
+      "l": "BFC",
+      "n": "COUPE",
+      "t": "Biesheim 0-0 Racing Besançon, Coupe de France : match terminé",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3Zfb0ZlcDliMEREWklkSnhxbXFFZXhzUnExZmU3S3Q5bktRTmp0eUJaQkdrSzNwUnBvLVhraEpic3hIMUtWLXJJUnpHNjRrd1JQakRiTDNvWWZUbWt0aWdtbVV3Vi1QOGpkWl9YTjZTM2kzdG5hZlpTNlpkYTY4dlVPREJPM21hSE9Ib0lOQklqSVNiLVZqZmVPOG1RMHQ3dmxONjFma042bms?oc=5",
+      "s": "L'Équipe",
+      "d": "2026-11-29T14:00:00Z"
+    },
+    {
       "l": "PDL",
       "n": "COUPE",
       "t": "FC Nantes : les Canaris s'extirpent du piège du FC Nueillaubiers en Coupe de France (3-1)",
@@ -626,15 +626,7 @@
       "d": "2026-11-29T13:22:41Z"
     },
     {
-      "l": "OCC",
-      "n": "COUPE",
-      "t": "Coupe de France : Benhattab délivre Montpellier ! (Vidéo)",
-      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0FwdlAwNXV4bkVrMzN4MXZwRDZ4YzVaV1hYNmxoSy13NVVDQmdIRHc2RUlONVF6MXRVdjU4NXBEVW5GRFh1TFpnaEhycTIyd19jUUZQc1BNN0trYXhvcUFNT1BoblBuXzRIamoxOWpJT2VaQ0JKWWJ5MGhwUFA0eUlpd1RJdnF3bEhqTnh5NllWSUxNUVZhN2xucDNmcWVUQUE?oc=5",
-      "s": "DZfoot",
-      "d": "2026-11-29T13:03:36Z"
-    },
-    {
-      "l": "COR",
+      "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France. Combien rapporte une qualif en 32es de finale ?",
       "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTQ4WHNKRmxLc1hpX3ZuTnBPWjlhT3RzNzZvOWItcjZMM1lNZmg4OWJ2cEtSaDBVc1d3enVDZ3JfS2Z1SVpvN0FzZkhFN2NFS3FrOVAtbzBpTW8xNWR0NW8zVTRzR05uZWk0dmw3S0ZtN0NsU1JUYlNVUFRHaFBWbGNlMTdUMXEwak5HV014UVNSaG5scFdZVTR5TzNmWDhValpzLW9TZUdNRlJZOGdiNXVlNTNBMGtNZE5oTWttSQ?oc=5",
@@ -741,7 +733,7 @@
       "l": "BFC",
       "n": "COUPE",
       "t": "Coupe de France : le Racing Besançon joue ce dimanche à Biesheim",
-      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeU53aC1JMzhMaUlfakU1djJ3SlVXcGJBU3RoSGtvRVd2aUZJMUxXQlFld3NqY3FuSE5XOEZDaTM1ZkZCQWwtOTloVzlJaUdoVU95enZqWTI3R0pKS3E4YkZuVDM0WmFBeG0wZnZZQm4wbEpMY0NKNHBNOHo2UHNob2NZZnpNeS1wak9Wb016NWh3UFFuMmxtdGRrM0Z5Z2VMUjVWNk1Ndm93bmFLTEE?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3ZsTDZuTDF2MDhBZWxqVjc5Z3BVaDVwdGhKTTlNc3EtX05mTzJxY0hmUUU1ZVVzOXRNYW9xS2UtWi1KQWJ0WUxXYWU2OE9wNW1nMktzUmliWWRKdUd1clVvaG1oZmZkVXFmZUg0TXFBSDRoeDRSSUV4a0FyVDFiTV9Mclc5V3UtSnVIdHd5T1h1bzJnalBKVVNuMHlqdERGUXN6V2I2R1A?oc=5",
       "s": "Plein Air",
       "d": "2026-11-29T09:11:00Z"
     },
