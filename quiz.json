@@ -1,50 +1,80 @@
 {
- "id": "2026-11-29-16",
- "date": "2026-11-29T16:44:23+01:00",
+ "id": "2026-11-30-20",
+ "date": "2026-11-30T20:33:40+01:00",
  "questions": [
   {
-   "q": "Combien de matchs Manuel Neuer a-t-il disputés sous le maillot du Bayern Munich ?",
+   "q": "Combien de buts Raphinha a-t-il inscrits en 13 matches cette saison, selon le classement des buteurs européens ?",
    "choix": [
-    "487",
-    "607",
-    "713",
-    "540"
+    "14 buts",
+    "18 buts",
+    "12 buts",
+    "11 buts"
    ],
    "bonne": 1,
-   "explication": "Selon franceinfo, Manuel Neuer compte 607 matchs disputés sous le maillot bavarois.",
+   "explication": "Raphinha, en tête du classement des buteurs européens, affiche 18 buts en 13 matches.",
    "source": {
-    "titre": "Manuel Neuer annonce qu'il devrait prendre sa retraite à l'issue de la saison",
-    "id": "rss-v2-3eff8dd323b3751d696c0b"
+    "titre": "Raphinha en tête du classement des buteurs européens après 13 matches",
+    "id": "rss-v2-af949014098b9004cc8377"
    }
   },
   {
-   "q": "Combien d'années Anis Doubal a-t-il, et jusqu'à quelle date est-il sous contrat avec l'OM ?",
+   "q": "Quelle est la valeur de l'indemnité parachute versée à Manchester United en cas de relégation en Championship ?",
    "choix": [
-    "Jusqu'en juin 2026",
-    "Jusqu'en juin 2028",
-    "Jusqu'en juin 2030",
-    "Jusqu'en juin 2027"
+    "191,3 millions de livres",
+    "900 millions de livres",
+    "49 millions de livres",
+    "1,1 milliard de livres"
    ],
-   "bonne": 1,
-   "explication": "Anis Doubal, 20 ans, est sous contrat avec l'OM jusqu'en juin 2028, selon Foot01.",
+   "bonne": 2,
+   "explication": "BBC Sport indique qu'une indemnité parachute d'environ 49 millions de livres serait versée en cas de relégation.",
    "source": {
-    "titre": "L'OM et l'Espérance de Tunis négocient pour le défenseur Anis Doubal",
-    "id": "rss-v2-446fa251bd25b43892867c"
+    "titre": "Man Utd menacé de relégation : la BBC détaille les conséquences financières et l'impact de Pochettino",
+    "id": "rss-v2-273d4743366d0afc70edab"
    }
   },
   {
-   "q": "Quel est le nombre de buts d'Elye Wahi sous le maillot niçois ?",
+   "q": "Quel est le montant de l'offre de beIN Media par saison pour les droits de la Super Lig ?",
    "choix": [
-    "12 buts en 25 matchs",
-    "18 buts en 30 matchs",
-    "9 buts en 20 matchs",
-    "21 buts en 35 matchs"
+    "182 millions de dollars",
+    "339 millions de dollars",
+    "342 millions de dollars",
+    "1,71 milliard de dollars"
+   ],
+   "bonne": 2,
+   "explication": "beIN Media a remporté les droits avec une offre de 342 millions de dollars par saison.",
+   "source": {
+    "titre": "beIN Media conserve les droits TV de la Super Lig pour 1,71 milliard de dollars",
+    "id": "rss-v2-9f732ff0d13d0e6a2eeb5a"
+   }
+  },
+  {
+   "q": "Combien de buts Mason Greenwood a-t-il inscrits en 23 rencontres avec Fenerbahçe ?",
+   "choix": [
+    "10 buts",
+    "12 buts",
+    "6 buts",
+    "39 buts"
    ],
    "bonne": 1,
-   "explication": "Selon Foot01, Elye Wahi compte 18 buts en 30 matchs avec le Gym.",
+   "explication": "Mason Greenwood affiche 12 buts et 6 passes décisives en 23 rencontres selon Foot Mercato.",
    "source": {
-    "titre": "Nice : Elye Wahi, déjà 18 buts en 30 matchs avec le Gym",
-    "id": "rss-v2-15b8d2a7f5aa4fcb676942"
+    "titre": "Fenerbahçe : Mason Greenwood impressionne en Süper Lig avec 12 buts",
+    "id": "rss-v2-9a3f78c20683a3e6898b59"
+   }
+  },
+  {
+   "q": "Quel match de Ligue 2 Montpellier-Nantes a-t-il été avancé et à quelle date ?",
+   "choix": [
+    "Samedi 5 décembre à 14 heures",
+    "Vendredi 4 décembre à 20 heures",
+    "Dimanche 6 décembre à 18 heures",
+    "Jeudi 3 décembre à 20 heures"
+   ],
+   "bonne": 1,
+   "explication": "Le match a été avancé au vendredi 4 décembre à 20 heures, à cause des mouvements sociaux dans l'Hérault.",
+   "source": {
+    "titre": "L2 : Montpellier-Nantes avancé au vendredi 4 décembre à cause des mouvements sociaux",
+    "id": "rss-v2-3030bf27f476819c00ef1b"
    }
   }
  ]
