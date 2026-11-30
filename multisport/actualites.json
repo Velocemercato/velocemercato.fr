@@ -1,5 +1,5 @@
 {
-  "misAJour": "2026-11-30T12:01:05+00:00",
+  "misAJour": "2026-11-30T14:00:47+00:00",
   "fenetreJours": 1,
   "source": "Google News RSS — liens vers les éditeurs originaux",
   "sports": {
@@ -10,6 +10,18 @@
         "source": "Yahoo Actualités",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHdCWEQ1SFhzeENBc3Z6Y2FlYVl1Z1lUcjdLNjFpYnpNN3hFQUtLcWg0eDJGYzdIVTdZU0dfQ01Yb0pZYWJJUkhvYnFqaW1IV3BDZXV0QjNmWFZpcHJCNXI3bXNaSTRQT2JBZlhvXzBKOW9CcGVmTC1rSEZZeVAtTUg3VngxM0FM?oc=5",
         "date": "2026-11-30T11:46:18+00:00",
+        "rubriques": [
+          "international",
+          "france",
+          "europe"
+        ]
+      },
+      {
+        "id": "nba-1796039160-toujoursaussibouillantwembyi",
+        "titre": "Toujours aussi bouillant, Wemby inscrit 40 points pour étouffer Boston - 20 Minutes",
+        "source": "20 Minutes",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzlrOERKaFhwZFBPc1Y4YWs4d1NFLUYwaldhbm4tcHdTdDZvY0JZQUNLSlB3Uk9qcGd4MU42M1BZTEtTeVNSRUJjU1g5V09xOExLMDdQdlY2d1JNRGJPUFNqdzlyNnd0Vlh5ckNCUW95ZTdOeUY5QnNOOUo5VkhjRWpLNW1uNGFpTFR4Ul9Ga0VIQm5PTkRYbndiWXZsSmhBc1c0YmpHSzF5TW5id1VCV0ZXWXNyNXoxRVdWeTFXR05HUlE1bjRncFVzc3RBdEhtbkpISTBaLVMyaG8?oc=5",
+        "date": "2026-11-30T11:46:00+00:00",
         "rubriques": [
           "international",
           "france",
@@ -48,18 +60,6 @@
         ]
       },
       {
-        "id": "nba-1796019152-nbagrcewembanyamasanantoniot",
-        "titre": "NBA : Grâce à Wembanyama, San Antonio étouffe Boston - Flashscore.fr",
-        "source": "Flashscore.fr",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXpDSWd1U08yRGRlNzlQX0NEbWU3eFFLNDdMT1I0STBESHFyRTRaX3VETnJzb1NQelY0c0JqNE1qLVRJYldMTUE3SFZMaWtRRnJxbWNMM1Rfemh4Y01Sc3RJRjFkVjJWNzZ4ZXdYMm1wdmxBMDJSMGlxMWNoWVEyMEpiSkFEbEVBcUhNYmljRUJSRU0wSGRJWFJFMngzSmFVOEJyekxjaXp6ZjA?oc=5",
-        "date": "2026-11-30T06:12:32+00:00",
-        "rubriques": [
-          "international",
-          "france",
-          "europe"
-        ]
-      },
-      {
         "id": "nba-1796017461-lanuitdesfranaisennbasidycis",
         "titre": "La Nuit des Français en NBA : Sidy Cissoko au top avec Portland, Rudy Gobert enchaîne avec Minnesota - L'Équipe",
         "source": "L'Équipe",
@@ -73,6 +73,16 @@
     ],
     "nfl": [
       {
+        "id": "nfl-1796043898-bengalszactaylorpousseboyema",
+        "titre": "Bengals : Zac Taylor pousse Boye Mafe dans la course au DPOY - DAZN",
+        "source": "DAZN",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcjRsSWd3SEV0MGE5VU85cXZoV25Ja3NUcnZsQmdEOVdUV3QyR24ydi1ZeXFGSlJvT0k0VWpHcWFkTTlMMFFBZ05TMmJNZFJTNVJON19fYVNPMmhkc1NkajZheS1Pam9LckhoWS11VGlnR04zeEotajhtZndtSXNZMU1KYlg5NWd0OTJZZndaQlNsVTVQYS1zWTdCRm4yTzFtU1NVdW0tRW81blJ5THVPcjA3ZEt0RHlqWElxNW9sb3k?oc=5",
+        "date": "2026-11-30T13:04:58+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
         "id": "nfl-1796027779-sanfranciscosimposefaceseatt",
         "titre": "San Francisco s'impose face à Seattle, Las Vegas victorieux à Cleveland en NFL - L'Équipe",
         "source": "L'Équipe",
@@ -85,6 +95,27 @@
     ],
     "f1": [
       {
+        "id": "f1-1796043060-gpduqatardef1laractiondepier",
+        "titre": "GP du Qatar de F1 - La réaction de Pierre Gasly à l'arrivée de la course : \"On s'est trompé de direction\" - Turbo.fr",
+        "source": "Turbo.fr",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcnlQcW1uTVI1ZU5OMVlETnI4N2F0ZXktM0NnOTVILWdaQ3ZTOHFKNjlYVzNoTEJvekdhdURQY1g4cUdOdWhfZ1BFaGRvMHlJWWU2akJtaTJhMzR6S0dVMURMS0lKQmtfNWkwdjVSUXA5MVF1dmdPdGs4RS01MlFObnBVVENjU1FwUzFnRmV6cWppOW5NanV4M0dXbGxpTDl0cjIxSnhDbldLb2o4WmRUOF84YzB0dDVEY3oyM0R1QUhfamlLWnZ3NTJ4Vy1ZdXBxM0pBbXBCS3U?oc=5",
+        "date": "2026-11-30T12:51:00+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
+      {
+        "id": "f1-1796042640-gpduqatardef1laractiondechar",
+        "titre": "GP du Qatar de F1 - La réaction de Charles Leclerc à l'arrivée de la course : \"La 2e place au championnat était la seule chose pour laquelle on travaillait\" - Turbo.fr",
+        "source": "Turbo.fr",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOOHVSWlFLSVI4MEk5Xzl3eXZFR3JXY25naTZab1FrQ0FkVEdISjNzVEM4dlJZU3FhbkwwdlhEa1dMaGZYU0VzcXRhRlByZ0VjVUdDZzZmQ3ZtTVhYd3BialNLSnlwNDJPRDkwZzNidDAxVkJULVoyMFFRd2liaTNrNklDNUlCRzBhY3A5TVc2ZUQ0VEk4Wlo1ZjMtb09yaVV0N3BidExlRk9hZm5Ya3hnRGZQTGUxQWRjdlBUMnE2MGlKWkJzemtSd1M5YTdDQjl6NEJ4aTdGXzZvc3M5UkRJU3VQMno0YUUtSDlhczVzUktNWGtxd1U2MXo5V2d2UUFSTjhyb1FoTmxxM2JKOUNwMDJXaFZLSURtdU05ODF3?oc=5",
+        "date": "2026-11-30T12:44:00+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
         "id": "f1-1796033345-lindbladdplorelecontactauqat",
         "titre": "Lindblad déplore le contact au Qatar, Lawson présente ses excuses - F1 news",
         "source": "F1 news",
@@ -95,11 +126,32 @@
         ]
       },
       {
+        "id": "f1-1796033160-gpduqatardef1leclassementfin",
+        "titre": "GP du Qatar de F1 : le classement final de la course, Lewis Hamilton protégé par Ferrari, Isack Hadjar encore une fois malchanceux - Turbo.fr",
+        "source": "Turbo.fr",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWWhETGVySEU2LXdva0VOZUFHY0dFdUZlU21tcE0zQVBlRGhrUXJQc3ZsTDEyRTdjWmR5SzZUR2RfUHhVRk83MzJTbWJyS0I4d1pmcktOeExiXzgzOVh4d0RnSDdzM3p5dGNweEc3UUtOU1hhQWdYSkJFZ3FOWGJ1bkZiVEJySWVrMnBLOElnUlZVOFRFS1RhbmU0eGVNUWFYUzNsOEN2dk53X1VRaGhqZmUxQl80MDhEbWtDMm4tNFBJc3k0WmVNOGszMHlORWJsR2lvcW8wdjNIV3E0SnlScWp0M2dfNUJ3YVNrM2J3ajVxTjR1OXRjM3BUaFM4WFdidXc1WlVn?oc=5",
+        "date": "2026-11-30T10:06:00+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
+      {
         "id": "f1-1796022081-gpduqatardef1laractiondefrdr",
         "titre": "GP du Qatar de F1 - La réaction de Frédéric Vasseur à l'arrivée de la course : \"Nous avons tiré le maximum de ce qui était possible\" - Turbo.fr",
         "source": "Turbo.fr",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVHV3Vnp6WUFubnlFZjlmU21lU3lxUVd4b21ocGxhaklseWVzVnlPS0VQSWdtYnRUcXR3Vlo3MkR5bVBCRlotRUJBOE5QZjFudk9hOEFUM0RQWTdBU2hRVGQzcWJrcDN1Ylk0X0s2OXRyYXdmZ3owLThlUEdpdWlHSHI2NEZZTmtZZ05Wa0ItMms5dWxXRjZUQzRTaHlqelMxN2tzSjJEa1FsNVJDeWF3OTJ0X1MtelNSN0RUOHUyZjhSZ2ZkMlBKQ0p5cVN0Sk9oQzllT3VjTmJSLU9FUEpqcTUtY0dpbGNzRUJrVGhWcno2R1dzcTZ4eVVMN1ItRGtSeHc?oc=5",
         "date": "2026-11-30T07:01:21+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "f1-1796019176-piastriracontesonpodiumsousp",
+        "titre": "Piastri raconte son podium sous pression, Norris attend des réponses sur l’embrayage - F1 news",
+        "source": "F1 news",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90d3hFdWROS1pXSFRjZ2hEWXZTNElsbUgySUE3SmdtNHlfRm1OVFh4T3FiTG0wdEdVSDFNVmlyT0JrYW15UndNcnR2aEFwREp4RjlvQ3lZeC1mVEdkR0pfcXFFb053RC1jU0dnZENBeEdRQQ?oc=5",
+        "date": "2026-11-30T06:12:56+00:00",
         "rubriques": [
           "international"
         ]
@@ -117,14 +169,120 @@
         ]
       }
     ],
-    "tennis": [],
+    "tennis": [
+      {
+        "id": "tennis-1796044341-sixkingsslam2026datesjoueurs",
+        "titre": "Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis",
+        "source": "Univers Tennis",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWl9oMWlSSlVYOUNjN3F4NVRyZF91eTVwX19DUUFLbFlRR04tcGVXTVhNWjZkbXJOZE04NXpvTmo0czBmUU1McGQ1NXNhVFdqX09Xd2lMQ2hnUmJVWnJXYmFnTHNIMkRpX2RZRWV2UVBSbHdDQXhSX1B4TUlpOUg5ZWhnMzE3VkxhNllfWE1MRGVwRkRXdzJnczJ4MUNZNkk0MGdkbkwzTGtvSGhzSmFjcHZYNXA3ZEhGeU9BTFJsQQ?oc=5",
+        "date": "2026-11-30T13:12:21+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "tennis-1796035266-chwalinskabartunkovasnigurta",
+        "titre": "Chwalinska, Bartunkova, Snigur, Tagger, Liutova : le top 5 de nos révélations WTA en 2026 - L'Équipe",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOWlOYjRGQk5GNEt4SUpCZjlWcE9NcWZCLWhJZzJFaTRtcXZJVmJNQW9ZOGVJOWRfR2tmT2RYZXk4OGdlZlVSVHdLQVIxb2NyR010QkhaeWNCdGlaUXVPNVhRc0FQVElLV3EwZHdyQk1xcG1PZlVOSHhTMTBiMUczZnc5aVpNZ2JHSi1vSTQtcEcxQ252dnZmVklqV1pTRXhIRlRyd2JXSzhHWDBDdExZZC1JMkZjSUsxRjZUZW12aWFpcTNEaVpvd1NYb1E?oc=5",
+        "date": "2026-11-30T10:41:06+00:00",
+        "rubriques": [
+          "international",
+          "feminin"
+        ]
+      }
+    ],
     "rugby": [
+      {
+        "id": "rugby-1796045295-sectionpaloisexvdefrancefabi",
+        "titre": "Section Paloise – XV de France : Fabien Brau-Boirie élu révélation internationale de la saison par World Rugby - ici.fr",
+        "source": "ici.fr",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR2ZOM3BJMWVDR3VNM2VwYzh5LTVIdGpNUDA0UW0tZmVBZUJ5aU5tLWRZU1ZibmFkY1lYeDQ1RWhvWmVXMmUwTG54d2xJSW5yNEIxNFlDMlVRVzFrLS1ZTmhESUFsaVlKclRFNVFYaDZwSVdZdGlDdERkNG1SWHlsVDhob3VzWElhTTJidWRwWUxhYW9sc0xEc09RX2p3V09WSVJiaEZFMTVsS3FzWjJYQTV4SU1vLVVMSjVsUFZWRTlHNXBBcDZacWZEXzNnS0JtSmJJQ25jeTliOUJFMWMyTnBZY0ZhZVE1MEpDUkxqbmtkd2VDeEx4TlhkcXVNd0RHUDR1NEFJQW40eVdI?oc=5",
+        "date": "2026-11-30T13:28:15+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
+      {
+        "id": "rugby-1796044980-castresxaviersadournysurlase",
+        "titre": "Castres : Xavier Sadourny sur la sellette, quatre noms évoqués pour le remplacer - Rugby Scope",
+        "source": "Rugby Scope",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1VxcHNHWE1qMkNjd1F3NUxkLTRhMTdCU29rMVEwWHYtdk9Ib1JJYVowU084ZmUwQmJ2NnVtMEF1T2ZZREZfZUlFenFvcXlJMkpLN0F5bjZXY2NXS2h5ZTFPZUQ3UlJLNjN5SHVTcGVNSjRWOTdsTFV4ajJwdGttaUs0d01uSktiaHpfY1BxZDNKUVk2WW9jQ3RqMS1tYzlWRWdmT1ZhZw?oc=5",
+        "date": "2026-11-30T13:23:00+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
+      {
+        "id": "rugby-1796043736-classementworldrugbylafrance",
+        "titre": "Classement World Rugby : la France n° 1 mondiale - Quinze Ovalie",
+        "source": "Quinze Ovalie",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1k5OWo5aHJoNW8wWGdzVEMtMFY3VmtvSVFWM1Y2OHBILVFEYkxHZF80NDJQZl94TDRwM2poY2hZUjMwU2J4X3NBYnU3Sl8takJJRjNyVVVUUGhrMjB2NjlaVjE3V2VUTjBpaF9kWDdzWk9tSFBWcmdSNzE5QXNIWmtIc05sWXZC?oc=5",
+        "date": "2026-11-30T13:02:16+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
+      {
+        "id": "rugby-1796040060-leplusgrandmatchderugbydetou",
+        "titre": "\"Le plus grand match de rugby de tous les temps\" : la presse internationale adoube les Bleus et Dupont - Rugbyrama",
+        "source": "Rugbyrama",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOY3JZU19nMUJQdVlVWVctY1hZMkFJcVc3akZHaS1ZbDBkWTctemk1SjU3N0JUY0FLSmRKTWppTngxeTZsd3pBQmptanZ4eTlheFNmOHVVeXFCRTJlNllQZ1psRk5vUDdlc3lfbDdtRk41azlWY2dCdlJDWHQ3aU9XdjlVNTcxdXVCVndESmgzWUhHTW5SUnF1MFl3UzhpT2ROMkRZMUVKcmswVXV3R2l5N3NJSlVlTFlLdWpJV2VZbXpsUWtHVzloWHZhOVZKMlFRNEZnV0xWWlBPVGlaZEZfMVB1SGpBakZKd002bHU4WlhGZGNPbHBLT19mMnN0Mjd1RHBpMEM3cVpUWWpaYUdTWURXYkZhSnpaRTNxSmtjc3RBeVE?oc=5",
+        "date": "2026-11-30T12:01:00+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "rugby-1796039604-xvdefrancefracturedupronconf",
+        "titre": "XV de France : fracture du péroné confirmée pour Louis Bielle-Biarrey - L'Équipe",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVvbTVCRnVGdmRTSzQ5Qm5UNm94ZDdFUDRZRDJlbERmeE9mZnU3ZkNsV2EtY1ZHdjUxRjRuY2gzNUZCQ2Y1MTduTXRtakl2SkhkMjI0NkI2ZXNwLV8tVDhQXzNxcEZHSzdRODd4MVE4UWhGdVdCZXM4cHR5SE5zZ2I3ZHRpY0NwT0JsdnVDeUxnYlJBS0piSExJV3BQT2pHcGJNbHhQNWZOcGZiYUkzY1VqVm82dw?oc=5",
+        "date": "2026-11-30T11:53:24+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
       {
         "id": "rugby-1796038803-stadetoulousainriennejustifi",
         "titre": "Stade Toulousain : « Rien ne justifie mon geste », Lucien Richardis présente ses excuses après son crachat - Rugby Scope",
         "source": "Rugby Scope",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdzRoaTJCb0I4T2tfZzVDaHl4QUp0aVpWbkJBVnViMkVXdEJ0YVBmMEhySTBJdThjbzhyRHktZ1BmQ1Jra004cndqQmdkWWI2RUUxN0liaS1oSWs2YmhCUWdPbnFhTFpEaVJLWjFTUVJKanJzYklQWHNvV29DQXdsT3RyQmwwbHYwMEQ1X3FMcGFuZXhqWU84dUtxV1I0NEd1aHFtR1owcWkzb1YyYVNoYXcyQWJIajBweC1ULUw4UlJmdDJh?oc=5",
         "date": "2026-11-30T11:40:03+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "rugby-1796038428-asmclermontactualitsrsultats",
+        "titre": "ASM Clermont : actualités, résultats et calendrier - Rugby Scope",
+        "source": "Rugby Scope",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBteWVSVDI4QjdzUmduc1JvS0Eza3ZCazZfQklpTllSSE85alZESVJYLXVHR1FFM2VtWU1GV29qRDhidmdmX3JWWUhWemd4eHhEWGd6QmJUOWk4Zw?oc=5",
+        "date": "2026-11-30T11:33:48+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "rugby-1796037703-stadetoulousainactualitsrsul",
+        "titre": "Stade Toulousain : actualités, résultats et calendrier - Rugby Scope",
+        "source": "Rugby Scope",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OWUVNbnBtTDA1UDkyLWwxcnBUNmE4SUZnQ182b0dwUDNmc1V4cENuUmQ3a1VfbFMxSDBCTmRfNUg5aVZFdVg5RHNPNHU4Z3Q3ZUxZQ09kSy1Ndk5tdDVn?oc=5",
+        "date": "2026-11-30T11:21:43+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "rugby-1796036700-brauboirielurvlationmasculin",
+        "titre": "Brau-Boirie élu révélation masculine de l'année par World Rugby ! - Rugbyrama",
+        "source": "Rugbyrama",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTFBHSzlldGR1RUxXVUlzUEdHSFNGc1h4dWdVcTFxVTI0N29FZk8wVzJRQnl3Z25PazJwd0ViUHdhcVdjN2hYMTdpVTdUUVFWZmJWZzlTendfU3hlWnlZUnZFRlR5RmU1bDVWRDdSRUh5UlVuV0dkOG9USXJEVVNiOGV5SDluSndUYThRQkJUaExLWUJISDF6VEpibmpGeDd3ZS1PdXM0M2hKdDlSQ0dlNkU1LVk1WjhQQW9kNURFTGxoZFNqTWtLVERLQU9xWFFHcm1KVFh4d0FoTEpKbENhSWotQmpYUGJlZnJzRnBuWGVtdkdZRFIzRDNNRVladmJjbFgw?oc=5",
+        "date": "2026-11-30T11:05:00+00:00",
         "rubriques": [
           "international"
         ]
@@ -140,15 +298,13 @@
         ]
       },
       {
-        "id": "rugby-1796032505-top14lexvtypedela7ejournespo",
-        "titre": "Top 14 : Le XV type de la 7e journée : Sports - Orange - Sports - Orange",
-        "source": "Sports - Orange",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjlWUlFDb2J2ekE0YkU1MEJpLXA3cjljNXoxbzc3S0RYX0xxaTlUS01JTHBsdFlnOV9kX2hmSmNVRHFNMko1UlhjcEZhRlYydENwVGYzUVBGNlNsTkJ4U0ZGMTU0V2h1eS0xWnJJak9QdElZMXpFVFpuUzBuTHJTV3FsQlZiRjk3YzRmZUFhRWd2YTctQUtfRkl4VzlIeDhPWE1SRS13Z1PSAagBQVVfeXFMTnI5VlJRQ29idnpBNGJFNTBCaS1wN3I5YzV6MW83N0tEWF9McWk5VEtNSUxwbHRZZzlfZF9oZkpjVURxTTJKNVJYY3BGYUZWMnRDcFRmM1FQRjZTbE5CeFNGRjE1NFdodXktMVpySWpPUHRJWTF6RVRablMwbkxyU1dxbEJWYkY5N2M0ZmVBYUVndmE3LUFLX0ZJeFc5SHg4T1hNUkUtd2dT?oc=5",
-        "date": "2026-11-30T09:55:05+00:00",
+        "id": "rugby-1796033218-lagorgieremportelapremirecou",
+        "titre": "La Géorgie remporte la première Coupe des Nations après \"une finale\" largement maîtrisée contre les États-Unis - Rugbyrama",
+        "source": "Rugbyrama",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hM2paSWtZa0hhYVBLamZtelBKVFhQNTZ4WW5kZkJvQU52cGVmaEhCWjV0Yndvc19fZ0lsTGlUdm9qZjNaZGZiZFc0ajNJeHlkQ3c?oc=5",
+        "date": "2026-11-30T10:06:58+00:00",
         "rubriques": [
-          "international",
-          "france",
-          "europe"
+          "international"
         ]
       },
       {
@@ -163,21 +319,22 @@
         ]
       },
       {
-        "id": "rugby-1796029726-lagorgieremportelapremirecou",
-        "titre": "La Géorgie remporte la première Coupe des Nations après \"une finale\" largement maîtrisée contre les États-Unis - Rugbyrama",
-        "source": "Rugbyrama",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hM2paSWtZa0hhYVBLamZtelBKVFhQNTZ4WW5kZkJvQU52cGVmaEhCWjV0Yndvc19fZ0lsTGlUdm9qZjNaZGZiZFc0ajNJeHlkQ3c?oc=5",
-        "date": "2026-11-30T09:08:46+00:00",
+        "id": "rugby-1796020200-sixfranaisungallois38plaquag",
+        "titre": "Six Français, un Gallois à 38 plaquages : notre XV type des finales du Championnat des nations - Rugby Scope",
+        "source": "Rugby Scope",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm9tNk1GSlIxbmtRZjdtS1dNdC14OE5RZDh0Q01PQVZ3OGlZTWt1a25VQ2Y0Q3hadU1uSGJwNUI0bGpLWDhFQjVyLVVhVlU4SEk3TVN5SFh1MVlGV3ZQQzJQWnlXTW5yRXpLeDE0VmlYWDlfUklRWHZidEs2NkVONmx5Um5UaExDWmRzNlRzUmJRM3lFNlFPZzBaMHlQdlROWkotWkw3OWJBM3NnVFlnWVU5TVFCWUt2TUE?oc=5",
+        "date": "2026-11-30T06:30:00+00:00",
         "rubriques": [
-          "international"
+          "international",
+          "france"
         ]
       },
       {
-        "id": "rugby-1796023451-top14lagivalairrsistibleshva",
+        "id": "rugby-1796015700-top14lagivalairrsistibleshva",
         "titre": "Top 14 : Lagivala irrésistible, Shvangiradze monumental… Notre top 3 des joueurs de la 10e journée - Rugby Scope",
         "source": "Rugby Scope",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHFPZWsxUVhyeWxRMkZTV0pWVDZ3LU5HbEU0M0R1aFVwM0JhbGk4Zk5Bc0dyTWZEdUNsRXdrY05GLVhCRkZvcV8ydHBKT3lKQVdoR2Nlb0pfWGR0UXF1Y19wTVp3YjhLQ2VGUXpPZEtXYzdJbFRkbFk1blI0ZGR1bFExMVJ3S3NxcHMtcWJlZW5wX05paC05a1NmS3hpc2JKNDRfX1RaaF9uODZjTWgwbUNKR28ycGtMQzJ5S1Jn?oc=5",
-        "date": "2026-11-30T07:24:11+00:00",
+        "date": "2026-11-30T05:15:00+00:00",
         "rubriques": [
           "international",
           "france",
@@ -186,6 +343,27 @@
       }
     ],
     "cyclisme": [
+      {
+        "id": "cyclisme-1796045909-soudalquickstepbilan2026magn",
+        "titre": "Soudal Quick-Step, bilan 2026 : Magnier et Merlier tiennent la maison sans Evenepoel - TodayCycling",
+        "source": "TodayCycling",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkw5S015RTQ1MzBnbGZYamJoRmUtVGRkVkl3T3hfd2swTHpvbE96MHJhSmJKWmo2WjlkbkFGMlRsWGRGLXYzME9vZTJVQ1pmYnBsNzBhTlM3bjA4UUlXVnN5SzJ3Vm9fNXRIbGFGYXV0RE5GUnZzZVEzVkZPTExqNExOMWZENjFaWUhIWGhwalpTX3pCVHM1WWJvT2pNSEw1SVAtZkJPZnlrTW8?oc=5",
+        "date": "2026-11-30T13:38:29+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "cyclisme-1796045114-movistarbilan2026lavueltaden",
+        "titre": "Movistar, bilan 2026 : la Vuelta d’Enric Mas sauve une saison compliquée - TodayCycling",
+        "source": "TodayCycling",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3R0UXhsbXJBUVJTWXRCR0lPWEt2V1VvcXJyVnpRVkVEX01IcFJjRG92ekgtZkhCZUQyT0FXeE8yaUw1NHlCVUJaV2tFX0pJZldQRjFBNjZOYXY1SEFjZmVPS1ZtQWM0LV9TaDFhMzJLUERZbFpSdHlXSXE4RXRFczJVNjRCNHJQQVRFbVdVRnNGY0M2cGFUVGtB?oc=5",
+        "date": "2026-11-30T13:25:14+00:00",
+        "rubriques": [
+          "international",
+          "europe"
+        ]
+      },
       {
         "id": "cyclisme-1796032099-paulseixasgirooutourdefrance",
         "titre": "Paul Seixas : Giro ou Tour de France en 2027 ? Il hésite - TodayCycling",
@@ -199,9 +377,41 @@
         ]
       }
     ],
-    "nhl": [],
+    "nhl": [
+      {
+        "id": "nhl-1796046138-levoyageprendfinavecunmatche",
+        "titre": "Le voyage prend fin avec un match en après-midi à Nashville - NHL.com",
+        "source": "NHL.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh1aWIyWGZZVTh2V2RaQk9IZF9wR1dyUFVWVVBKX2tZSUFpNVktSGhnemFOODlHc0w2WGVJbjRDNEFJSzY2ZDE3YU1pMEJLbVVLZGxNTFA5UzAxM1lOOGs1Sl9DZ1NDRnViUnBFZDljTlFFai1jREpuSThtMzdwVzJJaXZpaGtTdlBRRVktWmR5NTJ3NkpISjl3ODVqZmxZSElB?oc=5",
+        "date": "2026-11-30T13:42:18+00:00",
+        "rubriques": [
+          "international"
+        ]
+      }
+    ],
     "mlb": [],
-    "mma": [],
+    "mma": [
+      {
+        "id": "mma-1796040231-lerepentignoisanisdehilesfai",
+        "titre": "Le Repentignois Anis Dehiles fait sa marque en MMA - Hebdo Rive Nord",
+        "source": "Hebdo Rive Nord",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTFA2bUdjd2NpdENhUnBsSjJiWkJqblZhbWNTWXJZdUZFLUQ2M3Q3LU5uQjZXUXZfRGFJbm14SlgtbzEwQzNLUldqMjUwMTA5Q0loQW9MN2gxeEdqTElhWU9hc2hyUE9ic0hYbWFKbHVDcmEtMFlSbHpvQnA0TVlDZjcxUmFUSS1tVENaQkxRd19IV0NIdWVvdFVHeDU5NVMzSFBfend5ekk2NmxFLWR6d3dJR1ZuMG9V?oc=5",
+        "date": "2026-11-30T12:03:51+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "mma-1796038024-ufcpflrmcsportcassesonprix50",
+        "titre": "UFC, PFL : RMC Sport casse son prix à -50%, plus que quelques heures pour économiser 151 - Le Télégramme",
+        "source": "Le Télégramme",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcmRZM0JVYWxhRktDMUg0X1BpRF9wQzVrNzdaZTFwVi1vZTJZMEpCVk9rMVp4aUx2Qnl3RmFnRjJ2dm1oSzRZZllVUjhjeEEwQ0Y0XzBoaTFycFZQQTJ4X25mSFdwSURUanZLVUxSQ3lIQlhkQXB1TEM1R0p0RlpMUXRoTTFoMHRhdUo4a1p5U2NSOFkxb2k0dGxrLWFJWTlPN29aOWRxZVZad0p2RzRDQnNyX29FUVBtdEp4UVhJOFNoSzN6dWJLeWhKSTl0WDZPc3A3WEdwYXpHdTQx?oc=5",
+        "date": "2026-11-30T11:27:04+00:00",
+        "rubriques": [
+          "international"
+        ]
+      }
+    ],
     "ski": [
       {
         "id": "ski-1796037720-johannesdalepousssurlatouche",
@@ -209,6 +419,16 @@
         "source": "ski-nordique.net",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQazNSN1hfYzhrUUd4aGZTWk9yQzAtaXA5SnNlSkNpcGNsXy1EelR1QzA2SWp0czR3WXFTeGVkMWlwdURXNWF1Y2ctRW9FOGxFOThzZnBuXzdrbjNpNDBiVlBqUnhNX01jS1VfUmd1T19XZzdyNmYtbWdScUNuUmNrR2xNZWd0WXBsbmNGNHJXdzlrWW53Rk92OUlLMk1aY1ltQ0V4a0tiX1JfR1g5MkU4SEFscE9KaEN5SlFZcg?oc=5",
         "date": "2026-11-30T11:22:00+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "ski-1796029206-mikaelashiffrinsemblaitbienp",
+        "titre": "Mikaela Shiffrin semblait bien partie pour réussir son retour en slalom à Killington. Mais Camille Rast a eu le dernier mot. La Valaisanne remporte sa première victoire de l'hiver et s'impose pour la deuxième f",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWdIZWpXSmVrcUhVeDk3VXdlMm51TFhXdTBacXZMMXlQRVNVSlg1bWx5eFNjNm13aFAybTFqTVdscWZMZktlQmZMYXNzcDZyTjNoT0ZpVFFvY3VRdlJMV3RsQ2VmOFAtb3pnb0J3akg5YnFSVDB0T2M3N2VaMW55TDVIWGpDSVNaZDRIX2F1dENSd0FzNG51R084RTNWX2VSSUpyQjMwX21ISVl2RnFUWGFTb2Fhck43ZWRvQ0QwYjliSHpVbkVIZG5DNE0tcjJxSE5jODRzQjJGcUVTNHJOaQ?oc=5",
+        "date": "2026-11-30T09:00:06+00:00",
         "rubriques": [
           "international"
         ]
