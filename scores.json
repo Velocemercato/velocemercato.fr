@@ -508,32 +508,6 @@
    ]
   },
   {
-   "id": 560661,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Hull City",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    3
-   ]
-  },
-  {
-   "id": 560659,
-   "date": "2026-11-29T14:05:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Brighton Hove",
-   "ext": "Newcastle",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    1
-   ]
-  },
-  {
    "id": 560657,
    "date": "2026-11-29T14:05:00Z",
    "comp": "Premier League",
@@ -557,6 +531,32 @@
    "score": [
     0,
     2
+   ]
+  },
+  {
+   "id": 560659,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Brighton Hove",
+   "ext": "Newcastle",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 560661,
+   "date": "2026-11-29T14:05:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Crystal Palace",
+   "ext": "Hull City",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    3
    ]
   },
   {
@@ -907,7 +907,7 @@
    "statut": "IN_PLAY",
    "score": [
     99,
-    101
+    105
    ]
   },
   {
@@ -917,7 +917,7 @@
    "sport": "basket",
    "dom": "Knicks",
    "ext": "Hawks",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     108,
     132
@@ -932,8 +932,8 @@
    "ext": "Nuggets",
    "statut": "IN_PLAY",
    "score": [
-    113,
-    103
+    117,
+    105
    ]
   },
   {
@@ -945,7 +945,7 @@
    "ext": "Pelicans",
    "statut": "IN_PLAY",
    "score": [
-    90,
+    93,
     99
    ]
   },
@@ -1444,6 +1444,6 @@
    ]
   }
  ],
- "maj": "2026-11-30T01:24:23Z",
- "verifie": "2026-11-30T01:24:23Z"
+ "maj": "2026-11-30T01:28:18Z",
+ "verifie": "2026-11-30T01:28:18Z"
 }
