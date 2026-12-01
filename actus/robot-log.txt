@@ -1,36 +1,37 @@
-Passage actus du 2026-12-01 01:00 UTC (workflow_dispatch, main)
-Départ : 41 articles conservés et 39 flashs existants.
-RSS franceinfo / POLITIQUE : 20 actualités récentes.
-RSS franceinfo / FRANCE : 27 actualités récentes.
-RSS franceinfo / SANTE : 6 actualités récentes.
+Passage actus du 2026-12-01 01:30 UTC (workflow_dispatch, main)
+Départ : 42 articles conservés et 40 flashs existants.
 RSS franceinfo / CULTURE : 11 actualités récentes.
-RSS France 24 / INTERNATIONAL : 24 actualités récentes.
-RSS 20 Minutes / FRANCE : 27 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS RFI / INTERNATIONAL : 24 actualités récentes.
+RSS franceinfo / SANTE : 6 actualités récentes.
 RSS franceinfo / ECONOMIE : 19 actualités récentes.
+RSS franceinfo / FRANCE : 27 actualités récentes.
+RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+RSS France 24 / INTERNATIONAL : 24 actualités récentes.
 RSS franceinfo / TECH : 11 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 3 actualités récentes.
-RSS Ouest-France / REGIONS : 10 actualités récentes.
-RSS Euronews / INTERNATIONAL : 45 actualités récentes.
 RSS BBC News / INTERNATIONAL : 8 actualités récentes.
-255 titres collectés, 132 nouveaux liens, quota 1.
+RSS RFI / INTERNATIONAL : 24 actualités récentes.
+RSS 20 Minutes / FRANCE : 27 actualités récentes.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS The Guardian / INTERNATIONAL : 3 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+255 titres collectés, 131 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : 20 Minutes - Présidentielle 2027 : Macron appelle Trump à ne pas s’ingérer dans la campagne
-Bilan : brèves_rédigées=1
-Publié : 1 brèves (total 42). Flash : 40.
+Brève ignorée (RFI) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : RFI - Kenya : à Moyale, des réfugiés éthiopiens confrontés à une grave pénurie de soins
+Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=2, sujet_deja_traite=2
+Publié : 1 brèves (total 43). Flash : 41.
 --- Papiers Sans Galère ---
-Départ : 11 articles conservés et 11 flashs existants.
+Départ : 12 articles conservés et 12 flashs existants.
+RSS franceinfo / LOGEMENT : 8 actualités récentes.
 RSS franceinfo / JUSTICE : 18 actualités récentes.
 RSS franceinfo / TRAVAIL : 20 actualités récentes.
-RSS franceinfo / LOGEMENT : 8 actualités récentes.
 RSS franceinfo / AUTRE : 19 actualités récentes.
-RSS franceinfo / RETRAITE : 8 actualités récentes.
 RSS franceinfo / IMPOTS : 5 actualités récentes.
-78 titres collectés, 12 nouveaux liens, quota 1.
+RSS franceinfo / RETRAITE : 8 actualités récentes.
+78 titres collectés, 11 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - Stationnement : suppression des places avant les passages piétons avant le 31 décembre
-Bilan : brèves_rédigées=1
-Publié : 1 brèves (total 12). Flash : 12.
+Assez de sujets refusés dans ce passage : arrêt pour limiter le coût.
+Bilan : non_pertinent=4
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
