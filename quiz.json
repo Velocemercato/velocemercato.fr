@@ -1,65 +1,80 @@
 {
- "id": "2026-12-02-04",
- "date": "2026-12-02T04:11:30+01:00",
+ "id": "2026-12-03-08",
+ "date": "2026-12-03T08:56:15+01:00",
  "questions": [
   {
-   "q": "Combien de buts Brandon Thomas-Asante a-t-il inscrits lors de la victoire de Coventry face à Ipswich ?",
+   "q": "Quel est le nombre de buts inscrits par Hearts depuis la trêve internationale, selon BBC Sport ?",
    "choix": [
-    "Un but",
-    "Deux buts",
-    "Trois buts",
-    "Aucun but"
+    "12 buts en quatre matchs",
+    "18 buts en quatre matchs",
+    "15 buts en cinq matchs",
+    "21 buts en quatre matchs"
    ],
    "bonne": 1,
-   "explication": "Selon BBC Sport, l'attaquant a inscrit deux buts, les premiers de sa saison en Premier League.",
+   "explication": "BBC Sport indique que Heart of Midlothian a marqué 18 buts en quatre matchs depuis la trêve internationale.",
    "source": {
-    "titre": "Thomas-Asante buteur et décisif, Coventry bat Ipswich en Premier League",
-    "id": "rss-v2-21f0c6e466048b9a3189e1"
+    "titre": "Hearts enchaîne les buts de classe : Altena, Kerjota, McPake et Spittal impressionnent",
+    "id": "rss-v2-563f887dd307d2062353a1"
    }
   },
   {
-   "q": "Quel est le score du match aller de la finale de barrage entre le Pays de Galles et la Norvège ?",
+   "q": "Contre quel club Botafogo s'est-il incliné 4-0 au Brésil ?",
    "choix": [
-    "1-0",
-    "2-1",
-    "2-2",
-    "0-3"
+    "Grêmio",
+    "Santos",
+    "Internacional",
+    "Chapecoense"
    ],
    "bonne": 1,
-   "explication": "Le Pays de Galles a perdu 2-1 face à la Norvège à Cardiff, selon BBC Sport.",
+   "explication": "Selon Foot Mercato, Botafogo s'est incliné 4-0 sur la pelouse de Santos, ce qui l'a fait tomber en Serie B.",
    "source": {
-    "titre": "Wales : Wilkinson croit encore au Mondial après la défaite face à la Norvège",
-    "id": "rss-v2-62db2fc8dce66e8240e41c"
+    "titre": "Botafogo relégué en Serie B après une défaite 4-0 contre Santos",
+    "id": "rss-v2-66e53572ad0963ad64a395"
    }
   },
   {
-   "q": "Quel est le classement d'Anthony Modeste en Espagne après son passage au CF Intercity ?",
+   "q": "Quel est le nom complet de l'ancien international brésilien Palhinha ?",
    "choix": [
-    "Il a marqué 5 buts",
-    "Onze matchs, un but et une passe décisive",
-    "Il n'a pas joué",
-    "Il a marqué 3 buts"
+    "Jorge Ferreira da Silva",
+    "Luis Carlos Oliveira",
+    "Paulo Henrique Costa",
+    "Marcos Antonio Silva"
    ],
-   "bonne": 1,
-   "explication": "Selon Foot Mercato, son aventure espagnole comptait onze matchs, un but et une passe décisive.",
+   "bonne": 0,
+   "explication": "RMC Sport précise que le nom complet de Palhinha était Jorge Ferreira da Silva.",
    "source": {
-    "titre": "Anthony Modeste, sans club depuis juin 2025, rejoint l'univers de l'e-sport",
-    "id": "rss-v2-8655e540f29a1ba8b3506f"
+    "titre": "Décès de l'ancien international brésilien Palhinha, à 58 ans, dans un accident de voiture",
+    "id": "rss-v2-d92a492d268ee7d6a5e2a3"
    }
   },
   {
-   "q": "Quel score a obtenu l'Irlande du Nord face à la Grèce lors du second match amical ?",
+   "q": "Combien de sélections compte Laura O'Sullivan-Jones avec le pays de Galles ?",
    "choix": [
-    "2-0",
-    "4-1",
-    "1-4",
-    "3-3"
+    "49",
+    "59",
+    "69",
+    "39"
    ],
    "bonne": 1,
-   "explication": "Après la défaite 2-0 au premier match, l'Irlande du Nord s'est imposée 4-1 lors du second, selon BBC Sport.",
+   "explication": "BBC Sport indique que la gardienne galloise, âgée de 35 ans, compte 59 sélections.",
    "source": {
-    "titre": "Irlande du Nord : 4-1 face à la Grèce, McArdle tire les enseignements des deux matchs amicaux",
-    "id": "rss-v2-d8e98ccd804841d219422a"
+    "titre": "Laura O'Sullivan-Jones, du rêve de l'Euro 2025 à sa reconversion et son retour au football",
+    "id": "rss-v2-fc9d3ebd7bf0dccd1c80a7"
+   }
+  },
+  {
+   "q": "Quel poste occupe Arnaud Pouille au Stade Rennais ?",
+   "choix": [
+    "Entraîneur",
+    "Directeur sportif",
+    "Président exécutif",
+    "Capitaine"
+   ],
+   "bonne": 2,
+   "explication": "Selon RMC Sport, Arnaud Pouille est président exécutif du Stade Rennais, arrivé à la tête du club en octobre 2024.",
+   "source": {
+    "titre": "Rennes : Arnaud Pouille menacé, le président se défend dans L'Equipe",
+    "id": "rss-v2-bfce1d6f3d0f6dbdcd9f32"
    }
   }
  ]
