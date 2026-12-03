@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-03T14:22:07Z",
+  "maj": "2026-12-03T14:42:13Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -21,12 +21,12 @@
       "l": "BFC",
       "n": "COUPE",
       "t": "Coupe de France de football : Saint-Omer-Besançon se jouera le 20 décembre et sera télédiffusé",
-      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdGNCeFhyLVVrZ1ZjT1RaSUw2WkJRTzVPTnFCeGI0Z3BKNHpPbXd6eVB6N0t3OGVHQ1VrSGJKVDhnSExWcWZhUks1ME1tWk1zb21MTlJJU0FKSzJsOGxvNnptMVVwU0IxVC1kNFhHekFyMDRuZm0weUNZMGhkaE1zQjhaQ0k0NXNDRGdvSUZteGd1eHltY0VFUXB6RVRtTnVObmZiVmpONldGdFBSM0JYWVp4aXRMZ01NZ09UVHJuYllBXzl2eDFjRTVPUWJQWnhLM1kzXzJNQ3FYT3EzejFQbWtB?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEdGNExhdEFYVTh3YV9fSlNMZjRhVUgxbC1ORXFyVE8wa1pGcGhQbl9CNHluVEZyaFoxMWtKUlBTak5WLUZUY3czZU9XTWUxWkRaeWdDU2Z3WG5acVJJOHQ2bUdxVWJyMzhGUnkzcGdYYTAyZTZXaUpiSHFlZ3lMS2t1emFRVzFtOG1PTUxXeVQ3N0hsLU9reDlTTjJ3SlNRUkFMQW10dTZ0ZTFwMVcxUjJCNWNTRTR0NHIzWHdfNy1oc093SHVyTkVtTjFrTDg?oc=5",
       "s": "Nord Littoral",
       "d": "2026-12-03T14:16:43Z"
     },
     {
-      "l": "OCC",
+      "l": "GES",
       "n": "COUPE",
       "t": "Coupe de France. Le 32e de finale Nice-Toulouse avancé au vendredi, deux horaires légèrement modifiés",
       "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQc0hCTGhabGF6SjJQT04wZUV5aGJVZkJiX0Y2aTFvaXJLbl9Zb3FxOHlTNUZELU5aUnBwODFSSkpKLXZ6RGE2Wm1Vc0lqdmw0amRyN3ZnaVBCaXJsNTBhNHV6VWcxbldWZE51eXppYWVaak1JekN6Wlk3TGxmSHoyWVFVVVFqd05aRGZBc3lCTzdLdWt6UW5kVjZjaUEwZWlFM1dmaXI3eTRLTDBWODVRQkZPck02aEtvRUlGTzAzY3hnaF9lY0pWdElJOUhycDdhQWJmLWl4UkdZY1VXMkxXNjhQNDJMVEU3U1hDTm8xVnRxVW1EMXV3VnE4aDZNRTJLTVduVGprRnY0UnRuQjJyUlczanlELThMRHdsRkRpOVM?oc=5",
@@ -34,7 +34,7 @@
       "d": "2026-12-03T14:08:10Z"
     },
     {
-      "l": "PAC",
+      "l": "NOR",
       "n": "COUPE",
       "t": "Le 32e de finale de Coupe de France de l’OGC Nice a été reprogrammé",
       "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0Jrb3hMaHhYM0xFdlk0b2h5Tm05dXZYNEQwNU1MSDRHZ1VHekVma0pXZVhKcm1nSlIxNWc0MWVPTEVEdmNWSW16WDhFMEY4dUxOYnFUTVhWTHJVemtSaDhtWjNXal9ybUFnZ2xlQlktNmI5T2tJdDE1ekdNYUZ5VG5TUmFfc0NWdi1wd09IVGVMbzYwdVNQY1lPOGNjQ0hCVmZJOGVKUjU2OHdzaXpVMW96OXZwMHI2aEE?oc=5",
@@ -58,6 +58,14 @@
       "d": "2026-12-03T13:26:06Z"
     },
     {
+      "l": "NOR",
+      "n": "AMATEUR",
+      "t": "Football. Le Stade Malherbe ouvre le bal ce jeudi, de belles affiches jusqu’à dimanche : le programme foot du week-end en Normandie",
+      "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOc3pEa3l6Q3VoQWFnM05pSktMTW41R3pEQmF4V2RUUnAtRzNfcG93cTRWcmxxbGlGMk10RHFmQTNrbGMyUEdPUno1TDJocDJtcGdxVTJKYmdnc2xkWkVuZGxKOUlXTDJJXzFndXpTSzNQeHJibVg1OFhIbXRIa2RPRW9aX2NZODVyQWNHVFo3YzVma0JNa0E0RGM2WWRwMkt1WTdoNG1hSWRTZzI3ZElINGJCei1jTVF5RXExV211TUktT05vckNqZlZSSzNkc3FEcjEwN0lYUU1kRXpRc0ZKeEJGTDhpTGhndlcyaUgzLXExU0ZtSF8yTDU0Z21KUnJEQ0UySmxmNzB3VFFpdFhIYTVlSGFUaEE?oc=5",
+      "s": "maville.com",
+      "d": "2026-12-03T12:10:00Z"
+    },
+    {
       "l": "BRE",
       "n": "COUPE",
       "t": "Football. Les Voltigeurs de Châteaubriant joueront à domicile pour la réception du stade brestois en 32e de finale de la Coupe de France",
@@ -72,14 +80,6 @@
       "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLVJaWUtCanNvWUMxTndjUF9DNTRfbDkydF9xMTh4VUZUZ0tuNjZjb1pxLTNLNjdFUTJ2Q2lPbHc1YTctZ1RTWXJEQ1Mwa2xlbDItSC13Q056emlxOVhmeUdqQXRoTWwzcklLMHpxYXpDcjJNY3N0NGFUaTF1eHBVQ1I5SFNqck5ZU09iYVFpaW95NjJ6a1NPMERpOGpmOWY0VHJNOHAwN0FwQUNlSVpYNkdxX3ZFZnhXNmNacnZoQTBNaEd1OERWbGRUUW5KbHpDajBjUmRyaE5STmJZbkNRU1RoMlY2VGJoZ2FXMHIyY2tWTVZWbzVtMjdvWQ?oc=5",
       "s": "Actu.fr",
       "d": "2026-12-03T11:14:48Z"
-    },
-    {
-      "l": "NOR",
-      "n": "AMATEUR",
-      "t": "Football. Le Stade Malherbe ouvre le bal ce jeudi, de belles affiches jusqu’à dimanche : le programme foot du week-end en Normandie",
-      "u": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOVnZJdk52eHBqbGJQZE5HVHdOd0JPNmd2UWs3bmpiNG1aYUVJYTVZd3RCNkZjR18wYlhyT2hFZVNWZHpROEE4NUwyX21yS1lGMHZfUkg1Q1dma3pZa21HN1JtWWVHYWI0UXBpendLcEd1cVRIZ1dNWVI1WkV5WWVaTmd4OTU2SVptdUgwOGZBSzQzSktFeXJsN3JpVlBYbzlKWWkwZlhGX1h2b1dyNFpHcDdNcXFQTWxQb1hYQWJEUWdEUEdnY2RDNjdhQ3BVWEtFSjVHV3pRSTZ0MGpIMkh1VW53VWtybHRhOVRTODJ4NjFKWlh0dzVrcXdmam53dlBzVmVOWS1pMjgzeTJsRWN3a2xUeDZEUE4xN0taSHY1VFRNN2txRDlwWXpncmoxQkk?oc=5",
-      "s": "Ouest-France",
-      "d": "2026-12-03T11:10:07Z"
     },
     {
       "l": "PDL",
@@ -130,6 +130,14 @@
       "d": "2026-12-03T07:47:05Z"
     },
     {
+      "l": "NOR",
+      "n": "AMATEUR",
+      "t": "Caen – Cannes : comment regarder le match sans abonnement préalable ?",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUk54aDZSSXI5NXh4WHBsMVBfaV9UOVBBaFFwSHF2SV84SnZEY3J0cUxFZVhuaTNlclVOU3RyeE5qNHNnRVE0TVJjYmtHUXgtVHNUTGgwRUlScnFQOWJPcEEzVWcybUtFblN4eXRUMTlFTGFGQ1hWSGQ0SlBFdm5ER1ZkQjdDUW5Nc2NV?oc=5",
+      "s": "Football365",
+      "d": "2026-12-03T07:47:04Z"
+    },
+    {
       "l": "BFC",
       "n": "COUPE",
       "t": "Football - Coupe de France. Pontarlier - Saint-Etienne aura lieu à Besançon",
@@ -138,12 +146,28 @@
       "d": "2026-12-03T07:09:03Z"
     },
     {
+      "l": "NOR",
+      "n": "COUPE",
+      "t": "« Ne courir qu’un seul lièvre à la fois » : le Vendée FC La Roche éliminé de la Coupe de France, un mal pour un bien selon les internautes",
+      "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOEtkUXZ2UVZUOERSOE54NzFzVGpoWVQ4QkNTbkRtU2FnYkx1QXpDR0RoTjVIa2Z4S1NqcWVxZVZKWVZGS0tTQk5wdl84MFU4dlYzRFJWNGdZUS1rUkNkTnhvQlo3ajlJUzQ5clctdkdvSzk4bzFLbjFqYmpYakxMbzZiSkNuMmliVk5KSkZjWjlOUjNJRVVwT0wyWExRMWFUVkNiN080eG00eEx4UHMtdDVBUVRlVXFyME9RWnV2SmE5a1pWXzBPbkpWWEVaTWRGU0FGWU1SSFdDU1BKazNOVWtOME9QYlg5ZloxSDFxRXYzUWtCR0RhVHNJXy02X3BoVU9jMjlKRkVxUm91enRhTTM1MW4wOGVLWkNLeklIOA?oc=5",
+      "s": "maville.com",
+      "d": "2026-12-03T06:57:00Z"
+    },
+    {
       "l": "CVL",
       "n": "COUPE",
       "t": "L’ASC Tours s’impose contre le Sport guyanais en Coupe de France",
       "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTV9lUGtYUFdPRXJRbklnWDQ5OTlOa3FrdThvUzh3anBKOTlERDFzWVFKa2VVdTFGd0hOQlg5cTdtam0ydGVoQmhPX2IwUEFPSnpvZDhIRnppdDdvMk04X0JNUnhES2Y4VXM4MmFsYjUyYy03X29QZGJ0ZU1GTkR5NktiYnJrNlV3bVAzbjNDdVZwQVBPbFNGRUhR?oc=5",
       "s": "Média sportif",
       "d": "2026-12-03T06:01:24Z"
+    },
+    {
+      "l": "NOR",
+      "n": "AMATEUR",
+      "t": "Caen-Cannes : où et quand voir le match d’ouverture de la 14e journée de Ligue 3 ?",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTGlyZFh3SzBRMGp0QTJsQ3BIbDY0c0wzeVpia09mLWlHVXVWSGpPNGhmWDdnSmFOZWxVU1ozOGZfU2VlZ0NyRWFES1N3YUg2d3lQQWtnbHotaDdqX1h6WldiYnFvT1hlbTkyMFRNXzdJV2NVR1FUbk1Pa1B0SjVDOXJFYXZIT0xpZWtTSFRnd0JBcGNYYmZXQjllYm5DNXduQVZpMVJHTXUwaVpyRndNUGxQeTFuRDVzcEhZbQ?oc=5",
+      "s": "Foot National",
+      "d": "2026-12-03T05:30:00Z"
     },
     {
       "l": "NOR",
