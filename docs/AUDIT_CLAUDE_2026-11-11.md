@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-02T03:10:37.884986+01:00.
+État mesuré le 2026-12-03T05:17:07.555781+01:00.
 
 ## Périmètre et limites
 
-2371 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 2679 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+2444 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 2718 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -17,7 +17,7 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 - Liens confirmés introuvables en HTTP, 14.
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 60. Certaines sont gérées par JavaScript.
-- Articles à relire pour leur classement, 0.
+- Articles à relire pour leur classement, 1.
 - Replays réellement publiés par genre, {"foot": 48, "actus": 30, "gaming": 12}.
 
 Le fichier JSON associé contient toutes les références, pages et lignes. Les chemins correspondent au commit indiqué dans ce rapport.
@@ -41,6 +41,7 @@ Le fichier JSON associé contient toutes les références, pages et lignes. Les 
 
 ## Articles à relire
 
+- vm-gaming/news.json — rss-v2-3a6d46de9304fd0e06999b — MW4 : DMZ ajoute un mode PvE dès la Saison 1 Rechargée — À relire, aucun indice net de la rubrique dans la brève
 
 ## Corrections déjà apportées dans cette reprise
 
