@@ -1,38 +1,40 @@
-Passage du 2026-12-03 01:00 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 63 gardees.
+Passage du 2026-12-03 01:20 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 65 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 63 articles conservés et 45 flashs existants.
-RSS Foot National / LIGUE_1 : 9 actualités récentes.
-RSS Foot National / LIGUE_2 : 5 actualités récentes.
+Départ : 65 articles conservés et 45 flashs existants.
 RSS Foot National / NATIONAL : 4 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 8 actualités récentes.
 RSS Foot National / NATIONAL : 5 actualités récentes.
-RSS RMC Sport / INTERNATIONAL : 1 actualités récentes.
-RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
+RSS Foot National / LIGUE_2 : 5 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 8 actualités récentes.
 RSS RMC Sport / FRANCE : 30 actualités récentes.
+RSS RMC Sport / INTERNATIONAL : 1 actualités récentes.
 RSS Foot Amateur / NATIONAL : 3 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 3 actualités récentes.
-RSS RMC Sport / BLEUS : 1 actualités récentes.
+RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 41 actualités récentes.
-RSS franceinfo / FRANCE : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot01 / FRANCE : 45 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 3 actualités récentes.
 RSS BBC Sport / FEMININ : 7 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
+RSS Foot01 / FRANCE : 45 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS franceinfo / FRANCE : 0 actualités récentes.
 RSS Foot Amateur / NATIONAL : 7 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-214 titres collectés, 41 nouveaux liens, quota 2.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot National / LIGUE_1 : 9 actualités récentes.
+214 titres collectés, 39 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : BBC Sport - Premiership écossaise : 48 buts en cinq jours, un championnat imprévisible
-Brève prête : RMC Sport - Présidence de la Fifa : Philippe Diallo veut afficher l'unité européenne à Belfast
-Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=10, sujet_deja_traite=1
-Publié : 2 brèves (total 65). Flash : 45.
+Brève prête : BBC Sport - Maresca trouve la clé Fernandez, Man City enchaîne avec un clean sheet
+Brève ignorée (Foot National) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève ignorée (Foot01) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : Foot Mercato - Rennes : Mikayil Faye, prêté à Nuremberg, pourrait voir son prêt interrompu dès cet hiver
+Bilan : brèves_rédigées=2, non_pertinent=2, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=10, sujet_deja_traite=3
+Publié : 2 brèves (total 67). Flash : 45.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités sourcées visibles en HTML, mises à jour.
-Pages : 65 brèves avec leur propre page, sitemap à jour.
+Pages : 67 brèves avec leur propre page, sitemap à jour.
 Agenda : 79 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 2 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -43,29 +45,29 @@ LaLiga : 15 vidéos lues, 4 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 7 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 11 vidéos de buts gardées.
 Vidéos publiées : 10.
-Fil express : foot 200, actus 200, gaming 120
-L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
-L'Est Républicain haute-saone : 20 titres
-macommune.info  : 25 titres
+Fil express : actus 200, foot 200, gaming 120
+Flux muet L'Est Républicain (https://www.estrepublicain.fr/haute-saone/rss) : RemoteDisconnected
 L'Est Républicain territoire-de-belfort : 20 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+macommune.info  : 25 titres
 L'Est Républicain www.estrepublicain.fr : 3 titres
-VM Belfort : 50 titres
-::warning::Auvergne-Rhône-Alpes : flux muet (HTTPError)
-::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
-::warning::Bretagne : flux muet (HTTPError)
-::warning::Centre-Val de Loire : flux muet (HTTPError)
-::warning::Corse : flux muet (HTTPError)
-::warning::Grand Est : flux muet (HTTPError)
-::warning::Hauts-de-France : flux muet (HTTPError)
-::warning::Île-de-France : flux muet (HTTPError)
-::warning::Normandie : flux muet (HTTPError)
-::warning::Nouvelle-Aquitaine : flux muet (HTTPError)
+VM Belfort : 42 titres
+Auvergne-Rhône-Alpes : 75 titres
+Bourgogne-Franche-Comté : 88 titres
+Bretagne : 78 titres
+Centre-Val de Loire : 30 titres
+Corse : 18 titres
+Grand Est : 75 titres
+Hauts-de-France : 27 titres
+Île-de-France : 78 titres
+Normandie : 26 titres
+Nouvelle-Aquitaine : 31 titres
 ::warning::Occitanie : flux muet (HTTPError)
-::warning::Pays de la Loire : flux muet (HTTPError)
-::warning::Provence-Alpes-Côte d'Azur : flux muet (HTTPError)
-::warning::Outre-mer : flux muet (HTTPError)
+Pays de la Loire : 79 titres
+Provence-Alpes-Côte d'Azur : 80 titres
+Outre-mer : 33 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/feed/) : flux muet (ParseError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 15 titres
 Foot National : 16 titres
-Foot amateur : CVL 1, FR 3 — 4 titres
+Foot amateur : ARA 7, BFC 4, BRE 8, COR 10, CVL 26, FR 3, GES 5, NOR 15, PAC 7, PDL 6 — 91 titres
