@@ -1,14 +1,82 @@
 {
-  "misAJour": "2026-12-04T06:00:46+00:00",
+  "misAJour": "2026-12-04T08:00:46+00:00",
   "fenetreJours": 1,
   "source": "Google News RSS — liens vers les éditeurs originaux",
   "sports": {
-    "nba": [],
-    "nfl": [],
-    "f1": [],
+    "nba": [
+      {
+        "id": "nba-1796366591-basketcoupennbakillianhayesd",
+        "titre": "Basket. Coupé en NBA, Killian Hayes de retour en Europe, au FC Barcelone : « Maintenant, je peux faire mes preuves en Euroligue » - Ouest-France",
+        "source": "Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNamtzai1zdzlQQVZEOWNoMkV6Qll4MllnN1ZaUGRieEN2czRjN2EtTW1Ram52RzFVZ2toczdaeGVBbEVlR3ZFa3JSV2FYc0Zwak1FZHZuUDk4enJRaUpQdzlBVkJpOVNIYnNzbWJxZU1JNG53WXFIbjdvVklrVlNnc0NzVzRfMWRtQXR5dmZna2VsZDdFdlI2dW4yYnVIb3cyUjJ5TlFFWElhTGlyc1lNZkJOdkFmdmlRUVRvYVNIVGpzMmVEZmRsMERDU2hBN2NJd0hDTk9Ud0tUTEJkeXNWRDlqWEZPbC14OVhDNmVzZzJuLXVmeFdmUHhYcXFneVYzaGFSaVItYWFfbkNOVzlCUjBEMG5fSUdGVlJ2aVlBTnY5Skk?oc=5",
+        "date": "2026-12-04T06:43:11+00:00",
+        "rubriques": [
+          "international",
+          "france",
+          "europe"
+        ]
+      },
+      {
+        "id": "nba-1796365125-nbaunrvequidevientralitpouru",
+        "titre": "NBA. « Un rêve qui devient réalité » pour un Klay Thompson historique lors du succès de Miami à Washington, nuit délicate pour les Français - Ouest-France",
+        "source": "Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPMjRDMURjTDRmcGVqVGxCR192RWd4OWFrVGJJUzdEOWRHbldyVjQ3NWM0ZjNmc2c0TnhvWFd5YTZfY3N5SnpFZnUtTnZJbG9LZzVSQk9NdWwwQmxlb2gxX0NwZlFNQXhlVHFZdU5DZEp0cndwcndmNHNkVHFtZEpSdU9aSGpXLWpRSXphTEh3Q2hubVZXOVFHRXVBWnBraTE4am5JMlVOTW5Vb3FoQVctNGZKa1NmV0tRZXFadEFxSWFPS2t6RlkwNmJVZG1nWkx5WERKSXVBQXlpVWVVOVNZV1VoNzhnakFOQjJGMmNJWWhuTmxRVVVvdDdzbTlaM1cxczZaUVdrM3Z3X1VQYnBfd1VrNlg0NkV0VkxIajl5V0szaUI3R1dhb08tdDBwZTktMzYzV1g5Yk1qcDg?oc=5",
+        "date": "2026-12-04T06:18:45+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "id": "nfl-1796369436-ladfenseaeuraisondelattaquel",
+        "titre": "La défense a eu raison de l'attaque : les Kansas City Chiefs s'imposent chez les Los Angeles Rams en NFL - L'Équipe",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZlV1NTlJM0xvaFlaVUhsUjdIZlBvRmlpX0ZrRUpGbFE5d0JYZlg1SG03bmRxWXFkczJYOE1PRkdmTWhZalZQTXoyczlYdmZza1ExWG10NjdyLUo5RmhNeWpsbzZZN2R3Z0FYMjI4ZlVyVmJydzFvdXdfMUVRdlZRUzN5N08tekI1cE15X0FuWmdoTW0yUnZLb1JoaGVvcXhMYk9xTVJpVFRxOUpULTlhUGFCdGlBenJKMXE3YmJYQ1lhS1EwMlQyem43b0RRQmdZQVRMOHFTVm5KMjRLUGIzNTFKOWM3Y0FUelhwaVdUMWhOU05Tbmc?oc=5",
+        "date": "2026-12-04T07:30:36+00:00",
+        "rubriques": [
+          "international"
+        ]
+      }
+    ],
+    "f1": [
+      {
+        "id": "f1-1796367600-grandprixdabudhabicommentreg",
+        "titre": "Grand Prix d'Abu Dhabi : comment regarder le dernier week-end de Formule 1 de la saison sur Canal+ ? - Ariase",
+        "source": "Ariase",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb1VNUWVpcnhqU193SVJRMFlwdjktT1ZMN0pDYzY3SUFJMjJuNnVqQzREcWZheUUyb2VLdHMyWkZfVUFfNFU0NHhNOFQ1RXZVcUUydUhyWDJNTmk4T1BIdDV4NnNCMU5QWHgwd3UwNEhKdFdMZTV4ME9CR3RXZlJpYVBTZDl2T3lTT2VxLUNMdkNmbjJLQndBQmxfbWlpbWswX0V0UUs3ZzQ0aFROSjU0YnBLbFhUMXNybGhIWUk0RVpkVzVnZ3hkNUZRQTdKMXI1ajQzeg?oc=5",
+        "date": "2026-12-04T07:00:00+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "f1-1796364000-hadjarresteconfiantmalgrunee",
+        "titre": "Hadjar reste confiant malgré une enquête encore ouverte sur son aileron - F1 news",
+        "source": "F1 news",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qQ0Q0LVN5VkVzM3E1X3VfN1hMTGFBdWVDeW9NTXZwSUxETC1IdzM1UlFFYlA5VnR4Vm96VzlobE9tdE1Ybm0wM3o1UE5rMzk0QWQ4ZnJwS1R6SUxRS3I0bUFPcWdfRGhGQzRnNWFFdmg3dw?oc=5",
+        "date": "2026-12-04T06:00:00+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      }
+    ],
     "motogp": [],
     "tennis": [],
     "rugby": [
+      {
+        "id": "rugby-1796364912-lepaysdegallestrillelejapone",
+        "titre": "Le pays de Galles étrille le Japon et confirme ses bonnes dispositions - Rugbyrama",
+        "source": "Rugbyrama",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYnI4RVI5R0hEcXdEMWZua2FsY0tSWUV6elRJNHI2MlIzeDBwOEVHdktsMXl0TFFkdm96a2luTHVoSzNwa1doOHpMaTFoSFRPeExhMWxjUU03X1k?oc=5",
+        "date": "2026-12-04T06:15:12+00:00",
+        "rubriques": [
+          "international",
+          "europe"
+        ]
+      },
       {
         "id": "rugby-1796360400-netouchezpasnotrefrreilestmi",
         "titre": "« Ne touchez pas à notre frère, il est mi-Géorgien mi-Fidjien » : le Rochelais Watisoni Waqanisaravi raconte son parcours, de l’Australie au Top 14 en passant par la Géorgie - Sud Ouest",
@@ -23,7 +91,19 @@
       }
     ],
     "cyclisme": [],
-    "nhl": [],
+    "nhl": [
+      {
+        "id": "nhl-1796366336-soiretriomphalepourlasuissee",
+        "titre": "Soirée triomphale pour la Suisse en NHL! Meier et Hischier, buteurs, ont conduit les Devils à un 6e succès d'affilée. Josi et Fiala ont aussi trouvé les filets jeudi. - Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSkRxaWxDT2ZaVENnbTRMaE1DUEROUlZsUDMtX3F6TGRXNWdocWwwQUxROHA1M1NSeXVFNDdNUmotbFJoX3pKNW82ZW1Zek9QdjlyQ3lfUFk2Wk1JTUdiNUxEc25PRWJJdVU1b29Ud2F0UUdsT0xpVXFWTGRXMUVRSFFlZVZDa0tnMW5wV2NiaUFZOEZjNEo3d1V2a0xPQy00a1psMzUwNEJvY1AzdHZxOTFxLXVDcFNoWFlTWkVMai14cEJBczRaYlNFb1lrM21nLXRvbnVxeFIzUQ?oc=5",
+        "date": "2026-12-04T06:38:56+00:00",
+        "rubriques": [
+          "international",
+          "europe"
+        ]
+      }
+    ],
     "mlb": [],
     "mma": [],
     "ski": []
