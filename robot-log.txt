@@ -1,4 +1,4 @@
-Passage du 2026-12-04 19:16 UTC (schedule)
+Passage du 2026-12-04 19:20 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 47 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 47 articles conservés et 42 flashs existants.
@@ -16,7 +16,7 @@ LaLiga : 15 vidéos lues, 6 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 8 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 1 vidéos de buts gardées.
 Vidéos publiées : 10.
-Fil express : gaming 120, actus 200, foot 200
+Fil express : actus 200, gaming 120, foot 200
 macommune.info  : 25 titres
 L'Est Républicain haute-saone : 20 titres
 L'Est Républicain territoire-de-belfort : 17 titres
@@ -24,21 +24,21 @@ L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
 L'Est Républicain www.estrepublicain.fr : 5 titres
 VM Belfort : 43 titres
 Auvergne-Rhône-Alpes : 57 titres
-Bourgogne-Franche-Comté : 89 titres
-::warning::Bretagne : flux muet (HTTPError)
+::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
+Bretagne : 52 titres
 Centre-Val de Loire : 10 titres
 Corse : 4 titres
-Grand Est : 34 titres
-Hauts-de-France : 29 titres
-Île-de-France : 78 titres
-Normandie : 23 titres
-Nouvelle-Aquitaine : 76 titres
+Grand Est : 78 titres
+Hauts-de-France : 93 titres
+::warning::Île-de-France : flux muet (HTTPError)
+Normandie : 16 titres
+Nouvelle-Aquitaine : 77 titres
 Occitanie : 86 titres
 Pays de la Loire : 87 titres
-Provence-Alpes-Côte d'Azur : 87 titres
-Outre-mer : 77 titres
+Provence-Alpes-Côte d'Azur : 75 titres
+Outre-mer : 33 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/feed/) : flux muet (ParseError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 15 titres
 Foot National : 16 titres
-Foot amateur : ARA 3, BFC 1, COR 3, CVL 7, FR 2, NOR 14, OCC 2, PDL 1 — 33 titres
+Foot amateur : ARA 3, BRE 7, COR 2, CVL 7, FR 2, NOR 8, OCC 2, PDL 1 — 32 titres
