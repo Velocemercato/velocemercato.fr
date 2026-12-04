@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-04T23:21:42Z",
+  "maj": "2026-12-04T23:41:59Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -122,14 +122,6 @@
       "d": "2026-12-04T16:10:00Z"
     },
     {
-      "l": "ARA",
-      "n": "REGIONAL",
-      "t": "Football - Régional 1. Après son carton contre Grand Ouest Lyon, le GF38 peut-il enchaîner en Ardèche ?",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iNk95c2tZLTJhRjJDeDhZTWpfeVJJTHg5U01nN3pudEVlZEh6UGh2Q1N0YlhKSFduQ3FKV2NiNjN3SnZwbV9kV1VGeVQxOVNIek9RNm1xU1A3dmo4WjlnUFFaUXBzRDNCdGV0b3lBajhrN3ViZEdBbXFKYw?oc=5",
-      "s": "Le Dauphiné Libéré",
-      "d": "2026-12-04T16:06:18Z"
-    },
-    {
       "l": "BRE",
       "n": "REGIONAL",
       "t": "Football. Mayenne - Bonnétable en R2, et le derby Saint-Ouën-des-Toits - Parné en R3, de belles affiches ce week-end en Mayenne",
@@ -146,7 +138,7 @@
       "d": "2026-12-04T15:58:56Z"
     },
     {
-      "l": "ARA",
+      "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France de football. FC Annecy, OL, ASSE, OM : le programme et les horaires des 32es de finale",
       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0poanZVcV9FVEU0R3REMGMtSk9YZDFkbWhGUFFyMTBMLVJibzlscjE1XzhnWG5IUWl5LXBVanM1SS1XTzUtd3JocW1LRjJ0aXhvSDVkcFcyelF3UDduaWxaTlhHOVdFd1E3VV9aUy1MNGQtSEI4RnV4eWxOdjdRWWw2RnRqWlMtemhDajR6SWcyOFVuckppUk5YMXdtcXpCSEJ5M1BFd2FzSjFoRThxd1Jn?oc=5",
@@ -226,6 +218,14 @@
       "d": "2026-12-04T11:15:15Z"
     },
     {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "Coupe de France (32es de finale) : Versailles-Nantes se jouera à Paris : Sports - Orange",
+      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWVhZc0xhSnduVVFNRXdXaUx1TUZ4dno5cU11cEk3Y2Z2SXF3ZG1YaXZ0eDNvTjk0MDU3ejZvc01tY2hUeTVXY19Tc0NDbXVtZ3VnS1d3NldfZjBGazAzQVB6eG1kQjFXVHRfXzBFcmZaSFFfa0VNdnY2UEJfNmlSelFibnpnS0RpQUFZdkZacXBiOEhiRF8xYVh3c0s2VUxtQ3FaaFdwZEI3OWEtRldYal8wcXUxUERYRlY5aWVFZU1vWUFWVE1sUDk2RnZnc3gzSEVPcUdxdng0WjEtcFlMRWFPWHjSAeMBQVVfeXFMTjQ4c0dwM2tBU2pES1d2R3ZGSHJPWW12RU9yREpJbENNTWJLLTd4b1dDcmx4RTV2XzI2WThFRktmUExCanlOU3ZraUVmQ2RtLV9QdHVpQ0JxWHhMTG1pWUsxdkRNUVRXdlIwYmZocm82RXhlN01PTlVPZFVMSkZrUWVlUEhnN0xvOWZwRDh2ZUJVYTluZHcyT2w2d3lmSE1mR2taQksxTEJpclVKX2t4TVJFbWJsVXJxaE9oYnUyYkhIbXhhc05DaW0xOHBmQkJYQ3pnbDdRZVVPbm1DcC1zLTdfN1k?oc=5",
+      "s": "Sports - Orange",
+      "d": "2026-12-04T10:44:00Z"
+    },
+    {
       "l": "BRE",
       "n": "COUPE",
       "t": "32es de finale de la coupe de France de football : Milizac recevra bien le Paris Saint-Germain à Brest",
@@ -242,7 +242,7 @@
       "d": "2026-12-04T10:28:05Z"
     },
     {
-      "l": "OCC",
+      "l": "COR",
       "n": "COUPE",
       "t": "Castanet-OM en Coupe de France : \"L'un des plus grands moments de ma carrière...\" Ce joueur amateur du Gers prépare le match de sa vie",
       "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWWZSb2FzOVRJUkE5NkdaZVhyYjVzMzNjdmxlR1VSNW5YbEhxZHFNTXJFb2RGc1d0cVVuWVVKTS1sZ2l1TjlkNXZSUUZtMmlSVTJhSFh0SEVrOHlCQ0hlWXdzR2hxWTUzUEoyZ0lFNTFPTTQwRVRNVlRJdVZCMFhOeEJaVEtmdlZsUWRkNVlYc0N0QkxjSWRjUFhYSExXanE4NVJMSWIteUU0ZDhqSmxjX0FkY2hVb0FDR3h6VkZTV19OUWl2OTBHbnVmZU5WT3hENS1hNkxzVldCSFUtM3lFR0pXOGRNVW5RcHB1XzBtS3I2RjJBOTh1dEpDWUdYZGZ5SmU1YTV3?oc=5",
