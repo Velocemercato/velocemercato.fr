@@ -451,8 +451,8 @@
    "ext": "76ers",
    "statut": "IN_PLAY",
    "score": [
-    83,
-    82
+    89,
+    86
    ]
   },
   {
@@ -586,6 +586,19 @@
    ]
   },
   {
+   "id": 565881,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Freiburg",
+   "ext": "Hoffenheim",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 565875,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -605,19 +618,6 @@
    "sport": "foot",
    "dom": "Augsburg",
    "ext": "1. FC Köln",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565881,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Freiburg",
-   "ext": "Hoffenheim",
    "statut": "TIMED",
    "score": [
     null,
@@ -651,12 +651,12 @@
    ]
   },
   {
-   "id": 560673,
+   "id": 560678,
    "date": "2026-12-05T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Man United",
-   "ext": "Coventry City",
+   "dom": "Bournemouth",
+   "ext": "Hull City",
    "statut": "TIMED",
    "score": [
     null,
@@ -664,12 +664,12 @@
    ]
   },
   {
-   "id": 560678,
+   "id": 560673,
    "date": "2026-12-05T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Hull City",
+   "dom": "Man United",
+   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -794,12 +794,12 @@
    ]
   },
   {
-   "id": 559611,
+   "id": 559605,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Paris FC",
-   "ext": "Le Mans",
+   "dom": "RC Lens",
+   "ext": "Le Havre",
    "statut": "TIMED",
    "score": [
     null,
@@ -807,12 +807,12 @@
    ]
   },
   {
-   "id": 559605,
+   "id": 559611,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "RC Lens",
-   "ext": "Le Havre",
+   "dom": "Paris FC",
+   "ext": "Le Mans",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-05T02:09:50Z",
- "verifie": "2026-12-05T02:09:50Z"
+ "maj": "2026-12-05T02:13:46Z",
+ "verifie": "2026-12-05T02:13:46Z"
 }
