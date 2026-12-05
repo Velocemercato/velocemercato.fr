@@ -560,45 +560,6 @@
    ]
   },
   {
-   "id": 565877,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "M'gladbach",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565879,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "RB Leipzig",
-   "ext": "Mainz",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565875,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Union Berlin",
-   "ext": "HSV",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 565883,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -625,12 +586,12 @@
    ]
   },
   {
-   "id": 560679,
-   "date": "2026-12-05T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565875,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "Crystal Palace",
+   "dom": "Union Berlin",
+   "ext": "HSV",
    "statut": "TIMED",
    "score": [
     null,
@@ -638,12 +599,25 @@
    ]
   },
   {
-   "id": 560674,
-   "date": "2026-12-05T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565877,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Ipswich Town",
+   "dom": "Leverkusen",
+   "ext": "M'gladbach",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565879,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "RB Leipzig",
+   "ext": "Mainz",
    "statut": "TIMED",
    "score": [
     null,
@@ -670,6 +644,32 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "Coventry City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560674,
+   "date": "2026-12-05T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Ipswich Town",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560679,
+   "date": "2026-12-05T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Aston Villa",
+   "ext": "Crystal Palace",
    "statut": "TIMED",
    "score": [
     null,
@@ -794,32 +794,6 @@
    ]
   },
   {
-   "id": 559611,
-   "date": "2026-12-05T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Paris FC",
-   "ext": "Le Mans",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559605,
-   "date": "2026-12-05T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "RC Lens",
-   "ext": "Le Havre",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 559610,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
@@ -839,6 +813,32 @@
    "sport": "foot",
    "dom": "Monaco",
    "ext": "Angers SCO",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559611,
+   "date": "2026-12-05T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Paris FC",
+   "ext": "Le Mans",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559605,
+   "date": "2026-12-05T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "RC Lens",
+   "ext": "Le Havre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-05T09:56:02Z",
- "verifie": "2026-12-05T09:56:02Z"
+ "maj": "2026-12-05T09:59:58Z",
+ "verifie": "2026-12-05T09:59:58Z"
 }
