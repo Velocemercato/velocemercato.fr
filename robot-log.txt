@@ -1,10 +1,10 @@
-Passage du 2026-12-05 02:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 67 gardees.
+Passage du 2026-12-05 03:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 68 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 67 articles conservés et 45 flashs existants.
-RSS Foot National / LIGUE_1 : 7 actualités récentes.
+Départ : 68 articles conservés et 45 flashs existants.
 RSS Foot National / LIGUE_2 : 10 actualités récentes.
-RSS Foot National / NATIONAL : 4 actualités récentes.
+RSS Foot National / LIGUE_1 : 7 actualités récentes.
+RSS Foot National / NATIONAL : 7 actualités récentes.
 RSS RMC Sport / FRANCE : 30 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 18 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 1 actualités récentes.
@@ -13,22 +13,21 @@ RSS BBC Sport / INTERNATIONAL : 33 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 1 actualités récentes.
 RSS BBC Sport / FEMININ : 4 actualités récentes.
 RSS RMC Sport / BLEUS : 4 actualités récentes.
-RSS Foot Amateur / NATIONAL : 6 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS Foot01 / FRANCE : 43 actualités récentes.
+RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 3 actualités récentes.
+RSS Foot Amateur / NATIONAL : 6 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / NATIONAL : 7 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS franceinfo / FRANCE : 5 actualités récentes.
-224 titres collectés, 21 nouveaux liens, quota 2.
+RSS Foot National / NATIONAL : 4 actualités récentes.
+224 titres collectés, 20 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : BBC Sport - Arteta exclut un prêt de Max Dowman en janvier, selon BBC Sport
-Bilan : brèves_rédigées=1, source_inaccessible_ou_trop_courte=16, sujet_deja_traite=4
-Publié : 1 brèves (total 68). Flash : 45.
+Bilan : source_inaccessible_ou_trop_courte=16, sujet_deja_traite=4
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités inchangées.
 Pages : 68 brèves avec leur propre page, sitemap à jour.
@@ -42,21 +41,22 @@ LaLiga : 15 vidéos lues, 3 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 7 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
 Vidéos publiées : 13.
+Flux muet GamerGen : HTTPError
 Fil express : actus 200, foot 200, gaming 120
-L'Est Républicain haute-saone : 20 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
 macommune.info  : 25 titres
+L'Est Républicain haute-saone : 20 titres
 L'Est Républicain territoire-de-belfort : 17 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
 L'Est Républicain www.estrepublicain.fr : 4 titres
 VM Belfort : 44 titres
 Auvergne-Rhône-Alpes : 78 titres
-Bourgogne-Franche-Comté : 89 titres
+Bourgogne-Franche-Comté : 90 titres
 Bretagne : 79 titres
-Centre-Val de Loire : 7 titres
+::warning::Centre-Val de Loire : flux muet (HTTPError)
 Corse : 4 titres
 Grand Est : 80 titres
 Hauts-de-France : 93 titres
-Île-de-France : 78 titres
+::warning::Île-de-France : flux muet (HTTPError)
 Normandie : 20 titres
 Nouvelle-Aquitaine : 77 titres
 Occitanie : 84 titres
@@ -67,4 +67,4 @@ Outre-mer : 76 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 15 titres
 Foot National : 16 titres
-Foot amateur : ARA 3, BFC 1, BRE 6, COR 3, CVL 5, FR 3, NOR 16, OCC 1, PDL 2 — 40 titres
+Foot amateur : ARA 3, BFC 1, BRE 6, COR 3, FR 3, NOR 17, PDL 2 — 35 titres
