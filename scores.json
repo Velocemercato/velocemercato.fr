@@ -599,12 +599,12 @@
    ]
   },
   {
-   "id": 565879,
+   "id": 565877,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "RB Leipzig",
-   "ext": "Mainz",
+   "dom": "Leverkusen",
+   "ext": "M'gladbach",
    "statut": "TIMED",
    "score": [
     null,
@@ -612,12 +612,12 @@
    ]
   },
   {
-   "id": 565877,
+   "id": 565879,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "M'gladbach",
+   "dom": "RB Leipzig",
+   "ext": "Mainz",
    "statut": "TIMED",
    "score": [
     null,
@@ -794,19 +794,6 @@
    ]
   },
   {
-   "id": 559604,
-   "date": "2026-12-05T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Angers SCO",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 559610,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
@@ -820,12 +807,12 @@
    ]
   },
   {
-   "id": 559611,
+   "id": 559604,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Paris FC",
-   "ext": "Le Mans",
+   "dom": "Monaco",
+   "ext": "Angers SCO",
    "statut": "TIMED",
    "score": [
     null,
@@ -839,6 +826,19 @@
    "sport": "foot",
    "dom": "RC Lens",
    "ext": "Le Havre",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559611,
+   "date": "2026-12-05T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Paris FC",
+   "ext": "Le Mans",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-05T10:11:43Z",
- "verifie": "2026-12-05T10:11:43Z"
+ "maj": "2026-12-05T10:15:38Z",
+ "verifie": "2026-12-05T10:15:38Z"
 }
