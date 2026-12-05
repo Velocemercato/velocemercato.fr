@@ -1,5 +1,24 @@
 [
  {
+  "id": "actus-edition-20261205-1300",
+  "date": "2026-12-05",
+  "moment": "midi",
+  "universes": [
+   "actus"
+  ],
+  "date_publication": "2026-12-05T13:54:27+00:00",
+  "titre": "VM Actus — JT 13 h — 05/12/2026",
+  "plateformes": {
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=fYKlu8FnAX8",
+    "status": "published"
+   }
+  },
+  "edition_at": "2026-12-05T13:00:00+01:00",
+  "source_start": "2026-12-04T19:00:00+01:00",
+  "source_end": "2026-12-05T13:00:00+01:00"
+ },
+ {
   "id": "foot-edition-20261204-0800",
   "date": "2026-12-04",
   "moment": "matin",
@@ -1683,24 +1702,5 @@
   "edition_at": "2026-10-30T19:00:00+01:00",
   "source_start": "2026-10-30T13:00:00+01:00",
   "source_end": "2026-10-30T19:00:00+01:00"
- },
- {
-  "id": "gaming-edition-20261030-1800",
-  "date": "2026-10-30",
-  "moment": "soir",
-  "universes": [
-   "gaming"
-  ],
-  "date_publication": "2026-10-30T17:29:45+00:00",
-  "titre": "VM Gaming — JT 18 h — 30/10/2026",
-  "plateformes": {
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=8vp5sMzbDLE",
-    "status": "published"
-   }
-  },
-  "edition_at": "2026-10-30T18:00:00+01:00",
-  "source_start": "2026-10-29T18:00:00+01:00",
-  "source_end": "2026-10-30T18:00:00+01:00"
  }
 ]
