@@ -451,7 +451,7 @@
    "ext": "76ers",
    "statut": "IN_PLAY",
    "score": [
-    77,
+    79,
     82
    ]
   },
@@ -488,10 +488,10 @@
    "sport": "hockey",
    "dom": "Canucks",
    "ext": "Sabres",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -560,19 +560,6 @@
    ]
   },
   {
-   "id": 565879,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "RB Leipzig",
-   "ext": "Mainz",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 565877,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -586,12 +573,12 @@
    ]
   },
   {
-   "id": 565881,
+   "id": 565879,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Freiburg",
-   "ext": "Hoffenheim",
+   "dom": "RB Leipzig",
+   "ext": "Mainz",
    "statut": "TIMED",
    "score": [
     null,
@@ -625,12 +612,12 @@
    ]
   },
   {
-   "id": 560674,
-   "date": "2026-12-05T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565881,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Ipswich Town",
+   "dom": "Freiburg",
+   "ext": "Hoffenheim",
    "statut": "TIMED",
    "score": [
     null,
@@ -644,6 +631,19 @@
    "sport": "foot",
    "dom": "Aston Villa",
    "ext": "Crystal Palace",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560674,
+   "date": "2026-12-05T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-05T02:01:58Z",
- "verifie": "2026-12-05T02:01:58Z"
+ "maj": "2026-12-05T02:05:55Z",
+ "verifie": "2026-12-05T02:05:55Z"
 }
