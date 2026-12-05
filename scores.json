@@ -452,7 +452,7 @@
    "statut": "IN_PLAY",
    "score": [
     62,
-    71
+    74
    ]
   },
   {
@@ -465,7 +465,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    2
+    3
    ]
   },
   {
@@ -560,6 +560,19 @@
    ]
   },
   {
+   "id": 565879,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "RB Leipzig",
+   "ext": "Mainz",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 565877,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -573,12 +586,12 @@
    ]
   },
   {
-   "id": 565879,
+   "id": 565883,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "RB Leipzig",
-   "ext": "Mainz",
+   "dom": "Augsburg",
+   "ext": "1. FC Köln",
    "statut": "TIMED",
    "score": [
     null,
@@ -612,12 +625,12 @@
    ]
   },
   {
-   "id": 565883,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
+   "id": 560674,
+   "date": "2026-12-05T15:00:00Z",
+   "comp": "Premier League",
    "sport": "foot",
-   "dom": "Augsburg",
-   "ext": "1. FC Köln",
+   "dom": "Leeds United",
+   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -631,19 +644,6 @@
    "sport": "foot",
    "dom": "Aston Villa",
    "ext": "Crystal Palace",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560674,
-   "date": "2026-12-05T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -794,12 +794,12 @@
    ]
   },
   {
-   "id": 559605,
+   "id": 559611,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "RC Lens",
-   "ext": "Le Havre",
+   "dom": "Paris FC",
+   "ext": "Le Mans",
    "statut": "TIMED",
    "score": [
     null,
@@ -807,12 +807,12 @@
    ]
   },
   {
-   "id": 559611,
+   "id": 559605,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Paris FC",
-   "ext": "Le Mans",
+   "dom": "RC Lens",
+   "ext": "Le Havre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-05T01:42:17Z",
- "verifie": "2026-12-05T01:42:17Z"
+ "maj": "2026-12-05T01:46:13Z",
+ "verifie": "2026-12-05T01:46:13Z"
 }
