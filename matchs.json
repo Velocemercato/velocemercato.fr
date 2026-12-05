@@ -79,7 +79,7 @@
   "exterieur": "Deportivo",
   "statut": "IN_PLAY",
   "score": [
-   0,
+   1,
    0
   ]
  },
@@ -384,18 +384,6 @@
   ]
  },
  {
-  "id": 559603,
-  "date": "2026-12-06T14:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Troyes",
-  "exterieur": "Olympique Lyon",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 560681,
   "date": "2026-12-06T14:00:00Z",
   "competition": "Premier League",
@@ -413,6 +401,18 @@
   "competition": "Premier League",
   "domicile": "Newcastle",
   "exterieur": "Sunderland",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 559603,
+  "date": "2026-12-06T14:00:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Troyes",
+  "exterieur": "Olympique Lyon",
   "statut": "TIMED",
   "score": [
    null,
