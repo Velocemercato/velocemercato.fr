@@ -451,7 +451,7 @@
    "ext": "76ers",
    "statut": "IN_PLAY",
    "score": [
-    89,
+    92,
     86
    ]
   },
@@ -560,45 +560,6 @@
    ]
   },
   {
-   "id": 565877,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "M'gladbach",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565879,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "RB Leipzig",
-   "ext": "Mainz",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565881,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Freiburg",
-   "ext": "Hoffenheim",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 565875,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -625,12 +586,12 @@
    ]
   },
   {
-   "id": 560679,
-   "date": "2026-12-05T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565881,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "Crystal Palace",
+   "dom": "Freiburg",
+   "ext": "Hoffenheim",
    "statut": "TIMED",
    "score": [
     null,
@@ -638,12 +599,38 @@
    ]
   },
   {
-   "id": 560674,
+   "id": 565877,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "M'gladbach",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565879,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "RB Leipzig",
+   "ext": "Mainz",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560673,
    "date": "2026-12-05T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Ipswich Town",
+   "dom": "Man United",
+   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -664,12 +651,25 @@
    ]
   },
   {
-   "id": 560673,
+   "id": 560679,
    "date": "2026-12-05T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Man United",
-   "ext": "Coventry City",
+   "dom": "Aston Villa",
+   "ext": "Crystal Palace",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560674,
+   "date": "2026-12-05T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -794,12 +794,25 @@
    ]
   },
   {
-   "id": 559605,
+   "id": 559610,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "RC Lens",
-   "ext": "Le Havre",
+   "dom": "Strasbourg",
+   "ext": "Lorient",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559604,
+   "date": "2026-12-05T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Monaco",
+   "ext": "Angers SCO",
    "statut": "TIMED",
    "score": [
     null,
@@ -820,25 +833,12 @@
    ]
   },
   {
-   "id": 559610,
+   "id": 559605,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Strasbourg",
-   "ext": "Lorient",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559604,
-   "date": "2026-12-05T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Angers SCO",
+   "dom": "RC Lens",
+   "ext": "Le Havre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-05T02:13:46Z",
- "verifie": "2026-12-05T02:13:46Z"
+ "maj": "2026-12-05T02:17:41Z",
+ "verifie": "2026-12-05T02:17:41Z"
 }
