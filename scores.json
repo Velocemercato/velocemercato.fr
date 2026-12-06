@@ -443,19 +443,6 @@
    ]
   },
   {
-   "id": 565881,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Freiburg",
-   "ext": "Hoffenheim",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
-   ]
-  },
-  {
    "id": 565877,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -495,15 +482,15 @@
    ]
   },
   {
-   "id": 560674,
-   "date": "2026-12-05T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565881,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leeds United",
-   "ext": "Ipswich Town",
+   "dom": "Freiburg",
+   "ext": "Hoffenheim",
    "statut": "FINISHED",
    "score": [
-    2,
+    1,
     1
    ]
   },
@@ -518,6 +505,19 @@
    "score": [
     0,
     2
+   ]
+  },
+  {
+   "id": 560674,
+   "date": "2026-12-05T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Ipswich Town",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
    ]
   },
   {
@@ -839,10 +839,10 @@
    "sport": "basket",
    "dom": "Pistons",
    "ext": "Celtics",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    2,
+    4
    ]
   },
   {
@@ -937,12 +937,12 @@
    ]
   },
   {
-   "id": 560675,
+   "id": 560681,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Sunderland",
+   "dom": "Everton",
+   "ext": "Fulham",
    "statut": "TIMED",
    "score": [
     null,
@@ -950,12 +950,12 @@
    ]
   },
   {
-   "id": 560681,
+   "id": 560675,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Everton",
-   "ext": "Fulham",
+   "dom": "Newcastle",
+   "ext": "Sunderland",
    "statut": "TIMED",
    "score": [
     null,
@@ -1561,6 +1561,6 @@
    ]
   }
  ],
- "maj": "2026-12-06T00:42:37Z",
- "verifie": "2026-12-06T00:42:37Z"
+ "maj": "2026-12-06T00:46:33Z",
+ "verifie": "2026-12-06T00:46:33Z"
 }
