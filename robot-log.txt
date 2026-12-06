@@ -1,36 +1,37 @@
-Passage du 2026-12-06 06:40 UTC (workflow_dispatch)
+Passage du 2026-12-06 07:00 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 3 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 3 articles conservés et 0 flashs existants.
-RSS Foot National / NATIONAL : 13 actualités récentes.
 RSS Foot National / LIGUE_2 : 7 actualités récentes.
+RSS Foot National / LIGUE_1 : 8 actualités récentes.
 RSS Foot National / NATIONAL : 3 actualités récentes.
+RSS Foot National / NATIONAL : 13 actualités récentes.
 RSS RMC Sport / FRANCE : 26 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 14 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 6 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 1 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 39 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 39 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS Foot01 / FRANCE : 43 actualités récentes.
 RSS BBC Sport / FEMININ : 7 actualités récentes.
+RSS Foot01 / FRANCE : 43 actualités récentes.
 RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS franceinfo / FRANCE : 5 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 6 actualités récentes.
 RSS Foot Amateur / NATIONAL : 5 actualités récentes.
+RSS Foot Amateur / NATIONAL : 6 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / LIGUE_1 : 8 actualités récentes.
-222 titres collectés, 38 nouveaux liens, quota 2.
+214 titres collectés, 39 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : source_inaccessible_ou_trop_courte=25, sujet_deja_traite=5
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+Brève prête : BBC Sport - Euro 2028 : un tirage complexe avec des règles inédites pour les co-organisateurs
+Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=24, sujet_deja_traite=4
+Publié : 1 brèves (total 4). Flash : 1.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités inchangées.
-Pages : 3 brèves avec leur propre page, sitemap à jour.
+Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Pages : 4 brèves avec leur propre page, sitemap à jour.
 Agenda : 92 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 2 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -41,22 +42,22 @@ LaLiga : 15 vidéos lues, 4 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 5 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 4 vidéos de buts gardées.
 Vidéos publiées : 0.
-Fil express : actus 81, foot 11, gaming 3
-L'Est Républicain haute-saone : 14 titres
-L'Est Républicain territoire-de-belfort : 8 titres
+Fil express : actus 92, foot 18, gaming 4
 macommune.info  : 24 titres
+L'Est Républicain territoire-de-belfort : 8 titres
+L'Est Républicain haute-saone : 14 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
 VM Belfort : 7 titres
 Auvergne-Rhône-Alpes : 81 titres
-Bourgogne-Franche-Comté : 88 titres
+::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
 Bretagne : 84 titres
-Centre-Val de Loire : 12 titres
-Corse : 7 titres
-Grand Est : 82 titres
-Hauts-de-France : 92 titres
+Centre-Val de Loire : 10 titres
+Corse : 6 titres
+Grand Est : 81 titres
+Hauts-de-France : 94 titres
 Île-de-France : 78 titres
-Normandie : 10 titres
+Normandie : 9 titres
 Nouvelle-Aquitaine : 76 titres
 Occitanie : 84 titres
 Pays de la Loire : 90 titres
