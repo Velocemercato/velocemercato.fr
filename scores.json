@@ -430,16 +430,16 @@
    ]
   },
   {
-   "id": 565883,
+   "id": 565875,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Augsburg",
-   "ext": "1. FC Köln",
+   "dom": "Union Berlin",
+   "ext": "HSV",
    "statut": "FINISHED",
    "score": [
-    2,
-    0
+    1,
+    2
    ]
   },
   {
@@ -482,29 +482,42 @@
    ]
   },
   {
-   "id": 565875,
+   "id": 565883,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Union Berlin",
-   "ext": "HSV",
+   "dom": "Augsburg",
+   "ext": "1. FC Köln",
    "statut": "FINISHED",
    "score": [
-    1,
-    2
+    2,
+    0
    ]
   },
   {
-   "id": 560678,
+   "id": 560679,
    "date": "2026-12-05T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Hull City",
+   "dom": "Aston Villa",
+   "ext": "Crystal Palace",
    "statut": "FINISHED",
    "score": [
-    0,
-    2
+    3,
+    3
+   ]
+  },
+  {
+   "id": 560673,
+   "date": "2026-12-05T16:35:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Man United",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
+   "score": [
+    3,
+    1
    ]
   },
   {
@@ -521,16 +534,16 @@
    ]
   },
   {
-   "id": 560679,
+   "id": 560678,
    "date": "2026-12-05T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "Crystal Palace",
+   "dom": "Bournemouth",
+   "ext": "Hull City",
    "statut": "FINISHED",
    "score": [
-    3,
-    3
+    0,
+    2
    ]
   },
   {
@@ -556,19 +569,6 @@
    "statut": "FINISHED",
    "score": [
     1,
-    1
-   ]
-  },
-  {
-   "id": 560673,
-   "date": "2026-12-05T16:35:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Man United",
-   "ext": "Coventry City",
-   "statut": "FINISHED",
-   "score": [
-    3,
     1
    ]
   },
@@ -664,29 +664,16 @@
    ]
   },
   {
-   "id": 559605,
+   "id": 559604,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "RC Lens",
-   "ext": "Le Havre",
+   "dom": "Monaco",
+   "ext": "Angers SCO",
    "statut": "FINISHED",
    "score": [
-    0,
+    2,
     1
-   ]
-  },
-  {
-   "id": 559610,
-   "date": "2026-12-05T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Strasbourg",
-   "ext": "Lorient",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
    ]
   },
   {
@@ -703,15 +690,28 @@
    ]
   },
   {
-   "id": 559604,
+   "id": 559610,
    "date": "2026-12-05T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Angers SCO",
+   "dom": "Strasbourg",
+   "ext": "Lorient",
    "statut": "FINISHED",
    "score": [
-    2,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 559605,
+   "date": "2026-12-05T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "RC Lens",
+   "ext": "Le Havre",
+   "statut": "FINISHED",
+   "score": [
+    0,
     1
    ]
   },
@@ -841,8 +841,8 @@
    "ext": "Celtics",
    "statut": "IN_PLAY",
    "score": [
-    13,
-    16
+    17,
+    18
    ]
   },
   {
@@ -1561,6 +1561,6 @@
    ]
   }
  ],
- "maj": "2026-12-06T00:58:21Z",
- "verifie": "2026-12-06T00:58:21Z"
+ "maj": "2026-12-06T01:02:18Z",
+ "verifie": "2026-12-06T01:02:18Z"
 }
