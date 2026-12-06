@@ -443,19 +443,6 @@
    ]
   },
   {
-   "id": 565877,
-   "date": "2026-12-05T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "M'gladbach",
-   "statut": "FINISHED",
-   "score": [
-    3,
-    1
-   ]
-  },
-  {
    "id": 565879,
    "date": "2026-12-05T14:30:00Z",
    "comp": "Bundesliga",
@@ -491,6 +478,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    1
+   ]
+  },
+  {
+   "id": 565877,
+   "date": "2026-12-05T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "M'gladbach",
+   "statut": "FINISHED",
+   "score": [
+    3,
     1
    ]
   },
@@ -789,7 +789,7 @@
    "ext": "Lightning",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     0
    ]
   },
@@ -841,8 +841,8 @@
    "ext": "Celtics",
    "statut": "IN_PLAY",
    "score": [
-    2,
-    4
+    8,
+    10
    ]
   },
   {
@@ -937,12 +937,12 @@
    ]
   },
   {
-   "id": 560681,
+   "id": 560675,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Everton",
-   "ext": "Fulham",
+   "dom": "Newcastle",
+   "ext": "Sunderland",
    "statut": "TIMED",
    "score": [
     null,
@@ -950,12 +950,12 @@
    ]
   },
   {
-   "id": 560675,
+   "id": 560681,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Sunderland",
+   "dom": "Everton",
+   "ext": "Fulham",
    "statut": "TIMED",
    "score": [
     null,
@@ -1561,6 +1561,6 @@
    ]
   }
  ],
- "maj": "2026-12-06T00:46:33Z",
- "verifie": "2026-12-06T00:46:33Z"
+ "maj": "2026-12-06T00:50:29Z",
+ "verifie": "2026-12-06T00:50:29Z"
 }
