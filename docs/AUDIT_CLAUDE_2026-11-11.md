@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-06T16:36:58.966824+01:00.
+État mesuré le 2026-12-07T00:20:38.237170+01:00.
 
 ## Périmètre et limites
 
-2666 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 2957 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+2688 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 2993 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 

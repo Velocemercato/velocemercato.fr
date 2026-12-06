@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-06T16:36+01:00.
+État établi le 2026-12-07T00:20+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 182 |
+| Véloce Mercato · facebook | 181 |
 | Véloce Mercato · instagram | 121 |
-| VM Actus et Pronos · facebook | 177 |
-| VM Univers · facebook | 32 |
-| VM Univers · instagram | 10 |
+| VM Actus et Pronos · facebook | 176 |
+| VM Univers · facebook | 33 |
+| VM Univers · instagram | 11 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 2666.
-- URL interrogées : 2957.
+- Pages HTML examinées : 2688.
+- URL interrogées : 2993.
 - HTTP 404/410 confirmés : 14.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1224.
+- Liens protégés/non vérifiables automatiquement : 1106.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -147,7 +147,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Arsenal : Ezri Konsa salue le retour de William Saliba — https://www.facebook.com/122106465861520366/posts/122115496725520366
 - meta/facebook — Barcelone : Baldé pourrait quitter le club dès le mercato hivernal — https://www.facebook.com/122106465861520366/posts/122112843729520366
 - meta/facebook — Barça : nouvelle inquiétude physique pour Jules Koundé face à l'Atlético — https://www.facebook.com/122106465861520366/posts/122115635973520366
-- meta/facebook — Bayern : Kane et Olise sortis blessés avant Lille en Ligue des champions — https://www.facebook.com/122106465861520366/posts/122112788019520366
 - meta/facebook — Bayern : Max Eberl ne sait pas encore la gravité de la blessure d'Olise — https://www.facebook.com/122106465861520366/posts/122112807129520366
 - meta/facebook — Ben White, de la critique au retour en force avec l'Angleterre — https://www.facebook.com/122106465861520366/posts/122112894285520366
 - meta/facebook — Biathlon : Grand-Bornand, de nouvelles places en vente lundi 23 novembre à 9h - ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122112980247520366
@@ -163,7 +162,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Carlos Alcaraz s'impose au tie-break contre Ben Shelton et rallie la finale des Finales ATP - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113057323520366
 - meta/facebook — Celtic : Mika Baur absent environ 10 semaines, selon O'Neill — https://www.facebook.com/122106465861520366/posts/122112878481520366
 - meta/facebook — Championnat des Nations - À quelle heure et sur quelle chaîne voir le duel au sommet Angleterre - Nouvelle-Zélande - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112942219520366
-- meta/facebook — Championnat du monde de MotoGP™ | Calendrier | Résultats | Streaming en direct - MotoGP — https://www.facebook.com/122106465861520366/posts/122112787245520366
 - meta/facebook — Chapecoense : comment le club brésilien s'est reconstruit après le crash de 2016 — https://www.facebook.com/122106465861520366/posts/122114505435520366
 - meta/facebook — Charlton toujours sans point en WSL après dix journées — https://www.facebook.com/122106465861520366/posts/122112876783520366
 - meta/facebook — Chelsea condamné à une amende de 150 000 livres pour chants discriminatoires — https://www.facebook.com/122106465861520366/posts/122112865197520366
@@ -228,6 +226,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Les espoirs de MotoGP de Toprak Razgatlioglu tempérés par Nicolò Bulega - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122116209813520366
 - meta/facebook — Lewis Hamilton révèle un double revers pour Ferrari au Grand Prix de Las Vegas - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113069905520366
 - meta/facebook — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.facebook.com/122106465861520366/posts/122113058619520366
+- meta/facebook — Ligue 1 : Rennes renverse Brest 4-3 dans un derby breton spectaculaire — https://www.facebook.com/122106465861520366/posts/122116277115520366
 - meta/facebook — Ligue 2 (J13) : Nancy s'impose, Metz renverse Boulogne, Annecy bat Clermont — https://www.facebook.com/122106465861520366/posts/122112840915520366
 - meta/facebook — Ligue 2 : Montpellier surpris 1-0 à Laval, Kanté décisif à la 21e minute — https://www.facebook.com/122106465861520366/posts/122113013709520366
 - meta/facebook — Ligue 2 : Noah Fatar ouvre le score d'une frappe somptueuse à Metz — https://www.facebook.com/122106465861520366/posts/122112966135520366
@@ -326,7 +325,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Avant-match : Spurs-Clippers, informations de diffusion - Média sportif — https://www.instagram.com/p/Df_FkctIDFj/
 - meta/instagram — Barcelone : Baldé pourrait quitter le club dès le mercato hivernal — https://www.instagram.com/p/Df_Kas3DYKF/
 - meta/instagram — Basket : le Paris Basketball écrase Dunkerque et conforte sa place de leader - Le Figaro — https://www.instagram.com/p/DgDggVbGDTz/
-- meta/instagram — Bayern : Kane et Olise sortis blessés avant Lille en Ligue des champions — https://www.instagram.com/p/Df-u9JOlwZG/
 - meta/instagram — Bayern : Max Eberl ne sait pas encore la gravité de la blessure d'Olise — https://www.instagram.com/p/Df-8r28DXcv/
 - meta/instagram — Ben White, de la critique au retour en force avec l'Angleterre — https://www.instagram.com/p/Df_l4RJDX6_/
 - meta/instagram — Billet d’humeur. Rugby : on attend quoi, exactement ? - Rugby Scope — https://www.instagram.com/p/Df_15aejens/
@@ -421,6 +419,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Sarr tourne la page Liverpool et se concentre sur Crystal Palace — https://www.instagram.com/p/Df_XAgHDimA/
 - meta/instagram — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.instagram.com/p/DgBQTzECX8i/
 - meta/instagram — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.instagram.com/p/DgYG0vbo1fF/
+- meta/instagram — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.instagram.com/p/DgnjqYoEWnH/
 - meta/instagram — Tom Brady pourrait entrer au capital de Chelsea — https://www.instagram.com/p/Df-5P8FiV_x/
 - meta/instagram — Top 14 : Lyon a-t-il un vrai coup à jouer cette saison ? - Rugby Scope — https://www.instagram.com/p/DgPhikKDmW3/
 - meta/instagram — Top 14 : expulsé pour avoir craché sur un adversaire, que risque Lucien Richardis ? - Rugby Scope — https://www.instagram.com/p/DgUsSZxiXmF/
@@ -448,7 +447,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Avant-match : Spurs-Clippers, informations de diffusion - Média sportif — https://www.facebook.com/1757379583055094/posts/1782289247230794
 - meta_pronos/facebook — Bahreïn accuse l'Iran d'une frappe ayant causé un incendie sur un site industriel — https://www.facebook.com/1757379583055094/posts/1783415957118123
 - meta_pronos/facebook — Barcelone : Baldé pourrait quitter le club dès le mercato hivernal — https://www.facebook.com/1757379583055094/posts/1782491023877283
-- meta_pronos/facebook — Bayern : Kane et Olise sortis blessés avant Lille en Ligue des champions — https://www.facebook.com/1757379583055094/posts/1782232440569808
 - meta_pronos/facebook — Bayern : Max Eberl ne sait pas encore la gravité de la blessure d'Olise — https://www.facebook.com/1757379583055094/posts/1782333360559716
 - meta_pronos/facebook — Ben White, de la critique au retour en force avec l'Angleterre — https://www.facebook.com/1757379583055094/posts/1782600290533023
 - meta_pronos/facebook — Berlin : des jeunes manifestent contre le réarmement et le retour possible du service militaire — https://www.facebook.com/1757379583055094/posts/1782259090567143
@@ -584,12 +582,12 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Sainte-Sophie : 420 mètres de galeries souterraines dégagés à Istanbul — https://www.facebook.com/1757379583055094/posts/1782878720505180
 - meta_pronos/facebook — Salah Abdeslam mis en examen pour recel après une clé USB remise en prison — https://www.facebook.com/1757379583055094/posts/1796536155806103
 - meta_pronos/facebook — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.facebook.com/1757379583055094/posts/1783408097118909
+- meta_pronos/facebook — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1801466838646368
 - meta_pronos/facebook — Soupçonné de fuites liées au RN, le préfet Hugues Moutouh demande à être relevé de ses fonctions — https://www.facebook.com/1757379583055094/posts/1783380007121718
 - meta_pronos/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/1757379583055094/posts/1795272932599092
 - meta_pronos/facebook — Star Academy 2026 : deux élèves reprennent Las Ketchup devant Georges-Alain — https://www.facebook.com/1757379583055094/posts/1782384040554648
 - meta_pronos/facebook — TeddyBear évoque les médicaments qui aident à vivre dans son titre « Les Monstres » — https://www.facebook.com/1757379583055094/posts/1783212893805096
 - meta_pronos/facebook — The Chronicles of Riddick : l'annulation cachée aux développeurs — https://www.facebook.com/1757379583055094/posts/1782934730499579
-- meta_pronos/facebook — Tir de mortier contre la députée Farida Amrani : son auteur condamné à 18 mois de prison — https://www.facebook.com/1757379583055094/posts/1782226103903775
 - meta_pronos/facebook — Tom Brady pourrait entrer au capital de Chelsea — https://www.facebook.com/1757379583055094/posts/1782304067229312
 - meta_pronos/facebook — Top 14 : Lyon a-t-il un vrai coup à jouer cette saison ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1789977089795343
 - meta_pronos/facebook — Tunisie : Sihem Bensedrine condamnée à cinq ans de prison, selon RFI — https://www.facebook.com/1757379583055094/posts/1782424013883984
@@ -620,6 +618,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Celtic : Camilo Duran décisif face à Torreense, mais des doutes persistent — https://www.facebook.com/122098313661535169/posts/122114687643535169
 - meta_univers/facebook — Cesc Fabregas s'explique après ses propos sur les élections en Espagne — https://www.facebook.com/122098313661535169/posts/122115935403535169
 - meta_univers/facebook — Chine : la noix de bétel, classée cancérigène par l'OMS, fait l'objet de restrictions de vente — https://www.facebook.com/122098313661535169/posts/122117127813535169
+- meta_univers/facebook — Combiné nordique - Coupe du monde Trondheim 2026 - Résultats - www.ski-nordique.net — https://www.facebook.com/122098313661535169/posts/122117459193535169
 - meta_univers/facebook — GTA 6 : où trouver Christine, la voiture maléfique inspirée de Stephen King — https://www.facebook.com/122098313661535169/posts/122114851599535169
 - meta_univers/facebook — Israël annonce avoir tué le chef militaire du Hamas à Gaza — https://www.facebook.com/122098313661535169/posts/122117336355535169
 - meta_univers/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/122098313661535169/posts/122117376303535169
@@ -654,3 +653,4 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Savio absent des fêtes de Noël avec Tottenham après une nouvelle blessure — https://www.instagram.com/p/DgQKvykHIVR/
 - meta_univers/instagram — Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé - franceinfo — https://www.instagram.com/p/DgiMXIJEzEP/
 - meta_univers/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIei3CcY3/
+- meta_univers/instagram — Zelensky en visite surprise au Royaume-Uni pour renforcer la coopération avec Londres — https://www.instagram.com/p/DgnV6tYjzMO/
