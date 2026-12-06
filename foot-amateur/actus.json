@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-06T22:21:44Z",
+  "maj": "2026-12-06T22:41:25Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -18,28 +18,20 @@
   },
   "titres": [
     {
+      "l": "PDL",
+      "n": "REGIONAL",
+      "t": "Football. Régional 1. La Baule craque en fin de match face à Saint-Sébastien",
+      "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRGVyeWFrZTlCOVJmQnE1UXpQaHQ2QzFvcVNtQVVWbmx4WExacUpYSVBURUpmWXk5cV90d2loQnp6Vmtoem9hREdaSk9mWTlKTFU3TkFJWlg0emNzNGQwSXRjU2t1cExDb1ZPaTQ5TnhMVE5jbm10ZnVHU1dqRFpkVFNBWGdkTllDMXd5TThob2w4VlNQeTFwajVjdXZMZmNwRExfWWhpQzkxN20yVHUwY3F2TWxWUG91TDY0VEgzUFZjOEMxYmZYX1lkaVpiNnpNYWYyeUZpelBDbGRtT3N4ZnJoTk9lOW5CZkJyMnVYUm9VM1RKZDNsUVVRaw?oc=5",
+      "s": "Ouest-France",
+      "d": "2026-12-06T22:29:16Z"
+    },
+    {
       "l": "COR",
       "n": "AMATEUR",
       "t": "Gianni Infantino",
       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOEtYYzRoeWdBNDhjSUlDQUoyVUNaOHN2dzhsZURiTXJuZEVxOGlSc2NZdTRJdXp1eGlQX1FyZC1xYVhmWWVRMnlCODN3NWVqZ3c0WmwwSEZqSkpjcE9GQ1l6ZzJCWkdpUXVkNERGc2FnVmd0a0xZZG1OZElDOXZUS1h3VEhIR2VNbFJzZldDeGxzUUl3aTgxSzhSZUh1Ni02VERPa2puLXlxNU5UUXc?oc=5",
       "s": "Football Addict",
       "d": "2026-12-06T21:52:52Z"
-    },
-    {
-      "l": "CVL",
-      "n": "FEMININ",
-      "t": "La Nivernaise Fannie Da Cunha et Albi Marssac déroulent en D3 féminine de football",
-      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEV0MThtNTBFUlBtTkdpNUQ1SlFMejBzb1BqekloVnc0Ti10eGxZNTJiTmdwMTlvQ1FWdzVsRW1WMTdMaFhIWWdhQzlxbXFVSzRZamlGcjZuMVNoQkEwTTg5THFuSmtIQjlmTW9oVjFYaHBGaDRMWUcxOTBoa3ZXejEwa21iclhEaHFZOWkxcG9GQUxudDZkQ1lIRDNfLVllaWtwVzRYTDVGUTBoSFdjSzFjOF9HRzhBNGFNQzBCdkRnVk16NkRhdEdWeUhGdw?oc=5",
-      "s": "Le Journal du Centre",
-      "d": "2026-12-06T21:48:00Z"
-    },
-    {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "\"Les lignes du terrain n’étaient pas du tout droites\" : pourquoi la réserve de l’Union Foot de Touraine n’a-t-elle pas joué à Mehun en R1 ?",
-      "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOZ0xpdnFZd1ctaDZJbmU5ZDFMTkEzdWdJS20zR2dpMTFmMW1HZ2IxMHgtM2dmb2xmTlBoWWRVSFNLZHJPb1l4TEp2eFVoMTNzNFliZUgxbnI1NVVReE5BWGxlNHJ3eWxra2RfcHVPaUEzbURoVHNJcnFlamFlMjVCTmRwVVUtbUcwQzNyXzZiTTAzTUZRZ09hVGpoNFVCak02d2FERXlNU1RIdG0wY1J2bGEycWp0STZnejhmRHYtNlo1SzVMUGVaUFpuV0QtR3dVSnEwdTAxOVhPc21LWWRkUFBkUUpYNUxrQktmWXFjQTluTnh1NjU4U2UzMmhRbzA0bHg4NDBSeEtxY1RRR1NJeEE5Qmt1WjNVb1ZUbTdRa3p3T0hCbnVzYl94R0FkSEtyXzVJbXY0M3JobWs?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-12-06T21:29:23Z"
     },
     {
       "l": "BRE",
@@ -61,17 +53,9 @@
       "l": "BRE",
       "n": "REGIONAL",
       "t": "Football. R1 : Redon et Dinard se neutralisent dans un choc du haut de tableau",
-      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGh1OFZmVmdQSERqbG1SUlJfb0VLNDJaZ1B6ME01c2xZY01ORFlMVi1Lbll2dko5Rk9XN29hdGJQdlRHNjJiQzQ3X1VJR3pDUEhCaEtFUk52ZG9UZm9YNGZpUTRFSDc3X2trVW9aVmNFOUhaeS05UmVUbl9UVV9MSWRuRVJOUmluSDVIMFBmLVZYQV9DcG1hNjBjaDhzM0RjWS04RmFxOUozWURyZkxVdmVaOVRMSTZUUVNjd05HZzVRX3ZWR190R1pRT2NEZXJwd2lV?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGpma1lFUXllS3NwTnI1QklpYXlXLWZNREFNZThqaUc4cEhLZ2NpbEktT0tiY0pjSy14NFlfazlZZTdxSFc2RWZ6bENTa2lZbkZDdy0zaGV2bXVLTEo3V3NROVIweGVObEd0U1VCUDRITFdFdGpnWnBQR0oxV0FWUVphU1dpa2VFX1RyTy1lOXZta3lSNHZ6YkZMc05OYXp1VXlFM2V6TTBVcUZOVUdwNnQtTTNEdGVma2gtc1ptVEprcnBIX18zZ1dSbnBrdlA4QjVz?oc=5",
       "s": "maville.com",
       "d": "2026-12-06T20:40:00Z"
-    },
-    {
-      "l": "CVL",
-      "n": "NATIONAL",
-      "t": "National 2. Les résultats complets de la neuvième journée",
-      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdU5Qd0VuS2xINExFM3RINEdDRHRnY25yXzlmenRSZkdvVzRaQ3h5Z282REhaX0tuMWtvNHpSLUZya1BtMU9wU1hQS2FFWk15TXREMm4wYVJ5TC1ZUlJXVTllMEk3N25uR00zUkR6cE1UVlkyMFBsdzhXU3hwN3RFSXMyRUx6a2Y4Mm9EdGZSMmlEYVV4ZGd6OGNRQndRZDA?oc=5",
-      "s": "Foot Amateur",
-      "d": "2026-12-06T20:39:23Z"
     },
     {
       "l": "ARA",
@@ -88,14 +72,6 @@
       "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQelpXRnhmMDZxeVhvdmc1MGE0QnVibVYyXzVvMEJYNnFxb3VRRGJEOGQzUUs4MzZzVXRyN1p0WGFaTDJnT0hZLTdwVHM4b3MzbzlRUk5HdDA5dk1UV1hwb2F0WjZyUU53TjlpVEQ2ek0tbk45Uk1WaXI4S3lxTlFNOXhBaGRsRzZrT3AteWRJamhON2VPa19BMWd3a3IwYjZnWjdza1QyTDc1UFVFSXV5UUJTQkZNbHFKdW1oYUpiNTJLXzN1SWlzVTY5V0VJcWdHb1puWHlRLUg5cmFMYkZ0V0tEa1BjeXlEM0ZwSw?oc=5",
       "s": "maville.com",
       "d": "2026-12-06T20:00:00Z"
-    },
-    {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "\"La preuve de notre caractère\" : un but à la dernière minute offre une nouvelle victoire à l’ACP Tours en Régional 2",
-      "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTk9wOUV3a25FQTdCSXZlNmhwTVhLazFWZjFMeVlwMmlvSjI4MC1ZNnA0aGlPaWV5alR4VFh6TEJUT2pNUlBwMWNBY2pHblJkRlNDVF9FQTV3TXZFeUpQcTZaV0VkSnVDYmdvcndXQzlydVhTSmJ1aDlxSEFHSmtCeXZYM0ZSd1VLWkVLbTdYZGx6ZUhKWWc2RHIzQ25hVVBZb1RoemNfS3dlVnNja3hsZXQ1ZkRxM25TcEJSdXdZWFdWQkI1VHhjc2NkSW0zZ0xPc1RDamtEdVlmaUdaM3pMbXkyQnF4VkFUT0wzRVloVzdSZGd6c28yVA?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-12-06T19:59:08Z"
     },
     {
       "l": "PAC",
@@ -282,36 +258,12 @@
       "d": "2026-12-06T18:00:16Z"
     },
     {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "Huitième défaite de rang : le cauchemar continue pour les footballeurs du Chambray FC, toujours derniers en Régional 3",
-      "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWE5KczNEaU1OX2ZGRmxERVJwaWNrMElRbVpNWlYxOEhJTDJJZ1VYU2NhckJYeG51ZnJsYy1UU1J3dFFPVjRKRzk5UDlkU1FVTXFoUnR3RDh6Ui1jbFJjUmtWLUxOQk8zR2tlOHZ2YWNmNTRWd0UzVXFxUmdZSnZkX0otZ3V1OVctaVVSZlVYcExrVXd0ZENyTU1FakxmT1RBNl9OU3lMbWFWTDVadmNTZ2RVQU02QnhtLVBfb0pNSzgxcFhRVW44azVpSHB3SWpfcG5ldC0tZTlMNUM2YWs4NVVVTV80ckJIS3Z6QzFWc3hjdW9HYjZFR3B2ZnZ2N2FZaElzeE1heUdJVkNWRkZUb09wNmo2YXgtSzI2ZVVCMVREUWZ0Q1lSamNiTHk?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-12-06T17:51:47Z"
-    },
-    {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "« À ce niveau, c’est scandaleux » : pourquoi le match de Régional 1 entre Mehun et l’Union Foot de Touraine n’a pas eu lieu",
-      "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMzVRYS1LQ3hWYlcwMVRnRzNrc3ZfbkQzX1hhY0IwTHlxQUJWVnk4eUZFQkJ6S1I2cmFnVGp6YVZFTTJjZi0tVzFXckZVQ0pFbGtRXzhidlNIMDAtZE9Cejg4aDVfbmFQZzlKMG51ZXRlOUJNSFotd3gtUnBUaGhJMHBRMk9ITER5eWU3bTFrSHpycTdxV3BUVjg1WWU1S0xGSTlEV3ZSRmpxdmhnbEd4OXFIM3lITzFRc29pSUR6OUs1NXJ5dzNta0tBV2pKM3dpNXdWYWNpMkJZVjR3eE5nOWIzWFRqOHBWMThjU1lwaVlpdF9xc2VPa0JUVWhIN1VuZGhuaGhB?oc=5",
-      "s": "Le Berry Républicain",
-      "d": "2026-12-06T17:49:00Z"
-    },
-    {
       "l": "BRE",
       "n": "REGIONAL",
       "t": "R1 : « On a les occasions de marquer, on propose un football un peu différent », une solide équipe de Plaintel obtient un bon nul contre les Kériolets de Pluvigner",
       "u": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOTjV1RmlWRlRGNVd6S2NWYk9oOHh6WEd5dno4LUxyNVYxWHZ5Vk1JSHdQVmNJbUFaN2RsaFFoaFZvTzl6WVByQzd6dTBabkxvSlhxaEkwS0pkVmxDM3VTdDZLM2JQeXhIU3BzaHpOWHhYNURuTkpMUjl5dnozMWo4UDlGOFdyRTVwZW12MDJvNktuT3dlQ1BoN1l1VnItYVhBV0pfMkRRVXdDX284UExFSkFMVnR6Wk1Ncno0LW92akdMLWp6MUxFaWZlaXZVLW45aUl4WHFQNks2cFRON1BNMTN1SG5QN2l0bGVBLXptVVhRYzdpdkNtN2xYald2UEFIbjVLZFpUVG50WHM0Si0xUF9oYlNsaXotLXN0X2hTXy0tLU1oWE5IbktXWmdhWThJeFNELTFKUlY4ajIxdldlSHlvSng2a0dT?oc=5",
       "s": "Foot Amateur Bretagne",
       "d": "2026-12-06T17:38:04Z"
-    },
-    {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "Belle opération du Bourges Moulon qui s’offre le derby de R1 face à la réserve du BFC",
-      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTW93UVBKaUg2VXFGMmVzcHVZaVFfTE5qVHJjYTdacU1uUUFxVmZ5akp1aEZIRkFmSTlUeDAxM2QyRHR2aUlvYVB1b3o1emNDUzBfX0VWb09tTndaZURKTENoZzdXcHJkR0Qxa0I2UndDbHdMYV90QmVwcWo3bWpMZkp1cVloY0Z6S29HNzJBdC1wRzhxSGhLd2h5YkV4dGRZMV9CMFRMeFU3bXo2SFNpTmJ0eDJHQ091ckZGTzR3NzQyNUJkWnBUN3dPT2tkQnV6ZGJYQg?oc=5",
-      "s": "Le Berry Républicain",
-      "d": "2026-12-06T17:38:00Z"
     },
     {
       "l": "FR",
@@ -338,14 +290,6 @@
       "d": "2026-12-06T16:37:00Z"
     },
     {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "Régional 1 : la série continue pour Saint-Cyr",
-      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmNwMDNDZVE2dVZycmt3ZTJSZVA2dm01eGVab2xZd1M4OVkwNWpub0I4TTVxQmRkbHlYaHBCQ2xFZFA5aDB0b3pxU2k2RVNXYjdyQURaalk3SE5hSXlGMzNya1l2QnJNRm1uZEZyWm53THRITTRFQ2FBTmplQWlFOHdaRDZoQm5BaEIxUThhQUlGdjVOZEcwOTM0aFZISm1yNl9aWUVfMGtaY2w2NXkxYWJNT2lodUdIV3N2QllSS2dMZkV5ZXZLbzhZSmxlUQ?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-12-06T16:35:17Z"
-    },
-    {
       "l": "BRE",
       "n": "NATIONAL",
       "t": "National 2 : Onet-le-Château garde la tête au caractère, Rennes et Saint-Jean Le Blanc en patrons… les résultats de dimanche",
@@ -362,15 +306,7 @@
       "d": "2026-12-06T16:10:00Z"
     },
     {
-      "l": "CVL",
-      "n": "REGIONAL",
-      "t": "Régional 1 : \"S’il le souhaite, je peux même lui envoyer la vidéo !\", Monnaie puni et frustré par l'arbitrage",
-      "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdktjTl9nazZTM215OGxlTmxYd0h6aHBCY2oyX0RkSUNBY2NnS3pYWThxNkZDRlgxNW5Gc0VqVGFIY2M5RXBMM0Q5QW9YRGpmMFpjOExRMmpfQ1lSTDZQSUpxNkxuY0ptbmV5NXNyckE2Y1Z3TTFTZk53eVJpNE9ZQVI1Q2V0M3VQVmRFd3NNbkprTVRxU1V6VEU1eVRYN2xUSjRLQV9xLUtTM1A4d2I3WlVkNXJMSkpoWWdJX3I5XzQ3U1BpTGo0WTRGMDBYclpmODhRVFdQb0lWaVZodUtOdnh3VHdiV2NwYTl0RDNTTlpEaWxfY2ltT0lXYm9iUmtmaHRqTlltTnlmYUk?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-12-06T16:03:56Z"
-    },
-    {
-      "l": "CVL",
+      "l": "COR",
       "n": "AMATEUR",
       "t": "Football : l’ancien joueur et entraîneur Robert Nouzaret est décédé",
       "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWVVZSEpPMXp0ZHlvLXZKbmhZVE1pMncteTlaeC1BUkpPbkctZ2RmNDdUR05DQlRfaFNCVG9RdG5JRWZFSFpjQVNfN3RZbzRRaUdjQXRCbS00a3lDMDF1U05IZDJGQjM0ZWxDMUJKWTkybUFtaV93d1huVmJkSkFucVhzZkpJeDdLVDNnb204eVVUQ2lUbU1ZSVV4YXc5OGItXy04TENSV1ZqWktlUzhyVVpxdGNxTnphMGZZ?oc=5",
@@ -410,28 +346,20 @@
       "d": "2026-12-06T13:37:00Z"
     },
     {
-      "l": "CVL",
-      "n": "AMATEUR",
-      "t": "Deux labels de la fédération française de football pour l’US Pruniers",
-      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcXdKNEU2TE5zSGtzOVN3d1lzM3BRYjlDWl9IZGFnM2tWQWxfUm93Ni12Tmh6eTZTWWdSajlZck80UTBYQjdXTEZ3WlZ3Mi1oVFp1eXdXQ2I0ZkUzS3ZjRzNDMkEtT2RmN25qTXNEQXU3NWdOSFpDaktjSElkYWRIc2NoRFQyYVdYeVdUYVhPVVJtSU43Uzg1YkZPM3ZaTWVvSDlGdi01QWFsYmppYjZIcFpucWhVbnd4WGhIR2dHOG10T3FKcVVPUlpqRGV2N2xfVzdkVzFtaGRkYlZqbkFhREpfR2hodUgyT1M2Nnhn?oc=5",
-      "s": "lanouvellerepublique.fr",
-      "d": "2026-12-06T13:27:15Z"
-    },
-    {
-      "l": "CVL",
-      "n": "COUPE",
-      "t": "Aperçu Saint-Pryve vs Orléans, Coupe de France 1/32",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00UFRiZENyTTI0MEh4M3RKb0NFSldBUXljZzNxc0dkUEl2VDNwYVBvcTR5ZzNkU21QVzNwN1JsR2ptQ2RaMkJTNTRuS1dHNGo2RVRPc0FxOGktS1JfaTFFS1Z6ZlEtQlFIWGxPMFdyaDA?oc=5",
-      "s": "BeSoccer Livescore",
-      "d": "2026-12-06T13:23:38Z"
-    },
-    {
       "l": "COR",
       "n": "AMATEUR",
       "t": "Le football français perd Robert Nouzaret, ancien coach de l’ASSE",
       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONE1OeFFsbjJfN3Y0U1dzbVlCNTJNVzhuRVdfTFkxTjJTRWlCTHRMb291bVI3alN0OEdrWl9mS0lBUjloR2FKR3dNN1NyTmRmdnBTb0gxcHN6RTN6TVFfVlIwVEdhZFhyMVdZWG51eENpc1JaU28yOGRMZXZCUTVTMjlB?oc=5",
       "s": "Peuple-Vert.fr",
       "d": "2026-12-06T13:21:45Z"
+    },
+    {
+      "l": "COR",
+      "n": "AMATEUR",
+      "t": "Robert Nouzaret est décédé",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEZOSGdpaDVXSllncF9kQmItNDF6RjZrN0RhbUoybGRzZ1dvN3FkRzRxQ3VpVGg2SV94RnUzalFjS3owb1hzZFcwRGgtSkhxNWJnMTdHNUZFb1RFMVNCc2d6MDdhZjlmRDE3Y1NsNGJ1dGlYZUNDVzJraHdKQjlVNk0xY01pRGNYdHNsSVZzMjBKMlRCOHl1bS1tbF93UTlBcWc?oc=5",
+      "s": "SO FOOT.com",
+      "d": "2026-12-06T13:00:41Z"
     },
     {
       "l": "COR",
@@ -442,15 +370,7 @@
       "d": "2026-12-06T12:43:00Z"
     },
     {
-      "l": "CVL",
-      "n": "AMATEUR",
-      "t": "Football : suivez les matches en direct sur notre site",
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUU4bWMxOWdvUk5GNTVTNFRJUzJlSkh3UlNuUU11R29TWVhJVWVxbF9uS1Jndy03d0xrT0JKVFRQTloyS3AxUWZSQ3BaQWcxN19rRHJOU1p0SjNldmFSUVRfbW9NVjgtaGNWRlJCb3BZVkV3REV2SWZpUXZrX0ZjX2pydFZ4UExFUVZmX2hwQkExUXFOYnM5aUlVNFpUOEtiTnBQWFZNNEQwNWNwcnVzNTlEYWw?oc=5",
-      "s": "L’Écho Républicain",
-      "d": "2026-12-06T12:40:00Z"
-    },
-    {
-      "l": "CVL",
+      "l": "OCC",
       "n": "COUPE",
       "t": "Avant Cannes et la Coupe de France, un festival de buts pour Nîmes Olympique : l’analyse d’un match emballant et les réactions",
       "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYThWNXp1ZVdYT1NhV0hublZUTGNaQ1g3NTk1VlAtbXVYMmRCVFpCbmJyT2JCZ1VETUdpNmZJNHFUX2ZPbldVS2o1R2J5Q2ptWE5jZVNqRUcwQ3R1SC13OEhfLV9HR1FocnktaGY5ckNoRkRBTEhZWFJuYkpIUjExaGgzU0p3bGZEU1JKRmE0SExIejNlQWNkSjBCaGdIeFUybmxwaUpCbDdhdllTdHZGaWlrMk90cm5zMmptcTdkN3JETVhRa25fX19XWXZqOGFnbENiSFBwWEhkUjYwRWdCSzVDamhtR3FKbklGaHdFVGJCSWMxaG82YUFEbV9lems?oc=5",
