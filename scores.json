@@ -430,19 +430,6 @@
    ]
   },
   {
-   "id": 560675,
-   "date": "2026-12-06T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Sunderland",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    1
-   ]
-  },
-  {
    "id": 560681,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
@@ -453,6 +440,19 @@
    "score": [
     2,
     2
+   ]
+  },
+  {
+   "id": 560675,
+   "date": "2026-12-06T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Newcastle",
+   "ext": "Sunderland",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
    ]
   },
   {
@@ -802,8 +802,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    87,
-    107
+    95,
+    111
    ]
   },
   {
@@ -815,8 +815,8 @@
    "ext": "Wizards",
    "statut": "IN_PLAY",
    "score": [
-    93,
-    98
+    95,
+    100
    ]
   },
   {
@@ -841,8 +841,8 @@
    "ext": "Lakers",
    "statut": "IN_PLAY",
    "score": [
-    64,
-    61
+    65,
+    65
    ]
   },
   {
@@ -880,7 +880,7 @@
    "ext": "Jets",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     1
    ]
   },
@@ -904,10 +904,10 @@
    "sport": "nfl",
    "dom": "Steelers",
    "ext": "Texans",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1249,6 +1249,6 @@
    ]
   }
  ],
- "maj": "2026-12-07T01:19:34Z",
- "verifie": "2026-12-07T01:19:34Z"
+ "maj": "2026-12-07T01:23:30Z",
+ "verifie": "2026-12-07T01:23:30Z"
 }
