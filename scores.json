@@ -430,19 +430,6 @@
    ]
   },
   {
-   "id": 560681,
-   "date": "2026-12-06T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Everton",
-   "ext": "Fulham",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    2
-   ]
-  },
-  {
    "id": 560675,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
@@ -453,6 +440,19 @@
    "score": [
     0,
     1
+   ]
+  },
+  {
+   "id": 560681,
+   "date": "2026-12-06T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Everton",
+   "ext": "Fulham",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    2
    ]
   },
   {
@@ -803,7 +803,7 @@
    "statut": "IN_PLAY",
    "score": [
     81,
-    92
+    97
    ]
   },
   {
@@ -815,7 +815,7 @@
    "ext": "Wizards",
    "statut": "IN_PLAY",
    "score": [
-    83,
+    87,
     95
    ]
   },
@@ -828,8 +828,8 @@
    "ext": "Clippers",
    "statut": "IN_PLAY",
    "score": [
-    41,
-    32
+    47,
+    41
    ]
   },
   {
@@ -878,10 +878,10 @@
    "sport": "hockey",
    "dom": "Ducks",
    "ext": "Jets",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -891,10 +891,10 @@
    "sport": "hockey",
    "dom": "Kraken",
    "ext": "Sabres",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1249,6 +1249,6 @@
    ]
   }
  ],
- "maj": "2026-12-07T01:03:52Z",
- "verifie": "2026-12-07T01:03:52Z"
+ "maj": "2026-12-07T01:07:47Z",
+ "verifie": "2026-12-07T01:07:47Z"
 }
