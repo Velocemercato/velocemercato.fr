@@ -1,36 +1,39 @@
-Passage actus du 2026-12-07 05:00 UTC (workflow_dispatch, main)
-Départ : 4 articles conservés et 0 flashs existants.
-RSS franceinfo / SANTE : 10 actualités récentes.
+Passage actus du 2026-12-07 05:30 UTC (workflow_dispatch, main)
+Départ : 6 articles conservés et 2 flashs existants.
 RSS franceinfo / POLITIQUE : 20 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
-RSS franceinfo / FRANCE : 28 actualités récentes.
-RSS franceinfo / ECONOMIE : 11 actualités récentes.
-RSS 20 Minutes / FRANCE : 28 actualités récentes.
+RSS franceinfo / FRANCE : 26 actualités récentes.
+RSS franceinfo / SANTE : 12 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+RSS 20 Minutes / FRANCE : 28 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
 RSS France 24 / INTERNATIONAL : 23 actualités récentes.
-RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS franceinfo / TECH : 4 actualités récentes.
+RSS franceinfo / ECONOMIE : 13 actualités récentes.
 RSS BBC News / INTERNATIONAL : 0 actualités récentes.
-RSS Euronews / INTERNATIONAL : 29 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
 RSS Ouest-France / REGIONS : 9 actualités récentes.
+RSS Euronews / INTERNATIONAL : 29 actualités récentes.
+RSS franceinfo / TECH : 5 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 1 actualités récentes.
-226 titres collectés, 86 nouveaux liens, quota 2.
+229 titres collectés, 99 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : The Guardian - Paris : des blocages de lycées perturbent les cours depuis des semaines, selon The Guardia
-Brève prête : Euronews - Le Barça prévoit un mémorial de 26 000 columbariums près du Camp Nou
-Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=1
-Publié : 2 brèves (total 6). Flash : 2.
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Cyberattaques : l'IA mènerait désormais l'essentiel des assauts, selon franceinfo
+Brève prête : franceinfo - L'OM et l'OGC Nice condamnent des propos racistes attribués à un membre du club niçois
+Bilan : brèves_rédigées=2, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=2, sujet_deja_traite=1
+Publié : 2 brèves (total 8). Flash : 4.
 --- Papiers Sans Galère ---
 Départ : 9 articles conservés et 4 flashs existants.
+RSS franceinfo / LOGEMENT : 14 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / IMPOTS : 7 actualités récentes.
 RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / LOGEMENT : 13 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
 RSS franceinfo / RETRAITE : 4 actualités récentes.
-84 titres collectés, 1 nouveaux liens, quota 1.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+85 titres collectés, 3 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : non_pertinent=1
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Bilan : non_pertinent=1, rejet_lecture_ou_ia=2
 Aucune brève de qualité suffisante ; fichiers JSON inchangés.
