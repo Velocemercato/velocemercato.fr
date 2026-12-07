@@ -430,19 +430,6 @@
    ]
   },
   {
-   "id": 560675,
-   "date": "2026-12-06T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Sunderland",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    1
-   ]
-  },
-  {
    "id": 560681,
    "date": "2026-12-06T14:00:00Z",
    "comp": "Premier League",
@@ -453,6 +440,19 @@
    "score": [
     2,
     2
+   ]
+  },
+  {
+   "id": 560675,
+   "date": "2026-12-06T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Newcastle",
+   "ext": "Sunderland",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
    ]
   },
   {
@@ -802,8 +802,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    78,
-    83
+    81,
+    92
    ]
   },
   {
@@ -816,7 +816,7 @@
    "statut": "IN_PLAY",
    "score": [
     83,
-    93
+    95
    ]
   },
   {
@@ -839,10 +839,10 @@
    "sport": "basket",
    "dom": "Thunder",
    "ext": "Lakers",
-   "statut": "IN_PLAY",
+   "statut": "PAUSED",
    "score": [
     58,
-    58
+    61
    ]
   },
   {
@@ -1249,6 +1249,6 @@
    ]
   }
  ],
- "maj": "2026-12-07T00:59:57Z",
- "verifie": "2026-12-07T00:59:57Z"
+ "maj": "2026-12-07T01:03:52Z",
+ "verifie": "2026-12-07T01:03:52Z"
 }
