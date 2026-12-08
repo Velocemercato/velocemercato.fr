@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-08T16:55+01:00.
+État établi le 2026-12-08T19:13+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -38,8 +38,8 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 | Véloce Mercato · facebook | 180 |
 | Véloce Mercato · instagram | 120 |
 | VM Actus et Pronos · facebook | 172 |
-| VM Univers · facebook | 38 |
-| VM Univers · instagram | 12 |
+| VM Univers · facebook | 39 |
+| VM Univers · instagram | 13 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 2801.
-- URL interrogées : 3091.
+- Pages HTML examinées : 2802.
+- URL interrogées : 3099.
 - HTTP 404/410 confirmés : 14.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1264.
+- Liens protégés/non vérifiables automatiquement : 1086.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -115,7 +115,7 @@ Le détail exhaustif des contrôles effectués, avec fichiers et lignes, est dan
 
 ## Vidéos, référence musicale et reste à faire
 
-Le dernier rendu répertorie 3 nouveaux flashes, bloc 2026-12-04T20:00:00+01:00. Lire studio/teasers.json pour les URLs réelles.
+Le dernier rendu répertorie 3 nouveaux flashes, bloc 2026-12-08T20:00:00+01:00. Lire studio/teasers.json pour les URLs réelles.
 
 Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, paroles originales proposées, format de livraison, accès CapCut non vérifié, chant encore à produire et dixième clip promotionnel non programmé. Les neuf créneaux TikTok ne constituent pas neuf confirmations de publication.
 
@@ -609,6 +609,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Arsenal-Manchester City (2-2) : Manchester City demande des explications à la Ligue après plusieurs décisions arbitrales — https://www.facebook.com/122098313661535169/posts/122115668781535169
 - meta_univers/facebook — Biathlon aujourd'hui - Coupe du monde Hochfilzen 2026 - Programme, résultats et suivi Live - www.ski-nordique.net — https://www.facebook.com/122098313661535169/posts/122116391229535169
 - meta_univers/facebook — Boucher : Un deuil et un défi d’adaptation - NHL.com — https://www.facebook.com/122098313661535169/posts/122117862915535169
+- meta_univers/facebook — Budget de la Sécu : Lecornu engage le 49.3, PS et LFI déposent une motion de censure — https://www.facebook.com/122098313661535169/posts/122118023907535169
 - meta_univers/facebook — CAF Awards 2026 : Roger Milla critique l'organisation et s'interroge sur les votes — https://www.facebook.com/122098313661535169/posts/122116849401535169
 - meta_univers/facebook — Celtic : Camilo Duran décisif face à Torreense, mais des doutes persistent — https://www.facebook.com/122098313661535169/posts/122114687643535169
 - meta_univers/facebook — Cesc Fabregas s'explique après ses propos sur les élections en Espagne — https://www.facebook.com/122098313661535169/posts/122115935403535169
@@ -644,6 +645,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — À Kiev, la précarité gagne du terrain avec les coupures d'électricité — https://www.facebook.com/122098313661535169/posts/122116247007535169
 - meta_univers/instagram — Basalt : The Cursed Vein, un match-3 roguelite hanté annoncé par Devolver — https://www.instagram.com/p/Dgp6t87j_hr/
 - meta_univers/instagram — Des centaines d'opposants tentent de bloquer un banquet du Canon français à Biarritz — https://www.instagram.com/p/DgSvkMAkv65/
+- meta_univers/instagram — Gala du Cyclisme UCI: Pogacar, Seixas, Vingegaard, Vollering… présents ce jeudi - Cyclism'Actu — https://www.instagram.com/p/DgsfgzIIGMK/
 - meta_univers/instagram — La légende Israel Adesanya : The Last Stylebender - UFC Fans — https://www.instagram.com/p/DgX5JQ_CRT3/
 - meta_univers/instagram — Le Kenya se sépare de Benni McCarthy, sept mois avant la CAN 2027 — https://www.instagram.com/p/Dgad762D4il/
 - meta_univers/instagram — Le saxophoniste américain Maceo Parker est mort à 83 ans — https://www.instagram.com/p/DgdCux3Gj-6/
