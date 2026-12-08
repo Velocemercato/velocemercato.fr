@@ -24,18 +24,6 @@
   ]
  },
  {
-  "id": 560681,
-  "date": "2026-12-06T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Everton",
-  "exterieur": "Fulham",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   2
-  ]
- },
- {
   "id": 558504,
   "date": "2026-12-06T14:00:00Z",
   "competition": "Serie A",
@@ -56,6 +44,18 @@
   "statut": "FINISHED",
   "score": [
    1,
+   2
+  ]
+ },
+ {
+  "id": 560681,
+  "date": "2026-12-06T14:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Everton",
+  "exterieur": "Fulham",
+  "statut": "FINISHED",
+  "score": [
+   2,
    2
   ]
  },
@@ -300,18 +300,6 @@
   ]
  },
  {
-  "id": 575416,
-  "date": "2026-12-08T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "Aston Villa",
-  "exterieur": "PSG",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 575418,
   "date": "2026-12-08T20:00:00Z",
   "competition": "Ligue des champions",
@@ -329,6 +317,18 @@
   "competition": "Ligue des champions",
   "domicile": "Man United",
   "exterieur": "RB Leipzig",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 575416,
+  "date": "2026-12-08T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "Aston Villa",
+  "exterieur": "PSG",
   "statut": "TIMED",
   "score": [
    null,
@@ -372,18 +372,6 @@
   ]
  },
  {
-  "id": 575317,
-  "date": "2026-12-09T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "LASK",
-  "exterieur": "Fenerbahçe",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 575286,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
@@ -408,11 +396,11 @@
   ]
  },
  {
-  "id": 575280,
+  "id": 575317,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
-  "domicile": "Arsenal",
-  "exterieur": "Real Madrid",
+  "domicile": "LASK",
+  "exterieur": "Fenerbahçe",
   "statut": "TIMED",
   "score": [
    null,
@@ -449,6 +437,18 @@
   "competition": "Ligue des champions",
   "domicile": "RC Lens",
   "exterieur": "Bodø/Glimt",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 575280,
+  "date": "2026-12-09T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "Arsenal",
+  "exterieur": "Real Madrid",
   "statut": "TIMED",
   "score": [
    null,
@@ -588,11 +588,11 @@
   ]
  },
  {
-  "id": 560686,
+  "id": 560690,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Ipswich Town",
-  "exterieur": "Newcastle",
+  "domicile": "Liverpool",
+  "exterieur": "Leeds United",
   "statut": "TIMED",
   "score": [
    null,
@@ -600,11 +600,11 @@
   ]
  },
  {
-  "id": 560690,
+  "id": 560686,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Leeds United",
+  "domicile": "Ipswich Town",
+  "exterieur": "Newcastle",
   "statut": "TIMED",
   "score": [
    null,
@@ -648,18 +648,6 @@
   ]
  },
  {
-  "id": 564779,
-  "date": "2026-12-12T17:30:00Z",
-  "competition": "Liga",
-  "domicile": "Málaga",
-  "exterieur": "Barça",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 560689,
   "date": "2026-12-12T17:30:00Z",
   "competition": "Premier League",
@@ -672,11 +660,11 @@
   ]
  },
  {
-  "id": 565892,
+  "id": 564779,
   "date": "2026-12-12T17:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "M'gladbach",
-  "exterieur": "Frankfurt",
+  "competition": "Liga",
+  "domicile": "Málaga",
+  "exterieur": "Barça",
   "statut": "TIMED",
   "score": [
    null,
@@ -684,11 +672,11 @@
   ]
  },
  {
-  "id": 559595,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Nice",
-  "exterieur": "RC Lens",
+  "id": 565892,
+  "date": "2026-12-12T17:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "M'gladbach",
+  "exterieur": "Frankfurt",
   "statut": "TIMED",
   "score": [
    null,
@@ -725,6 +713,18 @@
   "competition": "Ligue 1",
   "domicile": "Le Havre",
   "exterieur": "Le Mans",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 559595,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Nice",
+  "exterieur": "RC Lens",
   "statut": "TIMED",
   "score": [
    null,
