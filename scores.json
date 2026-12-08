@@ -605,10 +605,10 @@
    "sport": "basket",
    "dom": "Pacers",
    "ext": "Heat",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    6,
+    4
    ]
   },
   {
@@ -729,32 +729,6 @@
    ]
   },
   {
-   "id": 575417,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Bayern",
-   "ext": "Slavia Praha",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575419,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Roma",
-   "ext": "Sporting CP",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 575415,
    "date": "2026-12-08T20:00:00Z",
    "comp": "Ligue des champions",
@@ -781,12 +755,25 @@
    ]
   },
   {
-   "id": 575418,
+   "id": 575417,
    "date": "2026-12-08T20:00:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Napoli",
-   "ext": "Club Brugge",
+   "dom": "Bayern",
+   "ext": "Slavia Praha",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575419,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Roma",
+   "ext": "Sporting CP",
    "statut": "TIMED",
    "score": [
     null,
@@ -813,6 +800,19 @@
    "sport": "foot",
    "dom": "Aston Villa",
    "ext": "PSG",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575418,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Napoli",
+   "ext": "Club Brugge",
    "statut": "TIMED",
    "score": [
     null,
@@ -1028,6 +1028,6 @@
    ]
   }
  ],
- "maj": "2026-12-08T00:09:30Z",
- "verifie": "2026-12-08T00:09:30Z"
+ "maj": "2026-12-08T00:13:29Z",
+ "verifie": "2026-12-08T00:13:29Z"
 }
