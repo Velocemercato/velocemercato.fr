@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-08T15:42:11Z",
+  "maj": "2026-12-08T16:02:08Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -42,7 +42,15 @@
       "d": "2026-12-08T15:26:15Z"
     },
     {
-      "l": "OCC",
+      "l": "NOR",
+      "n": "REGIONAL",
+      "t": "Les cracks de R1 : qui sont les meilleurs joueurs du groupe A en Pays de la Loire après neuf journées",
+      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcGZQUk5fMjUyWUZCQmNyeXVyelJDLWszMkJpd3BPc3l0YVBaT2p0QUZrMzVxZEVHWTdKU3IwdWxod1BlVWdhSUVCNDhTY2VPRnZZWnY2YkNLX3VDdnV3S09pMnBMZHIwZEZ0UHo1ZUxkejZCY1pyTUdZeGdDLTJSdDdYUVpVZVFhdEtjLUprakF3X3d2dmFscE9fYUhscHJVNG10NGFCN21FY01Ib09QWjVSYzdWRHRad0dla09SaFlfb01USTYtWWx2dzE2S0FfNnNhcFJUdHZERkJEbWFlbzBaaGo0T1FJWHdJeE85aVpsVklT?oc=5",
+      "s": "maville.com",
+      "d": "2026-12-08T15:25:00Z"
+    },
+    {
+      "l": "PAC",
       "n": "COUPE",
       "t": "Coupe de France de football : le choc entre Nîmes Olympique et l’AS Cannes avancé au vendredi 18 décembre",
       "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTW1vd3kwZ0E3SnNjVl9OZGJvMjMyaVVQZG1KWG5hMWN6MnlQRnlUS3RodzhYeUhjOFBlNFA2QVl2enJTUTZzVUxxTGxJY1phejlLWmJmclVQVmxSWksxOTgzNDZ1aURWcFNEei1kdTUyTXJrLTNhbW1kbVlQbU5lYVJxQ3NwUTMyUGhFNlpTenBQeFpJcjVTZVJaQlBmWkQ2ZlVuWTk2REtaVHpUX082ZFB4ZmpiYkI4aTQ5RERmVlQ3SExzX3VPZXd3OUNFa1FLUzlxelFuNGZoOG1sRVpXZndjd0tlQQ?oc=5",
@@ -50,15 +58,7 @@
       "d": "2026-12-08T14:55:00Z"
     },
     {
-      "l": "PDL",
-      "n": "REGIONAL",
-      "t": "Les cracks de R1 : qui sont les meilleurs joueurs du groupe A en Pays de la Loire après neuf journées ?",
-      "u": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOb0FxRjlwQW9fLXhWS3ptY1lnc2ZRZVlwcmNza3pzU0RJZUU3bzNLS09ZZTB4NF9CWHU3TDc2M1ludHRkcTZoMlBObTA5MEp3TGdNSTJMajZ4U2Fkc3RnRDRLZTNiSGdjNXFpcVdSZTJiSFp0Q2VHS0paU3ZzdV9RLUZGMDZGOGEtcy1VZV9lUjdvOFlYT0dZQUNBdmh2Rm04LWY2ZnpMblZ0blh2S194TlI0MlhSRzFOMm1iSTVsX2I0cUJHSUNiNFFHNjRnZjZHby14cnhYN2N4cjF0UVNTejI4T1dmRTN3eUlCaWFNNk1mSGZLNlo2dmVNODFIckpaMWo4SFRxQVFEeDduemZ5RG5VcWJPaFVPTE8xZnRpbVJBZw?oc=5",
-      "s": "Ouest-France",
-      "d": "2026-12-08T14:25:12Z"
-    },
-    {
-      "l": "OCC",
+      "l": "PAC",
       "n": "COUPE",
       "t": "Coupe de France : la Fédération avance le match Nîmes-Cannes au vendredi",
       "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVVE2T25TYXJEN3FibmVLTnIxc1lNMVBSUEtTb3JmcWVJZ1Jsem5NSEpyZXptb0g2UUx4Vjl5Y3UtVGhLQWV6SmhWQmhMTEw1WVJNdDFnejl5SDJyX0ZJaEswSEV3SlJmUUNEYi12VF9PVzg1ZC1haUwzSjd2dmRCMGdvWnh0YUxwN0xvUm1faVV1aEpBRmprd1dydUc3VWF6TWZNeHV3QUtjcXpHbzlPNUVkQm9mdnIzS2NKYw?oc=5",
@@ -90,12 +90,12 @@
       "d": "2026-12-08T12:34:02Z"
     },
     {
-      "l": "GES",
-      "n": "COUPE",
-      "t": "Football. Coupe de France : la billetterie ouverte pour Saint-Paul-en-Jarez-Troyes à Geoffroy-Guichard",
-      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZHdyMDlPcUxQQk1xQVV1OHRMLU9vdEEyRDVSOVZqNDlsSmpSUFNjdDF5R180T3A2TlM4ak9BLV9CWDlxUlQweTlSZlhUdGpzRHBqNXNlM0RMWHBHNTI4a3RMZmpCb0ZHbVlhMmZROEhfSGR1LTdBbk5fWkdDeTFLQWhDcXFKcFBFQ2d0R0VtMlliQXM4M1Z3WXZzTTZzazVRcXBid0NqMnZ2bXF1SWJfc1VXUGdIaUNOczAtODFwdlhCbVpqTUw3N1JTdEpjeUdnYnBLYVBSZUg?oc=5",
-      "s": "Le Progrès",
-      "d": "2026-12-08T12:21:24Z"
+      "l": "COR",
+      "n": "AMATEUR",
+      "t": "La fin est-elle proche pour Lionel Messi ? \"Je vais essayer de prendre du plaisir à nouveau\"",
+      "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeUwzVG52U0xUSjk2VVRnQXVyT1NMWFd1dVpDVzhQekxDSXNxQktQejI4QmtsRGhuakVfY2F1MUlzY1k3OVozNE02MkxiMWl4MS1CSEt4MzBEQ3Zwbk9HSE8zMkJ6QlZ2QlFCUFZZMWFDUkU3NmxBUjFWcVdQZWdFV2FjZDhEWExrYnl1elE3UGE3eDNlZ1oycXc5S2pNVW84c1ltWVEtQmZLenFWOURnTlNVVTctWGJMS2xwb1MxdFZSR1phV3hJcDd2S21mZjVLeldodXRmWC1SM2xrMEtWem96Wm5WeGRNcUhVQkxuRXYyUFlRU2JZSTVvRnBiamtqZGt4bkxlRFVydUJHVXc?oc=5",
+      "s": "Football Addict",
+      "d": "2026-12-08T11:45:55Z"
     },
     {
       "l": "CVL",
@@ -130,14 +130,6 @@
       "d": "2026-12-08T10:59:00Z"
     },
     {
-      "l": "PDL",
-      "n": "COUPE",
-      "t": "Où et quand acheter son billet pour le 32e de finale de Coupe de France entre le Lannion FC et Le Mans FC ?",
-      "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxOc0c2WTgxeE11TlFPeWlGNHBEVVdBQ3FGcmo0WU9wZ2lKSzdGRi1FTlEyUFhtWWpTdHhKS0RIRlhZaFFOR1NyVVBhNnl4REh2a0Z2cVB4ZF9YRVF6aXhXWXl2Rm5qX01pSnAwUlZLcTlGcUZtaTZUVHdTdTJyYkFxc0tpMVZ5UWE4Rmc2UUN0dE1MMFNUMjNJd01WbVFobGxKOGhPUTFaSFRnZUxCeWZGbW5GREZUOVFYQk9vSlF2WnNDcjhOTURxMWRuSG1JTkc1WWV5SHNJSzNmVVdBdGdGRUM3V2M2Qkd2ZHJyV3VwVzR5MW5GRVBWYmNPVzdzWHE3Vm5QN3JaeW16WXpoUmNzQ0xDdlFPUmJaQllBbjN3?oc=5",
-      "s": "Ouest-France",
-      "d": "2026-12-08T10:33:07Z"
-    },
-    {
       "l": "CVL",
       "n": "COUPE",
       "t": "Coupe de France : Le FC Saint-Paul-en-Jarez veut remplir Geoffroy-Guichard contre Troyes, la billetterie ouvre ce mardi",
@@ -162,12 +154,12 @@
       "d": "2026-12-08T10:15:28Z"
     },
     {
-      "l": "ARA",
-      "n": "COUPE",
-      "t": "Coupe de France : la billetterie lancée ce mardi pour le match de Saint-Paul-en-Jarez",
-      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjNGN0NEa016cnNnNjUzM0xGODZvU3ZTMDlzVFRSWDZadE5qa0VuQzN4OTRZMGZxYzlPdXhzeFNPTG9jNU9XTVdzTnJSMEtvcU1ZeTJIc24yOHY1TGhKSzFoTFhrcVFDcXFmRXU0TVJkTDU1VU5CdnVHM0RYWUNFTzJRRUUyWXdJMFJJaDBUalZyQWdqYmVrWGt3YjcyUFpYeU5iR3FjSWNVYW42OWRUZ0tXc3Bpb000QTZZ?oc=5",
-      "s": "Radio SCOOP",
-      "d": "2026-12-08T09:58:00Z"
+      "l": "COR",
+      "n": "AMATEUR",
+      "t": "Fiorentina – Cagliari : Mateo Pellegrino renverse les Sardes au Franchi",
+      "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc09ndmEyeVNzVzdWaGV4Y3JsV0Njb2xIV1JZUzNvMzJkenZJU0lxaklwYlZYTkZqYWxPMzVmdkhVXy1NLTd6eVNoUmlEQ2hFTk5paFJLV0JRZlYyMVpLbkw3bmd2a3c4Tkp3Q1A3SUxWTnN1cUpMaFNCdXNpY1ZMajduM0N2VE5vOXJPWlhUNFRqekE3N2xaa0VwQldxWjJsMXVkZXlpQzE0SXNWOUhBMHZkM01Gb0hORUE5LWpocUJMWWJsZHctbENwZzRsOXdfNXV3ZXlhbDdRMk1YWHVSYTlBTGtscHhoNjRGYUFWV0pGQQ?oc=5",
+      "s": "Football Addict",
+      "d": "2026-12-08T09:49:29Z"
     },
     {
       "l": "CVL",
