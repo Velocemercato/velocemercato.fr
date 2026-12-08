@@ -605,10 +605,10 @@
    "sport": "basket",
    "dom": "Pacers",
    "ext": "Heat",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    14,
-    13
+    138,
+    110
    ]
   },
   {
@@ -618,10 +618,10 @@
    "sport": "hockey",
    "dom": "Lightning",
    "ext": "Blue Jackets",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    1
+    2,
+    3
    ]
   },
   {
@@ -631,10 +631,10 @@
    "sport": "hockey",
    "dom": "Rangers",
    "ext": "Devils",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    0
+    2,
+    9
    ]
   },
   {
@@ -644,10 +644,10 @@
    "sport": "basket",
    "dom": "Raptors",
    "ext": "Hornets",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    117,
+    111
    ]
   },
   {
@@ -657,10 +657,10 @@
    "sport": "basket",
    "dom": "Bulls",
    "ext": "Nets",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    91,
+    118
    ]
   },
   {
@@ -670,10 +670,10 @@
    "sport": "basket",
    "dom": "Pelicans",
    "ext": "Warriors",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    119,
+    120
    ]
   },
   {
@@ -683,10 +683,10 @@
    "sport": "nfl",
    "dom": "Seahawks",
    "ext": "Cowboys",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    36,
+    10
    ]
   },
   {
@@ -696,6 +696,19 @@
    "sport": "hockey",
    "dom": "Canucks",
    "ext": "Capitals",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": 575414,
+   "date": "2026-12-08T17:45:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Viking",
+   "ext": "Feyenoord",
    "statut": "TIMED",
    "score": [
     null,
@@ -716,64 +729,12 @@
    ]
   },
   {
-   "id": 575414,
-   "date": "2026-12-08T17:45:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Viking",
-   "ext": "Feyenoord",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575419,
+   "id": 575416,
    "date": "2026-12-08T20:00:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Roma",
-   "ext": "Sporting CP",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575415,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Barça",
-   "ext": "Man City",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575421,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "PAE AEK",
-   "ext": "Galatasaray",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575417,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Bayern",
-   "ext": "Slavia Praha",
+   "dom": "Aston Villa",
+   "ext": "PSG",
    "statut": "TIMED",
    "score": [
     null,
@@ -807,12 +768,51 @@
    ]
   },
   {
-   "id": 575416,
+   "id": 575421,
    "date": "2026-12-08T20:00:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "PSG",
+   "dom": "PAE AEK",
+   "ext": "Galatasaray",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575417,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Bayern",
+   "ext": "Slavia Praha",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575419,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Roma",
+   "ext": "Sporting CP",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575415,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Barça",
+   "ext": "Man City",
    "statut": "TIMED",
    "score": [
     null,
@@ -1028,6 +1028,6 @@
    ]
   }
  ],
- "maj": "2026-12-08T00:21:24Z",
- "verifie": "2026-12-08T00:21:24Z"
+ "maj": "2026-12-08T08:36:55Z",
+ "verifie": "2026-12-08T08:36:55Z"
 }
