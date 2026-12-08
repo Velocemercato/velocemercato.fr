@@ -618,10 +618,10 @@
    "sport": "hockey",
    "dom": "Lightning",
    "ext": "Blue Jackets",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -631,10 +631,10 @@
    "sport": "hockey",
    "dom": "Rangers",
    "ext": "Devils",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -729,19 +729,6 @@
    ]
   },
   {
-   "id": 575421,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "PAE AEK",
-   "ext": "Galatasaray",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 575417,
    "date": "2026-12-08T20:00:00Z",
    "comp": "Ligue des champions",
@@ -781,12 +768,12 @@
    ]
   },
   {
-   "id": 575416,
+   "id": 575421,
    "date": "2026-12-08T20:00:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "PSG",
+   "dom": "PAE AEK",
+   "ext": "Galatasaray",
    "statut": "TIMED",
    "score": [
     null,
@@ -813,6 +800,19 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "RB Leipzig",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575416,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Aston Villa",
+   "ext": "PSG",
    "statut": "TIMED",
    "score": [
     null,
@@ -1028,6 +1028,6 @@
    ]
   }
  ],
- "maj": "2026-12-08T00:05:32Z",
- "verifie": "2026-12-08T00:05:32Z"
+ "maj": "2026-12-08T00:09:30Z",
+ "verifie": "2026-12-08T00:09:30Z"
 }
