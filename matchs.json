@@ -180,6 +180,18 @@
   ]
  },
  {
+  "id": 575322,
+  "date": "2026-12-09T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "Stuttgart",
+  "exterieur": "Lille",
+  "statut": "IN_PLAY",
+  "score": [
+   0,
+   1
+  ]
+ },
+ {
   "id": 575290,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
@@ -199,7 +211,7 @@
   "exterieur": "Bodø/Glimt",
   "statut": "IN_PLAY",
   "score": [
-   2,
+   4,
    0
   ]
  },
@@ -216,18 +228,6 @@
   ]
  },
  {
-  "id": 575322,
-  "date": "2026-12-09T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "Stuttgart",
-  "exterieur": "Lille",
-  "statut": "IN_PLAY",
-  "score": [
-   0,
-   1
-  ]
- },
- {
   "id": 575295,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
@@ -235,7 +235,7 @@
   "exterieur": "Porto",
   "statut": "IN_PLAY",
   "score": [
-   0,
+   1,
    0
   ]
  },
@@ -247,8 +247,8 @@
   "exterieur": "Fenerbahçe",
   "statut": "IN_PLAY",
   "score": [
-   0,
-   1
+   1,
+   2
   ]
  },
  {
@@ -259,7 +259,7 @@
   "exterieur": "Inter",
   "statut": "IN_PLAY",
   "score": [
-   0,
+   1,
    1
   ]
  },
@@ -384,6 +384,18 @@
   ]
  },
  {
+  "id": 560691,
+  "date": "2026-12-12T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Fulham",
+  "exterieur": "Brentford",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
   "id": 560690,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
@@ -401,18 +413,6 @@
   "competition": "Premier League",
   "domicile": "Ipswich Town",
   "exterieur": "Newcastle",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 560691,
-  "date": "2026-12-12T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Fulham",
-  "exterieur": "Brentford",
   "statut": "TIMED",
   "score": [
    null,
@@ -456,6 +456,18 @@
   ]
  },
  {
+  "id": 560689,
+  "date": "2026-12-12T17:30:00Z",
+  "competition": "Premier League",
+  "domicile": "Man City",
+  "exterieur": "Chelsea",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
   "id": 565892,
   "date": "2026-12-12T17:30:00Z",
   "competition": "Bundesliga",
@@ -473,18 +485,6 @@
   "competition": "Liga",
   "domicile": "Málaga",
   "exterieur": "Barça",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 560689,
-  "date": "2026-12-12T17:30:00Z",
-  "competition": "Premier League",
-  "domicile": "Man City",
-  "exterieur": "Chelsea",
   "statut": "TIMED",
   "score": [
    null,
@@ -588,11 +588,11 @@
   ]
  },
  {
-  "id": 558495,
+  "id": 560685,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Serie A",
-  "domicile": "Inter",
-  "exterieur": "Torino",
+  "competition": "Premier League",
+  "domicile": "Brighton Hove",
+  "exterieur": "Everton",
   "statut": "TIMED",
   "score": [
    null,
@@ -600,11 +600,11 @@
   ]
  },
  {
-  "id": 560682,
+  "id": 558495,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Sunderland",
-  "exterieur": "Nottingham",
+  "competition": "Serie A",
+  "domicile": "Inter",
+  "exterieur": "Torino",
   "statut": "TIMED",
   "score": [
    null,
@@ -624,11 +624,11 @@
   ]
  },
  {
-  "id": 560688,
+  "id": 560682,
   "date": "2026-12-13T14:00:00Z",
   "competition": "Premier League",
-  "domicile": "Arsenal",
-  "exterieur": "Bournemouth",
+  "domicile": "Sunderland",
+  "exterieur": "Nottingham",
   "statut": "TIMED",
   "score": [
    null,
@@ -636,11 +636,11 @@
   ]
  },
  {
-  "id": 560685,
+  "id": 560688,
   "date": "2026-12-13T14:00:00Z",
   "competition": "Premier League",
-  "domicile": "Brighton Hove",
-  "exterieur": "Everton",
+  "domicile": "Arsenal",
+  "exterieur": "Bournemouth",
   "statut": "TIMED",
   "score": [
    null,
