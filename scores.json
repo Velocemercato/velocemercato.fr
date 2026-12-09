@@ -378,19 +378,6 @@
    ]
   },
   {
-   "id": 575414,
-   "date": "2026-12-08T17:45:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Viking",
-   "ext": "Feyenoord",
-   "statut": "FINISHED",
-   "score": [
-    3,
-    2
-   ]
-  },
-  {
    "id": 575413,
    "date": "2026-12-08T17:45:00Z",
    "comp": "Ligue des champions",
@@ -404,55 +391,16 @@
    ]
   },
   {
-   "id": 575420,
-   "date": "2026-12-08T20:00:00Z",
+   "id": 575414,
+   "date": "2026-12-08T17:45:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Man United",
-   "ext": "RB Leipzig",
+   "dom": "Viking",
+   "ext": "Feyenoord",
    "statut": "FINISHED",
    "score": [
-    1,
-    1
-   ]
-  },
-  {
-   "id": 575416,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "PSG",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
-   ]
-  },
-  {
-   "id": 575418,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Napoli",
-   "ext": "Club Brugge",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
-   "id": 575419,
-   "date": "2026-12-08T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Roma",
-   "ext": "Sporting CP",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    0
+    3,
+    2
    ]
   },
   {
@@ -492,6 +440,58 @@
    "score": [
     3,
     5
+   ]
+  },
+  {
+   "id": 575419,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Roma",
+   "ext": "Sporting CP",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 575420,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Man United",
+   "ext": "RB Leipzig",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 575416,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Aston Villa",
+   "ext": "PSG",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 575418,
+   "date": "2026-12-08T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Napoli",
+   "ext": "Club Brugge",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
    ]
   },
   {
@@ -651,12 +651,12 @@
    ]
   },
   {
-   "id": 575422,
+   "id": 575423,
    "date": "2026-12-09T17:45:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Real Betis",
-   "ext": "Como 1907",
+   "dom": "Sl. Bratislava",
+   "ext": "Shaktar",
    "statut": "TIMED",
    "score": [
     null,
@@ -664,12 +664,12 @@
    ]
   },
   {
-   "id": 575423,
+   "id": 575422,
    "date": "2026-12-09T17:45:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "Sl. Bratislava",
-   "ext": "Shaktar",
+   "dom": "Real Betis",
+   "ext": "Como 1907",
    "statut": "TIMED",
    "score": [
     null,
@@ -690,12 +690,38 @@
    ]
   },
   {
-   "id": 575315,
+   "id": 575317,
    "date": "2026-12-09T20:00:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "RC Lens",
-   "ext": "Bodø/Glimt",
+   "dom": "LASK",
+   "ext": "Fenerbahçe",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575286,
+   "date": "2026-12-09T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Dortmund",
+   "ext": "Inter",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 575295,
+   "date": "2026-12-09T20:00:00Z",
+   "comp": "Ligue des champions",
+   "sport": "foot",
+   "dom": "Liverpool",
+   "ext": "Porto",
    "statut": "TIMED",
    "score": [
     null,
@@ -742,38 +768,12 @@
    ]
   },
   {
-   "id": 575317,
+   "id": 575315,
    "date": "2026-12-09T20:00:00Z",
    "comp": "Ligue des champions",
    "sport": "foot",
-   "dom": "LASK",
-   "ext": "Fenerbahçe",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575286,
-   "date": "2026-12-09T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Dortmund",
-   "ext": "Inter",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 575295,
-   "date": "2026-12-09T20:00:00Z",
-   "comp": "Ligue des champions",
-   "sport": "foot",
-   "dom": "Liverpool",
-   "ext": "Porto",
+   "dom": "RC Lens",
+   "ext": "Bodø/Glimt",
    "statut": "TIMED",
    "score": [
     null,
@@ -1340,6 +1340,6 @@
    ]
   }
  ],
- "maj": "2026-12-09T06:47:47Z",
- "verifie": "2026-12-09T06:47:47Z"
+ "maj": "2026-12-09T06:51:43Z",
+ "verifie": "2026-12-09T06:51:43Z"
 }
