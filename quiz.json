@@ -1,65 +1,80 @@
 {
- "id": "2026-12-08-19",
- "date": "2026-12-08T19:52:30+01:00",
+ "id": "2026-12-09-22",
+ "date": "2026-12-09T22:27:03+01:00",
  "questions": [
   {
-   "q": "Quel club a remporté 5-2 face à Stuttgart en Bundesliga ?",
+   "q": "Combien de matchs de suspension Mathieu Louis-Jean a-t-il écopés selon la Commission de discipline de la LFP ?",
    "choix": [
-    "Elversberg",
-    "Bayern Munich",
-    "Borussia Dortmund",
-    "Eintracht Francfort"
+    "Deux matchs",
+    "Quatre matchs",
+    "Six matchs",
+    "Trois matchs"
    ],
-   "bonne": 0,
-   "explication": "Selon Foot Mercato, Elversberg a battu Stuttgart 5-2.",
+   "bonne": 1,
+   "explication": "La Commission l'a sanctionné de quatre matchs de suspension ferme, dont deux par révocation du sursis.",
    "source": {
-    "titre": "Bundesliga : Elversberg, promu à l'effectif modeste, surprend avec un 5-2 contre Stuttgart",
-    "id": "rss-v2-f0a1bcf1df0b02ec96cfb3"
+    "titre": "L1 : Mathieu Louis-Jean suspendu quatre matchs et amendé de 3 000 euros",
+    "id": "rss-v2-2791db55147781ff532ba1"
    }
   },
   {
-   "q": "Quel est le score du match Barcelone-Liga contre le Celta de Vigo ?",
+   "q": "Quel est le montant de l'amende infligée à Mathieu Louis-Jean ?",
    "choix": [
-    "4-1",
-    "3-1",
-    "2-0",
-    "5-0"
+    "1 500 euros",
+    "3 000 euros",
+    "5 000 euros",
+    "10 000 euros"
    ],
-   "bonne": 0,
-   "explication": "Le Barça a battu le Celta de Vigo 4-1 samedi en Liga.",
+   "bonne": 1,
+   "explication": "Une amende de 3 000 euros a été prononcée à son encontre, selon Foot Mercato.",
    "source": {
-    "titre": "Barcelone-Manchester City : les Catalans favoris au Camp Nou, sans Yamal ni Pedri",
-    "id": "rss-v2-fbcbb7c99d2c79c60c0b43"
+    "titre": "L1 : Mathieu Louis-Jean suspendu quatre matchs et amendé de 3 000 euros",
+    "id": "rss-v2-2791db55147781ff532ba1"
    }
   },
   {
-   "q": "Quel est le montant de la clause libératoire de Nico Williams ?",
+   "q": "Combien de buts Romelu Lukaku a-t-il marqués avec Fenerbahçe ?",
    "choix": [
-    "95 millions d'euros",
-    "70 millions d'euros",
-    "120 millions d'euros",
-    "50 millions d'euros"
+    "Aucun but",
+    "Un but",
+    "Trois buts",
+    "Cinq buts"
    ],
-   "bonne": 0,
-   "explication": "Sous contrat jusqu'en 2035, Nico Williams dispose d'une clause libératoire de 95 millions d'euros.",
+   "bonne": 1,
+   "explication": "Le média précise que l'attaquant compte un but et trois passes décisives en 20 matchs.",
    "source": {
-    "titre": "Nico Williams : Edin Terzić écarte un départ de l'Athletic vers le PSG",
-    "id": "rss-v2-b32f2fa508d9ed65ccee19"
+    "titre": "Fenerbahçe : Romelu Lukaku serait déjà sur le départ selon Foot Mercato",
+    "id": "rss-v2-fcc566c6feef89c8cfa35e"
    }
   },
   {
-   "q": "Quel média a rapporté l'entrée en vigueur d'une semi-liberté pour Robinho ?",
+   "q": "Quel âge avait Dani Alves lorsqu'il a été acquitté définitivement ?",
    "choix": [
-    "RMC Sport",
-    "L'Équipe",
-    "BBC Sport",
-    "Foot Amateur"
+    "38 ans",
+    "41 ans",
+    "43 ans",
+    "45 ans"
    ],
-   "bonne": 0,
-   "explication": "La décision de semi-liberté pour Robinho est rapportée par RMC Sport, citant Globo Esporte.",
+   "bonne": 2,
+   "explication": "L'ancien latéral, âgé de 43 ans, voit son acquittement confirmé par la Cour suprême.",
    "source": {
-    "titre": "Robinho remis en semi-liberté au Brésil après sa condamnation pour viol",
-    "id": "rss-v2-e2e9bef3fee4ff2ef22164"
+    "titre": "Dani Alves définitivement acquitté dans son affaire d’agression sexuelle",
+    "id": "rss-v2-7d95360a62b4ae98c0891e"
+   }
+  },
+  {
+   "q": "Quel est le nom de la compétition dans laquelle l'OM accueille le Celta de Vigo ?",
+   "choix": [
+    "Ligue des champions",
+    "Ligue Europa",
+    "Ligue Europa Conference",
+    "Coupe de France"
+   ],
+   "bonne": 1,
+   "explication": "L'OM accueille le Celta de Vigo jeudi au Vélodrome pour la sixième journée de la phase de ligue de Ligue Europa.",
+   "source": {
+    "titre": "OM-Celta Vigo : Genesio et Weah en conférence de presse à la veille de Ligue Europa",
+    "id": "rss-v2-a516b5cc7ead1cd3c55b79"
    }
   }
  ]
