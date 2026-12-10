@@ -24,18 +24,6 @@
   ]
  },
  {
-  "id": 575415,
-  "date": "2026-12-08T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "Barça",
-  "exterieur": "Man City",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   1
-  ]
- },
- {
   "id": 575421,
   "date": "2026-12-08T20:00:00Z",
   "competition": "Ligue des champions",
@@ -72,14 +60,14 @@
   ]
  },
  {
-  "id": 575420,
+  "id": 575415,
   "date": "2026-12-08T20:00:00Z",
   "competition": "Ligue des champions",
-  "domicile": "Man United",
-  "exterieur": "RB Leipzig",
+  "domicile": "Barça",
+  "exterieur": "Man City",
   "statut": "FINISHED",
   "score": [
-   1,
+   2,
    1
   ]
  },
@@ -104,6 +92,18 @@
   "statut": "FINISHED",
   "score": [
    2,
+   1
+  ]
+ },
+ {
+  "id": 575420,
+  "date": "2026-12-08T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "Man United",
+  "exterieur": "RB Leipzig",
+  "statut": "FINISHED",
+  "score": [
+   1,
    1
   ]
  },
@@ -180,18 +180,6 @@
   ]
  },
  {
-  "id": 575315,
-  "date": "2026-12-09T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "RC Lens",
-  "exterieur": "Bodø/Glimt",
-  "statut": "FINISHED",
-  "score": [
-   4,
-   0
-  ]
- },
- {
   "id": 575280,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
@@ -225,6 +213,18 @@
   "score": [
    1,
    1
+  ]
+ },
+ {
+  "id": 575315,
+  "date": "2026-12-09T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "RC Lens",
+  "exterieur": "Bodø/Glimt",
+  "statut": "FINISHED",
+  "score": [
+   4,
+   0
   ]
  },
  {
@@ -360,11 +360,11 @@
   ]
  },
  {
-  "id": 560690,
+  "id": 560686,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Leeds United",
+  "domicile": "Ipswich Town",
+  "exterieur": "Newcastle",
   "statut": "TIMED",
   "score": [
    null,
@@ -372,11 +372,11 @@
   ]
  },
  {
-  "id": 560686,
+  "id": 560690,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Ipswich Town",
-  "exterieur": "Newcastle",
+  "domicile": "Liverpool",
+  "exterieur": "Leeds United",
   "statut": "TIMED",
   "score": [
    null,
