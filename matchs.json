@@ -72,18 +72,6 @@
   ]
  },
  {
-  "id": 575420,
-  "date": "2026-12-08T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "Man United",
-  "exterieur": "RB Leipzig",
-  "statut": "FINISHED",
-  "score": [
-   1,
-   1
-  ]
- },
- {
   "id": 575416,
   "date": "2026-12-08T20:00:00Z",
   "competition": "Ligue des champions",
@@ -104,6 +92,18 @@
   "statut": "FINISHED",
   "score": [
    2,
+   1
+  ]
+ },
+ {
+  "id": 575420,
+  "date": "2026-12-08T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "Man United",
+  "exterieur": "RB Leipzig",
+  "statut": "FINISHED",
+  "score": [
+   1,
    1
   ]
  },
@@ -312,18 +312,6 @@
   ]
  },
  {
-  "id": 565890,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "1. FC Köln",
-  "exterieur": "RB Leipzig",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 565886,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -348,11 +336,23 @@
   ]
  },
  {
-  "id": 560691,
+  "id": 565890,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "1. FC Köln",
+  "exterieur": "RB Leipzig",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560690,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Fulham",
-  "exterieur": "Brentford",
+  "domicile": "Liverpool",
+  "exterieur": "Leeds United",
   "statut": "TIMED",
   "score": [
    null,
@@ -372,11 +372,11 @@
   ]
  },
  {
-  "id": 560690,
+  "id": 560691,
   "date": "2026-12-12T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Leeds United",
+  "domicile": "Fulham",
+  "exterieur": "Brentford",
   "statut": "TIMED",
   "score": [
    null,
@@ -552,11 +552,11 @@
   ]
  },
  {
-  "id": 559601,
+  "id": 560688,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Lorient",
-  "exterieur": "Lille",
+  "competition": "Premier League",
+  "domicile": "Arsenal",
+  "exterieur": "Bournemouth",
   "statut": "TIMED",
   "score": [
    null,
@@ -576,11 +576,11 @@
   ]
  },
  {
-  "id": 558495,
+  "id": 559601,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Serie A",
-  "domicile": "Inter",
-  "exterieur": "Torino",
+  "competition": "Ligue 1",
+  "domicile": "Lorient",
+  "exterieur": "Lille",
   "statut": "TIMED",
   "score": [
    null,
@@ -588,11 +588,11 @@
   ]
  },
  {
-  "id": 560688,
+  "id": 558495,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Arsenal",
-  "exterieur": "Bournemouth",
+  "competition": "Serie A",
+  "domicile": "Inter",
+  "exterieur": "Torino",
   "statut": "TIMED",
   "score": [
    null,
