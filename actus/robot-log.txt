@@ -1,41 +1,39 @@
-Passage actus du 2026-12-11 09:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-11 10:00 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 21 articles conservés et 16 flashs existants.
+Départ : 22 articles conservés et 17 flashs existants.
 RSS franceinfo / FRANCE : 30 actualités récentes.
-RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS franceinfo / SANTE : 9 actualités récentes.
 RSS franceinfo / POLITIQUE : 20 actualités récentes.
-RSS franceinfo / TECH : 12 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 19 actualités récentes.
+RSS franceinfo / SANTE : 9 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
 RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS franceinfo / TECH : 13 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 19 actualités récentes.
 RSS France 24 / INTERNATIONAL : 22 actualités récentes.
-RSS RFI / INTERNATIONAL : 23 actualités récentes.
 RSS 20 Minutes / FRANCE : 23 actualités récentes.
 RSS BBC News / INTERNATIONAL : 9 actualités récentes.
 RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS Ouest-France / REGIONS : 10 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 5 actualités récentes.
-267 titres collectés, 133 nouveaux liens, quota 1.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+268 titres collectés, 139 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : France 24 - Coupes d’Europe : quatre clubs français invaincus jeudi, la France consolide sa 5e place à
-Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=1
-Publié : 1 brèves (total 22). Flash : 17.
---- Papiers Sans Galère ---
-Départ : 3 articles conservés et 1 flashs existants.
-RSS franceinfo / LOGEMENT : 18 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / IMPOTS : 4 actualités récentes.
-RSS franceinfo / RETRAITE : 16 actualités récentes.
-RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
-98 titres collectés, 7 nouveaux liens, quota 1.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
-  warnings.warn(
-Brève prête : franceinfo - Premier emploi stable : les jeunes y accèdent plus tard qu'avant, selon franceinfo
+Brève prête : Euronews - UN Tourism dévoile la liste 2026 des meilleurs villages touristiques, dont 18 en Europe
 Bilan : brèves_rédigées=1
-Publié : 1 brèves (total 4). Flash : 2.
+Publié : 1 brèves (total 23). Flash : 18.
+--- Papiers Sans Galère ---
+Départ : 4 articles conservés et 2 flashs existants.
+RSS franceinfo / IMPOTS : 4 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / RETRAITE : 16 actualités récentes.
+RSS franceinfo / LOGEMENT : 18 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+98 titres collectés, 8 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Brève prête : franceinfo - À Kyoto, les bus seront moins chers pour les habitants et plus chers pour les touristes
+Bilan : brèves_rédigées=1, non_pertinent=2
+Publié : 1 brèves (total 5). Flash : 3.
