@@ -36,18 +36,6 @@
   ]
  },
  {
-  "id": 575280,
-  "date": "2026-12-09T20:00:00Z",
-  "competition": "Ligue des champions",
-  "domicile": "Arsenal",
-  "exterieur": "Real Madrid",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   4
-  ]
- },
- {
   "id": 575322,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
@@ -84,15 +72,15 @@
   ]
  },
  {
-  "id": 575317,
+  "id": 575280,
   "date": "2026-12-09T20:00:00Z",
   "competition": "Ligue des champions",
-  "domicile": "LASK",
-  "exterieur": "Fenerbahçe",
+  "domicile": "Arsenal",
+  "exterieur": "Real Madrid",
   "statut": "FINISHED",
   "score": [
    2,
-   2
+   4
   ]
  },
  {
@@ -120,6 +108,18 @@
   ]
  },
  {
+  "id": 575317,
+  "date": "2026-12-09T20:00:00Z",
+  "competition": "Ligue des champions",
+  "domicile": "LASK",
+  "exterieur": "Fenerbahçe",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   2
+  ]
+ },
+ {
   "id": 565888,
   "date": "2026-12-11T19:30:00Z",
   "competition": "Bundesliga",
@@ -128,19 +128,7 @@
   "statut": "IN_PLAY",
   "score": [
    0,
-   0
-  ]
- },
- {
-  "id": 559602,
-  "date": "2026-12-11T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Auxerre",
-  "exterieur": "Toulouse",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
+   2
   ]
  },
  {
@@ -149,10 +137,22 @@
   "competition": "Serie A",
   "domicile": "Udinese",
   "exterieur": "Frosinone",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   1
+  ]
+ },
+ {
+  "id": 559602,
+  "date": "2026-12-11T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Auxerre",
+  "exterieur": "Toulouse",
+  "statut": "IN_PLAY",
+  "score": [
+   0,
+   0
   ]
  },
  {
@@ -204,18 +204,6 @@
   ]
  },
  {
-  "id": 565884,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "SC Paderborn",
-  "exterieur": "Elversberg",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 565890,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -240,11 +228,11 @@
   ]
  },
  {
-  "id": 560686,
-  "date": "2026-12-12T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Ipswich Town",
-  "exterieur": "Newcastle",
+  "id": 565884,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "SC Paderborn",
+  "exterieur": "Elversberg",
   "statut": "TIMED",
   "score": [
    null,
@@ -257,6 +245,18 @@
   "competition": "Premier League",
   "domicile": "Liverpool",
   "exterieur": "Leeds United",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560686,
+  "date": "2026-12-12T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Ipswich Town",
+  "exterieur": "Newcastle",
   "statut": "TIMED",
   "score": [
    null,
@@ -360,18 +360,6 @@
   ]
  },
  {
-  "id": 559597,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Angers SCO",
-  "exterieur": "Strasbourg",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 559599,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Ligue 1",
@@ -401,6 +389,18 @@
   "competition": "Ligue 1",
   "domicile": "Nice",
   "exterieur": "RC Lens",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 559597,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Angers SCO",
+  "exterieur": "Strasbourg",
   "statut": "TIMED",
   "score": [
    null,
@@ -480,11 +480,11 @@
   ]
  },
  {
-  "id": 559601,
+  "id": 560685,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Lorient",
-  "exterieur": "Lille",
+  "competition": "Premier League",
+  "domicile": "Brighton Hove",
+  "exterieur": "Everton",
   "statut": "TIMED",
   "score": [
    null,
@@ -492,11 +492,11 @@
   ]
  },
  {
-  "id": 560685,
+  "id": 559601,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Brighton Hove",
-  "exterieur": "Everton",
+  "competition": "Ligue 1",
+  "domicile": "Lorient",
+  "exterieur": "Lille",
   "statut": "TIMED",
   "score": [
    null,
