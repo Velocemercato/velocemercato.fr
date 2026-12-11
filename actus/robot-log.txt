@@ -1,9 +1,40 @@
-Passage actus du 2026-12-11 14:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-11 15:00 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
 Départ : 29 articles conservés et 24 flashs existants.
-Limite de 36 brèves par jour atteinte, aucune nouvelle publication.
+RSS franceinfo / SANTE : 12 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
+RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 19 actualités récentes.
+RSS inaccessible France 24 : HTTPError - HTTP Error 403: Forbidden
+RSS franceinfo / FRANCE : 32 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+RSS franceinfo / TECH : 9 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+RSS 20 Minutes / FRANCE : 25 actualités récentes.
+RSS BBC News / INTERNATIONAL : 8 actualités récentes.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS The Guardian / INTERNATIONAL : 5 actualités récentes.
+248 titres collectés, 172 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Laurence Fournier Beaudry et Guillaume Cizeron remportent la finale du Grand Prix ISU à Ch
+Bilan : brèves_rédigées=1, non_pertinent=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=2, sujet_deja_traite=1
+Publié : 1 brèves (total 30). Flash : 25.
 --- Papiers Sans Galère ---
 Départ : 6 articles conservés et 4 flashs existants.
-Limite de 6 brèves par jour atteinte, aucune nouvelle publication.
+RSS franceinfo / LOGEMENT : 17 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / IMPOTS : 3 actualités récentes.
+RSS franceinfo / RETRAITE : 19 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+99 titres collectés, 15 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Brève prête : franceinfo - Retraités : l'abattement fiscal plafonné à 1 000 euros, avec une protection pour les non-i
+Bilan : brèves_rédigées=1
+Publié : 1 brèves (total 7). Flash : 5.
