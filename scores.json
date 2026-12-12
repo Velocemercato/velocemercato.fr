@@ -534,19 +534,6 @@
    ]
   },
   {
-   "id": 565886,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Stuttgart",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 565887,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
@@ -586,6 +573,32 @@
    ]
   },
   {
+   "id": 565886,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Stuttgart",
+   "ext": "Union Berlin",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 560691,
+   "date": "2026-12-12T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
    "id": 560686,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
@@ -609,19 +622,6 @@
    "score": [
     0,
     0
-   ]
-  },
-  {
-   "id": 560691,
-   "date": "2026-12-12T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brentford",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
    ]
   },
   {
@@ -729,12 +729,12 @@
    ]
   },
   {
-   "id": 559597,
+   "id": 559598,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Angers SCO",
-   "ext": "Strasbourg",
+   "dom": "Brest",
+   "ext": "Troyes",
    "statut": "TIMED",
    "score": [
     null,
@@ -768,12 +768,12 @@
    ]
   },
   {
-   "id": 559598,
+   "id": 559597,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Brest",
-   "ext": "Troyes",
+   "dom": "Angers SCO",
+   "ext": "Strasbourg",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T18:50:38Z",
- "verifie": "2026-12-12T18:50:38Z"
+ "maj": "2026-12-12T18:54:33Z",
+ "verifie": "2026-12-12T18:54:33Z"
 }
