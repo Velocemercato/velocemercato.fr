@@ -490,8 +490,8 @@
    "ext": "Spurs",
    "statut": "IN_PLAY",
    "score": [
-    90,
-    78
+    92,
+    84
    ]
   },
   {
@@ -534,12 +534,12 @@
    ]
   },
   {
-   "id": 565886,
+   "id": 565887,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Stuttgart",
-   "ext": "Union Berlin",
+   "dom": "Dortmund",
+   "ext": "Augsburg",
    "statut": "TIMED",
    "score": [
     null,
@@ -573,12 +573,12 @@
    ]
   },
   {
-   "id": 565887,
+   "id": 565886,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Dortmund",
-   "ext": "Augsburg",
+   "dom": "Stuttgart",
+   "ext": "Union Berlin",
    "statut": "TIMED",
    "score": [
     null,
@@ -586,12 +586,12 @@
    ]
   },
   {
-   "id": 560690,
+   "id": 560691,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Liverpool",
-   "ext": "Leeds United",
+   "dom": "Fulham",
+   "ext": "Brentford",
    "statut": "TIMED",
    "score": [
     null,
@@ -612,12 +612,12 @@
    ]
   },
   {
-   "id": 560691,
+   "id": 560690,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brentford",
+   "dom": "Liverpool",
+   "ext": "Leeds United",
    "statut": "TIMED",
    "score": [
     null,
@@ -729,6 +729,19 @@
    ]
   },
   {
+   "id": 559598,
+   "date": "2026-12-12T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Brest",
+   "ext": "Troyes",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 559599,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
@@ -761,19 +774,6 @@
    "sport": "foot",
    "dom": "Angers SCO",
    "ext": "Strasbourg",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559598,
-   "date": "2026-12-12T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Brest",
-   "ext": "Troyes",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T03:29:57Z",
- "verifie": "2026-12-12T03:29:57Z"
+ "maj": "2026-12-12T03:33:51Z",
+ "verifie": "2026-12-12T03:33:51Z"
 }
