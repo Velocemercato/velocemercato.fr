@@ -1,21 +1,40 @@
-Passage actus du 2026-12-12 00:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-12 01:00 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
 Départ : 46 articles conservés et 41 flashs existants.
-Limite de 36 brèves par jour atteinte, aucune nouvelle publication.
---- Papiers Sans Galère ---
-Départ : 9 articles conservés et 7 flashs existants.
-RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
-RSS franceinfo / LOGEMENT : 16 actualités récentes.
-RSS franceinfo / IMPOTS : 3 actualités récentes.
-RSS franceinfo / RETRAITE : 19 actualités récentes.
-98 titres collectés, 13 nouveaux liens, quota 1.
+RSS franceinfo / FRANCE : 25 actualités récentes.
+RSS franceinfo / POLITIQUE : 19 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+RSS franceinfo / TECH : 9 actualités récentes.
+RSS franceinfo / SANTE : 14 actualités récentes.
+RSS France 24 / INTERNATIONAL : 23 actualités récentes.
+RSS 20 Minutes / FRANCE : 26 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+RSS BBC News / INTERNATIONAL : 3 actualités récentes.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS The Guardian / INTERNATIONAL : 4 actualités récentes.
+261 titres collectés, 173 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : franceinfo - Travailler 36 heures par semaine pour une retraite plus élevée : une proposition de député
-Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=1
-Publié : 1 brèves (total 10). Flash : 8.
+Claude indisponible (Ouest-France) : HTTP 403
+Brève prête : RFI - « Wildwood, la prophétie de la forêt » : un film d'animation entièrement en marionnettes s
+Bilan : brèves_rédigées=1, non_pertinent=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=2
+Publié : 1 brèves (total 47). Flash : 42.
+--- Papiers Sans Galère ---
+Départ : 10 articles conservés et 8 flashs existants.
+RSS franceinfo / LOGEMENT : 16 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / IMPOTS : 3 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / RETRAITE : 19 actualités récentes.
+98 titres collectés, 11 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Brève prête : franceinfo - Belgique : une vignette automobile payante bientôt instaurée, y compris pour les Français
+Bilan : brèves_rédigées=1, source_inaccessible_ou_trop_courte=1
+Publié : 1 brèves (total 11). Flash : 9.
