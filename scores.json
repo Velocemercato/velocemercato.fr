@@ -490,8 +490,8 @@
    "ext": "Spurs",
    "statut": "IN_PLAY",
    "score": [
-    71,
-    63
+    73,
+    68
    ]
   },
   {
@@ -501,10 +501,10 @@
    "sport": "hockey",
    "dom": "Sharks",
    "ext": "Kings",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -527,6 +527,32 @@
    "sport": "foot",
    "dom": "Cagliari",
    "ext": "Venezia FC",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565886,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Stuttgart",
+   "ext": "Union Berlin",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565884,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "SC Paderborn",
+   "ext": "Elversberg",
    "statut": "TIMED",
    "score": [
     null,
@@ -560,45 +586,6 @@
    ]
   },
   {
-   "id": 565884,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Elversberg",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565886,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Stuttgart",
-   "ext": "Union Berlin",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560691,
-   "date": "2026-12-12T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brentford",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560686,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
@@ -618,6 +605,19 @@
    "sport": "foot",
    "dom": "Liverpool",
    "ext": "Leeds United",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560691,
+   "date": "2026-12-12T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brentford",
    "statut": "TIMED",
    "score": [
     null,
@@ -729,12 +729,12 @@
    ]
   },
   {
-   "id": 559598,
+   "id": 559597,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Brest",
-   "ext": "Troyes",
+   "dom": "Angers SCO",
+   "ext": "Strasbourg",
    "statut": "TIMED",
    "score": [
     null,
@@ -768,12 +768,12 @@
    ]
   },
   {
-   "id": 559597,
+   "id": 559598,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Angers SCO",
-   "ext": "Strasbourg",
+   "dom": "Brest",
+   "ext": "Troyes",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T03:06:31Z",
- "verifie": "2026-12-12T03:06:31Z"
+ "maj": "2026-12-12T03:10:25Z",
+ "verifie": "2026-12-12T03:10:25Z"
 }
