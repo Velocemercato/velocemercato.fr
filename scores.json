@@ -490,8 +490,8 @@
    "ext": "Spurs",
    "statut": "IN_PLAY",
    "score": [
-    84,
-    73
+    90,
+    78
    ]
   },
   {
@@ -527,6 +527,19 @@
    "sport": "foot",
    "dom": "Cagliari",
    "ext": "Venezia FC",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565886,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Stuttgart",
+   "ext": "Union Berlin",
    "statut": "TIMED",
    "score": [
     null,
@@ -573,32 +586,6 @@
    ]
   },
   {
-   "id": 565886,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Stuttgart",
-   "ext": "Union Berlin",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560691,
-   "date": "2026-12-12T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brentford",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560690,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
@@ -618,6 +605,19 @@
    "sport": "foot",
    "dom": "Ipswich Town",
    "ext": "Newcastle",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560691,
+   "date": "2026-12-12T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brentford",
    "statut": "TIMED",
    "score": [
     null,
@@ -729,19 +729,6 @@
    ]
   },
   {
-   "id": 559598,
-   "date": "2026-12-12T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Brest",
-   "ext": "Troyes",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 559599,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
@@ -774,6 +761,19 @@
    "sport": "foot",
    "dom": "Angers SCO",
    "ext": "Strasbourg",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559598,
+   "date": "2026-12-12T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Brest",
+   "ext": "Troyes",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T03:26:03Z",
- "verifie": "2026-12-12T03:26:03Z"
+ "maj": "2026-12-12T03:29:57Z",
+ "verifie": "2026-12-12T03:29:57Z"
 }
