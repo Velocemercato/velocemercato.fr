@@ -1,40 +1,39 @@
-Passage actus du 2026-12-12 13:00 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-12 13:30 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 28 articles conservés et 20 flashs existants.
-RSS franceinfo / FRANCE : 30 actualités récentes.
-RSS franceinfo / POLITIQUE : 19 actualités récentes.
+Départ : 29 articles conservés et 21 flashs existants.
 RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS franceinfo / POLITIQUE : 19 actualités récentes.
+RSS franceinfo / FRANCE : 30 actualités récentes.
 RSS franceinfo / SANTE : 15 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS 20 Minutes / FRANCE : 19 actualités récentes.
-RSS RFI / INTERNATIONAL : 23 actualités récentes.
 RSS France 24 / INTERNATIONAL : 24 actualités récentes.
-RSS Euronews / INTERNATIONAL : 35 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+RSS 20 Minutes / FRANCE : 19 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
 RSS BBC News / INTERNATIONAL : 4 actualités récentes.
 RSS franceinfo / TECH : 4 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 4 actualités récentes.
+RSS Euronews / INTERNATIONAL : 31 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
-247 titres collectés, 128 nouveaux liens, quota 1.
+RSS The Guardian / INTERNATIONAL : 3 actualités récentes.
+242 titres collectés, 123 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Claude indisponible (Ouest-France) : HTTP 403
-Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : franceinfo - Explosions dans une usine d'explosifs en Serbie : au moins sept morts et environ 1 300 ble
-Bilan : brèves_rédigées=1, non_pertinent=1, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=2
-Publié : 1 brèves (total 29). Flash : 21.
+Brève prête : RFI - États-Unis : un shutdown évité, sans aide aux sinistrés climatiques
+Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=1
+Publié : 1 brèves (total 30). Flash : 22.
 --- Papiers Sans Galère ---
 Départ : 2 articles conservés et 2 flashs existants.
-RSS franceinfo / JUSTICE : 20 actualités récentes.
 RSS franceinfo / LOGEMENT : 15 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
 RSS franceinfo / RETRAITE : 19 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / IMPOTS : 3 actualités récentes.
-97 titres collectés, 1 nouveaux liens, quota 1.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+97 titres collectés, 2 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : source_inaccessible_ou_trop_courte=1
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+Brève prête : franceinfo - Taxe foncière 2027 : une hausse moyenne d'au moins 3,1 %, parfois bien plus
+Bilan : brèves_rédigées=1
+Publié : 1 brèves (total 3). Flash : 3.
