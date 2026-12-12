@@ -1,18 +1,18 @@
-Passage du 2026-12-12 13:40 UTC (workflow_dispatch)
+Passage du 2026-12-12 14:00 UTC (workflow_dispatch)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Nettoyage : 0 breves vides retirees, 25 gardees.
+Nettoyage : 0 breves vides retirees, 26 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 25 articles conservés et 24 flashs existants.
+Départ : 26 articles conservés et 25 flashs existants.
 RSS Foot National / NATIONAL : 3 actualités récentes.
 RSS Foot National / NATIONAL : 11 actualités récentes.
 RSS Foot National / LIGUE_2 : 15 actualités récentes.
-RSS RMC Sport / FRANCE : 26 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 14 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 12 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 2 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 26 actualités récentes.
+RSS RMC Sport / FRANCE : 26 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 44 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 26 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 2 actualités récentes.
 RSS BBC Sport / FEMININ : 5 actualités récentes.
 RSS RMC Sport / BLEUS : 5 actualités récentes.
@@ -26,14 +26,13 @@ RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS Foot National / LIGUE_1 : 7 actualités récentes.
 RSS Foot01 / FRANCE : 43 actualités récentes.
-218 titres collectés, 28 nouveaux liens, quota 2.
+216 titres collectés, 28 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : RMC Sport - OM : Genesio fait le point sur Hojbjerg, incertain pour le choc contre Lyon
-Bilan : brèves_rédigées=1, source_inaccessible_ou_trop_courte=24, sujet_deja_traite=3
-Publié : 1 brèves (total 26). Flash : 25.
+Bilan : non_pertinent=1, source_inaccessible_ou_trop_courte=24, sujet_deja_traite=3
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Accueil VM : actualités inchangées.
 Pages : 26 brèves avec leur propre page, sitemap à jour.
 Agenda : 51 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 2 vidéos de buts gardées.
@@ -45,24 +44,24 @@ LaLiga : 15 vidéos lues, 5 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 8 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 1 vidéos de buts gardées.
 Vidéos publiées : 0.
-Fil express : actus 200, foot 127, gaming 43
-macommune.info  : 24 titres
+Fil express : actus 200, foot 134, gaming 44
 L'Est Républicain haute-saone : 12 titres
-L'Est Républicain territoire-de-belfort : 16 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+macommune.info  : 24 titres
 L'Est Républicain www.estrepublicain.fr : 4 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+L'Est Républicain territoire-de-belfort : 16 titres
 VM Belfort : 22 titres
-Auvergne-Rhône-Alpes : 81 titres
-Bourgogne-Franche-Comté : 87 titres
+Auvergne-Rhône-Alpes : 80 titres
+Bourgogne-Franche-Comté : 86 titres
 Bretagne : 80 titres
 Centre-Val de Loire : 15 titres
-Corse : 9 titres
-Grand Est : 82 titres
-Hauts-de-France : 87 titres
+Corse : 7 titres
+Grand Est : 81 titres
+Hauts-de-France : 89 titres
 Île-de-France : 79 titres
-Normandie : 25 titres
+Normandie : 27 titres
 Nouvelle-Aquitaine : 76 titres
-Occitanie : 87 titres
+Occitanie : 85 titres
 Pays de la Loire : 88 titres
 Provence-Alpes-Côte d'Azur : 86 titres
 Outre-mer : 76 titres
@@ -70,4 +69,4 @@ Outre-mer : 76 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 17 titres
 Foot National : 16 titres
-Foot amateur : ARA 1, BFC 1, BRE 6, COR 2, CVL 8, FR 1, GES 1, NOR 4, OCC 1, PAC 1, PDL 1 — 27 titres
+Foot amateur : ARA 1, BFC 1, BRE 6, COR 2, CVL 8, FR 1, GES 1, NOR 4, OCC 1, PAC 2, PDL 1 — 28 titres
