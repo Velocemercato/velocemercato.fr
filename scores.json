@@ -490,8 +490,8 @@
    "ext": "Spurs",
    "statut": "IN_PLAY",
    "score": [
-    73,
-    68
+    76,
+    70
    ]
   },
   {
@@ -547,6 +547,19 @@
    ]
   },
   {
+   "id": 565890,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "1. FC Köln",
+   "ext": "RB Leipzig",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 565884,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
@@ -573,12 +586,12 @@
    ]
   },
   {
-   "id": 565890,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
+   "id": 560690,
+   "date": "2026-12-12T15:00:00Z",
+   "comp": "Premier League",
    "sport": "foot",
-   "dom": "1. FC Köln",
-   "ext": "RB Leipzig",
+   "dom": "Liverpool",
+   "ext": "Leeds United",
    "statut": "TIMED",
    "score": [
     null,
@@ -592,19 +605,6 @@
    "sport": "foot",
    "dom": "Ipswich Town",
    "ext": "Newcastle",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560690,
-   "date": "2026-12-12T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Liverpool",
-   "ext": "Leeds United",
    "statut": "TIMED",
    "score": [
     null,
@@ -729,19 +729,6 @@
    ]
   },
   {
-   "id": 559597,
-   "date": "2026-12-12T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Angers SCO",
-   "ext": "Strasbourg",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 559599,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
@@ -761,6 +748,19 @@
    "sport": "foot",
    "dom": "Nice",
    "ext": "RC Lens",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559597,
+   "date": "2026-12-12T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Angers SCO",
+   "ext": "Strasbourg",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T03:10:25Z",
- "verifie": "2026-12-12T03:10:25Z"
+ "maj": "2026-12-12T03:14:19Z",
+ "verifie": "2026-12-12T03:14:19Z"
 }
