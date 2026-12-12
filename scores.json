@@ -534,19 +534,6 @@
    ]
   },
   {
-   "id": 565887,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Dortmund",
-   "ext": "Augsburg",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    2
-   ]
-  },
-  {
    "id": 565890,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
@@ -570,6 +557,19 @@
    "score": [
     1,
     4
+   ]
+  },
+  {
+   "id": 565887,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Dortmund",
+   "ext": "Augsburg",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    2
    ]
   },
   {
@@ -599,19 +599,6 @@
    ]
   },
   {
-   "id": 560686,
-   "date": "2026-12-12T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Newcastle",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
    "id": 560690,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
@@ -622,6 +609,19 @@
    "score": [
     0,
     0
+   ]
+  },
+  {
+   "id": 560686,
+   "date": "2026-12-12T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Ipswich Town",
+   "ext": "Newcastle",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    3
    ]
   },
   {
@@ -724,7 +724,7 @@
    "ext": "Canadiens",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     1
    ]
   },
@@ -735,19 +735,6 @@
    "sport": "foot",
    "dom": "Brest",
    "ext": "Troyes",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559597,
-   "date": "2026-12-12T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Angers SCO",
-   "ext": "Strasbourg",
    "statut": "TIMED",
    "score": [
     null,
@@ -774,6 +761,19 @@
    "sport": "foot",
    "dom": "Nice",
    "ext": "RC Lens",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559597,
+   "date": "2026-12-12T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Angers SCO",
+   "ext": "Strasbourg",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T18:23:13Z",
- "verifie": "2026-12-12T18:23:13Z"
+ "maj": "2026-12-12T18:27:08Z",
+ "verifie": "2026-12-12T18:27:08Z"
 }
