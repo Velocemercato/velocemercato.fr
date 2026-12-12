@@ -84,6 +84,18 @@
   ]
  },
  {
+  "id": 565890,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "1. FC Köln",
+  "exterieur": "RB Leipzig",
+  "statut": "FINISHED",
+  "score": [
+   4,
+   1
+  ]
+ },
+ {
   "id": 565886,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -105,18 +117,6 @@
   "score": [
    1,
    4
-  ]
- },
- {
-  "id": 565890,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "1. FC Köln",
-  "exterieur": "RB Leipzig",
-  "statut": "FINISHED",
-  "score": [
-   4,
-   1
   ]
  },
  {
@@ -228,6 +228,18 @@
   ]
  },
  {
+  "id": 559599,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Le Havre",
+  "exterieur": "Le Mans",
+  "statut": "IN_PLAY",
+  "score": [
+   1,
+   0
+  ]
+ },
+ {
   "id": 559595,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Ligue 1",
@@ -236,7 +248,7 @@
   "statut": "IN_PLAY",
   "score": [
    0,
-   0
+   1
   ]
  },
  {
@@ -245,18 +257,6 @@
   "competition": "Ligue 1",
   "domicile": "Angers SCO",
   "exterieur": "Strasbourg",
-  "statut": "IN_PLAY",
-  "score": [
-   0,
-   0
-  ]
- },
- {
-  "id": 559599,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Le Havre",
-  "exterieur": "Le Mans",
   "statut": "IN_PLAY",
   "score": [
    0,
@@ -293,10 +293,10 @@
   "competition": "Liga",
   "domicile": "Real Betis",
   "exterieur": "Santander",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -317,6 +317,18 @@
   "competition": "Liga",
   "domicile": "Atleti",
   "exterieur": "Valencia",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 558495,
+  "date": "2026-12-13T14:00:00Z",
+  "competition": "Serie A",
+  "domicile": "Inter",
+  "exterieur": "Torino",
   "statut": "TIMED",
   "score": [
    null,
@@ -353,18 +365,6 @@
   "competition": "Premier League",
   "domicile": "Arsenal",
   "exterieur": "Bournemouth",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 558495,
-  "date": "2026-12-13T14:00:00Z",
-  "competition": "Serie A",
-  "domicile": "Inter",
-  "exterieur": "Torino",
   "statut": "TIMED",
   "score": [
    null,
