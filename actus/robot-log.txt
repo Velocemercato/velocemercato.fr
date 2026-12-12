@@ -1,40 +1,41 @@
-Passage actus du 2026-12-12 02:00 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-12 02:30 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 48 articles conservés et 43 flashs existants.
-RSS franceinfo / SANTE : 14 actualités récentes.
+Départ : 49 articles conservés et 44 flashs existants.
 RSS franceinfo / POLITIQUE : 19 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
 RSS franceinfo / ECONOMIE : 20 actualités récentes.
 RSS franceinfo / FRANCE : 25 actualités récentes.
-RSS franceinfo / TECH : 9 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS 20 Minutes / FRANCE : 25 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
 RSS France 24 / INTERNATIONAL : 23 actualités récentes.
 RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS 20 Minutes / FRANCE : 25 actualités récentes.
 RSS BBC News / INTERNATIONAL : 3 actualités récentes.
-RSS Euronews / INTERNATIONAL : 45 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS franceinfo / SANTE : 14 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 4 actualités récentes.
-260 titres collectés, 165 nouveaux liens, quota 1.
+RSS franceinfo / TECH : 9 actualités récentes.
+260 titres collectés, 164 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
 Claude indisponible (Ouest-France) : HTTP 403
-Brève prête : RFI - Yémen : plus de 100 combattants tués autour de Taëz, selon RFI
-Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=3
-Publié : 1 brèves (total 49). Flash : 44.
+Brève ignorée (RFI) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Champions Cup : Pau et le Stade Français battus lors de la 2e journée
+Bilan : brèves_rédigées=1, non_pertinent=1, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=6
+Publié : 1 brèves (total 50). Flash : 45.
 --- Papiers Sans Galère ---
 Départ : 11 articles conservés et 9 flashs existants.
-RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
-RSS franceinfo / IMPOTS : 3 actualités récentes.
-RSS franceinfo / LOGEMENT : 16 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / RETRAITE : 19 actualités récentes.
-98 titres collectés, 6 nouveaux liens, quota 1.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / LOGEMENT : 16 actualités récentes.
+RSS franceinfo / IMPOTS : 3 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+98 titres collectés, 2 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Assez de sujets refusés dans ce passage : arrêt pour limiter le coût.
-Bilan : non_pertinent=4, source_inaccessible_ou_trop_courte=1
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+Brève prête : franceinfo - Négociations commerciales : la Coordination rurale du Gard cible des supermarchés
+Bilan : brèves_rédigées=1, source_inaccessible_ou_trop_courte=1
+Publié : 1 brèves (total 12). Flash : 10.
