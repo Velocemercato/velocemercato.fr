@@ -56,7 +56,7 @@
   "statut": "IN_PLAY",
   "score": [
    3,
-   1
+   2
   ]
  },
  {
@@ -77,10 +77,10 @@
   "competition": "Bundesliga",
   "domicile": "SC Paderborn",
   "exterieur": "Elversberg",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -89,10 +89,10 @@
   "competition": "Bundesliga",
   "domicile": "1. FC Köln",
   "exterieur": "RB Leipzig",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   1,
+   0
   ]
  },
  {
@@ -101,10 +101,10 @@
   "competition": "Bundesliga",
   "domicile": "Stuttgart",
   "exterieur": "Union Berlin",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -113,10 +113,10 @@
   "competition": "Bundesliga",
   "domicile": "Dortmund",
   "exterieur": "Augsburg",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -252,18 +252,6 @@
   ]
  },
  {
-  "id": 559597,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Angers SCO",
-  "exterieur": "Strasbourg",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 559599,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Ligue 1",
@@ -281,6 +269,18 @@
   "competition": "Ligue 1",
   "domicile": "Nice",
   "exterieur": "RC Lens",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 559597,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Angers SCO",
+  "exterieur": "Strasbourg",
   "statut": "TIMED",
   "score": [
    null,
@@ -336,18 +336,6 @@
   ]
  },
  {
-  "id": 560688,
-  "date": "2026-12-13T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Arsenal",
-  "exterieur": "Bournemouth",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 558495,
   "date": "2026-12-13T14:00:00Z",
   "competition": "Serie A",
@@ -377,6 +365,18 @@
   "competition": "Premier League",
   "domicile": "Sunderland",
   "exterieur": "Nottingham",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560688,
+  "date": "2026-12-13T14:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Arsenal",
+  "exterieur": "Bournemouth",
   "statut": "TIMED",
   "score": [
    null,
