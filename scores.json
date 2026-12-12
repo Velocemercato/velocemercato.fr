@@ -534,6 +534,19 @@
    ]
   },
   {
+   "id": 565886,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Stuttgart",
+   "ext": "Union Berlin",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
    "id": 565890,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
@@ -573,32 +586,6 @@
    ]
   },
   {
-   "id": 565886,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Stuttgart",
-   "ext": "Union Berlin",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
-   "id": 560691,
-   "date": "2026-12-12T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brentford",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
-   ]
-  },
-  {
    "id": 560690,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
@@ -625,6 +612,19 @@
    ]
   },
   {
+   "id": 560691,
+   "date": "2026-12-12T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
    "id": 564784,
    "date": "2026-12-12T15:15:00Z",
    "comp": "Liga",
@@ -644,7 +644,7 @@
    "sport": "foot",
    "dom": "PSG",
    "ext": "Paris FC",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     2,
     0
@@ -725,20 +725,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
-   ]
-  },
-  {
-   "id": 559598,
-   "date": "2026-12-12T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Brest",
-   "ext": "Troyes",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
+    1
    ]
   },
   {
@@ -774,6 +761,19 @@
    "sport": "foot",
    "dom": "Le Havre",
    "ext": "Le Mans",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559598,
+   "date": "2026-12-12T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Brest",
+   "ext": "Troyes",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T18:15:23Z",
- "verifie": "2026-12-12T18:15:23Z"
+ "maj": "2026-12-12T18:19:18Z",
+ "verifie": "2026-12-12T18:19:18Z"
 }
