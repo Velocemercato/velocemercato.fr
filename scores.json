@@ -504,7 +504,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    0
+    1
    ]
   },
   {
@@ -547,6 +547,19 @@
    ]
   },
   {
+   "id": 565884,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "SC Paderborn",
+   "ext": "Elversberg",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 565887,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
@@ -566,19 +579,6 @@
    "sport": "foot",
    "dom": "1. FC Köln",
    "ext": "RB Leipzig",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565884,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Elversberg",
    "statut": "TIMED",
    "score": [
     null,
@@ -729,6 +729,19 @@
    ]
   },
   {
+   "id": 559597,
+   "date": "2026-12-12T19:45:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Angers SCO",
+   "ext": "Strasbourg",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 559599,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
@@ -748,19 +761,6 @@
    "sport": "foot",
    "dom": "Nice",
    "ext": "RC Lens",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559597,
-   "date": "2026-12-12T19:45:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Angers SCO",
-   "ext": "Strasbourg",
    "statut": "TIMED",
    "score": [
     null,
@@ -1379,6 +1379,6 @@
    ]
   }
  ],
- "maj": "2026-12-12T03:37:45Z",
- "verifie": "2026-12-12T03:37:45Z"
+ "maj": "2026-12-12T03:41:40Z",
+ "verifie": "2026-12-12T03:41:40Z"
 }
