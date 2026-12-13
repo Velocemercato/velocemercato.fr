@@ -140,3 +140,8 @@
  .actus-simple .vr-txt b{font-size:.86rem;white-space:normal}
 }
 @media(min-width:700px) and (max-width:899px){.actus-simple .vv span{display:none}}
+
+
+.actus-simple .ax-filters .cats-row .chip, .actus-simple .ax-eds .edb { font-size:.88rem; padding:9px 12px; min-height:44px }
+.actus-simple .ax-filters .chip:focus-visible, .actus-simple .ax-eds .edb:focus-visible { outline:3px solid #ffda60; outline-offset:2px }
+.actus-simple .ax-eds { padding-block:5px }

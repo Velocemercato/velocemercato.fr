@@ -196,8 +196,7 @@
   }
 
 
-  // Emplacement sponsorisé en bas de chaque volet (sauf VM Studio) : une campagne tirée au hasard
-  // parmi les offres VM et l'espace partenaire. Aucun chiffre d'audience ni gain n'est promis.
+  // Une seule campagne sous les services, hors des volets de lecture.
   const campagnes = [
     {tag: 'SERVICE PRO', titre: 'Un site web ou une pub pour ton commerce ?',
       texte: 'VM Studio crée ton site à prix fixe, essai 7 jours à 49 €.',
@@ -209,8 +208,8 @@
       texte: 'Affiche ta marque devant les passionnés de foot, de sport et de gaming de Véloce Mercato.',
       lien: 'mailto:velocemercato.fr@gmail.com?subject=R%C3%A9servation%20espace%20partenaire', bouton: 'Devenir partenaire →'},
   ];
-  for (const dialog of document.querySelectorAll('dialog.espace-rubrique')) {
-    if (dialog.id === 'rubrique-studio' || dialog.querySelector('.vm-sponsor')) continue;
+  const home = document.querySelector('main[aria-label="Véloce Mercato"]');
+  if (home && !home.querySelector('.vm-sponsor')) {
     const c = campagnes[Math.floor(Math.random() * campagnes.length)];
     const aside = document.createElement('aside');
     aside.className = 'vm-sponsor';
@@ -220,7 +219,7 @@
     const texte = document.createElement('span'); texte.textContent = c.texte;
     const lien = document.createElement('a'); lien.href = c.lien; lien.textContent = c.bouton;
     aside.append(tag, titre, texte, lien);
-    dialog.appendChild(aside);
+    home.appendChild(aside);
   }
 
   async function fetchFeed(path) {
@@ -289,6 +288,16 @@
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       if (openPanel(link.getAttribute('data-rubrique'))) event.preventDefault();
+    });
+  }
+  // Le lien du fil généré doit rester utilisable après fermeture du volet.
+  const allNews = document.querySelector('.vm-news a[href="/#feed-title"]');
+  if (allNews) {
+    allNews.href = '/foot/#feed-title';
+    allNews.addEventListener('click', event => {
+      if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && openPanel('foot')) {
+        event.preventDefault();
+      }
     });
   }
   function openFootAnchor() {

@@ -461,22 +461,98 @@
 <meta name="twitter:image" content="https://velocemercato.fr/img/partage-velocemercato.jpg">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="icon" type="image/png" href="/app/foot-192.png">
+<style>
+/* Accueil éditorial. Le bureau garde ses proportions et ses zones interactives. */
+body { background:#091124 !important; color:#f7f9ff; font:16px/1.5 system-ui,sans-serif }
+body::before { content:none }
+body main { display:block; width:min(100%,1240px); margin:auto; padding:0 clamp(12px,3vw,36px) 32px; box-sizing:border-box; box-shadow:none }
+.vm-mast, .vm-mast a { display:flex; align-items:center; gap:6px; color:inherit; text-decoration:none }
+.vm-mast { justify-content:space-between; padding:14px 0; font-size:.88rem; font-weight:700 }
+.vm-mast .vm-name { font:italic 950 clamp(1.15rem,3vw,2rem)/1 system-ui; letter-spacing:-.055em; text-transform:uppercase }
+.vm-name span { color:#ffd548 }
+.vm-name img { border-radius:9px; margin-right:4px }
+main .vm-primary .vm-quick-links { display:flex; flex-wrap:wrap; gap:0 22px; border-block:1px solid #39435b }
+main .vm-quick-links a { color:white; padding:0; border:0; border-radius:0; background:none; font:700 .94rem/1.25 system-ui }
+.vm-quick-links a:hover, .vm-mast a:hover { color:#ffd548 }
+.vm-news { margin:24px 0 32px; --ink:#101c34; --muted:#465570; --royal:#153e9c; --surface:#fff; --line:#dce1ea }
+.vm-news #actualites-du-jour { padding:0 !important; overflow:hidden; border:0 !important; border-radius:12px !important }
+.vm-news h3 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+.vm-news ul { grid-template-columns:1.15fr 1fr; gap:0 !important }
+.vm-news li { display:flex; flex-direction:column; justify-content:center; padding:16px 24px !important; min-width:0; overflow-wrap:anywhere }
+.vm-news li:first-child { grid-row:span 3; background:#142549; padding:0 28px 24px !important; justify-content:flex-start; --ink:#fff; --muted:#d6e0f6; --line:transparent }
+.vm-news li:first-child::before { content:""; display:block; margin:0 -28px 20px; aspect-ratio:768/76; background:url('/img/vm-art/vm-banniere-tetes-768.webp') center/cover }
+main .vm-mobile-access.vm-primary { margin:0; display:block }
+.vm-news li a { text-decoration:none !important; font-size:clamp(1rem,1.35vw,1.22rem); line-height:1.26; letter-spacing:-.02em }
+.vm-news li a:hover { text-decoration:underline !important }
+.vm-news li:first-child a { font-size:clamp(1.5rem,2.4vw,2rem); line-height:1.14; letter-spacing:-.035em }
+.vm-news li small { font-size:.83rem; margin-top:8px; font-weight:650 }
+.vm-news li:first-child small { color:#ffdc66 !important }
+.vm-news li span { margin-top:12px; line-height:1.55 }
+.vm-news li:not(:first-child) span { display:none !important }
+.vm-news p { margin:0 !important; padding:12px 24px; text-align:right }
+.vm-news a:focus-visible { outline:3px solid #e72c4b !important; outline-offset:2px }
+.vm-desk { max-width:440px; margin:auto }
+.vm-desk .scene-accueil { overflow:hidden; border-radius:12px }
+main .vm-edition-vedette, main .vm-fils-edito, main .vm-mobile-access { width:100%; max-width:none; box-sizing:border-box }
+main .vm-mobile-access { padding:0; margin:18px 0; align-items:center }
+main .vm-fils-edito a { background:#142549; color:#fff; border-color:#394a6c }
+main .vm-edition-vedette { background:#101e3a; border-color:#394a6c; box-shadow:none }
+main .banniere-argent { margin:14px auto; max-width:100%; box-sizing:border-box }
+@media(min-width:900px) and (orientation:landscape) {
+  .vm-desk { display:grid; grid-template-columns:16% minmax(0,1fr) 16%; gap:16px; max-width:none; align-items:center }
+  .vm-desk .desktop-rubriques { gap:8px }
+}
+@media(max-width:760px) {
+  .vm-news { margin:16px 0 }
+  .vm-news ul { grid-template-columns:1fr }
+  .vm-news li { padding:14px 16px !important }
+  .vm-news li:first-child { padding:0 16px 18px !important }
+  .vm-news li:first-child::before { margin:0 -16px 16px }
+  .vm-news p { text-align:left; padding:12px 16px; font-size:.9rem }
+  .vm-mast { font-size:.75rem; flex-wrap:wrap }
+  .vm-name img { width:32px; height:32px }
+  main .vm-primary .vm-quick-links { gap:0 16px }
+  main .vm-quick-links a { font-size:.87rem }
+}
+@media(prefers-reduced-motion:reduce) { #vm-live-ticker .vlt-rail { animation:none !important } }
+.vm-news li:first-child a::before { content:"À LA UNE"; display:block; font-size:.78rem; letter-spacing:.12em; color:#ffda60; margin-bottom:10px }
+main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none; font:400 .94rem/1.5 system-ui }
+.vm-news li a:focus-visible { outline-offset:1px }
+@media(max-width:480px) { .vm-mast .vm-name { font-size:clamp(.94rem,4.6vw,1.2rem) } }
+</style>
 </head>
 <body><h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Véloce Mercato : actu foot, mercato, scores en direct et foot de l’Est</h1><style id="vlt-css">#vm-live-ticker{display:flex;align-items:center;gap:8px;background:#05060c;border-bottom:1px solid #e52643;overflow:hidden;font:700 13px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;padding:6px 0 6px 8px}#vm-live-ticker[hidden]{display:none}#vm-live-ticker .vlt-title{flex:0 0 auto;background:#e52643;color:#fff;border-radius:6px;padding:4px 8px;text-decoration:none;font-size:11px;letter-spacing:.06em}#vm-live-ticker .vlt-view{flex:1 1 auto;min-width:0;overflow:hidden}#vm-live-ticker .vlt-title{position:relative;z-index:1}#vm-live-ticker .vlt-rail{display:flex;width:max-content;animation:vlt-scroll linear infinite}#vm-live-ticker:hover .vlt-rail{animation-play-state:paused}#vm-live-ticker .vlt-track{display:flex;gap:18px;padding-right:18px}#vm-live-ticker .vlt-item{display:inline-flex;gap:6px;align-items:center;color:#fff;text-decoration:none;white-space:nowrap}#vm-live-ticker .vlt-tag{color:#f4cf55;font-size:11px}#vm-live-ticker .vlt-live .vlt-tag{color:#ff5a72}#vm-live-ticker .vlt-comp{color:#9aa6c2;font-weight:600;font-size:11px}#vm-live-ticker .vlt-cfg{flex:0 0 auto;background:#1b2033;color:#fff;border:0;border-radius:6px;padding:4px 8px;margin-right:6px;font:700 11px system-ui;cursor:pointer}#vlt-panel{position:fixed;top:38px;right:8px;z-index:9999;background:#11131d;color:#fff;border:1px solid #e52643;border-radius:12px;padding:10px 12px;font:600 14px/1.5 system-ui;box-shadow:0 8px 30px #000a}#vlt-panel label{display:flex;gap:8px;align-items:center;min-height:36px}#vlt-panel b{display:block;margin-bottom:4px}#vlt-panel button{margin-top:6px;background:#f4cf55;color:#111;border:0;border-radius:8px;padding:7px 12px;font-weight:800;cursor:pointer}@keyframes vlt-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#vm-live-ticker .vlt-rail{animation:none}#vm-live-ticker{overflow-x:auto}}</style><div id="vm-live-ticker" role="region" aria-label="Scores en direct et matchs à venir" hidden></div>
   <main aria-label="Véloce Mercato">
-<section class="vm-mobile-access" aria-label="Accès rapides et application">
-  <nav class="vm-quick-links" aria-label="Accès rapides">
+<div class="vm-mast">
+  <a class="vm-name" href="/"><img src="/app/foot-192.png" width="46" height="46" alt="">Véloce <span>Mercato</span></a>
+  <a href="https://vmunivers.fr/">VM Univers ↗</a>
+</div>
+<div class="vm-mobile-access vm-primary"><nav class="vm-quick-links" aria-label="Accès rapides">
+    <a href="/foot/">Football</a>
+    <a href="/multisport/">Multisport</a>
     <a href="/actus/">Actualités</a>
     <a id="videos" href="/studio.html#tv">JT et vidéos</a>
     <a href="/scores/">Scores</a>
     <a href="/notifications/">Mes alertes</a>
-  </nav>
-  <a class="vm-language-link" href="/en/" lang="en" hreflang="en">English</a>
-  <details id="vm-mobile-install">
-    <summary>📲 Installer Véloce Mercato</summary>
-    <p><strong>Android :</strong> dans Chrome, ouvre le menu ⋮ et choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».<br><strong>iPhone :</strong> dans Safari, touche Partager, puis « Sur l’écran d’accueil ».<br>Depuis Facebook ou Instagram, ouvre d’abord le site dans ton navigateur.</p>
-  </details>
+    <a href="/vm-radio/">VM Radio</a>
+  </nav></div>
+<div class="vm-news" id="actualites-robot">
+  
+    <!-- VM_ACTUS_VISIBLES_START -->
+<section id="actualites-du-jour" aria-label="Dernières actualités football sourcées" style="margin:0 0 20px;padding:14px;background:var(--surface);border:2px solid var(--line);border-radius:14px">
+<h3 style="font-family:Anton,Impact,sans-serif;margin:0 0 10px;color:var(--ink);font-size:1.35rem">⚡ À LA UNE — ACTUALITÉS SOURCÉES</h3>
+<ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px">
+<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-6df88a228c670c4ceda143.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">CAN : Pape Thiaw revient sur la finale contre le Maroc et critique l&#x27;arbitrage</a><small style="display:block;color:var(--muted)">13/12 à 15h13 · Source : Foot Mercato</small><span style="display:block;color:var(--muted)">Selon Foot Mercato, l&#x27;ancien sélectionneur du Sénégal Pape Thiaw est revenu sur la finale de la CAN contre le Maroc, dont le sacre a été confirmé par le TAS, et a critiqué l&#x27;arbitrage.</span></li>
+<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-ffa8117b9ef80e7628554e.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">Atlético : Grimaldo signe un coup franc sublime face à Valence</a><small style="display:block;color:var(--muted)">13/12 à 15h10 · Source : Foot Mercato</small><span style="display:block;color:var(--muted)">Alejandro Grimaldo a inscrit un coup franc spectaculaire contre Valence en Liga, redonnant l&#x27;avantage à l&#x27;Atlético de Madrid avant l&#x27;égalisation des visiteurs.</span></li>
+<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-9cac299d5d9f7eddea9f95.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">Équipe de France féminine : la FFF supprime un visuel jugé stéréotypé sur le Brésil</a><small style="display:block;color:var(--muted)">13/12 à 15h08 · Source : RMC Sport</small><span style="display:block;color:var(--muted)">Un post de l&#x27;équipe de France féminine, réalisé pour la Coupe du monde 2027 au Brésil, a été retiré par la FFF après de vives critiques sur les réseaux sociaux.</span></li>
+<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-a9175738182f33f9a693cf.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">Serie A : la Lazio s’impose dans le derby face à la Roma et prend la tête</a><small style="display:block;color:var(--muted)">13/12 à 14h34 · Source : Foot Mercato</small><span style="display:block;color:var(--muted)">Selon Foot Mercato, la Lazio a battu la Roma 2-1 lors du derby, grâce à un penalty de Zaccagni à la 73e minute. Gasperini a été exclu.</span></li>
+</ul>
+<p style="margin:10px 0 0"><a href="/#feed-title" style="color:var(--royal);font-weight:700">Voir toutes les actualités mises à jour</a></p>
 </section>
+<!-- VM_ACTUS_VISIBLES_END -->
+  
+</div>
+<div class="vm-desk" id="bureau">
     <nav class="desktop-rubriques desktop-rubriques--gauche" aria-label="Sport, actualités et gaming"><a class="desktop-rubrique acces-cadre" data-cadre="ordinateur" href="https://velocemercato.fr/foot/" aria-label="VM Foot" data-rubrique="foot" tabindex="0">
         <svg viewBox="0 0 82 43" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><defs data-cadres="large">
         <clipPath id="menu-foot-cadre-large"><rect x="1" y="1" width="80" height="41" rx="6"/></clipPath>
@@ -555,7 +631,7 @@
     <div class="scene-accueil">
     <picture>
       <source media="(max-width: 899px), (orientation: portrait)" srcset="img/accueil-bureau-veloce-portrait-micro.webp">
-      <img class="accueil" src="img/accueil-bureau-veloce.webp"
+      <img class="accueil" loading="lazy" src="img/accueil-bureau-veloce.webp"
         alt="Bureau aux lumières dorées, avec des trophées, un globe et une vue sur la tour Eiffel au coucher du soleil. L’enseigne Véloce Mercato domine le décor.">
     </picture>
     <svg class="zone-logo zone-logo--paysage" viewBox="0 0 720 405" preserveAspectRatio="xMidYMid slice">
@@ -912,7 +988,8 @@
           <text x="6" y="38" fill="#fff" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="bold">PASTILLE</text>
         </svg>
       </a><a class="desktop-rubrique" href="/conseils/" aria-label="Ouvrir les conseils du jour — 18 ans et plus"><svg viewBox="0 0 82 43" aria-hidden="true"><defs><linearGradient id="menu-prono-fond"><stop stop-color="#221222"/><stop offset="1" stop-color="#4e2a3c"/></linearGradient></defs><rect x="1" y="1" width="80" height="41" rx="6" fill="url(#menu-prono-fond)" stroke="#ffd181" stroke-width="1.4"/><image href="img/vm-actus-pronos-globe.webp" x="43" y="3" width="37" height="37"/><text x="6" y="18" fill="#ffd181" font-family="DejaVu Sans,sans-serif" font-size="7" font-weight="bold">VM</text><text x="6" y="31" fill="white" font-family="DejaVu Sans,sans-serif" font-size="8.5" font-weight="bold">PRONOS</text></svg></a></nav>
-<aside class="banniere-argent" aria-label="Les jeux d’argent, réservés aux 18 ans et plus">
+</div>
+    <aside class="banniere-argent" aria-label="Les jeux d’argent, réservés aux 18 ans et plus">
       <span aria-hidden="true">LES JEUX D’ARGENT</span>
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="12" cy="12" r="10" fill="#fff1d3" stroke="#f36b69" stroke-width="2"/>
@@ -932,6 +1009,14 @@
     <nav class="vm-fils-edito" aria-label="Création et écoute VM">
   <strong>Services VM</strong><a href="/creer/">Créer mon site ou mon appli</a><a href="/vm-radio/">VM Radio Multisport</a><a href="/vm-musique/">VM Musique</a>
 </nav>
+    <section class="vm-mobile-access" aria-label="Accès rapides et application">
+  
+  <a class="vm-language-link" href="/en/" lang="en" hreflang="en">English</a>
+  <details id="vm-mobile-install">
+    <summary>📲 Installer Véloce Mercato</summary>
+    <p><strong>Android :</strong> dans Chrome, ouvre le menu ⋮ et choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».<br><strong>iPhone :</strong> dans Safari, touche Partager, puis « Sur l’écran d’accueil ».<br>Depuis Facebook ou Instagram, ouvre d’abord le site dans ton navigateur.</p>
+  </details>
+</section>
     <nav class="reseaux" aria-label="Dernières publications Véloce Mercato et VM Univers">
 <a href="https://www.facebook.com/122106465861520366/posts/122113047603520366" data-publication-meta="meta/facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook Véloce Mercato" title="Facebook Véloce Mercato" style="--logo-color: #72aaff">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 22v-8h3l.5-4H14V8c0-1.2.4-2 2-2h2V2.3A26 26 0 0 0 15 2c-3 0-5 1.8-5 5v3H7v4h3v8z"/></svg>
@@ -1052,20 +1137,7 @@
     <ul class="articles-rubrique"></ul>
     <p><small>Sources gaming · <a href="https://www.eurogamer.net/">Eurogamer</a> · <a href="https://www.gamekult.com/">Gamekult</a> · <a href="https://www.jeuxvideo.com/">Jeuxvideo.com</a></small></p>
   </dialog>
-  <template id="actualites-robot">
-    <!-- VM_ACTUS_VISIBLES_START -->
-<section id="actualites-du-jour" aria-label="Dernières actualités football sourcées" style="margin:0 0 20px;padding:14px;background:var(--surface);border:2px solid var(--line);border-radius:14px">
-<h3 style="font-family:Anton,Impact,sans-serif;margin:0 0 10px;color:var(--ink);font-size:1.35rem">⚡ À LA UNE — ACTUALITÉS SOURCÉES</h3>
-<ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px">
-<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-6df88a228c670c4ceda143.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">CAN : Pape Thiaw revient sur la finale contre le Maroc et critique l&#x27;arbitrage</a><small style="display:block;color:var(--muted)">13/12 à 15h13 · Source : Foot Mercato</small><span style="display:block;color:var(--muted)">Selon Foot Mercato, l&#x27;ancien sélectionneur du Sénégal Pape Thiaw est revenu sur la finale de la CAN contre le Maroc, dont le sacre a été confirmé par le TAS, et a critiqué l&#x27;arbitrage.</span></li>
-<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-ffa8117b9ef80e7628554e.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">Atlético : Grimaldo signe un coup franc sublime face à Valence</a><small style="display:block;color:var(--muted)">13/12 à 15h10 · Source : Foot Mercato</small><span style="display:block;color:var(--muted)">Alejandro Grimaldo a inscrit un coup franc spectaculaire contre Valence en Liga, redonnant l&#x27;avantage à l&#x27;Atlético de Madrid avant l&#x27;égalisation des visiteurs.</span></li>
-<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-9cac299d5d9f7eddea9f95.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">Équipe de France féminine : la FFF supprime un visuel jugé stéréotypé sur le Brésil</a><small style="display:block;color:var(--muted)">13/12 à 15h08 · Source : RMC Sport</small><span style="display:block;color:var(--muted)">Un post de l&#x27;équipe de France féminine, réalisé pour la Coupe du monde 2027 au Brésil, a été retiré par la FFF après de vives critiques sur les réseaux sociaux.</span></li>
-<li style="border-bottom:1px solid var(--line);padding-bottom:9px"><a href="/a/rss-v2-a9175738182f33f9a693cf.html" style="display:block;font-weight:800;text-decoration:underline;color:var(--ink)">Serie A : la Lazio s’impose dans le derby face à la Roma et prend la tête</a><small style="display:block;color:var(--muted)">13/12 à 14h34 · Source : Foot Mercato</small><span style="display:block;color:var(--muted)">Selon Foot Mercato, la Lazio a battu la Roma 2-1 lors du derby, grâce à un penalty de Zaccagni à la 73e minute. Gasperini a été exclu.</span></li>
-</ul>
-<p style="margin:10px 0 0"><a href="/#feed-title" style="color:var(--royal);font-weight:700">Voir toutes les actualités mises à jour</a></p>
-</section>
-<!-- VM_ACTUS_VISIBLES_END -->
-  </template>
+  
   <script id="instantane-veloce" type="application/json">
 {
   "foot": [
@@ -2431,7 +2503,7 @@
 }
   </script>
   <script src="/assets/multisport-pertinence.js"></script>
-  <script src="assets/accueil-rubriques.js"></script>
+  <script src="assets/accueil-rubriques.js?v=20261213"></script>
 <script src="/assets/mangas-collections.js"></script>
 <script src="/assets/vm-live-ticker.js" defer></script></body>
 </html>

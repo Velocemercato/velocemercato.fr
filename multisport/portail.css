@@ -96,3 +96,12 @@ body[data-mode=portal] .empty{border-color:#4a2028;color:#c9c9d0}
  body[data-mode=portal] .ms-grid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){body[data-mode=portal] .sport-nav{scroll-behavior:auto}}
+
+
+body[data-mode=portal] { background:#091124 }
+body[data-mode=portal] .ms-grid .ms-card { min-width:0; padding:16px; background:#111e36; border:1px solid #364969; box-shadow:none }
+body[data-mode=portal] .ms-grid .ms-card h3 { font:750 1.15rem/1.3 system-ui; letter-spacing:-.02em; text-transform:none; display:block; overflow-wrap:anywhere }
+body[data-mode=portal] .ms-grid .ms-card p { color:#d5e0f3; font-size:.95rem; line-height:1.55 }
+body[data-mode=portal] .ms-grid .cta { box-shadow:none; min-height:44px }
+body[data-mode=portal] .sport-nav a:not(:hover):not(:focus-visible) { box-shadow:none; border-width:1px }
+body[data-mode=portal] :is(a,button):focus-visible { outline:3px solid #ffda60; outline-offset:3px }

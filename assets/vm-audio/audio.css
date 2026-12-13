@@ -8,3 +8,16 @@ h1,h2,h3,p,figure{margin:0}h1,h2{font-family:Georgia,serif;letter-spacing:-.045e
 main>section:not(.hero){margin-bottom:clamp(2rem,5vw,3.8rem);scroll-margin-top:12px}.action,select{display:inline-flex;align-items:center;min-height:44px;gap:.5em;padding:.55em .85em;border-radius:9px;border:1px solid var(--bright);background:var(--bright);color:#2b1a25;font-weight:780;text-decoration:none}.action{cursor:pointer}.action:hover{text-decoration:underline}select{background:var(--card);border-color:var(--line);color:var(--ink)}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:12px;margin-top:.8rem}.grid article,.listen,.player{border:1px solid var(--line);border-radius:16px;padding:clamp(14px,2.25vw,24px);background:var(--card);overflow-wrap:anywhere}.grid article p{color:var(--muted);font-size:.82rem;margin:0 0 .4rem}.grid article a,.grid article button{margin-top:.7rem}.grid article a:not(.action){display:inline-block}.grid article .references{display:flex;gap:.75rem;flex-wrap:wrap;font-size:.83rem}.listen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}.track,#schedule-status{color:var(--muted)}.track:not(:empty){margin:.5rem 0}.player{margin-top:12px}audio{display:block;width:100%;max-width:460px}footer{padding:1.2rem 0 2rem;border-top:1px solid var(--line)}
 @media(max-width:680px){.hero,.listen{grid-template-columns:minmax(0,1fr)}.hero img{max-height:258px}.hero{padding-bottom:2.1rem}}
+
+
+#directs .grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr)); gap:16px }
+#schedule article { display:flex; flex-direction:column; gap:8px; padding:18px; border-radius:12px }
+#schedule h3 { font-size:1.13rem; line-height:1.3 }
+#schedule article p { font-size:.92rem; margin:0 }
+#schedule time { color:var(--ink); font-weight:750; font-variant-numeric:tabular-nums }
+#schedule .action { margin-top:auto; justify-content:center; text-align:center; font-size:.93rem }
+#schedule .references { flex-wrap:wrap; justify-content:space-between; gap:4px 12px }
+#schedule .references a { margin:0; padding-block:8px }
+body:has(#directs) .hero { padding-block:clamp(18px,3vw,40px) }
+body:has(#directs) .hero img { max-height:250px }
+@media(max-width:680px) { body:has(#directs) .hero img { max-height:140px } }
