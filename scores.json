@@ -417,29 +417,16 @@
    ]
   },
   {
-   "id": 565886,
+   "id": 565890,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Stuttgart",
-   "ext": "Union Berlin",
+   "dom": "1. FC Köln",
+   "ext": "RB Leipzig",
    "statut": "FINISHED",
    "score": [
-    2,
+    4,
     1
-   ]
-  },
-  {
-   "id": 565884,
-   "date": "2026-12-12T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "SC Paderborn",
-   "ext": "Elversberg",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    4
    ]
   },
   {
@@ -456,29 +443,42 @@
    ]
   },
   {
-   "id": 565890,
+   "id": 565884,
    "date": "2026-12-12T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "1. FC Köln",
-   "ext": "RB Leipzig",
+   "dom": "SC Paderborn",
+   "ext": "Elversberg",
    "statut": "FINISHED",
    "score": [
-    4,
+    1,
+    4
+   ]
+  },
+  {
+   "id": 565886,
+   "date": "2026-12-12T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Stuttgart",
+   "ext": "Union Berlin",
+   "statut": "FINISHED",
+   "score": [
+    2,
     1
    ]
   },
   {
-   "id": 560690,
+   "id": 560691,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Liverpool",
-   "ext": "Leeds United",
+   "dom": "Fulham",
+   "ext": "Brentford",
    "statut": "FINISHED",
    "score": [
     0,
-    0
+    2
    ]
   },
   {
@@ -495,16 +495,16 @@
    ]
   },
   {
-   "id": 560691,
+   "id": 560690,
    "date": "2026-12-12T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brentford",
+   "dom": "Liverpool",
+   "ext": "Leeds United",
    "statut": "FINISHED",
    "score": [
     0,
-    2
+    0
    ]
   },
   {
@@ -612,16 +612,16 @@
    ]
   },
   {
-   "id": 559598,
+   "id": 559595,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Brest",
-   "ext": "Troyes",
+   "dom": "Nice",
+   "ext": "RC Lens",
    "statut": "FINISHED",
    "score": [
-    0,
-    1
+    1,
+    2
    ]
   },
   {
@@ -651,16 +651,16 @@
    ]
   },
   {
-   "id": 559595,
+   "id": 559598,
    "date": "2026-12-12T19:45:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Nice",
-   "ext": "RC Lens",
+   "dom": "Brest",
+   "ext": "Troyes",
    "statut": "FINISHED",
    "score": [
-    1,
-    2
+    0,
+    1
    ]
   },
   {
@@ -976,19 +976,6 @@
    ]
   },
   {
-   "id": 560688,
-   "date": "2026-12-13T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Arsenal",
-   "ext": "Bournemouth",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560682,
    "date": "2026-12-13T14:00:00Z",
    "comp": "Premier League",
@@ -1008,6 +995,19 @@
    "sport": "foot",
    "dom": "Brighton Hove",
    "ext": "Everton",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560688,
+   "date": "2026-12-13T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Arsenal",
+   "ext": "Bournemouth",
    "statut": "TIMED",
    "score": [
     null,
@@ -1717,6 +1717,6 @@
    ]
   }
  ],
- "maj": "2026-12-13T07:58:46Z",
- "verifie": "2026-12-13T07:58:46Z"
+ "maj": "2026-12-13T08:02:44Z",
+ "verifie": "2026-12-13T08:02:44Z"
 }
