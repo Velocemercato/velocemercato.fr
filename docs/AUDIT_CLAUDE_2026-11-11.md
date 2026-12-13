@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-12T23:03:20.221069+01:00.
+État mesuré le 2026-12-13T20:30:10.088404+01:00.
 
 ## Périmètre et limites
 
-3050 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3351 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+3100 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3387 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -14,7 +14,7 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 
 ## Résultats
 
-- Liens confirmés introuvables en HTTP, 15.
+- Liens confirmés introuvables en HTTP, 16.
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 60. Certaines sont gérées par JavaScript.
 - Articles à relire pour leur classement, 0.
@@ -37,6 +37,7 @@ Le fichier JSON associé contient toutes les références, pages et lignes. Les 
 - https://velocemercato.fr/a/rss-v2-be40daf45e2ddae12fdf85.html — HTTP 404 — a/rss-v2-6dbd59cb85d4514f745cf9.html ligne 98, a/rss-v2-152c9d56a991307afd9761.html ligne 98, a/rss-v2-ac4c29696df906c79462d1.html ligne 98, a/rss-v2-1ab5f194879d8575932335.html ligne 98, a/rss-v2-874b393dbb6477e67fd0b1.html ligne 98, a/rss-v2-085acfe06814508bb43ac8.html ligne 98
 - https://velocemercato.fr/a/rss-v2-d35d05b8dc173e17198673.html — HTTP 404 — a/rss-v2-50b89266996a4a99045a00.html ligne 98
 - https://velocemercato.fr/a/rss-v2-eb6dfe25fa63d6afffd5a5.html — HTTP 404 — a/rss-v2-52588fcc963c22713a6bde.html ligne 98, a/rss-v2-32c1cf9bc59edfdf838d25.html ligne 98, a/rss-v2-800049823dcd3f491efd0a.html ligne 98, a/rss-v2-8646e7ce0963c32f39b1c4.html ligne 98, a/rss-v2-8cbee2801d8e889ee256c3.html ligne 98, a/rss-v2-b65c9934943d806d9f1e07.html ligne 98
+- https://www.arte.tv/fr/videos/130279-000-A/manga-tout-un-art/ — HTTP 404 — index.html ligne 1107
 - https://www.bbc.co.uk/sounds/play/p0phk7vv?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-9867cda669795253a23231.html ligne 91
 - https://www.bbc.co.uk/sounds/play/p0pm5xwv?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-52863dbec13741a99e5b15.html ligne 92
 
