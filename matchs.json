@@ -84,18 +84,6 @@
   ]
  },
  {
-  "id": 565886,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "Stuttgart",
-  "exterieur": "Union Berlin",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   1
-  ]
- },
- {
   "id": 565884,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -120,15 +108,15 @@
   ]
  },
  {
-  "id": 560690,
-  "date": "2026-12-12T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Leeds United",
+  "id": 565886,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "Stuttgart",
+  "exterieur": "Union Berlin",
   "statut": "FINISHED",
   "score": [
-   0,
-   0
+   2,
+   1
   ]
  },
  {
@@ -141,6 +129,18 @@
   "score": [
    0,
    3
+  ]
+ },
+ {
+  "id": 560690,
+  "date": "2026-12-12T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Liverpool",
+  "exterieur": "Leeds United",
+  "statut": "FINISHED",
+  "score": [
+   0,
+   0
   ]
  },
  {
@@ -204,18 +204,6 @@
   ]
  },
  {
-  "id": 565892,
-  "date": "2026-12-12T17:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "M'gladbach",
-  "exterieur": "Frankfurt",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   2
-  ]
- },
- {
   "id": 560689,
   "date": "2026-12-12T17:30:00Z",
   "competition": "Premier League",
@@ -228,14 +216,14 @@
   ]
  },
  {
-  "id": 559595,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Nice",
-  "exterieur": "RC Lens",
+  "id": 565892,
+  "date": "2026-12-12T17:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "M'gladbach",
+  "exterieur": "Frankfurt",
   "statut": "FINISHED",
   "score": [
-   1,
+   2,
    2
   ]
  },
@@ -264,15 +252,15 @@
   ]
  },
  {
-  "id": 559598,
+  "id": 559595,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Ligue 1",
-  "domicile": "Brest",
-  "exterieur": "Troyes",
+  "domicile": "Nice",
+  "exterieur": "RC Lens",
   "statut": "FINISHED",
   "score": [
-   0,
-   1
+   1,
+   2
   ]
  },
  {
@@ -284,6 +272,18 @@
   "statut": "FINISHED",
   "score": [
    2,
+   1
+  ]
+ },
+ {
+  "id": 559598,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Brest",
+  "exterieur": "Troyes",
+  "statut": "FINISHED",
+  "score": [
+   0,
    1
   ]
  },
@@ -324,11 +324,11 @@
   ]
  },
  {
-  "id": 559601,
+  "id": 560682,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Lorient",
-  "exterieur": "Lille",
+  "competition": "Premier League",
+  "domicile": "Sunderland",
+  "exterieur": "Nottingham",
   "statut": "TIMED",
   "score": [
    null,
@@ -360,11 +360,11 @@
   ]
  },
  {
-  "id": 560682,
+  "id": 559601,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Sunderland",
-  "exterieur": "Nottingham",
+  "competition": "Ligue 1",
+  "domicile": "Lorient",
+  "exterieur": "Lille",
   "statut": "TIMED",
   "score": [
    null,
@@ -696,11 +696,11 @@
   ]
  },
  {
-  "id": 560696,
+  "id": 560692,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Man City",
-  "exterieur": "Hull City",
+  "domicile": "Leeds United",
+  "exterieur": "Fulham",
   "statut": "TIMED",
   "score": [
    null,
@@ -708,11 +708,11 @@
   ]
  },
  {
-  "id": 560692,
+  "id": 560696,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Leeds United",
-  "exterieur": "Fulham",
+  "domicile": "Man City",
+  "exterieur": "Hull City",
   "statut": "TIMED",
   "score": [
    null,
@@ -756,11 +756,11 @@
   ]
  },
  {
-  "id": 564792,
+  "id": 560700,
   "date": "2026-12-19T17:30:00Z",
-  "competition": "Liga",
-  "domicile": "Osasuna",
-  "exterieur": "Villarreal",
+  "competition": "Premier League",
+  "domicile": "Liverpool",
+  "exterieur": "Tottenham",
   "statut": "TIMED",
   "score": [
    null,
@@ -768,11 +768,11 @@
   ]
  },
  {
-  "id": 560700,
+  "id": 564792,
   "date": "2026-12-19T17:30:00Z",
-  "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Tottenham",
+  "competition": "Liga",
+  "domicile": "Osasuna",
+  "exterieur": "Villarreal",
   "statut": "TIMED",
   "score": [
    null,
