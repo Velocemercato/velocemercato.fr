@@ -84,6 +84,18 @@
   ]
  },
  {
+  "id": 565890,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "1. FC Köln",
+  "exterieur": "RB Leipzig",
+  "statut": "FINISHED",
+  "score": [
+   4,
+   1
+  ]
+ },
+ {
   "id": 565886,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -105,18 +117,6 @@
   "score": [
    1,
    4
-  ]
- },
- {
-  "id": 565890,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "1. FC Köln",
-  "exterieur": "RB Leipzig",
-  "statut": "FINISHED",
-  "score": [
-   4,
-   1
   ]
  },
  {
@@ -228,6 +228,18 @@
   ]
  },
  {
+  "id": 559599,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Le Havre",
+  "exterieur": "Le Mans",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   0
+  ]
+ },
+ {
   "id": 559595,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Ligue 1",
@@ -260,18 +272,6 @@
   "statut": "FINISHED",
   "score": [
    1,
-   0
-  ]
- },
- {
-  "id": 559599,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Le Havre",
-  "exterieur": "Le Mans",
-  "statut": "FINISHED",
-  "score": [
-   2,
    0
   ]
  },
@@ -401,10 +401,10 @@
   "competition": "Liga",
   "domicile": "Deportivo",
   "exterieur": "Athletic",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    1,
-   0
+   1
   ]
  },
  {
@@ -415,7 +415,7 @@
   "exterieur": "Monaco",
   "statut": "IN_PLAY",
   "score": [
-   1,
+   2,
    1
   ]
  },
@@ -428,7 +428,7 @@
   "statut": "IN_PLAY",
   "score": [
    1,
-   0
+   1
   ]
  },
  {
@@ -440,7 +440,7 @@
   "statut": "IN_PLAY",
   "score": [
    0,
-   2
+   3
   ]
  },
  {
@@ -449,10 +449,10 @@
   "competition": "Serie A",
   "domicile": "Parma",
   "exterieur": "Fiorentina",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -552,11 +552,11 @@
   ]
  },
  {
-  "id": 560684,
+  "id": 564778,
   "date": "2026-12-14T20:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Hull City",
-  "exterieur": "Tottenham",
+  "competition": "Liga",
+  "domicile": "Espanyol",
+  "exterieur": "Celta",
   "statut": "TIMED",
   "score": [
    null,
@@ -564,11 +564,11 @@
   ]
  },
  {
-  "id": 564778,
+  "id": 560684,
   "date": "2026-12-14T20:00:00Z",
-  "competition": "Liga",
-  "domicile": "Espanyol",
-  "exterieur": "Celta",
+  "competition": "Premier League",
+  "domicile": "Hull City",
+  "exterieur": "Tottenham",
   "statut": "TIMED",
   "score": [
    null,
@@ -648,11 +648,11 @@
   ]
  },
  {
-  "id": 565899,
+  "id": 565896,
   "date": "2026-12-19T14:30:00Z",
   "competition": "Bundesliga",
-  "domicile": "Mainz",
-  "exterieur": "1. FC Köln",
+  "domicile": "Leverkusen",
+  "exterieur": "Frankfurt",
   "statut": "TIMED",
   "score": [
    null,
@@ -660,11 +660,11 @@
   ]
  },
  {
-  "id": 565896,
+  "id": 565899,
   "date": "2026-12-19T14:30:00Z",
   "competition": "Bundesliga",
-  "domicile": "Leverkusen",
-  "exterieur": "Frankfurt",
+  "domicile": "Mainz",
+  "exterieur": "1. FC Köln",
   "statut": "TIMED",
   "score": [
    null,
@@ -708,11 +708,11 @@
   ]
  },
  {
-  "id": 560696,
+  "id": 560692,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Man City",
-  "exterieur": "Hull City",
+  "domicile": "Leeds United",
+  "exterieur": "Fulham",
   "statut": "TIMED",
   "score": [
    null,
@@ -720,11 +720,11 @@
   ]
  },
  {
-  "id": 560692,
+  "id": 560696,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Leeds United",
-  "exterieur": "Fulham",
+  "domicile": "Man City",
+  "exterieur": "Hull City",
   "statut": "TIMED",
   "score": [
    null,
