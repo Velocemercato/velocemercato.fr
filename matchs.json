@@ -72,18 +72,6 @@
   ]
  },
  {
-  "id": 565884,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "SC Paderborn",
-  "exterieur": "Elversberg",
-  "statut": "FINISHED",
-  "score": [
-   1,
-   4
-  ]
- },
- {
   "id": 565890,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -105,6 +93,18 @@
   "score": [
    2,
    1
+  ]
+ },
+ {
+  "id": 565884,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "SC Paderborn",
+  "exterieur": "Elversberg",
+  "statut": "FINISHED",
+  "score": [
+   1,
+   4
   ]
  },
  {
@@ -240,30 +240,6 @@
   ]
  },
  {
-  "id": 558490,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Serie A",
-  "domicile": "Como 1907",
-  "exterieur": "Bologna",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   1
-  ]
- },
- {
-  "id": 559597,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Angers SCO",
-  "exterieur": "Strasbourg",
-  "statut": "FINISHED",
-  "score": [
-   1,
-   0
-  ]
- },
- {
   "id": 559599,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Ligue 1",
@@ -285,6 +261,30 @@
   "score": [
    1,
    2
+  ]
+ },
+ {
+  "id": 558490,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Serie A",
+  "domicile": "Como 1907",
+  "exterieur": "Bologna",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": 559597,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Angers SCO",
+  "exterieur": "Strasbourg",
+  "statut": "FINISHED",
+  "score": [
+   1,
+   0
   ]
  },
  {
@@ -324,18 +324,6 @@
   ]
  },
  {
-  "id": 558495,
-  "date": "2026-12-13T14:00:00Z",
-  "competition": "Serie A",
-  "domicile": "Inter",
-  "exterieur": "Torino",
-  "statut": "FINISHED",
-  "score": [
-   3,
-   3
-  ]
- },
- {
   "id": 560682,
   "date": "2026-12-13T14:00:00Z",
   "competition": "Premier League",
@@ -360,15 +348,15 @@
   ]
  },
  {
-  "id": 560685,
+  "id": 558495,
   "date": "2026-12-13T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Brighton Hove",
-  "exterieur": "Everton",
+  "competition": "Serie A",
+  "domicile": "Inter",
+  "exterieur": "Torino",
   "statut": "FINISHED",
   "score": [
-   2,
-   1
+   3,
+   3
   ]
  },
  {
@@ -381,6 +369,18 @@
   "score": [
    2,
    0
+  ]
+ },
+ {
+  "id": 560685,
+  "date": "2026-12-13T14:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Brighton Hove",
+  "exterieur": "Everton",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   1
   ]
  },
  {
@@ -425,10 +425,10 @@
   "competition": "Premier League",
   "domicile": "Coventry City",
   "exterieur": "Aston Villa",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    0,
-   5
+   6
   ]
  },
  {
@@ -437,7 +437,7 @@
   "competition": "Bundesliga",
   "domicile": "Hoffenheim",
   "exterieur": "Bayern",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    3,
    1
@@ -473,10 +473,10 @@
   "competition": "Bundesliga",
   "domicile": "Bremen",
   "exterieur": "Leverkusen",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -672,11 +672,11 @@
   ]
  },
  {
-  "id": 565899,
+  "id": 565896,
   "date": "2026-12-19T14:30:00Z",
   "competition": "Bundesliga",
-  "domicile": "Mainz",
-  "exterieur": "1. FC Köln",
+  "domicile": "Leverkusen",
+  "exterieur": "Frankfurt",
   "statut": "TIMED",
   "score": [
    null,
@@ -684,11 +684,11 @@
   ]
  },
  {
-  "id": 565896,
+  "id": 565899,
   "date": "2026-12-19T14:30:00Z",
   "competition": "Bundesliga",
-  "domicile": "Leverkusen",
-  "exterieur": "Frankfurt",
+  "domicile": "Mainz",
+  "exterieur": "1. FC Köln",
   "statut": "TIMED",
   "score": [
    null,
@@ -756,11 +756,11 @@
   ]
  },
  {
-  "id": 560700,
+  "id": 565898,
   "date": "2026-12-19T17:30:00Z",
-  "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Tottenham",
+  "competition": "Bundesliga",
+  "domicile": "RB Leipzig",
+  "exterieur": "Dortmund",
   "statut": "TIMED",
   "score": [
    null,
@@ -768,11 +768,11 @@
   ]
  },
  {
-  "id": 565898,
+  "id": 560700,
   "date": "2026-12-19T17:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "RB Leipzig",
-  "exterieur": "Dortmund",
+  "competition": "Premier League",
+  "domicile": "Liverpool",
+  "exterieur": "Tottenham",
   "statut": "TIMED",
   "score": [
    null,
