@@ -475,7 +475,7 @@ main .vm-primary .vm-quick-links { display:flex; flex-wrap:wrap; gap:0 22px; bor
 main .vm-quick-links a { color:white; padding:0; border:0; border-radius:0; background:none; font:700 .94rem/1.25 system-ui }
 .vm-quick-links a:hover, .vm-mast a:hover { color:#ffd548 }
 .vm-news { margin:24px 0 32px; --ink:#101c34; --muted:#465570; --royal:#153e9c; --surface:#fff; --line:#dce1ea }
-.vm-news #actualites-du-jour { padding:0 !important; overflow:hidden; border:0 !important; border-radius:12px !important }
+.vm-news > section { padding:0 !important; overflow:hidden; border:0 !important; border-radius:12px !important }
 .vm-news h3 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 .vm-news ul { grid-template-columns:1.15fr 1fr; gap:0 !important }
 .vm-news li { display:flex; flex-direction:column; justify-content:center; padding:16px 24px !important; min-width:0; overflow-wrap:anywhere }
@@ -536,7 +536,7 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
     <a href="/notifications/">Mes alertes</a>
     <a href="/vm-radio/">VM Radio</a>
   </nav></div>
-<div class="vm-news" id="actualites-robot">
+<div class="vm-news">
   
     <!-- VM_ACTUS_VISIBLES_START -->
 <section id="actualites-du-jour" aria-label="Dernières actualités football sourcées" style="margin:0 0 20px;padding:14px;background:var(--surface);border:2px solid var(--line);border-radius:14px">
@@ -2503,7 +2503,7 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
 }
   </script>
   <script src="/assets/multisport-pertinence.js"></script>
-  <script src="assets/accueil-rubriques.js?v=20261213"></script>
+  <script src="assets/accueil-rubriques.js?v=20261213b"></script>
 <script src="/assets/mangas-collections.js"></script>
 <script src="/assets/vm-live-ticker.js" defer></script></body>
 </html>

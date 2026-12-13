@@ -291,7 +291,7 @@
     });
   }
   // Le lien du fil généré doit rester utilisable après fermeture du volet.
-  const allNews = document.querySelector('.vm-news a[href="/#feed-title"]');
+  const allNews = document.querySelector('.vm-news a[href="/#feed-title"], .vm-news a[href="/foot/#feed-title"]');
   if (allNews) {
     allNews.href = '/foot/#feed-title';
     allNews.addEventListener('click', event => {

@@ -443,6 +443,13 @@ def prepare(root):
                 liens_retires += retires
         if path == root/'index.html':
             text = _liens_publications_meta(root, text)
+            # Garder les marqueurs du robot dans le dépôt. La une publique
+            # utilise l’ancre de navigation, distincte du bloc historique.
+            if 'class="vm-news"' in text:
+                text = text.replace('<!-- VM_ACTUS_VISIBLES_START -->', '', 1)
+                text = text.replace('<!-- VM_ACTUS_VISIBLES_END -->', '', 1)
+                text = text.replace('id="actualites-du-jour"', 'id="feed-title"', 1)
+                text = text.replace('href="/#feed-title"', 'href="/foot/#feed-title"', 1)
         if path == root/'foot/index.html':
             articles = json.loads((root/'articles.json').read_text(encoding='utf-8'))
             rows = sorted((a for a in articles if isinstance(a, dict) and a.get('titre') and a.get('id')),
@@ -471,6 +478,8 @@ def prepare(root):
         if path != root/'index.html' and 'class="vm-retour-accueil"' not in text:
             text = re.sub(r'(<body\b[^>]*>)', r'\1<a class="vm-retour-accueil" href="/">← Accueil</a>', text, count=1)
         for asset in ('assets/broadcast-feed.js', 'assets/accueil-rubriques.js', 'multisport/univers.js'):
+            if asset == 'assets/accueil-rubriques.js':
+                continue
             text = re.sub(r'(src=[\"\']/?' + re.escape(asset) + r')(?:\?[^\"\']*)?([\"\'])', r'\1?v=20261111b\2', text)
         path.write_text(text, encoding='utf-8')
         count += 1
