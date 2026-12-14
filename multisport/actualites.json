@@ -1,10 +1,33 @@
 {
-  "misAJour": "2026-12-14T08:00:43+00:00",
+  "misAJour": "2026-12-14T10:00:44+00:00",
   "fenetreJours": 1,
   "source": "Google News RSS — liens vers les éditeurs originaux",
   "sports": {
-    "nba": [],
+    "nba": [
+      {
+        "id": "nba-1797236565-basketnba46pointsetunevictoi",
+        "titre": "Basket – NBA : 46 points et une victoire, la réponse de Victor Wembanyama - La Voix du Nord",
+        "source": "La Voix du Nord",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlZseGlrYUxFS3hSSFJVX1hwaU1aeHVZOUVfYUkzVnlyVmNzeE9CNVZCeWVKME1tQnlDU0lMb3ZzbXotdGRpNWdMcU9wUFZ0a2VuN21DUjNSaXY2V3BFajlVX3FSU05YdlhkbHAtODBEeS03dUhvMTNOVmNaWG1jejFtZUlFUGh6emtsRDZEQmU4aWVVVElTNzdNWVoxaExGYzRUcU5TenZpNXRqUXpEX08tY2Y0SzlFVWFMdjZGUmc?oc=5",
+        "date": "2026-12-14T08:22:45+00:00",
+        "rubriques": [
+          "international",
+          "france",
+          "europe"
+        ]
+      }
+    ],
     "nfl": [
+      {
+        "id": "nfl-1797240618-ramsmatthewstaffordjouemalgr",
+        "titre": "Rams : Matthew Stafford joue malgré une blessure au coude - DAZN",
+        "source": "DAZN",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR294VnV0UktlRUx0WUlKaUZuVmRvY0Nhc09rRXZjdy1wTjRRUERQN2txd0hKRG5rSEU5Mkp4endxVVl4dUhhSEFtSTlweW9tUTlqak4wRF9TbTc3YVllRS1rS2pYOW5KNjB1X3B0cFk5c1EtdDh5Zno5UmRPNlZVcHZlOWVpUjFYTWFvNnQ2SjlONFZvSWVoYTFRYjhDN2I0NkNhY2dTSGI0X1BSZ1dacV9qMkZxckxPSkVROA?oc=5",
+        "date": "2026-12-14T09:30:18+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
       {
         "id": "nfl-1797225186-nflvictoiredesbuffalobillsfa",
         "titre": "NFL : victoire des Buffalo Bills face aux Packers 40-37 - KarloBag.eu",
@@ -16,10 +39,76 @@
         ]
       }
     ],
-    "f1": [],
+    "f1": [
+      {
+        "id": "f1-1797240062-frdricvasseurpatrondeferrari",
+        "titre": "Frédéric Vasseur, patron de Ferrari, quitte la Scuderia pour « raisons personnelles » - L'Équipe",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXRBdGdyWkJwR1JpVHRxMWVMOU54Z3U1b19BeDczd0plUmNlWWVNQ3BDUlVWU1BOUE5nM1A0LXJ4YnpabGhyYmxrZzQzSDlFTnlJMXdRYWt2YWFmX0FIZVppczJMU2c5cmxuVDVubTM4N3hJTTdlX2R6YnUycFJGZnVVVUE2RzB1a1ItWGNtQWhRTVBraW9HWmlwN194NGxTa1ZLSGhMaVlOdzVTUnNTb2Uxd2lIX0d4aUt1UDk5Mk9jNThzSlh2TlZSNA?oc=5",
+        "date": "2026-12-14T09:21:02+00:00",
+        "rubriques": [
+          "international"
+        ]
+      }
+    ],
     "motogp": [],
     "tennis": [],
-    "rugby": [],
+    "rugby": [
+      {
+        "id": "rugby-1797238424-transfertsonsaitojouerabeaud",
+        "titre": "Transferts : On sait où jouera Beauden Barrett après la Coupe du monde - Rugby Scope",
+        "source": "Rugby Scope",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORENORVVwNjlENURTZUVKVV9vRjVXbXVDZ1JIb1Y0MVFNeGk5Zmt4NWpDdmNLakVpdHBILUdrUVRMVlFodGdKOFBiUHRnQWFreUVyNUxnYm5FTVRMazVBQVo3Xy10QWM5aEFPNnFLWGtYZmh5QmxzdG95MzhqNmtjQnV3WFFVaGlaMzZYLW41ZDJBNlNtREJqZURtM01HMXRsdmlr?oc=5",
+        "date": "2026-12-14T08:53:44+00:00",
+        "rubriques": [
+          "international"
+        ]
+      },
+      {
+        "id": "rugby-1797237293-bordeauxbglessortiprmaturmen",
+        "titre": "Bordeaux-Bègles : sorti prématurément face aux Stormers, Matthieu Jalibert va passer des examens - Rugby Scope",
+        "source": "Rugby Scope",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcW9wZXdJQkNodHZPMjVzNFNZTVJvYzdtLWtTZFpqSDNmQkpieUgyZzlnMEVrZWpQdkVMeV9qZ3NZR3lVZXMxZzcweXhkRVlSUmpCMVF0cDBybExqMWpSTDV6b0hWVWplUnhJaWFJd2FsY3RHNGR5Q3hMd0ozbkg3b1RjN09RdWRhZTJSaUI0b2ExcHYxUXd4ai05eTVzLWlPNFFMOGdRVjNhSWRJMjdOa2FVTXd3b3ZHaWtkcQ?oc=5",
+        "date": "2026-12-14T08:34:53+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
+      {
+        "id": "rugby-1797236233-championscup16lancastercontr",
+        "titre": "Champions Cup à 16 : Lancaster contre, l’UBB exposée - Quinze Ovalie",
+        "source": "Quinze Ovalie",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2FrT1NFME1rUFpVRUtyWUc1Nnd4MDdOY0dVRjJsbFZFdTU2Qm5Zd3d2UmtTaWNpRFpXWDB0RjhWdkNzbU1jbjRyWUlUd1loZm9BMGkzWFFqNHREcjlJNFAtQ2J6cU9hOTdvRGNwakNyX283eVJpeEh4ejVXbzZiME9tdWdDNDVNMUE?oc=5",
+        "date": "2026-12-14T08:17:13+00:00",
+        "rubriques": [
+          "international",
+          "europe"
+        ]
+      },
+      {
+        "id": "rugby-1797235874-tomwillisubbdeuximegratteurd",
+        "titre": "Tom Willis (UBB), deuxième gratteur du Top 14 - Quinze Ovalie",
+        "source": "Quinze Ovalie",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFNeFNlQXNSUGEtSF9CQXZOSnBXSjJPQWtfN0ZXUEVydnFaQmNwa285WGVuTnlncGpieWh5aWNWeWhROGhHWDZsdnIzNmtYblhlQ0tfUjFxLW1xdWotVG9tNXZ0TmZkQ0NRQjB2WWdKTl9VOGgtNW4xR3h5bG1qNm1HMA?oc=5",
+        "date": "2026-12-14T08:11:14+00:00",
+        "rubriques": [
+          "international",
+          "france",
+          "europe"
+        ]
+      },
+      {
+        "id": "rugby-1797228267-hollywoodbetssharksrugbyrama",
+        "titre": "Hollywoodbets Sharks - Rugbyrama",
+        "source": "Rugbyrama",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WlNPT3dNM2ZzYnFYdjNtczhFMDdQcW5VVGVVLVc4SkhVNk1BYy1FZ0VtaGJhSHVRVVJFalA4S1VYRzJ1ZmMxSGttTW1ReEVr?oc=5",
+        "date": "2026-12-14T06:04:27+00:00",
+        "rubriques": [
+          "international"
+        ]
+      }
+    ],
     "cyclisme": [],
     "nhl": [
       {
@@ -35,6 +124,17 @@
     ],
     "mlb": [],
     "mma": [
+      {
+        "id": "mma-1797238304-uneparenthsepourlechampionuf",
+        "titre": "Une parenthèse pour le champion UFC des lourds : Ciryl Gane va disputer un combat de lutte en février - L'Équipe",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTDZlVUc2VzhOcHJGTTZ0UXMwZzB0dlNOZWZSbGVOM3NENmVBc2RveHU5enFWd3NJc1BIODQ2M05pejAxUHM0eHkxcms0Z1pwREYxNTlTTzhoMDlVYmE5TmpRbldJTklEZGh0SDk4MFgzaElFMFBnZ3F6ZkJzNEdOVG9WdTBaUmgtVF9VUzhndjVMVFFOZ1ZlTWhDdjdxSENibDlHOGhsNlIzdDlXdXNLakVXYXdBUzNqSjhhOW9Cdzl4d2szREF1anhxYTNyb0wxYXBESElBSW05bVEtOGc?oc=5",
+        "date": "2026-12-14T08:51:44+00:00",
+        "rubriques": [
+          "international",
+          "france"
+        ]
+      },
       {
         "id": "mma-1797234480-mmaen2027calendrierufcnouvea",
         "titre": "MMA en 2027 : calendrier UFC, nouveaux horaires et chaînes TV pour ne manquer aucun combat - Catch au Quotidien",
