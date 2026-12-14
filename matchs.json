@@ -48,18 +48,6 @@
   ]
  },
  {
-  "id": 565887,
-  "date": "2026-12-12T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "Dortmund",
-  "exterieur": "Augsburg",
-  "statut": "FINISHED",
-  "score": [
-   4,
-   2
-  ]
- },
- {
   "id": 565890,
   "date": "2026-12-12T14:30:00Z",
   "competition": "Bundesliga",
@@ -69,6 +57,18 @@
   "score": [
    4,
    1
+  ]
+ },
+ {
+  "id": 565887,
+  "date": "2026-12-12T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "Dortmund",
+  "exterieur": "Augsburg",
+  "statut": "FINISHED",
+  "score": [
+   4,
+   2
   ]
  },
  {
@@ -216,18 +216,6 @@
   ]
  },
  {
-  "id": 559598,
-  "date": "2026-12-12T19:45:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Brest",
-  "exterieur": "Troyes",
-  "statut": "FINISHED",
-  "score": [
-   0,
-   1
-  ]
- },
- {
   "id": 558490,
   "date": "2026-12-12T19:45:00Z",
   "competition": "Serie A",
@@ -236,6 +224,18 @@
   "statut": "FINISHED",
   "score": [
    2,
+   1
+  ]
+ },
+ {
+  "id": 559598,
+  "date": "2026-12-12T19:45:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Brest",
+  "exterieur": "Troyes",
+  "statut": "FINISHED",
+  "score": [
+   0,
    1
   ]
  },
@@ -648,18 +648,6 @@
   ]
  },
  {
-  "id": 560696,
-  "date": "2026-12-19T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Man City",
-  "exterieur": "Hull City",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 560692,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
@@ -677,6 +665,18 @@
   "competition": "Premier League",
   "domicile": "Bournemouth",
   "exterieur": "Coventry City",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560696,
+  "date": "2026-12-19T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Man City",
+  "exterieur": "Hull City",
   "statut": "TIMED",
   "score": [
    null,
