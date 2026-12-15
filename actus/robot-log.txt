@@ -1,39 +1,43 @@
-Passage actus du 2026-12-15 23:00 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-15 23:30 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 37 articles conservés et 33 flashs existants.
+Départ : 38 articles conservés et 34 flashs existants.
+RSS franceinfo / SANTE : 6 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
 RSS franceinfo / POLITIQUE : 20 actualités récentes.
 RSS franceinfo / FRANCE : 29 actualités récentes.
-RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
-RSS 20 Minutes / FRANCE : 27 actualités récentes.
-RSS France 24 / INTERNATIONAL : 22 actualités récentes.
-RSS franceinfo / TECH : 16 actualités récentes.
-RSS RFI / INTERNATIONAL : 22 actualités récentes.
-RSS franceinfo / SANTE : 6 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
-RSS BBC News / INTERNATIONAL : 7 actualités récentes.
-RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS Ouest-France / REGIONS : 10 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-264 titres collectés, 179 nouveaux liens, quota 1.
+RSS franceinfo / TECH : 16 actualités récentes.
+RSS France 24 / INTERNATIONAL : 22 actualités récentes.
+RSS RFI / INTERNATIONAL : 22 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+RSS BBC News / INTERNATIONAL : 8 actualités récentes.
+RSS 20 Minutes / FRANCE : 27 actualités récentes.
+RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+265 titres collectés, 177 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - Canaries : des milliers de migrants arrivent par pirogue depuis l'Afrique de l'Ouest
-Bilan : brèves_rédigées=1, sujet_deja_traite=1
-Publié : 1 brèves (total 38). Flash : 34.
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève ignorée (20 Minutes) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : France 24 - Allemagne : le ministre-président de Saxe-Anhalt promet d'accélérer les expulsions
+Assez de sujets refusés dans ce passage : arrêt pour limiter le coût.
+Bilan : brèves_rédigées=1, non_pertinent=4, rejet_lecture_ou_ia=3, source_inaccessible_ou_trop_courte=5, sujet_deja_traite=1
+Publié : 1 brèves (total 39). Flash : 35.
 --- Papiers Sans Galère ---
-Départ : 7 articles conservés et 6 flashs existants.
-RSS franceinfo / IMPOTS : 9 actualités récentes.
-RSS franceinfo / RETRAITE : 17 actualités récentes.
+Départ : 8 articles conservés et 7 flashs existants.
 RSS franceinfo / LOGEMENT : 14 actualités récentes.
 RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / IMPOTS : 9 actualités récentes.
 RSS franceinfo / JUSTICE : 19 actualités récentes.
-99 titres collectés, 24 nouveaux liens, quota 1.
+RSS franceinfo / RETRAITE : 17 actualités récentes.
+99 titres collectés, 19 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - 147 secteurs sous le SMIC : des salariés toujours mal payés, selon franceinfo
-Bilan : brèves_rédigées=1, non_pertinent=3
-Publié : 1 brèves (total 8). Flash : 7.
+Brève prête : franceinfo - Budget 2027 : hausse d'impôts pour les retraités et suppression d'une réduction pour les f
+Bilan : brèves_rédigées=1
+Publié : 1 brèves (total 9). Flash : 8.
