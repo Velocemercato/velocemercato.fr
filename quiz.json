@@ -1,80 +1,65 @@
 {
- "id": "2026-12-13-22",
- "date": "2026-12-13T22:59:46+01:00",
+ "id": "2026-12-15-03",
+ "date": "2026-12-15T03:19:56+01:00",
  "questions": [
   {
-   "q": "Quel est le score final de Crystal Palace - Manchester United en Premier League ?",
+   "q": "Combien de buts Raphinha a-t-il marqués en 16 matches selon le classement des buteurs européens ?",
    "choix": [
-    "2-1",
-    "1-1",
+    "15 buts",
+    "22 buts",
+    "16 buts",
+    "13 buts"
+   ],
+   "bonne": 1,
+   "explication": "La brève indique que Raphinha totalise 22 buts en 16 matches, avec une avance confortable sur ses poursuivants.",
+   "source": {
+    "titre": "Top buteurs européens : Raphinha leader devant Pavlidis et Mbappé, Lepaul fait son entrée",
+    "id": "rss-v2-12de24f0056fb1a1981636"
+   }
+  },
+  {
+   "q": "Quel score a permis à Al Sadd de remporter la Qatar Cup 2026 face à Al Rayyan ?",
+   "choix": [
+    "1-0",
+    "2-0",
     "3-1",
-    "2-0"
+    "2-1"
    ],
-   "bonne": 0,
-   "explication": "Selon Foot Mercato, Crystal Palace a battu Manchester United 2-1 à Selhurst Park, lors de la 15e journée.",
+   "bonne": 1,
+   "explication": "La finale s'est terminée sur le score de 2-0 en faveur d'Al Sadd, selon la brève.",
    "source": {
-    "titre": "Premier League : Crystal Palace s'impose 2-1 face à Manchester United",
-    "id": "rss-v2-20bf70373912711687d423"
+    "titre": "Qatar : Al Sadd remporte la Qatar Cup 2026, Firmino décroche un nouveau trophée",
+    "id": "rss-v2-dd07862d9110f2d3a331ba"
    }
   },
   {
-   "q": "Combien de buts Harry Kane a-t-il inscrits avec l'Angleterre lors de la Coupe du monde 2026 ?",
+   "q": "À quelle minute Ayden Heaven a-t-il subi un choc à la tête lors de Crystal Palace – Manchester United ?",
    "choix": [
-    "Six",
-    "Quatre",
-    "Huit",
-    "Trois"
+    "La 38e minute",
+    "La 54e minute",
+    "La 67e minute",
+    "La 45e minute"
    ],
-   "bonne": 0,
-   "explication": "Selon BBC Sport, Kane a conduit l'Angleterre à la troisième place en inscrivant six buts pendant la Coupe du monde.",
+   "bonne": 1,
+   "explication": "La brève précise que le défenseur de United a subi un choc à la tête à la 54e minute.",
    "source": {
-    "titre": "Harry Kane élu Sports Personality of the Year 2026 par la BBC",
-    "id": "rss-v2-d072a87386131e0ce810f0"
+    "titre": "Headway relance l'idée de remplaçants temporaires pour commotion",
+    "id": "rss-v2-e3c3fb7e748fa6fc0080e3"
    }
   },
   {
-   "q": "Quelle joueuse a été élue BBC World Service Women's Footballer of the Year 2026 ?",
+   "q": "Quel est le chiffre d'affaires du PSG pour la saison 2025-2026 ?",
    "choix": [
-    "Temwa Chawinga",
-    "Alessia Russo",
-    "Khadija Shaw",
-    "Amy Hunt"
+    "837 M€",
+    "802,1 M€",
+    "68 M€",
+    "865 M€"
    ],
-   "bonne": 0,
-   "explication": "Selon BBC Sport, l'attaquante du Malawi Temwa Chawinga a été élue, devant Alessia Russo et Khadija Shaw.",
+   "bonne": 1,
+   "explication": "Le PSG affiche un chiffre d'affaires de 802,1 millions d'euros, en léger recul par rapport aux 837 M€ de la saison précédente.",
    "source": {
-    "titre": "Temwa Chawinga élue BBC World Service Women's Footballer of the Year 2026",
-    "id": "rss-v2-07a99b6e96178da11a33d3"
-   }
-  },
-  {
-   "q": "Quel est le score de la finale de la Coupe du Monde U17 entre l'Italie et l'Espagne ?",
-   "choix": [
-    "3-1",
-    "2-1",
-    "3-2",
-    "1-0"
-   ],
-   "bonne": 0,
-   "explication": "Selon Foot Mercato, l'Italie a battu l'Espagne 3-1 en finale à Al Rayyan, son premier titre mondial U17.",
-   "source": {
-    "titre": "L’Italie bat l’Espagne 3-1 et remporte la Coupe du Monde U17, son premier titre",
-    "id": "rss-v2-0b588e7349b918c6828551"
-   }
-  },
-  {
-   "q": "Quel joueur a marqué le but unique du match France U17 - Sénégal pour la 3e place ?",
-   "choix": [
-    "Sega Mbodji",
-    "Pape Guèye",
-    "Léo Lemaître",
-    "Mohamed Sylla"
-   ],
-   "bonne": 0,
-   "explication": "Selon RMC Sport, Sega Mbodji a inscrit l'unique but du match en début de seconde période, son huitième en huit matchs.",
-   "source": {
-    "titre": "Coupe du monde U17 : la France battue par le Sénégal et privée de médaille de bronze",
-    "id": "rss-v2-3800c61427349881317a89"
+    "titre": "Le PSG affiche un chiffre d'affaires de 802,1 M€ sur la saison 2025-2026",
+    "id": "rss-v2-8fca8499ec9ca83f2d8580"
    }
   }
  ]
