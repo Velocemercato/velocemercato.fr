@@ -1,41 +1,40 @@
-Passage actus du 2026-12-15 06:00 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-15 06:30 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 8 articles conservés et 4 flashs existants.
-RSS franceinfo / ECONOMIE : 18 actualités récentes.
-RSS franceinfo / POLITIQUE : 20 actualités récentes.
+Départ : 10 articles conservés et 6 flashs existants.
+RSS franceinfo / FRANCE : 29 actualités récentes.
 RSS franceinfo / CULTURE : 20 actualités récentes.
-RSS franceinfo / SANTE : 8 actualités récentes.
-RSS franceinfo / FRANCE : 28 actualités récentes.
-RSS France 24 / INTERNATIONAL : 23 actualités récentes.
+RSS franceinfo / ECONOMIE : 19 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS franceinfo / TECH : 16 actualités récentes.
-RSS BBC News / INTERNATIONAL : 5 actualités récentes.
+RSS franceinfo / TECH : 17 actualités récentes.
+RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / SANTE : 8 actualités récentes.
+RSS France 24 / INTERNATIONAL : 23 actualités récentes.
+RSS 20 Minutes / FRANCE : 24 actualités récentes.
 RSS RFI / INTERNATIONAL : 23 actualités récentes.
 RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS 20 Minutes / FRANCE : 24 actualités récentes.
-RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS BBC News / INTERNATIONAL : 5 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 2 actualités récentes.
-262 titres collectés, 129 nouveaux liens, quota 2.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+265 titres collectés, 129 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Claude indisponible (Ouest-France) : HTTP 403
-Brève ignorée (20 Minutes) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : franceinfo - Le Petit Robert dévoile les dix mots ayant le plus progressé en 2026, « aura » en tête
-Brève prête : Euronews - Les Bourses asiatiques reculent, l'inquiétude sur l'IA persiste malgré Oracle
-Bilan : brèves_rédigées=2, non_pertinent=1, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=5
-Publié : 2 brèves (total 10). Flash : 6.
+Brève prête : franceinfo - Peluches dotées d'IA : des tests alertent sur des dérives, l'Europe légifère en 2028
+Brève prête : franceinfo - Un juge américain rejette les poursuites contre l'ex-directeur du FBI James Comey
+Bilan : brèves_rédigées=2, sujet_deja_traite=2
+Publié : 2 brèves (total 12). Flash : 8.
 --- Papiers Sans Galère ---
 Départ : 1 articles conservés et 0 flashs existants.
 RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / AUTRE : 18 actualités récentes.
-RSS franceinfo / LOGEMENT : 15 actualités récentes.
+RSS franceinfo / LOGEMENT : 16 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / AUTRE : 19 actualités récentes.
 RSS franceinfo / IMPOTS : 7 actualités récentes.
 RSS franceinfo / RETRAITE : 18 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
-98 titres collectés, 1 nouveaux liens, quota 1.
+100 titres collectés, 3 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : source_inaccessible_ou_trop_courte=1
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+Brève prête : franceinfo - PTZ parentalité : un prêt à taux zéro pour les familles propriétaires prévu dans le budget
+Bilan : brèves_rédigées=1
+Publié : 1 brèves (total 2). Flash : 1.
