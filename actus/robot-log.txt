@@ -1,41 +1,42 @@
-Passage actus du 2026-12-16 01:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-16 02:00 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 42 articles conservés et 38 flashs existants.
-RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS franceinfo / POLITIQUE : 20 actualités récentes.
-RSS franceinfo / SANTE : 6 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
+Départ : 44 articles conservés et 40 flashs existants.
 RSS franceinfo / FRANCE : 29 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
+RSS franceinfo / SANTE : 6 actualités récentes.
+RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS France 24 / INTERNATIONAL : 23 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
 RSS franceinfo / TECH : 16 actualités récentes.
-RSS RFI / INTERNATIONAL : 22 actualités récentes.
-RSS France 24 / INTERNATIONAL : 22 actualités récentes.
-RSS Euronews / INTERNATIONAL : 45 actualités récentes.
 RSS 20 Minutes / FRANCE : 28 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+RSS RFI / INTERNATIONAL : 22 actualités récentes.
 RSS BBC News / INTERNATIONAL : 8 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
-266 titres collectés, 155 nouveaux liens, quota 2.
+267 titres collectés, 154 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - Espagne : une crèche géante de 85 m² exposée après 35 ans de travail
-Brève prête : franceinfo - Cdiscount visé par une cyberattaque, des données personnelles de clients dérobées
-Bilan : brèves_rédigées=2, non_pertinent=1, source_inaccessible_ou_trop_courte=9, sujet_deja_traite=2
-Publié : 2 brèves (total 44). Flash : 40.
+Brève ignorée (France 24) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : 20 Minutes - États-Unis : un agent fédéral inculpé pour le meurtre d'Alex Pretti à Minneapolis
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - L'Ultra-Trail du Mont-Blanc délocalise certaines courses hors de Chamonix dès 2027
+Bilan : brèves_rédigées=2, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=9, sujet_deja_traite=2
+Publié : 2 brèves (total 46). Flash : 42.
 --- Papiers Sans Galère ---
 Départ : 11 articles conservés et 10 flashs existants.
-RSS franceinfo / JUSTICE : 19 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / RETRAITE : 17 actualités récentes.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
 RSS franceinfo / LOGEMENT : 14 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / JUSTICE : 19 actualités récentes.
 RSS franceinfo / IMPOTS : 9 actualités récentes.
-99 titres collectés, 8 nouveaux liens, quota 1.
+RSS franceinfo / RETRAITE : 17 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+99 titres collectés, 3 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
-Assez de sujets refusés dans ce passage : arrêt pour limiter le coût.
-Bilan : non_pertinent=4, rejet_lecture_ou_ia=1
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+Brève prête : franceinfo - Taxe d'habitation sur les résidences secondaires : date limite de paiement fixée au 15 déc
+Bilan : brèves_rédigées=1
+Publié : 1 brèves (total 12). Flash : 11.
