@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-16T03:17:34.090679+01:00.
+État mesuré le 2026-12-16T16:39:20.341664+01:00.
 
 ## Périmètre et limites
 
-3241 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3559 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+3282 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3576 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -17,7 +17,7 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 - Liens confirmés introuvables en HTTP, 16.
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 60. Certaines sont gérées par JavaScript.
-- Articles à relire pour leur classement, 1.
+- Articles à relire pour leur classement, 0.
 - Replays réellement publiés par genre, {"foot": 52, "actus": 28, "gaming": 10}.
 
 Le fichier JSON associé contient toutes les références, pages et lignes. Les chemins correspondent au commit indiqué dans ce rapport.
@@ -43,7 +43,6 @@ Le fichier JSON associé contient toutes les références, pages et lignes. Les 
 
 ## Articles à relire
 
-- vm-gaming/news.json — rss-v2-91d90ceb4d91da35dcbc7d — Avengers: Doomsday : le récapitulatif du MCU avant la sortie au cinéma — À relire, aucun indice net de la rubrique dans la brève
 
 ## Corrections déjà apportées dans cette reprise
 
