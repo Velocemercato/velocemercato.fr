@@ -1,5 +1,125 @@
 [
  {
+  "id": "actus-edition-20261216-1900",
+  "univers": "actus",
+  "format": "edition",
+  "moment": "soir",
+  "label": "JT 19 h",
+  "titre": "La Pastille Actus : le JT du 16 décembre",
+  "accroche": "Les brèves importantes de ce soir, avec VM Actus.",
+  "duree": 166,
+  "date": "2026-12-16T19:57+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "actus-edition-20261216-1900.mp4",
+  "editorial_revision": "court-v1",
+  "edition_at": "2026-12-16T19:00:00+01:00",
+  "source_start": "2026-12-16T13:00:00+01:00",
+  "source_end": "2026-12-16T19:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-706ede2a1ed5c81f0473a0",
+    "titre": "Tommy Robinson condamné à douze mois de prison avec sursis pour harcèlement de deux journalistes",
+    "publishedAt": "2026-12-16T17:29:13Z",
+    "createdAt": "2026-12-16T17:31:18Z",
+    "references": [
+     {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/16/le-militant-dextreme-droite-tommy-robinson-condamne-a-une-peine-de-prison-avec-sursis"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-56e76c1588ca82851e8c2e",
+    "titre": "Affaire Patrick Bruel : la cour d'appel de Versailles demande l'instruction d'une plainte pour viol de 2000",
+    "publishedAt": "2026-12-16T16:58:06Z",
+    "createdAt": "2026-12-16T17:02:28Z",
+    "references": [
+     {
+      "nom": "20 Minutes",
+      "url": "https://www.20minutes.fr/faits_divers/4270509-20261216-affaire-patrick-bruel-pourquoi-justice-relance-plainte-viol-2000-visant-chanteur?at_medium=display&at_campaign=149"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-2796f2284e457d8e6de0ac",
+    "titre": "Dans l'Estérel, des pistes forestières goudronnées sont remplacées par de la rhyolite",
+    "publishedAt": "2026-12-16T15:55:37Z",
+    "createdAt": "2026-12-16T16:01:07Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/c-est-vraiment-l-ideal-dans-le-massif-de-l-esterel-le-goudron-est-remplace-progressivement-par-une-roche-volcanique-locale_8332107.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-7828a7ec20b12ee4e8e19a",
+    "titre": "Paul Seixas participera au Tour de France 2027, annonce son équipe",
+    "publishedAt": "2026-12-16T15:26:01Z",
+    "createdAt": "2026-12-16T15:31:22Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/fin-du-suspense-paul-seixas-participera-bien-au-tour-de-france-2027_8331921.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-e68b786fe53ee7d883e358",
+    "titre": "Des taxis volants électriques testés à Dubaï, une arrivée en France envisagée ?",
+    "publishedAt": "2026-12-16T14:28:46Z",
+    "createdAt": "2026-12-16T14:31:46Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/transports/les-taxis-volants-electriques-bientot-dans-le-ciel-francais_8331969.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-a5409cca6350ff25175510",
+    "titre": "Projet Freyja : l'Ukraine et neuf pays européens travaillent à une défense antibalistique",
+    "publishedAt": "2026-12-16T13:52:25Z",
+    "createdAt": "2026-12-16T14:01:10Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-b869bf47ca87acef13fa4c",
+    "titre": "Production agricole en recul de 5,7% en 2026, selon l'Insee",
+    "publishedAt": "2026-12-16T13:06:39Z",
+    "createdAt": "2026-12-16T13:31:21Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-9ea7c25c2dc5a125b569da",
+    "titre": "Ukraine : un intercepteur antibalistique ukraino-européen testé début 2027, selon Macron",
+    "publishedAt": "2026-12-16T12:56:19Z",
+    "createdAt": "2026-12-16T13:01:21Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "foot-edition-20261216-0800",
   "univers": "foot",
   "format": "edition",
@@ -12938,126 +13058,6 @@
      {
       "nom": "Foot Amateur",
       "url": "https://footamateur.ouest-france.fr/ligue-3-le-programme-et-les-enjeux-de-la-onzieme-journee/"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "foot-edition-20261028-2000",
-  "univers": "foot",
-  "format": "edition",
-  "moment": "soir",
-  "label": "JT 20 h",
-  "titre": "La Pastille Foot - Édition du mercredi 28 octobre",
-  "accroche": "Bonsoir à tous, la Pastille Foot, les infos du jour, sans filtre.",
-  "duree": 151,
-  "date": "2026-10-28T20:18+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "foot-edition-20261028-2000.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-10-28T20:00:00+01:00",
-  "source_start": "2026-10-28T12:00:00+01:00",
-  "source_end": "2026-10-28T20:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-4ba4d2a15ab85a0532f453",
-    "titre": "Ben Davies entre au conseil de la FAW pour représenter les joueurs gallois",
-    "publishedAt": "2026-10-28T16:35:19Z",
-    "createdAt": "2026-10-28T18:35:27Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2w477qwjpo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-b9255c821fe6488f37a8ce",
-    "titre": "Collision de trains en Espagne : le message de soutien de Federico Valverde",
-    "publishedAt": "2026-10-28T18:12:10Z",
-    "createdAt": "2026-10-28T18:35:18Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/liga/je-suis-disponible-pour-apporter-mon-aide-le-message-de-soutien-de-valverde-apres-la-collision-mortelle-de-trains-en-espagne_AV-202610280812.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-4dcee4f1e381bb177817f4",
-    "titre": "Hippolyte Dangbeto placé en détention provisoire pour agressions sexuelles sur mineures",
-    "publishedAt": "2026-10-28T17:12:47Z",
-    "createdAt": "2026-10-28T17:38:27Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/hippolyte-dangbeto-ancien-joueur-de-caen-place-en-detention-provisoire-pour-agressions-sexuelles-sur-mineures_AN-202610280735.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-fdd8e12e8a24fc6f12cb09",
-    "titre": "Jérémy Mathieu reste proche de Bruno Fernandes, son ancien coéquipier au Sporting",
-    "publishedAt": "2026-10-28T17:34:38Z",
-    "createdAt": "2026-10-28T17:38:21Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a4685588535052359115-jeremy-mathieu-est-tres-proche-de-bruno-fernandes"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-b205bd0903f9c148366996",
-    "titre": "Clermont battu par le Legia Varsovie, premier match européen de son histoire",
-    "publishedAt": "2026-10-28T16:24:02Z",
-    "createdAt": "2026-10-28T16:43:27Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a5499523796725916466-clermont-battu-pour-le-premier-match-de-coupe-deurope-de-son-histoire"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-c03ab733842b03032f654e",
-    "titre": "Bertrand Latour critique Mbappé, Pierre Ménès s'inquiète pour la prochaine trêve",
-    "publishedAt": "2026-10-28T16:30:00Z",
-    "createdAt": "2026-10-28T16:43:23Z",
-    "references": [
-     {
-      "nom": "Foot01",
-      "url": "https://www.foot01.com/equipe-de-france/bertrand-latour-et-kylian-mbappe-ca-va-chauffer-a-clairefontaine"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-a7e8767b543732f8cfaa76",
-    "titre": "Coupe d'Espagne : les 24 matchs de mercredi suspendus après un accident de train près de Madrid",
-    "publishedAt": "2026-10-28T13:25:48Z",
-    "createdAt": "2026-10-28T15:42:49Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgj902p68gno?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-12570fb597ec1358767de0",
-    "titre": "Lens : l'entraînement ouvert aux supporters avant le derby contre Lille, sans déplacement",
-    "publishedAt": "2026-10-28T15:32:46Z",
-    "createdAt": "2026-10-28T15:42:34Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/clubs/rc-lens/a-un-moment-donne-il-faut-respecter-certaines-lois-dans-le-viseur-de-leur-propre-club-les-supporters-de-lens-restent-au-rendez-vous-avant-le-derby-du-nord_AV-202610280651.html"
      }
     ]
    }
