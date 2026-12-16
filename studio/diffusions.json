@@ -1,5 +1,24 @@
 [
  {
+  "id": "actus-edition-20261216-1900",
+  "date": "2026-12-16",
+  "moment": "soir",
+  "universes": [
+   "actus"
+  ],
+  "date_publication": "2026-12-16T19:00:38+00:00",
+  "titre": "VM Actus — JT 19 h — 16/12/2026",
+  "plateformes": {
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=UMk9H816LSk",
+    "status": "published"
+   }
+  },
+  "edition_at": "2026-12-16T19:00:00+01:00",
+  "source_start": "2026-12-16T13:00:00+01:00",
+  "source_end": "2026-12-16T19:00:00+01:00"
+ },
+ {
   "id": "foot-edition-20261216-0800",
   "date": "2026-12-16",
   "moment": "matin",
@@ -1683,24 +1702,5 @@
   "edition_at": "2026-11-01T18:00:00+01:00",
   "source_start": "2026-10-31T18:00:00+01:00",
   "source_end": "2026-11-01T18:00:00+01:00"
- },
- {
-  "id": "actus-edition-20261101-1300",
-  "date": "2026-11-01",
-  "moment": "midi",
-  "universes": [
-   "actus"
-  ],
-  "date_publication": "2026-11-01T12:21:17+00:00",
-  "titre": "VM Actus — JT 13 h — 01/11/2026",
-  "plateformes": {
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=cnuedjPvRUA",
-    "status": "published"
-   }
-  },
-  "edition_at": "2026-11-01T13:00:00+01:00",
-  "source_start": "2026-10-31T19:00:00+01:00",
-  "source_end": "2026-11-01T13:00:00+01:00"
  }
 ]
