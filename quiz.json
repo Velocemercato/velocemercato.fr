@@ -1,65 +1,80 @@
 {
- "id": "2026-12-15-03",
- "date": "2026-12-15T03:19:56+01:00",
+ "id": "2026-12-16-03",
+ "date": "2026-12-16T03:29:56+01:00",
  "questions": [
   {
-   "q": "Combien de buts Raphinha a-t-il marqués en 16 matches selon le classement des buteurs européens ?",
+   "q": "Combien de passes décisives Rayan Cherki a-t-il délivrées lors de la victoire 5-0 de Manchester City contre Bradford City ?",
    "choix": [
-    "15 buts",
-    "22 buts",
-    "16 buts",
-    "13 buts"
+    "Une",
+    "Deux",
+    "Trois",
+    "Cinq"
    ],
-   "bonne": 1,
-   "explication": "La brève indique que Raphinha totalise 22 buts en 16 matches, avec une avance confortable sur ses poursuivants.",
+   "bonne": 2,
+   "explication": "Selon BBC Sport, Cherki a signé une frappe somptueuse et délivré trois passes décisives lors de ce match de Carabao Cup.",
    "source": {
-    "titre": "Top buteurs européens : Raphinha leader devant Pavlidis et Mbappé, Lepaul fait son entrée",
-    "id": "rss-v2-12de24f0056fb1a1981636"
+    "titre": "Cherki brille avec un but et trois passes décisives contre Bradford",
+    "id": "rss-v2-49252a2b0167594dfeb7d3"
    }
   },
   {
-   "q": "Quel score a permis à Al Sadd de remporter la Qatar Cup 2026 face à Al Rayyan ?",
+   "q": "Quel score le Paris Saint-Germain a-t-il obtenu à Lens face à Côme en Ligue des champions ?",
    "choix": [
-    "1-0",
+    "9-1",
+    "1-1",
+    "0-3",
+    "2-0"
+   ],
+   "bonne": 0,
+   "explication": "Il faut lire : Côme a remporté le match à Bollaert sur le score de 9-1, et non le PSG.",
+   "source": {
+    "titre": "Caqueret évoque la large victoire de Côme à Lens en Ligue des champions",
+    "id": "rss-v2-c55943c5c9b9d5249e6915"
+   }
+  },
+  {
+   "q": "Quel est le score final du match du FC Barcelone à Saragosse en Coupe du Roi ?",
+   "choix": [
+    "3-0",
     "2-0",
     "3-1",
-    "2-1"
+    "4-0"
    ],
-   "bonne": 1,
-   "explication": "La finale s'est terminée sur le score de 2-0 en faveur d'Al Sadd, selon la brève.",
+   "bonne": 0,
+   "explication": "Selon Foot Mercato, le Barça s'est imposé 3-0 sur la pelouse du Real Saragosse.",
    "source": {
-    "titre": "Qatar : Al Sadd remporte la Qatar Cup 2026, Firmino décroche un nouveau trophée",
-    "id": "rss-v2-dd07862d9110f2d3a331ba"
+    "titre": "Coupe du Roi : le Barça s'impose 3-0 à Saragosse avec une équipe remaniée",
+    "id": "rss-v2-9121bde418c0aa82176697"
    }
   },
   {
-   "q": "À quelle minute Ayden Heaven a-t-il subi un choc à la tête lors de Crystal Palace – Manchester United ?",
+   "q": "Quel joueur du Barça a été expulsé à la 66e minute face au Real Saragosse ?",
    "choix": [
-    "La 38e minute",
-    "La 54e minute",
-    "La 67e minute",
-    "La 45e minute"
+    "Gavi",
+    "Cancelo",
+    "Balde",
+    "Bernal"
    ],
    "bonne": 1,
-   "explication": "La brève précise que le défenseur de United a subi un choc à la tête à la 54e minute.",
+   "explication": "Selon Foot Mercato, Cancelo a été expulsé à la 66e minute, après avoir délivré trois passes décisives.",
    "source": {
-    "titre": "Headway relance l'idée de remplaçants temporaires pour commotion",
-    "id": "rss-v2-e3c3fb7e748fa6fc0080e3"
+    "titre": "Coupe du Roi : le Barça s'impose 3-0 à Saragosse avec une équipe remaniée",
+    "id": "rss-v2-9121bde418c0aa82176697"
    }
   },
   {
-   "q": "Quel est le chiffre d'affaires du PSG pour la saison 2025-2026 ?",
+   "q": "Quel est le montant minimum que Plzen réclamerait pour laisser partir Amar Memic ?",
    "choix": [
-    "837 M€",
-    "802,1 M€",
-    "68 M€",
-    "865 M€"
+    "6 millions d'euros",
+    "12 millions d'euros",
+    "20 millions d'euros",
+    "3 millions d'euros"
    ],
    "bonne": 1,
-   "explication": "Le PSG affiche un chiffre d'affaires de 802,1 millions d'euros, en léger recul par rapport aux 837 M€ de la saison précédente.",
+   "explication": "Selon Foot01, le Viktoria Plzen réclamerait au minimum 12 millions d'euros pour libérer le milieu bosnien.",
    "source": {
-    "titre": "Le PSG affiche un chiffre d'affaires de 802,1 M€ sur la saison 2025-2026",
-    "id": "rss-v2-8fca8499ec9ca83f2d8580"
+    "titre": "L'OL intéressé par Amar Memic, milieu bosnien du Viktoria Plzen, selon Foot01",
+    "id": "rss-v2-149e8556f948927a52baf3"
    }
   }
  ]
