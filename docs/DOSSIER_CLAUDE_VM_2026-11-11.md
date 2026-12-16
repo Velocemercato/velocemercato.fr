@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-16T18:09+01:00.
+État établi le 2026-12-17T00:28+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -37,7 +37,7 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 |---|---|
 | Véloce Mercato · facebook | 171 |
 | Véloce Mercato · instagram | 112 |
-| VM Actus et Pronos · facebook | 156 |
+| VM Actus et Pronos · facebook | 155 |
 | VM Univers · facebook | 63 |
 | VM Univers · instagram | 21 |
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3286.
-- URL interrogées : 3583.
+- Pages HTML examinées : 3300.
+- URL interrogées : 3608.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1165.
+- Liens protégés/non vérifiables automatiquement : 1238.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -171,6 +171,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Daouda Weidmann, ancien du PSG, s'illustre à Twente et attire des clubs européens — https://www.facebook.com/122106465861520366/posts/122112962787520366
 - meta/facebook — Des relais de FOLIE, Jeanmonnot, Fillon Maillet... Toutes les MÉDAILLES des BLEUS du biathlon aux JO - TV-Programme.com — https://www.facebook.com/122106465861520366/posts/122115711903520366
 - meta/facebook — Diogo Moreira, meilleur rookie MotoGP malgré sa chute au GP du Portugal - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113985913520366
+- meta/facebook — Endrick : Mourinho recadre l'agent du joueur, le Real Madrid veut le garder — https://www.facebook.com/122106465861520366/posts/122118093297520366
 - meta/facebook — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122113060041520366
 - meta/facebook — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112996759520366
 - meta/facebook — Ezri Konsa en difficulté face à Mbappé, Arteta défend son choix de plan de jeu — https://www.facebook.com/122106465861520366/posts/122116913043520366
@@ -250,7 +251,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Océane Dodin - Mina Hodzic EN DIRECT 03/12/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122115604005520366
 - meta/facebook — Ohtani, joueur vedette de la MLB, revient sur sa saison décevante - NHKニュース — https://www.facebook.com/122106465861520366/posts/122114117247520366
 - meta/facebook — PSG : Dominique Sévérac suggère un prêt de six mois de Bradley Barcola — https://www.facebook.com/122106465861520366/posts/122114757321520366
-- meta/facebook — PSG : Ibrahim Rabbaj, le jeune ailier suivi de près au Mondial U17 — https://www.facebook.com/122106465861520366/posts/122112879699520366
 - meta/facebook — PSG : pas de recrue inutile cet hiver, Rabiot décisif avec l'AC Milan — https://www.facebook.com/122106465861520366/posts/122115185913520366
 - meta/facebook — PSG-PFC : le Paris FC s'incline 2-0, Trapp appelle à ne pas douter — https://www.facebook.com/122106465861520366/posts/122117347647520366
 - meta/facebook — Pedro Acosta – « Il avait déjà assez sur la moto pour atteindre le prochain virage. » - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113065759520366
@@ -332,7 +332,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.instagram.com/p/DgBE4EkF6-V/
 - meta/instagram — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.instagram.com/p/DgAfGgWjbKQ/
 - meta/instagram — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.instagram.com/p/Dgr2WZgoaXa/
-- meta/instagram — Fulham : Benjamin Lecomte victime d'une rupture du tendon d'Achille — https://www.instagram.com/p/Df_d4v3l_LS/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.instagram.com/p/DgAiitEF7ts/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.instagram.com/p/DgAwRwNFPE2/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Pierre Gasly après les qualifications : "La bagarre se fera avec les Racing Bulls" - Turbo.fr — https://www.instagram.com/p/DgAbrOHDQRf/
@@ -407,6 +406,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Top 14 : pourquoi Stade Français – Stade Toulousain ne sera pas diffusé sur Canal+ ? - Rugby Scope — https://www.instagram.com/p/Dg9332iDp7j/
 - meta/instagram — Top 14. UBB – Montpellier : la charnière assure en l’absence des tauliers - Sud Ouest — https://www.instagram.com/p/DgS9S5IDVnb/
 - meta/instagram — Top 14. À Vannes, l’Aviron Bayonnais tire un deuxième coup de canon - Sud Ouest — https://www.instagram.com/p/DgiaEP0jakZ/
+- meta/instagram — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.instagram.com/p/DhBUwIcHbA9/
 - meta/instagram — Transferts : C'est officiel pour Samuel Ezeala - Rugby Scope — https://www.instagram.com/p/DgstKtOlTzb/
 - meta/instagram — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.instagram.com/p/DgAl-QVIWzT/
 - meta/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIb2aF1HI/
@@ -512,7 +512,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — MotoGP : Marc Marquez peut décrocher un 8e titre au Grand Prix du Portugal — https://www.facebook.com/1757379583055094/posts/1782550923871293
 - meta_pronos/facebook — Mémoire cash : Castle of Illusion, le premier grand jeu Disney de la Mega Drive — https://www.facebook.com/1757379583055094/posts/1782544753871910
 - meta_pronos/facebook — Naples : Massimiliano Allegri s'emporte après une attente en zone mixte — https://www.facebook.com/1757379583055094/posts/1810940424365676
-- meta_pronos/facebook — National 1 : Angoulême renverse Granville dans le temps additionnel — https://www.facebook.com/1757379583055094/posts/1782530533873332
 - meta_pronos/facebook — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.facebook.com/1757379583055094/posts/1783221723804213
 - meta_pronos/facebook — Nintendo Switch Online accueille Mr. Nutz, mascotte française, avec deux jeux peu connus en Europe — https://www.facebook.com/1757379583055094/posts/1812707877522264
 - meta_pronos/facebook — Nioh 3 : une Complete Edition repérée sur des classifications en Corée du Sud et au Japon — https://www.facebook.com/1757379583055094/posts/1783271110465941
@@ -553,7 +552,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — The Duskbloods : une Switch 2 en édition limitée et une Collector's Edition annoncées — https://www.facebook.com/1757379583055094/posts/1807243754735343
 - meta_pronos/facebook — Top 14 : Lyon a-t-il un vrai coup à jouer cette saison ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1789977089795343
 - meta_pronos/facebook — Top 14 : l’international anglais Jonny Hill s’engage pour les deux prochaines saisons à l’Aviron Bayonnais - Sud Ouest — https://www.facebook.com/1757379583055094/posts/1802249318568120
-- meta_pronos/facebook — Ukraine : Macron dénonce un « agenda agressif » de la Russie après des incidents en Pologne et au Danemark — https://www.facebook.com/1757379583055094/posts/1782537970539255
+- meta_pronos/facebook — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1813966524063066
 - meta_pronos/facebook — Un cargo russe attaqué par drone dans le golfe de Finlande — https://www.facebook.com/1757379583055094/posts/1783309480462104
 - meta_pronos/facebook — Un chauffeur VTC reconnu coupable dans l'incendie de Pacific Palisades à Los Angeles — https://www.facebook.com/1757379583055094/posts/1782832130509839
 - meta_pronos/facebook — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.facebook.com/1757379583055094/posts/1783056177154101
