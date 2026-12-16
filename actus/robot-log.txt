@@ -1,40 +1,41 @@
-Passage actus du 2026-12-16 05:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-16 05:52 UTC (schedule, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 6 articles conservés et 2 flashs existants.
-RSS franceinfo / FRANCE : 30 actualités récentes.
-RSS franceinfo / POLITIQUE : 20 actualités récentes.
-RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS 20 Minutes / FRANCE : 27 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS France 24 / INTERNATIONAL : 23 actualités récentes.
+Départ : 8 articles conservés et 4 flashs existants.
 RSS franceinfo / SANTE : 7 actualités récentes.
-RSS franceinfo / TECH : 18 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
+RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / FRANCE : 30 actualités récentes.
+RSS 20 Minutes / FRANCE : 27 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS France 24 / INTERNATIONAL : 23 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+RSS franceinfo / TECH : 17 actualités récentes.
 RSS BBC News / INTERNATIONAL : 7 actualités récentes.
 RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 1 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
-271 titres collectés, 152 nouveaux liens, quota 2.
+RSS The Guardian / INTERNATIONAL : 1 actualités récentes.
+270 titres collectés, 149 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - L'EMA mettra en ligne les notices de certains vaccins dès 2027
-Brève prête : franceinfo - L'UE veut interdire les licenciements décidés uniquement par une intelligence artificielle
-Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=2
-Publié : 2 brèves (total 8). Flash : 4.
+Brève ignorée (20 Minutes) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Ligue des champions féminine : l'OL déjà qualifié, PSG et PFC en lice pour la dernière jou
+Assez de sujets refusés dans ce passage : arrêt pour limiter le coût.
+Bilan : brèves_rédigées=1, non_pertinent=4, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=3
+Publié : 1 brèves (total 9). Flash : 5.
 --- Papiers Sans Galère ---
-Départ : 13 articles conservés et 12 flashs existants.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
-RSS franceinfo / IMPOTS : 9 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / LOGEMENT : 15 actualités récentes.
+Départ : 1 articles conservés et 1 flashs existants.
 RSS franceinfo / RETRAITE : 17 actualités récentes.
 RSS franceinfo / JUSTICE : 20 actualités récentes.
-101 titres collectés, 3 nouveaux liens, quota 1.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / IMPOTS : 9 actualités récentes.
+RSS franceinfo / LOGEMENT : 14 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+100 titres collectés, 9 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - Logement : 52% des locataires satisfaits contre 90% des propriétaires, selon ICI/Odoxa
-Bilan : brèves_rédigées=1
-Publié : 1 brèves (total 1). Flash : 1.
+Brève prête : franceinfo - Cybercriminalité des mineurs : prévention et sanctions en France
+Bilan : brèves_rédigées=1, non_pertinent=1
+Publié : 1 brèves (total 2). Flash : 2.
