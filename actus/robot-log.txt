@@ -1,37 +1,41 @@
-Passage actus du 2026-12-17 06:31 UTC (workflow_dispatch, main)
-Départ : 10 articles conservés et 5 flashs existants.
+Passage actus du 2026-12-17 07:00 UTC (workflow_dispatch, main)
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+Départ : 12 articles conservés et 7 flashs existants.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
 RSS franceinfo / FRANCE : 32 actualités récentes.
 RSS franceinfo / SANTE : 10 actualités récentes.
 RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS France 24 / INTERNATIONAL : 24 actualités récentes.
+RSS franceinfo / TECH : 15 actualités récentes.
 RSS 20 Minutes / FRANCE : 24 actualités récentes.
 RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS Ouest-France / REGIONS : 9 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
-RSS BBC News / INTERNATIONAL : 4 actualités récentes.
+RSS France 24 / INTERNATIONAL : 23 actualités récentes.
 RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS franceinfo / TECH : 15 actualités récentes.
+RSS BBC News / INTERNATIONAL : 5 actualités récentes.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 2 actualités récentes.
-268 titres collectés, 132 nouveaux liens, quota 2.
+269 titres collectés, 130 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - Pompéi : une fosse d'aisance antique pourrait éclairer régime et santé des Romains
-Brève prête : franceinfo - Pêche de la coquille Saint-Jacques : des fraudes hors quota sous enquête en Bretagne
+Brève prête : RFI - Cisjordanie: un comité israélien valide des projets de logements dans 19 colonies
+Brève prête : franceinfo - Paris met à l'abri près de 300 sans-abri, dont 220 à la Halle des Blancs-Manteaux
 Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=2
-Publié : 2 brèves (total 12). Flash : 7.
+Publié : 2 brèves (total 14). Flash : 9.
 --- Papiers Sans Galère ---
-Départ : 14 articles conservés et 12 flashs existants.
-RSS franceinfo / TRAVAIL : 20 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
+Départ : 1 articles conservés et 1 flashs existants.
 RSS franceinfo / JUSTICE : 20 actualités récentes.
 RSS franceinfo / RETRAITE : 7 actualités récentes.
-RSS franceinfo / LOGEMENT : 16 actualités récentes.
 RSS franceinfo / IMPOTS : 8 actualités récentes.
-91 titres collectés, 1 nouveaux liens, quota 1.
+RSS franceinfo / LOGEMENT : 17 actualités récentes.
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / AUTRE : 19 actualités récentes.
+91 titres collectés, 6 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - Pêche de la coquille Saint-Jacques : des captures hors quota sous enquête
-Bilan : brèves_rédigées=1
-Publié : 1 brèves (total 1). Flash : 1.
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Paris : plus de 200 sans-abri hébergés en urgence à la Halle des Blancs-Manteaux
+Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1
+Publié : 1 brèves (total 2). Flash : 2.
