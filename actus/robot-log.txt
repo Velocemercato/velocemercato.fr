@@ -1,40 +1,42 @@
-Passage actus du 2026-12-17 01:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-17 02:00 UTC (workflow_dispatch, main)
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Départ : 46 articles conservés et 42 flashs existants.
-RSS franceinfo / ECONOMIE : 20 actualités récentes.
-RSS franceinfo / POLITIQUE : 20 actualités récentes.
-RSS franceinfo / SANTE : 11 actualités récentes.
+Départ : 48 articles conservés et 44 flashs existants.
 RSS franceinfo / CULTURE : 19 actualités récentes.
+RSS franceinfo / SANTE : 11 actualités récentes.
+RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
 RSS franceinfo / FRANCE : 27 actualités récentes.
 RSS France 24 / INTERNATIONAL : 24 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS 20 Minutes / FRANCE : 24 actualités récentes.
-RSS RFI / INTERNATIONAL : 23 actualités récentes.
 RSS franceinfo / TECH : 17 actualités récentes.
-RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+RSS 20 Minutes / FRANCE : 24 actualités récentes.
 RSS BBC News / INTERNATIONAL : 5 actualités récentes.
-RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 3 actualités récentes.
-268 titres collectés, 168 nouveaux liens, quota 2.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+268 titres collectés, 167 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - Palaces en France : une trentaine d'hôtels distingués, avec des critères précis
-Brève prête : 20 Minutes - Aude : trois morts dans une collision frontale sur l’A9 après une entrée à contresens
-Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=4
-Publié : 2 brèves (total 48). Flash : 44.
+Brève ignorée (20 Minutes) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Pierre Palmade s'exprime sur l'accident de 2023, l'avocat des victimes réagit
+Brève prête : franceinfo - En Chine, les marques de luxe françaises perdent du terrain face aux marques locales
+Bilan : brèves_rédigées=2, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=4
+Publié : 2 brèves (total 50). Flash : 45.
 --- Papiers Sans Galère ---
-Départ : 11 articles conservés et 10 flashs existants.
+Départ : 12 articles conservés et 11 flashs existants.
 RSS franceinfo / LOGEMENT : 16 actualités récentes.
-RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
 RSS franceinfo / RETRAITE : 9 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
 RSS franceinfo / IMPOTS : 8 actualités récentes.
-93 titres collectés, 10 nouveaux liens, quota 1.
+93 titres collectés, 8 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : franceinfo - Glyphosate : l'autorisation maintenue jusqu'en 2033 après une décision de justice européen
-Bilan : brèves_rédigées=1, non_pertinent=1
-Publié : 1 brèves (total 12). Flash : 11.
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Loi Carrez : la surface habitable obligatoire dans les promesses de vente, 30 ans après
+Bilan : brèves_rédigées=1, non_pertinent=3, rejet_lecture_ou_ia=1
+Publié : 1 brèves (total 13). Flash : 12.
