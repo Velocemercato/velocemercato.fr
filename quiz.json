@@ -1,65 +1,80 @@
 {
- "id": "2026-12-16-18",
- "date": "2026-12-16T18:26:37+01:00",
+ "id": "2026-12-17-14",
+ "date": "2026-12-17T14:33:32+01:00",
  "questions": [
   {
-   "q": "Combien de matchs internationaux Kirill Danilov a-t-il disputés avec la Russie selon la brève ?",
+   "q": "Quel score a permis au PSG de remporter la finale intercontinentale face à Mamelodi Sundowns ?",
    "choix": [
-    "Quatre",
-    "Deux",
-    "Sept",
-    "Aucun"
+    "2-0",
+    "1-0",
+    "3-1",
+    "2-1"
    ],
    "bonne": 0,
-   "explication": "La brève indique qu'il est déjà international à quatre reprises.",
+   "explication": "La brève indique que le PSG a battu Mamelodi Sundowns sur le score de 2-0 en finale intercontinentale.",
    "source": {
-    "titre": "L'OM intéressé par le jeune défenseur russe Kirill Danilov du CSKA Moscou",
-    "id": "rss-v2-a2ce56b33aac7669591881"
+    "titre": "PSG : Dembélé et Zaïre-Emery pointés du doigt après la finale contre Mamelodi",
+    "id": "rss-v2-98a47dad6af621b0fccbb4"
    }
   },
   {
-   "q": "Quel club a décroché la deuxième place de Ligue 1 après 14 journées selon Foot01 ?",
+   "q": "Quel est le nombre de sélections internationales de Matvey Safonov avec la Russie ?",
    "choix": [
-    "L'OM",
-    "Lille",
-    "Lyon",
-    "Strasbourg"
+    "17",
+    "27",
+    "37",
+    "7"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que l'OM occupe la deuxième place de Ligue 1 derrière le PSG.",
+   "bonne": 1,
+   "explication": "La brève précise que le gardien russe compte 27 sélections à son actif.",
    "source": {
-    "titre": "OM : des départs possibles cet hiver, mais des remplacements prévus",
-    "id": "rss-v2-29c72c4900687fd63ff238"
+    "titre": "Safonov jugé pas dans le top 10 européen par Thierry Barnerat",
+    "id": "rss-v2-d8411c6f78199c88009fa1"
    }
   },
   {
-   "q": "À quel club Mbappé a-t-il été cédé par Monaco en 2017 pour 180 millions d'euros ?",
+   "q": "Quelle est la valeur marchande de Khalis Merah estimée par l'Observatoire du football ?",
    "choix": [
-    "Paris Saint-Germain",
-    "Real Madrid",
-    "Chelsea",
-    "Manchester City"
+    "23,9 M€",
+    "43,9 M€",
+    "3,39 M€",
+    "33,9 M€"
    ],
-   "bonne": 0,
-   "explication": "La brève précise que l'ASM l'a cédé au Paris Saint-Germain en 2017 pour 180 millions d'euros.",
+   "bonne": 3,
+   "explication": "Selon Foot01 citant l'Observatoire du football, la valeur marchande du joueur lyonnais est estimée à 33,9 millions d'euros.",
    "source": {
-    "titre": "Jardim révèle que Monaco avait oublié de prolonger le contrat de Mbappé en U17",
-    "id": "rss-v2-944d092b77b85426488d45"
+    "titre": "L'OL découvre une belle surprise : Khalis Merah valorisé à 33,9 M€",
+    "id": "rss-v2-8ad3ef9f507739b105e469"
    }
   },
   {
-   "q": "Quelle est la date de l'assemblée fédérale de Clairefontaine évoquée dans la brève ?",
+   "q": "Quel est le nom du club adverse du Paris Saint-Germain en 32es de finale de la Coupe Gambardella ?",
    "choix": [
-    "9 janvier 2027",
-    "15 décembre 2026",
-    "18 mars 2027",
-    "21 janvier 2027"
+    "Reims",
+    "Nancy",
+    "Troyes",
+    "Rennes"
    ],
    "bonne": 0,
-   "explication": "Le sujet pourrait être tranché lors de l'assemblée fédérale de Clairefontaine, le samedi 9 janvier 2027.",
+   "explication": "La brève indique que le PSG, tenant du titre, se rendra à Reims pour les 32es de finale de la Coupe Gambardella.",
    "source": {
-    "titre": "Répartition des votes aux assemblées fédérales de la FFF : nouvel imbroglio",
-    "id": "rss-v2-cc2d33685c56f823a597d2"
+    "titre": "Coupe Gambardella : le PSG tenant du titre ira à Reims en 32es de finale",
+    "id": "rss-v2-04a136647150c86336cd38"
+   }
+  },
+  {
+   "q": "Combien de buts Robert Lewandowski a-t-il inscrits sous les couleurs du Bayern entre 2014 et 2022 ?",
+   "choix": [
+    "244",
+    "344",
+    "444",
+    "334"
+   ],
+   "bonne": 1,
+   "explication": "La brève indique que Lewandowski a inscrit 344 buts pour le Bayern entre 2014 et 2022.",
+   "source": {
+    "titre": "Bayern : Kompany fait le point sur les blessés, Lewandowski écarté pour janvier",
+    "id": "rss-v2-52dc492e8f470f375eece3"
    }
   }
  ]
