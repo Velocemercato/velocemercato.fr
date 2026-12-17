@@ -1,28 +1,26 @@
-Passage actus du 2026-12-17 11:30 UTC (workflow_dispatch, main)
-
-[notice] A new release of pip is available: 26.3 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-Départ : 20 articles conservés et 15 flashs existants.
-RSS franceinfo / FRANCE : 35 actualités récentes.
-RSS franceinfo / CULTURE : 20 actualités récentes.
+Passage actus du 2026-12-17 12:00 UTC (workflow_dispatch, main)
+Départ : 21 articles conservés et 16 flashs existants.
 RSS franceinfo / ECONOMIE : 19 actualités récentes.
-RSS franceinfo / SANTE : 12 actualités récentes.
 RSS franceinfo / POLITIQUE : 20 actualités récentes.
+RSS franceinfo / CULTURE : 20 actualités récentes.
+RSS franceinfo / SANTE : 12 actualités récentes.
 RSS France 24 / INTERNATIONAL : 21 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS franceinfo / TECH : 15 actualités récentes.
-RSS RFI / INTERNATIONAL : 22 actualités récentes.
+RSS franceinfo / FRANCE : 31 actualités récentes.
 RSS 20 Minutes / FRANCE : 24 actualités récentes.
+RSS franceinfo / TECH : 14 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
 RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 2 actualités récentes.
 RSS BBC News / INTERNATIONAL : 8 actualités récentes.
+RSS The Guardian / INTERNATIONAL : 2 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
-273 titres collectés, 156 nouveaux liens, quota 1.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+269 titres collectés, 154 nouveaux liens, quota 1.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - Le Desert Rock Resort, en Arabie saoudite, sacré plus bel hôtel du monde 2026 par le Prix 
-Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=1
-Publié : 1 brèves (total 21). Flash : 16.
+Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Affaire Lyhanna : le Sénat évoque des "failles structurelles" dans la politique pénale
+Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=1
+Publié : 1 brèves (total 22). Flash : 17.
 --- Papiers Sans Galère ---
 Départ : 4 articles conservés et 4 flashs existants.
 Limite de 6 brèves par jour atteinte, aucune nouvelle publication.
