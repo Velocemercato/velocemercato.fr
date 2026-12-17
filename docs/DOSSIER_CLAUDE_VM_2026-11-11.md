@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-17T00:28+01:00.
+État établi le 2026-12-17T12:16+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 171 |
+| Véloce Mercato · facebook | 173 |
 | Véloce Mercato · instagram | 112 |
 | VM Actus et Pronos · facebook | 155 |
-| VM Univers · facebook | 63 |
+| VM Univers · facebook | 65 |
 | VM Univers · instagram | 21 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3300.
-- URL interrogées : 3608.
+- Pages HTML examinées : 3335.
+- URL interrogées : 3609.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1238.
+- Liens protégés/non vérifiables automatiquement : 1253.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -135,6 +135,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook —  — https://www.facebook.com/122106465861520366/posts/122113259493520366
 - meta/facebook — AC Milan : Gonçalo Ramos traverse une passe très difficile devant le but — https://www.facebook.com/122106465861520366/posts/122113068327520366
 - meta/facebook — AS Monaco : Filipe Luis répond aux propos de Folarin Balogun — https://www.facebook.com/122106465861520366/posts/122112937077520366
+- meta/facebook — ASSE : Ian Cathro salue la trêve hivernale alors que l'infirmerie se remplit — https://www.facebook.com/122106465861520366/posts/122118195531520366
 - meta/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/122106465861520366/posts/122112988269520366
 - meta/facebook — Adrien Rabiot évoque à nouveau son départ de l’OM, qu’il dit avoir tourné la page — https://www.facebook.com/122106465861520366/posts/122113167927520366
 - meta/facebook — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.facebook.com/122106465861520366/posts/122112972123520366
@@ -251,6 +252,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Océane Dodin - Mina Hodzic EN DIRECT 03/12/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122115604005520366
 - meta/facebook — Ohtani, joueur vedette de la MLB, revient sur sa saison décevante - NHKニュース — https://www.facebook.com/122106465861520366/posts/122114117247520366
 - meta/facebook — PSG : Dominique Sévérac suggère un prêt de six mois de Bradley Barcola — https://www.facebook.com/122106465861520366/posts/122114757321520366
+- meta/facebook — PSG : Rothen salue le sacre mais tire la sonnette d'alarme — https://www.facebook.com/122106465861520366/posts/122118165849520366
 - meta/facebook — PSG : pas de recrue inutile cet hiver, Rabiot décisif avec l'AC Milan — https://www.facebook.com/122106465861520366/posts/122115185913520366
 - meta/facebook — PSG-PFC : le Paris FC s'incline 2-0, Trapp appelle à ne pas douter — https://www.facebook.com/122106465861520366/posts/122117347647520366
 - meta/facebook — Pedro Acosta – « Il avait déjà assez sur la moto pour atteindre le prochain virage. » - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113065759520366
@@ -389,7 +391,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Qatar : Pirelli limite chaque train de pneus à 27 tours - F1 news — https://www.instagram.com/p/Df_8xDml0kN/
 - meta/instagram — Rafael Nadal proposé au conseil d'administration du Real Madrid — https://www.instagram.com/p/Df_6fK_jPxf/
 - meta/instagram — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.instagram.com/p/DgBBcWXDYSa/
-- meta/instagram — Real Madrid : Mourinho ferme la porte à un départ d'Endrick en janvier — https://www.instagram.com/p/Df_e_jTF87j/
 - meta/instagram — Real Madrid : Tchouaméni en difficulté physique et mentale selon Kiko Casilla — https://www.instagram.com/p/DgcZhyRDQzq/
 - meta/instagram — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.instagram.com/p/DgA_KA7kbpc/
 - meta/instagram — Rennes : Nordin, Merlin et Blas pourraient quitter le club au mercato d'hiver — https://www.instagram.com/p/Df_3DdUmtB_/
@@ -406,6 +407,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Top 14 : pourquoi Stade Français – Stade Toulousain ne sera pas diffusé sur Canal+ ? - Rugby Scope — https://www.instagram.com/p/Dg9332iDp7j/
 - meta/instagram — Top 14. UBB – Montpellier : la charnière assure en l’absence des tauliers - Sud Ouest — https://www.instagram.com/p/DgS9S5IDVnb/
 - meta/instagram — Top 14. À Vannes, l’Aviron Bayonnais tire un deuxième coup de canon - Sud Ouest — https://www.instagram.com/p/DgiaEP0jakZ/
+- meta/instagram — Tournoi des six nations : les arbitres pour les matchs du XV de France dévoilés - Le Figaro — https://www.instagram.com/p/DhDBfcJoa_j/
 - meta/instagram — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.instagram.com/p/DhBUwIcHbA9/
 - meta/instagram — Transferts : C'est officiel pour Samuel Ezeala - Rugby Scope — https://www.instagram.com/p/DgstKtOlTzb/
 - meta/instagram — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.instagram.com/p/DgAl-QVIWzT/
@@ -510,7 +512,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Mexique : arrestation d'un chef de cartel suivie de violences à Guasave — https://www.facebook.com/1757379583055094/posts/1783066390486413
 - meta_pronos/facebook — Monaco-Auxerre : Faivre ouvre le score pour l'AJA sur une frappe puissante — https://www.facebook.com/1757379583055094/posts/1783369863789399
 - meta_pronos/facebook — MotoGP : Marc Marquez peut décrocher un 8e titre au Grand Prix du Portugal — https://www.facebook.com/1757379583055094/posts/1782550923871293
-- meta_pronos/facebook — Mémoire cash : Castle of Illusion, le premier grand jeu Disney de la Mega Drive — https://www.facebook.com/1757379583055094/posts/1782544753871910
 - meta_pronos/facebook — Naples : Massimiliano Allegri s'emporte après une attente en zone mixte — https://www.facebook.com/1757379583055094/posts/1810940424365676
 - meta_pronos/facebook — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.facebook.com/1757379583055094/posts/1783221723804213
 - meta_pronos/facebook — Nintendo Switch Online accueille Mr. Nutz, mascotte française, avec deux jeux peu connus en Europe — https://www.facebook.com/1757379583055094/posts/1812707877522264
@@ -552,6 +553,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — The Duskbloods : une Switch 2 en édition limitée et une Collector's Edition annoncées — https://www.facebook.com/1757379583055094/posts/1807243754735343
 - meta_pronos/facebook — Top 14 : Lyon a-t-il un vrai coup à jouer cette saison ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1789977089795343
 - meta_pronos/facebook — Top 14 : l’international anglais Jonny Hill s’engage pour les deux prochaines saisons à l’Aviron Bayonnais - Sud Ouest — https://www.facebook.com/1757379583055094/posts/1802249318568120
+- meta_pronos/facebook — Tournoi des six nations : les arbitres pour les matchs du XV de France dévoilés - Le Figaro — https://www.facebook.com/1757379583055094/posts/1814667737326278
 - meta_pronos/facebook — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1813966524063066
 - meta_pronos/facebook — Un cargo russe attaqué par drone dans le golfe de Finlande — https://www.facebook.com/1757379583055094/posts/1783309480462104
 - meta_pronos/facebook — Un chauffeur VTC reconnu coupable dans l'incendie de Pacific Palisades à Los Angeles — https://www.facebook.com/1757379583055094/posts/1782832130509839
@@ -586,6 +588,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Chine : la noix de bétel, classée cancérigène par l'OMS, fait l'objet de restrictions de vente — https://www.facebook.com/122098313661535169/posts/122117127813535169
 - meta_univers/facebook — Combiné nordique - Coupe du monde Trondheim 2026 - Résultats - www.ski-nordique.net — https://www.facebook.com/122098313661535169/posts/122117459193535169
 - meta_univers/facebook — Dans l'Estérel, des pistes forestières goudronnées sont remplacées par de la rhyolite — https://www.facebook.com/122098313661535169/posts/122120012067535169
+- meta_univers/facebook — En Corée du Sud, le quotidien des habitants attire de plus en plus de touristes — https://www.facebook.com/122098313661535169/posts/122120168013535169
 - meta_univers/facebook — En Turquie, des milliers de personnes manifestent à Ankara contre la pauvreté et pour la démocratie — https://www.facebook.com/122098313661535169/posts/122119056855535169
 - meta_univers/facebook — Ferrari reconnaît une erreur sur la couleur de sa Luce électrique — https://www.facebook.com/122098313661535169/posts/122118218895535169
 - meta_univers/facebook — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.facebook.com/122098313661535169/posts/122117950047535169
@@ -604,6 +607,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Neymar atteint les 500 buts en carrière selon son propre décompte — https://www.facebook.com/122098313661535169/posts/122115621135535169
 - meta_univers/facebook — No Man's Sky : la mise à niveau QSSR arrive sur PS5 — https://www.facebook.com/122098313661535169/posts/122115322233535169
 - meta_univers/facebook — OM-Nice : deux auteurs de propos racistes en garde à vue, invoquant l'humour — https://www.facebook.com/122098313661535169/posts/122117711625535169
+- meta_univers/facebook — PSG : Rothen salue le sacre mais tire la sonnette d'alarme — https://www.facebook.com/122098313661535169/posts/122120130027535169
 - meta_univers/facebook — PSG : le Parc des Princes pourrait passer à 70.000 places, selon Foot01 — https://www.facebook.com/122098313661535169/posts/122118799113535169
 - meta_univers/facebook — PSG : une série documentaire de 12 épisodes sur Disney+ à partir du 29 janvier — https://www.facebook.com/122098313661535169/posts/122118983277535169
 - meta_univers/facebook — Panne mondiale touchant Instagram, WhatsApp et Facebook — https://www.facebook.com/122098313661535169/posts/122119404723535169
