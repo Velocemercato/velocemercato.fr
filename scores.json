@@ -553,10 +553,10 @@
    "sport": "foot",
    "dom": "Frosinone",
    "ext": "Lazio",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    2,
+    6
    ]
   },
   {
@@ -566,10 +566,10 @@
    "sport": "hockey",
    "dom": "Senators",
    "ext": "Blackhawks",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    3
    ]
   },
   {
@@ -579,10 +579,10 @@
    "sport": "foot",
    "dom": "Bayern",
    "ext": "Bremen",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    0
    ]
   },
   {
@@ -592,10 +592,10 @@
    "sport": "foot",
    "dom": "Lecce",
    "ext": "Inter",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    3
    ]
   },
   {
@@ -1210,6 +1210,6 @@
    ]
   }
  ],
- "maj": "2026-12-18T16:49:54Z",
- "verifie": "2026-12-18T16:49:54Z"
+ "maj": "2026-12-18T20:45:49Z",
+ "verifie": "2026-12-18T20:45:49Z"
 }
