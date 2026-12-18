@@ -1,5 +1,125 @@
 [
  {
+  "id": "foot-edition-20261218-2000",
+  "univers": "foot",
+  "format": "edition",
+  "moment": "soir",
+  "label": "JT 20 h",
+  "titre": "La Pastille Foot - JT du 18 décembre",
+  "accroche": "Sanctions UEFA, Mbappé de retour, stade du PSG : c'est parti pour La Pastille Foot.",
+  "duree": 147,
+  "date": "2026-12-18T20:48+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "foot-edition-20261218-2000.mp4",
+  "editorial_revision": "court-v1",
+  "edition_at": "2026-12-18T20:00:00+01:00",
+  "source_start": "2026-12-18T12:00:00+01:00",
+  "source_end": "2026-12-18T20:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-407d1b3f516c65d8a65ef4",
+    "titre": "Sanctions de l'UEFA contre l'OM : le club saisit le TAS",
+    "publishedAt": "2026-12-18T15:43:32Z",
+    "createdAt": "2026-12-18T18:41:11Z",
+    "references": [
+     {
+      "nom": "RMC Sport",
+      "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/apres-les-lourdes-sanctions-de-l-uefa-pourquoi-l-om-a-directement-saisi-le-tas_AV-202612180598.html"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-5dc8d159e3442bd7d6acc1",
+    "titre": "La NIFL inquiète d'une manifestation prévue avant Linfield - Cliftonville",
+    "publishedAt": "2026-12-18T15:27:04Z",
+    "createdAt": "2026-12-18T17:41:37Z",
+    "references": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-b0a07cc1091f9cbc707d33",
+    "titre": "Derby County : Eustace réclame transparence sur le rachat du club par Turki Alalshikh",
+    "publishedAt": "2026-12-18T15:53:47Z",
+    "createdAt": "2026-12-18T17:41:28Z",
+    "references": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-907098f9331be015a5315c",
+    "titre": "Frank dénonce le calendrier de Palace : 14 matches en 45 jours",
+    "publishedAt": "2026-12-18T16:30:08Z",
+    "createdAt": "2026-12-18T17:21:28Z",
+    "references": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-4e6447c0fca478f2d8b6a5",
+    "titre": "Losc : Ethan Mbappé de retour dans le groupe, Ancelotti lui garde sa confiance",
+    "publishedAt": "2026-12-18T17:04:04Z",
+    "createdAt": "2026-12-18T17:21:16Z",
+    "references": [
+     {
+      "nom": "RMC Sport",
+      "url": "https://rmcsport.bfmtv.com/football/clubs/losc-lille/il-a-toute-ma-confiance-ethan-mbappe-de-retour-dans-le-groupe-du-losc-apres-sa-mise-a-l-ecart_AV-202612180664.html"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-4eedc0837e91154741b832",
+    "titre": "Le PSG repousse sa décision sur l'avenir de son futur stade",
+    "publishedAt": "2026-12-18T16:52:18Z",
+    "createdAt": "2026-12-18T17:01:33Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a7501454682569925057-le-psg-a-pris-une-decision-forte-pour-son-futur-stade"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-f6bb0cdea173a0ac53ffdd",
+    "titre": "Tottenham s'inquiète pour Omar Marmoush, arrivé à 60 M€ et en difficulté",
+    "publishedAt": "2026-12-18T17:00:00Z",
+    "createdAt": "2026-12-18T17:01:29Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a2396458767553882883-tottenham-sinquiete-pour-omar-marmoush-son-flop-a-60-meur"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-7635806754eab8f706d59b",
+    "titre": "FC Chambly : Brahim Thiam raconte la reconstruction express du club picard",
+    "publishedAt": "2026-12-18T16:03:47Z",
+    "createdAt": "2026-12-18T16:41:13Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a3233215972407453901-brahim-thiam-debut-juillet-il-ny-avait-que-cinq-joueurs-dans-leffectif-de-chambly"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "foot-edition-20261218-0800",
   "univers": "foot",
   "format": "edition",
@@ -12806,126 +12926,6 @@
      {
       "nom": "Foot01",
       "url": "https://www.foot01.com/ol/ol-nartey-ou-merah-les-surprenants-candidats-au-depart"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "actus-edition-20261029-1900",
-  "univers": "actus",
-  "format": "edition",
-  "moment": "soir",
-  "label": "JT 19 h",
-  "titre": "La Pastille Actus - Jeudi 29 octobre, 19 heures",
-  "accroche": "Bonsoir, voici les actus du soir.",
-  "duree": 96,
-  "date": "2026-10-29T19:25+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "actus-edition-20261029-1900.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-10-29T19:00:00+01:00",
-  "source_start": "2026-10-29T13:00:00+01:00",
-  "source_end": "2026-10-29T19:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-d399f56a33c589dfa9c115",
-    "titre": "Midterms américaines : Barack Obama multiplie les meetings de soutien aux démocrates",
-    "publishedAt": "2026-10-29T17:27:44Z",
-    "createdAt": "2026-10-29T17:51:28Z",
-    "references": [
-     {
-      "nom": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261029-midterms-barack-obama-joker-des-d%C3%A9mocrates-derni%C3%A8re-heure-campagne"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-db34c20ac55357110fed58",
-    "titre": "Rénovation énergétique : le gouvernement met fin à plusieurs programmes d'accompagnement",
-    "publishedAt": "2026-10-29T16:31:58Z",
-    "createdAt": "2026-10-29T16:55:14Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/actions-ecologiques/transition-ecologique-du-batiment/c-est-abandonner-les-menages-les-plus-precaires-le-gouvernement-supprime-plusieurs-programmes-de-renovation-energetique-et-declenche-la-colere-des-acteurs-de-la-filiere_8258663.html#xtor=RSS-3-[lestitres]"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-6085fc70ee3759493e954c",
-    "titre": "Vatican : une exposition retrace un siècle de papamobiles Mercedes-Benz",
-    "publishedAt": "2026-10-29T15:41:02Z",
-    "createdAt": "2026-10-29T15:56:24Z",
-    "references": [
-     {
-      "nom": "Euronews",
-      "url": "https://fr.euronews.com/video/2026/10/29/vatican-un-siecle-de-papamobiles-mercedes-benz-expose"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-fe0597d6226c5b65611019",
-    "titre": "Espagne : les familles et les rescapés réclament des comptes après la collision ferroviaire",
-    "publishedAt": "2026-10-29T15:42:33Z",
-    "createdAt": "2026-10-29T15:56:21Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/reportage-les-responsables-doivent-etre-punis-au-lendemain-de-la-catastrophe-ferroviaire-les-espagnols-reclament-des-comptes_8258996.html#xtor=RSS-3-%5Bgeneral%5D"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-cd63ce5c50bb91e3ea9b50",
-    "titre": "Mistral publie en open source son modèle Large 4 pour la cyberdéfense et le codage",
-    "publishedAt": "2026-10-29T14:46:58Z",
-    "createdAt": "2026-10-29T14:58:03Z",
-    "references": [
-     {
-      "nom": "Euronews",
-      "url": "https://fr.euronews.com/2026/10/29/mistral-publie-un-modele-dia-telechargeable-pour-renforcer-la-cybersecurite-des-entreprise"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-b74201bdfa9d9824f592f3",
-    "titre": "Didier Marouani, fondateur de Space, revient sur le succès du groupe dans les années 70",
-    "publishedAt": "2026-10-29T13:39:16Z",
-    "createdAt": "2026-10-29T14:03:19Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/musique/electro/space-le-groupe-qui-a-inspire-la-french-touch-20-ans-avant-daft-punk_8258831.html#xtor=RSS-3-[lestitres]"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-c4aed966c4b94fcca4f0a6",
-    "titre": "La BCE maintient son taux directeur inchangé à 2,5% après deux hausses cette année",
-    "publishedAt": "2026-10-29T13:56:00Z",
-    "createdAt": "2026-10-29T14:03:11Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/la-banque-centrale-europeenne-maintient-son-principal-taux-directeur-inchange-a-2-5_8258876.html#xtor=RSS-3-%5Bgeneral%5D"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-41f02574addfd10dfc058b",
-    "titre": "Espagne : les échanges radio évoquent une erreur humaine dans la collision ferroviaire",
-    "publishedAt": "2026-10-29T12:34:30Z",
-    "createdAt": "2026-10-29T12:55:39Z",
-    "references": [
-     {
-      "nom": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/accident-ferroviaire-en-espagne-les-echanges-radio-accreditent-l-erreur-humaine_8258828.html#xtor=RSS-3-[lestitres]"
      }
     ]
    }
