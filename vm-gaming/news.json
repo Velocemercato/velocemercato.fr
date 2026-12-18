@@ -76,6 +76,25 @@
     "titreSource": "Mémoire cash - Dissidia : Final Fantasy, l'audacieuse transposition du RPG en jeu de combat"
   },
   {
+    "id": "rss-v2-22678a4d6cb6668087d549",
+    "publishedAt": "2026-12-18T07:40:11Z",
+    "createdAt": "2026-12-18T12:11:42Z",
+    "titre": "Un moteur 3D façon Mario 64 tourne sur une NES d'origine, sans puce dédiée",
+    "resume": "Le développeur Benj Edwards présente BX3D, un moteur expérimental qui affiche un monde 3D interactif sur une NES de 1985 grâce à des tuiles 2D pré-calculées.",
+    "texte": "Selon Jeuxvideo.com, le développeur et historien de la tech Benj Edwards a présenté BX3D, un moteur graphique expérimental capable de faire tourner une petite démo 3D interactive sur une véritable NES, sans aucune puce d'accélération. On y voit un gnome se déplacer librement sur une île en relief, avec une caméra pivotant autour de lui.\n\nLe principe repose sur une astuce : la console n'effectue aucun calcul de polygones. Les vues de la scène sont rendues à l'avance sous 32 angles fixes, découpées en tuiles de 8×8 pixels, puis réassemblées en temps réel. Le code a été en partie écrit avec l'aide de l'IA Codex, d'OpenAI, selon l'auteur.",
+    "zone": "GAMING",
+    "championnat": "GAMING",
+    "categorie": "ACTUALITES",
+    "tag": "ACTUALITES",
+    "sources": [
+      {
+        "nom": "Jeuxvideo.com",
+        "url": "https://www.jeuxvideo.com/news/2120853/40-ans-apres-on-s-apercoit-que-la-nes-peut-faire-tourner-de-la-3d-et-c-est-tres-impressionnant.htm"
+      }
+    ],
+    "titreSource": "40 ans après, on s'aperçoit que la NES peut faire tourner de la 3D et c'est très impressionnant"
+  },
+  {
     "id": "rss-v2-023ccedcb6cbc02b880e47",
     "publishedAt": "2026-12-18T07:08:00Z",
     "createdAt": "2026-12-18T07:11:18Z",
