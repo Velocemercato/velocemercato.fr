@@ -742,13 +742,39 @@
    ]
   },
   {
+   "id": 565896,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 565899,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Mainz",
+   "ext": "1. FC Köln",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
    "id": 565901,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
    "dom": "Augsburg",
    "ext": "SC Paderborn",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     3,
     2
@@ -761,49 +787,10 @@
    "sport": "foot",
    "dom": "Elversberg",
    "ext": "HSV",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     1,
     1
-   ]
-  },
-  {
-   "id": 565896,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
-   "statut": "IN_PLAY",
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "id": 565899,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Mainz",
-   "ext": "1. FC Köln",
-   "statut": "IN_PLAY",
-   "score": [
-    2,
-    2
-   ]
-  },
-  {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
-   "statut": "IN_PLAY",
-   "score": [
-    1,
-    0
    ]
   },
   {
@@ -813,9 +800,9 @@
    "sport": "foot",
    "dom": "Leeds United",
    "ext": "Fulham",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
+    3,
     0
    ]
   },
@@ -826,10 +813,23 @@
    "sport": "foot",
    "dom": "Man City",
    "ext": "Hull City",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
    "score": [
     1,
-    0
+    1
    ]
   },
   {
@@ -839,7 +839,7 @@
    "sport": "foot",
    "dom": "Valencia",
    "ext": "Espanyol",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     0,
     2
@@ -852,10 +852,10 @@
    "sport": "foot",
    "dom": "Milan",
    "ext": "Como 1907",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -865,10 +865,10 @@
    "sport": "hockey",
    "dom": "Devils",
    "ext": "Bruins",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    4,
+    1
    ]
   },
   {
@@ -878,10 +878,10 @@
    "sport": "foot",
    "dom": "RB Leipzig",
    "ext": "Dortmund",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    2,
+    0
    ]
   },
   {
@@ -891,10 +891,10 @@
    "sport": "foot",
    "dom": "Osasuna",
    "ext": "Villarreal",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    3
    ]
   },
   {
@@ -904,10 +904,10 @@
    "sport": "foot",
    "dom": "Liverpool",
    "ext": "Tottenham",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    2,
+    1
    ]
   },
   {
@@ -917,10 +917,10 @@
    "sport": "hockey",
    "dom": "Panthers",
    "ext": "Flames",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    3,
+    1
    ]
   },
   {
@@ -1535,6 +1535,6 @@
    ]
   }
  ],
- "maj": "2026-12-19T16:24:25Z",
- "verifie": "2026-12-19T16:24:25Z"
+ "maj": "2026-12-19T19:20:00Z",
+ "verifie": "2026-12-19T19:20:00Z"
 }
