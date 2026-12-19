@@ -1,38 +1,36 @@
-Passage actus du 2026-12-19 06:00 UTC (workflow_dispatch, main)
-Départ : 8 articles conservés et 1 flashs existants.
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible France 24 : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible RFI : HTTPError - HTTP Error 403: Forbidden
-RSS BBC News / INTERNATIONAL : 3 actualités récentes.
-RSS inaccessible Ouest-France : HTTPError - HTTP Error 403: Forbidden
-RSS Euronews / INTERNATIONAL : 41 actualités récentes.
+Passage actus du 2026-12-19 06:30 UTC (workflow_dispatch, main)
+Départ : 10 articles conservés et 1 flashs existants.
+RSS franceinfo / CULTURE : 19 actualités récentes.
+RSS franceinfo / POLITIQUE : 19 actualités récentes.
+RSS franceinfo / SANTE : 6 actualités récentes.
+RSS franceinfo / FRANCE : 28 actualités récentes.
+RSS franceinfo / ECONOMIE : 20 actualités récentes.
+RSS France 24 / INTERNATIONAL : 24 actualités récentes.
 RSS 20 Minutes / FRANCE : 23 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
+RSS franceinfo / TECH : 15 actualités récentes.
+RSS BBC News / INTERNATIONAL : 3 actualités récentes.
+RSS RFI / INTERNATIONAL : 23 actualités récentes.
+RSS Euronews / INTERNATIONAL : 41 actualités récentes.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
-67 titres collectés, 39 nouveaux liens, quota 2.
+251 titres collectés, 131 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - Ukraine : Kyiv vise la clôture des négociations d'adhésion à l'UE en 2027-2028
-Brève ignorée (20 Minutes) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : Euronews - Désinformation : la France parmi les pays les plus ciblés en Europe, selon Euronews
-Bilan : brèves_rédigées=2, non_pertinent=1, rejet_lecture_ou_ia=1
-Publié : 2 brèves (total 10). Flash : 1.
+Brève prête : franceinfo - Un séisme de magnitude 4 ressenti près de Pau dans la nuit
+Brève prête : RFI - Irak : la localité de Jurf el-Sakhr revient sous contrôle du gouvernement
+Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=2
+Publié : 2 brèves (total 12). Flash : 3.
 --- Papiers Sans Galère ---
 Départ : 2 articles conservés et 0 flashs existants.
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-Traceback (most recent call last):
-  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_demarches.py", line 74, in <module>
-    robot.main()
-  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_news.py", line 434, in main
-    raise RuntimeError('Aucun flux RSS accessible : aucun article modifié')
-RuntimeError: Aucun flux RSS accessible : aucun article modifié
+RSS franceinfo / TRAVAIL : 20 actualités récentes.
+RSS franceinfo / RETRAITE : 1 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / LOGEMENT : 14 actualités récentes.
+RSS franceinfo / IMPOTS : 11 actualités récentes.
+86 titres collectés, 2 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Bilan : non_pertinent=2
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
