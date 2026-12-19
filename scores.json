@@ -464,8 +464,8 @@
    "ext": "Thunder",
    "statut": "IN_PLAY",
    "score": [
-    51,
-    52
+    56,
+    57
    ]
   },
   {
@@ -490,8 +490,8 @@
    "ext": "Warriors",
    "statut": "IN_PLAY",
    "score": [
-    35,
-    37
+    37,
+    39
    ]
   },
   {
@@ -543,7 +543,7 @@
    "statut": "IN_PLAY",
    "score": [
     16,
-    16
+    18
    ]
   },
   {
@@ -556,7 +556,7 @@
    "statut": "IN_PLAY",
    "score": [
     17,
-    9
+    10
    ]
   },
   {
@@ -568,8 +568,8 @@
    "ext": "Cavaliers",
    "statut": "IN_PLAY",
    "score": [
-    20,
-    18
+    25,
+    23
    ]
   },
   {
@@ -742,25 +742,12 @@
    ]
   },
   {
-   "id": 565901,
+   "id": 565896,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Augsburg",
-   "ext": "SC Paderborn",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565895,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Elversberg",
-   "ext": "HSV",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
    "statut": "TIMED",
    "score": [
     null,
@@ -781,12 +768,38 @@
    ]
   },
   {
-   "id": 565896,
+   "id": 565895,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
+   "dom": "Elversberg",
+   "ext": "HSV",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565901,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Augsburg",
+   "ext": "SC Paderborn",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -813,19 +826,6 @@
    "sport": "foot",
    "dom": "Man City",
    "ext": "Hull City",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -1535,6 +1535,6 @@
    ]
   }
  ],
- "maj": "2026-12-19T00:58:31Z",
- "verifie": "2026-12-19T00:58:31Z"
+ "maj": "2026-12-19T01:02:26Z",
+ "verifie": "2026-12-19T01:02:26Z"
 }
