@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-19T12:58+01:00.
+État établi le 2026-12-19T21:17+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 173 |
-| Véloce Mercato · instagram | 110 |
-| VM Actus et Pronos · facebook | 149 |
-| VM Univers · facebook | 71 |
-| VM Univers · instagram | 23 |
+| Véloce Mercato · facebook | 171 |
+| Véloce Mercato · instagram | 109 |
+| VM Actus et Pronos · facebook | 146 |
+| VM Univers · facebook | 72 |
+| VM Univers · instagram | 24 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3450.
-- URL interrogées : 3737.
+- Pages HTML examinées : 3471.
+- URL interrogées : 3775.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1568.
+- Liens protégés/non vérifiables automatiquement : 1382.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -141,7 +141,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.facebook.com/122106465861520366/posts/122112972123520366
 - meta/facebook — Aguerd assure n'avoir jamais voulu quitter l'OM l'été dernier — https://www.facebook.com/122106465861520366/posts/122117447463520366
 - meta/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/122106465861520366/posts/122113079799520366
-- meta/facebook — Alexandre Lafitte prend en charge Al-Hilal au Soudan, dans un contexte de guerre civile — https://www.facebook.com/122106465861520366/posts/122112919353520366
 - meta/facebook — Alicia Keys et John Legend annoncés, possible apparition de Rihanna : le show de la mi-temps du Super Bowl de Jay-Z se précise - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113009233520366
 - meta/facebook — Analyse : Larkin découvre l’autre côté de la médaille - NHL.com — https://www.facebook.com/122106465861520366/posts/122117837889520366
 - meta/facebook — Andy Delort revient sur sa mise au point avec Islam Slimani autour des binationaux — https://www.facebook.com/122106465861520366/posts/122117007717520366
@@ -288,6 +287,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/122106465861520366/posts/122115282339520366
 - meta/facebook — Stade Toulousain : Marc-Élie Kouassi prolonge jusqu’en 2030 - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118378657520366
 - meta/facebook — Stade Toulousain : actualités, résultats et calendrier - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122114954997520366
+- meta/facebook — Top 14 : Clermont s’en sort face à Montpellier et enchaîne une troisième victoire - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118597117520366
 - meta/facebook — Tour d'horizon des matchs du 18 décembre - NHL.com — https://www.facebook.com/122106465861520366/posts/122118510357520366
 - meta/facebook — UFC Fight Night : à quelle heure et sur quelle chaîne regarder le combat Adesanya – Kopylov ce samedi ? - Ariase — https://www.facebook.com/122106465861520366/posts/122115996759520366
 - meta/facebook — UFC Qatar – Procházka vs Stirling : Tous les résultats - ActuMMA — https://www.facebook.com/122106465861520366/posts/122112984657520366
@@ -299,16 +299,13 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — XV de France : Galthié pourrait prolonger jusqu’en 2031 - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122116458657520366
 - meta/facebook — XV de France : Thomas Ramos avoue avoir « failli arrêter » - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122114392587520366
 - meta/facebook — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122113044321520366
-- meta/facebook — Yan Diomandé, de Leganés au Real Madrid en moins de deux ans selon RMC Sport — https://www.facebook.com/122106465861520366/posts/122112923895520366
 - meta/facebook — Zverev - Alcaraz, ATP Finals, Masters (Turin), Finale, match en direct le 22-11-2026 - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113207611520366
-- meta/facebook — « C’est le yin et le yang » : Luis Enrique réagit aux licenciements en Ligue 1 — https://www.facebook.com/122106465861520366/posts/122112921837520366
 - meta/facebook — À quelle heure et sur quelle chaîne voir Philadephia Sixers - Milwaukee Bucks en NBA ? - L'Équipe — https://www.facebook.com/122106465861520366/posts/122112932481520366
 - meta/facebook — À quelle heure et sur quelle chaîne voir San Antonio Spurs - New Orleans Pelicans en NBA ? - L'Équipe — https://www.facebook.com/122106465861520366/posts/122112952077520366
 - meta/facebook — À quelle heure et sur quelle chaîne voir pays de Galles - Australie, le match de la sixième journée - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112939159520366
 - meta/instagram — AS Rome : Matias Soulé s'offre un doublé face à Monza — https://www.instagram.com/p/DgViD2_DZbc/
 - meta/instagram — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.instagram.com/p/DgAXI5ajPk-/
 - meta/instagram — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.instagram.com/p/DgAPEzcl3vK/
-- meta/instagram — Alexandre Lafitte prend en charge Al-Hilal au Soudan, dans un contexte de guerre civile — https://www.instagram.com/p/Df_sv5RjuAp/
 - meta/instagram — Andy Delort rejoint le FC Eccica Suarella en Régional 2, comme joueur et directeur sportif — https://www.instagram.com/p/DgQYfUpo9WZ/
 - meta/instagram — Angers SCO : Mael Gernigon, 17 ans, déjà titulaire face à l'OM en Ligue 1 — https://www.instagram.com/p/DgAjsGLjRWd/
 - meta/instagram — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.instagram.com/p/DgAs2BPlybq/
@@ -327,6 +324,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Chargers : pourquoi Justin Herbert teste ses anciens appuis - DAZN — https://www.instagram.com/p/DgzkssGjLTb/
 - meta/instagram — Cherki sur le banc ? Chanot conseille Zidane avant l'Espagne — https://www.instagram.com/p/Df_96GmlKMp/
 - meta/instagram — Colombie-Maroc au Mondial de personnes de petite taille : bagarre générale après le coup de sifflet final — https://www.instagram.com/p/DgHzMEjkr7C/
+- meta/instagram — Coupe de la Confédération : Farid Chaâl sauve la vie d’un adversaire — https://www.instagram.com/p/DhJB-fbjRy4/
 - meta/instagram — Daouda Weidmann, ancien du PSG, s'illustre à Twente et attire des clubs européens — https://www.instagram.com/p/DgAINZcF4zG/
 - meta/instagram — De retour en pleine forme, Joe Burrow peut prétendre au trophée de MVP en NFL avec les Cincinnati Bengals - L'Équipe — https://www.instagram.com/p/Dg4uRkhDU5U/
 - meta/instagram — Dijon lance Footix+, un abonnement mensuel sans engagement pour ses matchs à domicile — https://www.instagram.com/p/DgvSDzuGIC8/
@@ -336,7 +334,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.instagram.com/p/DgAiitEF7ts/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.instagram.com/p/DgAwRwNFPE2/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Pierre Gasly après les qualifications : "La bagarre se fera avec les Racing Bulls" - Turbo.fr — https://www.instagram.com/p/DgAbrOHDQRf/
-- meta/instagram — GP de Las Vegas de F1 : le classement des Essais Libres 3, Isack Hadjar manque son coup, Lewis Hamilton discret - Turbo.fr — https://www.instagram.com/p/Df_vC2tGxSs/
 - meta/instagram — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.instagram.com/p/DgBSm8sDY8L/
 - meta/instagram — GP du Portugal de MotoGP : Le crash de Diogo Moreira en vidéo en Q1 - Turbo.fr — https://www.instagram.com/p/DgARXeQiUN6/
 - meta/instagram — GP du Portugal de MotoGP : la grille de départ, pas de coup d'éclat pour Johann Zarco, Fabio Quartararo nulle part - Turbo.fr — https://www.instagram.com/p/DgAYO8HCbiX/
@@ -511,13 +508,11 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — OM : De Zerbi évoque des tensions entre Longoria et Benatia pendant son passage — https://www.facebook.com/1757379583055094/posts/1782924313833954
 - meta_pronos/facebook — OverBlood Collection pourrait arriver sur PS5 et Switch via Limited Run Games — https://www.facebook.com/1757379583055094/posts/1794753699317682
 - meta_pronos/facebook — PSG : Dominique Sévérac suggère un prêt de six mois de Bradley Barcola — https://www.facebook.com/1757379583055094/posts/1792347062891679
-- meta_pronos/facebook — Pas-de-Calais : la Canche atteint son maximum, vigilance orange aux crues — https://www.facebook.com/1757379583055094/posts/1782623533864032
 - meta_pronos/facebook — Pedro Acosta – « Il avait déjà assez sur la moto pour atteindre le prochain virage. » - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783356383790747
 - meta_pronos/facebook — Premier League : La légende du football américain Tom Brady devient actionnaire de Chelsea - DHnet — https://www.facebook.com/1757379583055094/posts/1782807637178955
 - meta_pronos/facebook — Présidentielle 2027 : cinq candidats débattent de l’intelligence artificielle — https://www.facebook.com/1757379583055094/posts/1798954338897618
 - meta_pronos/facebook — Présidentielle 2027 : Éric Zemmour officialise sa candidature, Sarah Knafo en soutien clé — https://www.facebook.com/1757379583055094/posts/1782748097184909
 - meta_pronos/facebook — Présidentielle : Bruno Retailleau envisage une primaire à droite selon RFI — https://www.facebook.com/1757379583055094/posts/1782683090524743
-- meta_pronos/facebook — Présomption d'usage légal des armes : le syndicat Unsa Police réagit — https://www.facebook.com/1757379583055094/posts/1782630330530019
 - meta_pronos/facebook — Pérez durcit le ton chez Cadillac : être en F1 ne suffit plus - F1 news — https://www.facebook.com/1757379583055094/posts/1782954430497609
 - meta_pronos/facebook — Qatar : Pirelli limite chaque train de pneus à 27 tours - F1 news — https://www.facebook.com/1757379583055094/posts/1782756180517434
 - meta_pronos/facebook — Quand Sochaux a changé le foot français — https://www.facebook.com/1757379583055094/posts/1784313670361685
@@ -526,7 +521,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783286863797699
 - meta_pronos/facebook — Red Dead Redemption 2 reçoit un mod ajoutant le ray tracing sur PC — https://www.facebook.com/1757379583055094/posts/1782799280513124
 - meta_pronos/facebook — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.facebook.com/1757379583055094/posts/1783302440462808
-- meta_pronos/facebook — Riyad dit avoir intercepté trois missiles houthis tirés vers la capitale — https://www.facebook.com/1757379583055094/posts/1782645070528545
 - meta_pronos/facebook — Romancing SaGa 3 : Destinies United sortira le 4 février avec cinq compagnons présentés — https://www.facebook.com/1757379583055094/posts/1788757609917291
 - meta_pronos/facebook — Russell hausse le ton face à Verstappen après leur accrochage à Las Vegas - F1 news — https://www.facebook.com/1757379583055094/posts/1782652870527765
 - meta_pronos/facebook — Ryan Kavuma-McQueen, 17 ans, impressionne en prêt à Portsmouth — https://www.facebook.com/1757379583055094/posts/1782675373858848
@@ -539,6 +533,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1801466838646368
 - meta_pronos/facebook — Soupçonné de fuites liées au RN, le préfet Hugues Moutouh demande à être relevé de ses fonctions — https://www.facebook.com/1757379583055094/posts/1783380007121718
 - meta_pronos/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/1757379583055094/posts/1795272932599092
+- meta_pronos/facebook — Struffoli et mostaccioli : le Noël gourmand de Naples — https://www.facebook.com/1757379583055094/posts/1817402613719457
 - meta_pronos/facebook — Séisme dans le nord-ouest de la Chine : au moins 62 morts, la course contre le froid — https://www.facebook.com/1757379583055094/posts/1812207804238938
 - meta_pronos/facebook — TeddyBear évoque les médicaments qui aident à vivre dans son titre « Les Monstres » — https://www.facebook.com/1757379583055094/posts/1783212893805096
 - meta_pronos/facebook — The Chronicles of Riddick : l'annulation cachée aux développeurs — https://www.facebook.com/1757379583055094/posts/1782934730499579
@@ -557,7 +552,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Warrants : A Ready or Not Story, un thriller narratif en civil annoncé sur PC — https://www.facebook.com/1757379583055094/posts/1813488754110843
 - meta_pronos/facebook — Washington adopte une interdiction de 15 ans sur les voitures chinoises, Mercedes-Benz pourrait être épargné — https://www.facebook.com/1757379583055094/posts/1815798533879865
 - meta_pronos/facebook — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1783245773801808
-- meta_pronos/facebook — Yan Diomandé, de Leganés au Real Madrid en moins de deux ans selon RMC Sport — https://www.facebook.com/1757379583055094/posts/1782637690529283
 - meta_pronos/facebook — Zverev - Alcaraz, ATP Finals, Masters (Turin), Finale, match en direct le 22-11-2026 - L'Équipe — https://www.facebook.com/1757379583055094/posts/1784002537059465
 - meta_pronos/facebook — À Saint-Étienne, des chèques-cadeaux pour relancer le commerce avant Noël — https://www.facebook.com/1757379583055094/posts/1783401330452919
 - meta_pronos/facebook — À quelle heure et sur quelle chaîne voir Philadephia Sixers - Milwaukee Bucks en NBA ? - L'Équipe — https://www.facebook.com/1757379583055094/posts/1782698810523171
@@ -582,6 +576,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Clair Obscur : Expedition 33 annonce une seconde date au Stade de France en 2028 — https://www.facebook.com/122098313661535169/posts/122120237313535169
 - meta_univers/facebook — Combiné nordique - Coupe du monde Trondheim 2026 - Résultats - www.ski-nordique.net — https://www.facebook.com/122098313661535169/posts/122117459193535169
 - meta_univers/facebook — Dans l'Estérel, des pistes forestières goudronnées sont remplacées par de la rhyolite — https://www.facebook.com/122098313661535169/posts/122120012067535169
+- meta_univers/facebook — Dominik Livaković au Barça : un départ hivernal envisagé selon Sport — https://www.facebook.com/122098313661535169/posts/122120682171535169
 - meta_univers/facebook — En Corée du Sud, le quotidien des habitants attire de plus en plus de touristes — https://www.facebook.com/122098313661535169/posts/122120168013535169
 - meta_univers/facebook — En Turquie, des milliers de personnes manifestent à Ankara contre la pauvreté et pour la démocratie — https://www.facebook.com/122098313661535169/posts/122119056855535169
 - meta_univers/facebook — Ferrari reconnaît une erreur sur la couleur de sa Luce électrique — https://www.facebook.com/122098313661535169/posts/122118218895535169
@@ -638,6 +633,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — 170 auteurs demandent de ne plus appeler « livre » les textes générés par l'IA — https://www.instagram.com/p/Dg78Ra5Gum-/
 - meta_univers/instagram — Amadou Fall, 17 ans, poursuit son apprentissage avec Cholet Basket — https://www.instagram.com/p/DhGPgC3D8yK/
 - meta_univers/instagram — Basalt : The Cursed Vein, un match-3 roguelite hanté annoncé par Devolver — https://www.instagram.com/p/Dgp6t87j_hr/
+- meta_univers/instagram — Call of Duty: Modern Warfare 4 gratuit ce week-end, mode DMZ complet inclus — https://www.instagram.com/p/DhI0Pl-juPF/
 - meta_univers/instagram — Coupe de France : Versailles accueille Nantes à Charléty, Pierre Gasly attendu — https://www.instagram.com/p/DhDqrdKG_qB/
 - meta_univers/instagram — DNCG : l'OCPAM placé en sursis, encadrements de masse salariale pour plusieurs clubs de N2 — https://www.instagram.com/p/DgvETJ8F-Xn/
 - meta_univers/instagram — Des centaines d'opposants tentent de bloquer un banquet du Canon français à Biarritz — https://www.instagram.com/p/DgSvkMAkv65/
