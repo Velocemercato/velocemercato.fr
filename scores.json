@@ -391,123 +391,6 @@
    ]
   },
   {
-   "id": "espn-401910130",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NBA",
-   "sport": "basket",
-   "dom": "Pacers",
-   "ext": "Trail Blazers",
-   "statut": "FINISHED",
-   "score": [
-    100,
-    108
-   ]
-  },
-  {
-   "id": "espn-401910131",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NBA",
-   "sport": "basket",
-   "dom": "76ers",
-   "ext": "Mavericks",
-   "statut": "FINISHED",
-   "score": [
-    111,
-    108
-   ]
-  },
-  {
-   "id": "espn-401892946",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Bruins",
-   "ext": "Blues",
-   "statut": "FINISHED",
-   "score": [
-    3,
-    5
-   ]
-  },
-  {
-   "id": "espn-401892947",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Lightning",
-   "ext": "Flames",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    3
-   ]
-  },
-  {
-   "id": "espn-401892949",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Penguins",
-   "ext": "Kings",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    3
-   ]
-  },
-  {
-   "id": "espn-401892950",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Capitals",
-   "ext": "Red Wings",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    4
-   ]
-  },
-  {
-   "id": "espn-401892951",
-   "date": "2026-12-18T00:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Blue Jackets",
-   "ext": "Kraken",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    3
-   ]
-  },
-  {
-   "id": "espn-401892948",
-   "date": "2026-12-18T00:30Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Devils",
-   "ext": "Maple Leafs",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
-   "id": "espn-401892952",
-   "date": "2026-12-18T01:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Oilers",
-   "ext": "Stars",
-   "statut": "FINISHED",
-   "score": [
-    5,
-    1
-   ]
-  },
-  {
    "id": "espn-401873124",
    "date": "2026-12-18T01:15Z",
    "comp": "NFL",
@@ -518,32 +401,6 @@
    "score": [
     21,
     31
-   ]
-  },
-  {
-   "id": "espn-401910132",
-   "date": "2026-12-18T02:00Z",
-   "comp": "NBA",
-   "sport": "basket",
-   "dom": "Nuggets",
-   "ext": "Hawks",
-   "statut": "FINISHED",
-   "score": [
-    115,
-    122
-   ]
-  },
-  {
-   "id": "espn-401892953",
-   "date": "2026-12-18T02:00Z",
-   "comp": "NHL",
-   "sport": "hockey",
-   "dom": "Mammoth",
-   "ext": "Hurricanes",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
    ]
   },
   {
@@ -592,10 +449,10 @@
    "sport": "foot",
    "dom": "Lecce",
    "ext": "Inter",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     1,
-    4
+    5
    ]
   },
   {
@@ -644,10 +501,10 @@
    "sport": "hockey",
    "dom": "Rangers",
    "ext": "Predators",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -657,10 +514,10 @@
    "sport": "hockey",
    "dom": "Flyers",
    "ext": "Red Wings",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -846,6 +703,162 @@
    ]
   },
   {
+   "id": 560695,
+   "date": "2026-12-19T12:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Brentford",
+   "ext": "Newcastle",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 564797,
+   "date": "2026-12-19T13:00:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Sevilla FC",
+   "ext": "Santander",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 558480,
+   "date": "2026-12-19T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Sassuolo",
+   "ext": "Parma",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565901,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Augsburg",
+   "ext": "SC Paderborn",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565895,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Elversberg",
+   "ext": "HSV",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565896,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565899,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Mainz",
+   "ext": "1. FC Köln",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560696,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Man City",
+   "ext": "Hull City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560692,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Leeds United",
+   "ext": "Fulham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 564791,
+   "date": "2026-12-19T15:15:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Valencia",
+   "ext": "Espanyol",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 558479,
+   "date": "2026-12-19T17:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Milan",
+   "ext": "Como 1907",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "espn-401892961",
    "date": "2026-12-19T17:00Z",
    "comp": "NHL",
@@ -859,12 +872,77 @@
    ]
   },
   {
+   "id": 565898,
+   "date": "2026-12-19T17:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "RB Leipzig",
+   "ext": "Dortmund",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 564792,
+   "date": "2026-12-19T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Osasuna",
+   "ext": "Villarreal",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560700,
+   "date": "2026-12-19T17:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Liverpool",
+   "ext": "Tottenham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "espn-401892962",
    "date": "2026-12-19T18:00Z",
    "comp": "NHL",
    "sport": "hockey",
    "dom": "Panthers",
    "ext": "Flames",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 558481,
+   "date": "2026-12-19T19:45:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Roma",
+   "ext": "Juventus",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 564793,
+   "date": "2026-12-19T20:00:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Barça",
+   "ext": "Real Sociedad",
    "statut": "TIMED",
    "score": [
     null,
@@ -1041,6 +1119,19 @@
    ]
   },
   {
+   "id": "espn-401891811",
+   "date": "2026-12-20T13:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Senators",
+   "ext": "Blackhawks",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "espn-401873133",
    "date": "2026-12-20T18:00Z",
    "comp": "NFL",
@@ -1145,6 +1236,58 @@
    ]
   },
   {
+   "id": "espn-401892970",
+   "date": "2026-12-20T18:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Bruins",
+   "ext": "Flyers",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910149",
+   "date": "2026-12-20T20:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Nets",
+   "ext": "Wizards",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910150",
+   "date": "2026-12-20T20:30Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Raptors",
+   "ext": "Rockets",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910151",
+   "date": "2026-12-20T21:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Grizzlies",
+   "ext": "Suns",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "espn-401873135",
    "date": "2026-12-20T21:05Z",
    "comp": "NFL",
@@ -1184,12 +1327,194 @@
    ]
   },
   {
+   "id": "espn-401892971",
+   "date": "2026-12-20T22:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Red Wings",
+   "ext": "Lightning",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401892973",
+   "date": "2026-12-20T22:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Jets",
+   "ext": "Stars",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910152",
+   "date": "2026-12-20T23:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Cavaliers",
+   "ext": "Jazz",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910153",
+   "date": "2026-12-20T23:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Heat",
+   "ext": "Kings",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401892972",
+   "date": "2026-12-20T23:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Sabres",
+   "ext": "Kings",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910154",
+   "date": "2026-12-21T00:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Hawks",
+   "ext": "Thunder",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910155",
+   "date": "2026-12-21T00:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Pelicans",
+   "ext": "Spurs",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401892974",
+   "date": "2026-12-21T00:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Devils",
+   "ext": "Predators",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401892975",
+   "date": "2026-12-21T00:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Islanders",
+   "ext": "Rangers",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401892976",
+   "date": "2026-12-21T00:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Oilers",
+   "ext": "Ducks",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910156",
+   "date": "2026-12-21T01:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Celtics",
+   "ext": "Pistons",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910157",
+   "date": "2026-12-21T01:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Bucks",
+   "ext": "Warriors",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401892977",
+   "date": "2026-12-21T01:00Z",
+   "comp": "NHL",
+   "sport": "hockey",
+   "dom": "Avalanche",
+   "ext": "Kraken",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "espn-401873138",
    "date": "2026-12-21T01:20Z",
    "comp": "NFL",
    "sport": "nfl",
    "dom": "Vikings",
    "ext": "Lions",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "espn-401910158",
+   "date": "2026-12-21T03:00Z",
+   "comp": "NBA",
+   "sport": "basket",
+   "dom": "Clippers",
+   "ext": "Pacers",
    "statut": "TIMED",
    "score": [
     null,
@@ -1210,6 +1535,6 @@
    ]
   }
  ],
- "maj": "2026-12-18T21:29:03Z",
- "verifie": "2026-12-18T21:29:03Z"
+ "maj": "2026-12-19T00:06:52Z",
+ "verifie": "2026-12-19T00:06:52Z"
 }
