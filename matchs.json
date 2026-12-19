@@ -44,7 +44,7 @@
   "statut": "IN_PLAY",
   "score": [
    1,
-   0
+   1
   ]
  },
  {
@@ -53,10 +53,10 @@
   "competition": "Liga",
   "domicile": "Sevilla FC",
   "exterieur": "Santander",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -84,18 +84,6 @@
   ]
  },
  {
-  "id": 565895,
-  "date": "2026-12-19T14:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "Elversberg",
-  "exterieur": "HSV",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 565901,
   "date": "2026-12-19T14:30:00Z",
   "competition": "Bundesliga",
@@ -113,6 +101,18 @@
   "competition": "Bundesliga",
   "domicile": "Mainz",
   "exterieur": "1. FC Köln",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 565895,
+  "date": "2026-12-19T14:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "Elversberg",
+  "exterieur": "HSV",
   "statut": "TIMED",
   "score": [
    null,
