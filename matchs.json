@@ -120,18 +120,6 @@
   ]
  },
  {
-  "id": 560692,
-  "date": "2026-12-19T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Leeds United",
-  "exterieur": "Fulham",
-  "statut": "FINISHED",
-  "score": [
-   3,
-   0
-  ]
- },
- {
   "id": 560698,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
@@ -153,6 +141,18 @@
   "score": [
    2,
    1
+  ]
+ },
+ {
+  "id": 560692,
+  "date": "2026-12-19T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Leeds United",
+  "exterieur": "Fulham",
+  "statut": "FINISHED",
+  "score": [
+   3,
+   0
   ]
  },
  {
@@ -192,18 +192,6 @@
   ]
  },
  {
-  "id": 565898,
-  "date": "2026-12-19T17:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "RB Leipzig",
-  "exterieur": "Dortmund",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   0
-  ]
- },
- {
   "id": 560700,
   "date": "2026-12-19T17:30:00Z",
   "competition": "Premier League",
@@ -216,15 +204,27 @@
   ]
  },
  {
+  "id": 565898,
+  "date": "2026-12-19T17:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "RB Leipzig",
+  "exterieur": "Dortmund",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   0
+  ]
+ },
+ {
   "id": 558481,
   "date": "2026-12-19T19:45:00Z",
   "competition": "Serie A",
   "domicile": "Roma",
   "exterieur": "Juventus",
-  "statut": "TIMED",
+  "statut": "IN_PLAY",
   "score": [
-   null,
-   null
+   0,
+   0
   ]
  },
  {
@@ -444,11 +444,11 @@
   ]
  },
  {
-  "id": 560701,
+  "id": 564788,
   "date": "2026-12-21T20:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Chelsea",
-  "exterieur": "Aston Villa",
+  "competition": "Liga",
+  "domicile": "Athletic",
+  "exterieur": "Real Betis",
   "statut": "TIMED",
   "score": [
    null,
@@ -456,11 +456,11 @@
   ]
  },
  {
-  "id": 564788,
+  "id": 560701,
   "date": "2026-12-21T20:00:00Z",
-  "competition": "Liga",
-  "domicile": "Athletic",
-  "exterieur": "Real Betis",
+  "competition": "Premier League",
+  "domicile": "Chelsea",
+  "exterieur": "Aston Villa",
   "statut": "TIMED",
   "score": [
    null,
