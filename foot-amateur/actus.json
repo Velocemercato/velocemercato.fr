@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T09:21:38Z",
+  "maj": "2026-12-19T09:41:58Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -18,20 +18,20 @@
   },
   "titres": [
     {
+      "l": "ARA",
+      "n": "COUPE",
+      "t": "Limonest - Annecy, Coupe de France, match en direct le 19/12/2026",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcExBSGpaU0lUaDNlaElGVFYyRlBZTWpuWUxiNHJJN1FhYkUxTGdZS05fWEVvejdfd2hzOE9jWk5uN1diMU0wZVpXcVhaQy11dnF4NGpldnBRWndYaTNFMDNXZHFPRVp3V1A1Mk91eDVfbnFvc2E1bXppc1hvV21aY3NLTTFNSTFaaEVibThaRU03ZVRPWXFTUzFvWHRIeGc?oc=5",
+      "s": "L'Équipe",
+      "d": "2026-12-19T09:40:57Z"
+    },
+    {
       "l": "BRE",
       "n": "COUPE",
       "t": "Châteaubriant - Brest, Coupe de France, match en direct le 19/12/2026",
       "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW9mcTNuWmZhaVJvZnBzV0JzcEFCVkptcTVNTFdEOWtCV0I2QlJjeHd0MVAzSVpod2d5MmdCLUxaamlFczU5UGNldjhTMmU5Skh1LVR6dkFscUFxVGppeUVLM0xkY3dRc25icnRLV25jU2R1d3FldG5tTGVGUzV6WEwtWDRsdExMRUVhZWwxRU5rQ2cxRm9XQ0JmX095WmRkVkljWg?oc=5",
       "s": "L'Équipe",
-      "d": "2026-12-19T09:20:58Z"
-    },
-    {
-      "l": "OCC",
-      "n": "COUPE",
-      "t": "Montpellier - La Tamponnaise, Coupe de France, match en direct le 19/12/2026",
-      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHJCTWtld0U2LWwzUFJzTEtSa0JmV3plbVBkNGotMTBXLUIxaEo1aDhwT3pZV2hseU5FMXA3Rm1lMW5LRGc1OHlIamY5Um4wOXNrWDhIMThhT1JTcXJyWEx2M24zUHQ0c25WX3JNZGxUXzlvQlJiTGRwTzN5Tkk4RmNwUEhoRnllamhyaDNUZEkyRFlkTUUxUjlwd1Rtc1dpLWhldWFNanlsTEdBWFE?oc=5",
-      "s": "L'Équipe",
-      "d": "2026-12-19T09:20:53Z"
+      "d": "2026-12-19T09:40:57Z"
     },
     {
       "l": "GES",
@@ -39,7 +39,7 @@
       "t": "Saint-Paul-en-Jarez - Troyes, Coupe de France, match en direct le 19/12/2026",
       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3VtT0tTaTFPZWp5MkpYVE9Ja1Y2T2EwQ2sxSmZRS0pDNmkyelNKMFJDSENlcTlEaW14MkE3aUVJNUFoSktuRG5hc3VwMXZQTFZmb0FQbW8tX3F1cUMtLW9DVmVSTXZqaUgtVEVhbjAwYTlqc3RFZzFZOUQxclM0dU0zSnVGVmRzU1ZldDFGekZHM3RKRU96alRjRzhXU1Q3c3VobEJma2Fad0tKeHc?oc=5",
       "s": "L'Équipe",
-      "d": "2026-12-19T09:20:52Z"
+      "d": "2026-12-19T09:40:57Z"
     },
     {
       "l": "NOR",
@@ -47,7 +47,7 @@
       "t": "Racing CF - Le Havre, Coupe de France, match en direct le 19/12/2026",
       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRDM3LWhhTUZ1R3d4WmJNMlo3OTRxcmFGczFMVmZnOXVXZjBYVjFOaWdhbnFwXzZjTmJLVldJU0ZxaVNlS3ZZSldzRkxpcFpLVVJ4ZzE2U3QtTHpXTjMzWHRFZjlNSHd3MDhuOWFLWmV0cGFLNHpPSXRuN3FzeXp0UTNkalRUaWVuOWV0dU83Wmp2WXg0ZXo0a1Bmb2d4LXdBUzBB?oc=5",
       "s": "L'Équipe",
-      "d": "2026-12-19T09:20:48Z"
+      "d": "2026-12-19T09:40:57Z"
     },
     {
       "l": "PDL",
@@ -55,18 +55,34 @@
       "t": "Lannion - Le Mans, Coupe de France, match en direct le 19/12/2026",
       "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHMzZWJZRFpseVJodXptaTNIM2o4YXk2LWsxR0hoX0VmYW5UY2QtQThBQTBfd2l2bG8wTFpjM01kbXJiMWMwLU9XbEhCd0tYLUxENEs1c2ZIZ2d6OWowSDlsclpFLTJ5bnVEYVYxNGFDajFoS3kzVnZXLUNBWVZrbWo1UGRhcXNydWhGTVhPaFQydXhOdFhjaHBkYjdZUGM?oc=5",
       "s": "L'Équipe",
-      "d": "2026-12-19T09:19:56Z"
+      "d": "2026-12-19T09:40:57Z"
     },
     {
-      "l": "ARA",
+      "l": "CVL",
       "n": "COUPE",
-      "t": "Limonest - Annecy, Coupe de France, match en direct le 19/12/2026",
-      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcExBSGpaU0lUaDNlaElGVFYyRlBZTWpuWUxiNHJJN1FhYkUxTGdZS05fWEVvejdfd2hzOE9jWk5uN1diMU0wZVpXcVhaQy11dnF4NGpldnBRWndYaTNFMDNXZHFPRVp3V1A1Mk91eDVfbnFvc2E1bXppc1hvV21aY3NLTTFNSTFaaEVibThaRU03ZVRPWXFTUzFvWHRIeGc?oc=5",
+      "t": "Saint-Pryvé-Saint-Hilaire - Orléans, Coupe de France, match en direct le 19/12/2026",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUJPcllLMnRRZU1nQnowZzQ5T1BON09ER2NVOWg4cFd5dVRtZWhna3RBS2Q5STEwMHlXci1CTlZFVWxsT3RZU2o0Si1scS1ZcHY5TlNMTk5GQlRVLV9STmxNQkR4M0JnX0FUUkhYN0lpNHI3cWtRMHJEMldPWmNjNzlYLW9MLUxibzBfTUJOc1dobzRQZHJKV2paRFhGYkF4RjVyZGZmZDFDTUdtcFRGNk5aSlozNlk?oc=5",
       "s": "L'Équipe",
-      "d": "2026-12-19T09:19:55Z"
+      "d": "2026-12-19T09:40:52Z"
     },
     {
-      "l": "PAC",
+      "l": "OCC",
+      "n": "COUPE",
+      "t": "Montpellier - La Tamponnaise, Coupe de France, match en direct le 19/12/2026",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHJCTWtld0U2LWwzUFJzTEtSa0JmV3plbVBkNGotMTBXLUIxaEo1aDhwT3pZV2hseU5FMXA3Rm1lMW5LRGc1OHlIamY5Um4wOXNrWDhIMThhT1JTcXJyWEx2M24zUHQ0c25WX3JNZGxUXzlvQlJiTGRwTzN5Tkk4RmNwUEhoRnllamhyaDNUZEkyRFlkTUUxUjlwd1Rtc1dpLWhldWFNanlsTEdBWFE?oc=5",
+      "s": "L'Équipe",
+      "d": "2026-12-19T09:39:57Z"
+    },
+    {
+      "l": "PDL",
+      "n": "COUPE",
+      "t": "\"Le meilleur souvenir de ma carrière\" : l'exploit XXL de l'Aviron bayonnais, club de 4e division qualifié pour les 16es de finale de Coupe de France, après avoir sorti Angers",
+      "u": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNYUhaQWtyWlVXaEdJWVVTd21GaXNmMk9CSzRRc0RnNjNiVFl5ajRyaFBpQ1o3SHp2TGI1MHRkaEgwbTlHWjhyQndxdGJIRmxyb19tUHpYSXpiaEtqY3FBSWs5OWxmTE53QWFueVdqdGNLUjVuemtvMkdiY1U5Z0JrVFQ1dXR3UWFsM0NMcWJHM2JxTlBUXzRWc3k5NUxCVjY0SDBfQzNhdDVvWFppT01fOWRlYlR5SjJaZTcwVnhrcjlzQzFsYmlaeWlzOFdrb01halo5bkxLT1l3dmlzNE1mYnpBTHpHR09OdklxbVdGRW4yak52SWhhNE9iQkRRUE1DWFlic2JtWEc2RmlaclpPLU84NEptaXp2QnJhZnQzTk5xVHptOXVEUUdwSVlsZkttRXRNZkNpazc?oc=5",
+      "s": "RTL",
+      "d": "2026-12-19T09:22:28Z"
+    },
+    {
+      "l": "CVL",
       "n": "COUPE",
       "t": "« Ce groupe transpire la passion » : avant d’affronter Monaco en Coupe de France, le Riviera FC couvert de louanges par de nombreux entraîneurs",
       "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSU02UGFDeFk3ZzJCbUt3SlVLRXZQOG1BeDZPXzQ4NlhMaG1RY1Y0eUpDQUdYU0FFeU90VWVHZVZnWWVQWFMwTVZaT05uSEZ3M29ZZEN4ZHdleWdqNllSQndPYmhQQy1Jem9Ua01YNWZQZFBKVUJPeVBLZi1qajhXZC0zREpoV0VuUmd0NHpORjdpdnZmUnVtX0htMWxjWUJucGQ5bWg4a0EwSk9nZ0NpY0I5TkgzWldvQWRpcDRSSVZTQ3Ytb2phc2ZQdGcwNlNUaGZlWk1aaGV2bkctX1MyTUNVOXAzRFJNMmRJTTBoSU45LTBQcmFCR0JFb0RzY0ZmYlJTRjk5bDlyVmtQVGVtYm1WMWJWdw?oc=5",
@@ -106,6 +122,14 @@
       "d": "2026-12-19T08:31:03Z"
     },
     {
+      "l": "COR",
+      "n": "COUPE",
+      "t": "Football : Coupe de France samedi 19 décembre 2026 sur beIN SPORTS 1 : résumé et diffusions",
+      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON3dydkZNLUJYVzZEVWRNYVBRMjh0UEo2eGR4WFpWcmtWaVE1TXQtN0xvdWw0ZzFsYkNVSFdrSDc4c0VabGw1VWpRZXJOMVJFS2tTeUFhMW5qbXlDOUhtU0FST3F1dWtleExkdGswVnZyTlZNa3pWODdMbmdWcHlBT1F2LTZSclNxMGZzYkxJZ2FpMU5uMEZTSy1pWlVlREdUUTBHd2dVOTBJV1FKalg5ZHRHZVM3cGllTTZ6cHh4NXg?oc=5",
+      "s": "Programme TV Ouest-France",
+      "d": "2026-12-19T08:01:23Z"
+    },
+    {
       "l": "GES",
       "n": "COUPE",
       "t": "Football. Coupe de France : le FC Rouen éliminé aux tirs au but face à Reims",
@@ -120,14 +144,6 @@
       "u": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPX05WWEk5T3NDN1I0blpWNkx5SE9Hc252QmhMbVNRRVFzQ0dCbnJKWTV2Q1B3N0hGREU4MnRjaUJMUHcwUmg2WUt6NkRvcFZEaXQ5ZUpOQVZPX0p5NWVvcjA3VVh0dmh3R3hQYVpNXzZhcjN5aGJPSE5MR1VvRi1IemFyN1NYSEoxc2NNTHU4U19oc3VMZ3FGcHVpLVJCa052b3U2bHhITExLWEJoaV9JX0FDdE5fTWdsaEFfbHAwT192YWpJTUVMQkJkOTMxX0k3dTlVa2JneUZkel9zZnIzSzJ3NGdzY3FFVHFrc05QbEtpM3NBNVk3UVpIeTdPZUw4bk5UdXZhcGJIYlB6QVI5blpoWGJmVHZfdGRQdm5MNXBhUQ?oc=5",
       "s": "Ouest-France",
       "d": "2026-12-19T08:00:54Z"
-    },
-    {
-      "l": "COR",
-      "n": "COUPE",
-      "t": "Football : Coupe de France vendredi 18 décembre 2026 sur beIN SPORTS 2 : résumé et diffusions",
-      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUM0R3gxMlc5bmZkLUxvT0Q2eGZPdUFxeU5FQnkzR3o4S01OdkNDcktab0h0YkstTXBYT1BRS3VtZ2dPbU5RLVdVRGNMYzJQRG5RY1Zzank1ZG1pd3BGbENwNzdET2piNDQ2UUdaV0ZKM0k4S205TmxHOExMQUxPdVhXLVV1dFVSRmhkOFNtSFc0b1RGQnhEMGZIcXR5QTJXeGZENlctZEoxczNYeGJjUUUzVjNJSURDVHNkbTE0LXU?oc=5",
-      "s": "Programme TV Ouest-France",
-      "d": "2026-12-19T08:00:24Z"
     },
     {
       "l": "COR",
@@ -216,6 +232,14 @@
       "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOanB4WkVJd3ZETWdwZkxXMHp5U2NaUVd6S25sQmhGbzBxUVpySDZMbGlDY1Q0MHh5NlZERDVhNDVtcFVuVXdzSXBudTJnbV9JblR0OVczcjNxZXhQcnlOaUtCVjJxcS1VQi1aTEdoN1B5cm5XUkFrUmpkOHZuSC1nOFBhaWIxcjU3bVFKSjhBRUg5WUtjc0lLajNxSUt5dUFyODBPenhueXhNTTlDSzFQeXBGaHNjd1RfRkhXWDRuOG9POUZfOVRKdUtyd29xM3FOS0ZDcWlxb0g2bzc4NjFHa3BramxFUDdLM18tcno2SmZsN1ZqdVkzcFBUSXhTbEU1Tm93dy1sTDlqY3BYcFZOMGdZS1BqWDZONmRkX2QwcEFIYzRJdkI4aWdnT295MWxqSEh0UFVmZFk5QzBKdmc?oc=5",
       "s": "Ouest-France",
       "d": "2026-12-19T07:03:07Z"
+    },
+    {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Saint-Pryvé - US Orléans, c’est le grand choc au Grand-Clos pour les 32es de finale de la Coupe de France",
+      "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdW94WlRJeFpxSmVlN29nN0xJWWxDbGRPamJrV0V1RndNX2x1aEFYbjkteDhCUjljd01XVGszV280VWpGeDFEQ0YzdDcyeU1WVWdZMDYyMkZMYXItX1NJbWgxcVRGQVZEVkRGYTU2ZWc3RUlIZEEySFR2dWt2cEsxVzNnNDZxX0JSUXFBeF84UURta2YtTTgxXy1ZaFo0MElWd1dBZmFFVDNxdnNTR25TUHRGbVU0WWFaMERUTW4tQ3AyZlc0ZjY1a0diWi1OUnRIS3RiaGtyOHVYamo2RExoTXg1Mnk4R3ZPdVRKU1pRRnU?oc=5",
+      "s": "La République du Centre",
+      "d": "2026-12-19T07:00:00Z"
     },
     {
       "l": "COR",
@@ -386,14 +410,6 @@
       "d": "2026-12-19T05:26:26Z"
     },
     {
-      "l": "PAC",
-      "n": "COUPE",
-      "t": "Football : Coupe de France samedi 19 décembre 2026 sur beIN SPORTS 1 : résumé et diffusions",
-      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXFHNGVPMTZIZ0p6S1FQYkpaV2tLMmVvbHg2VllTaVFTU05xVFhsZktzWlBSVzJzTkpFRFBaSmx4YlZBRzRhZkxDUTlHaUd1NThsWE1za01DMVBIQWR2NmUtbkxxMXVuVUszZmJhSFRWWmlOb2dxRmxVVWZjeGxCVTQwT21oMmZjbi14RFBwb1ltamdBN2hyN0kwM3F4aUIxM3VzZkFkVmgzYi1MRURpZHFBQXJUaFEteHg0azloVFQ?oc=5",
-      "s": "Programme TV Ouest-France",
-      "d": "2026-12-19T05:11:27Z"
-    },
-    {
       "l": "OCC",
       "n": "COUPE",
       "t": "Coupe de France : sur quelle chaîne et à quelle heure voir les 32èmes de finale en direct ?",
@@ -424,6 +440,14 @@
       "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXY3dnhXcFZYREp0SGNZNVNqOTFCYWQyMkV4WnJRalFaODB1M19hbUFxTzBvRjhlMEEzY1UyMmpRamFVZ0VQN3N3elBwMFgyVVdtaWl6clRiVXZUdGpUYnNhTXNqRERsaVA1c0pMYnRqbjRUdDBDT2U4UDdUWGlPUU5UNzRYc284c1k5M2J6U0RjNF9obnNOWGI0T0VJTUJJbWEtQ0F0NHRSYTlLNFJJ?oc=5",
       "s": "Le Progrès",
       "d": "2026-12-19T05:00:42Z"
+    },
+    {
+      "l": "CVL",
+      "n": "COUPE",
+      "t": "Hand - Coupe de France : suivez Pau Billère - Chartres en direct dès 17 h",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc2k3WU1LMno3QzNMeURvSW9CZ3RwZ1NLZ2FZNDZwYlFrbWlmbmN0SVRfNW12bkp2bnFrRnQ1c0hpOS1VYTNwT0pPbHU0ZDdBR010UkxWUmpzSzBKdmZ6cTZrN0FVb3Facmh6bk8tVkh2NzFyUFJObGhHM1NtTjkzX0FiMDIxRmN5MFN4MW1jUWJyYV8xVmRqa0lNbG5rdDRnaXBIWHpGQUtnSHoyUHd5NGlmdG8zb1hTOWZJdHpBTnRGOHQxa2FFX185S1JaTEE?oc=5",
+      "s": "La République des Pyrénées",
+      "d": "2026-12-19T05:00:00Z"
     },
     {
       "l": "BRE",
