@@ -1,65 +1,65 @@
 {
- "id": "2026-12-18-14",
- "date": "2026-12-18T14:06:37+01:00",
+ "id": "2026-12-19-13",
+ "date": "2026-12-19T13:36:36+01:00",
  "questions": [
   {
-   "q": "Combien de buts Thierry Henry a-t-il inscrits en équipe de France ?",
+   "q": "Combien d'articles de presse ou de notes d'agents Ollie Watkins évoque-t-il au sujet du transfert à Al-Hilal ?",
    "choix": [
-    "51",
-    "123",
-    "14",
-    "36"
+    "Il n'y a pas de transfert évoqué",
+    "61 millions d'euros",
+    "55 millions d'euros",
+    "30 millions d'euros"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que Thierry Henry compte 123 sélections et 51 buts avec l'équipe de France.",
+   "bonne": 1,
+   "explication": "La brève sur Endrick, Haaland et Watkins indique que l'attaquant a été transféré à Al-Hilal pour 61 millions d'euros.",
    "source": {
-    "titre": "Thierry Henry en couverture de Men's Health : sa routine physique dévoilée",
-    "id": "rss-v2-8b76726bd161239363e658"
+    "titre": "Endrick, Haaland, Watkins : le point sur trois dossiers chauds du mercato",
+    "id": "rss-v2-f86fde881d75ab19fd684b"
    }
   },
   {
-   "q": "Quel est le classement de Rotherham United en League Two ?",
+   "q": "Quel score a été obtenu lors du match entre l'Aviron Bayonnais et Angers SCO en Coupe de France ?",
    "choix": [
-    "Dernière place",
-    "Avant-dernière place",
-    "Dix-huitième place",
-    "Septième place"
+    "2-1",
+    "3-0",
+    "1-1",
+    "4-2"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que Rotherham pourrait passer Noël à la dernière place de la Football League.",
+   "bonne": 1,
+   "explication": "Bayonne (N1) a battu Angers 3-0 au stade Didier-Deschamps, selon Foot Amateur.",
    "source": {
-    "titre": "Rotherham United à la dernière place de la League Two, la crise s'installe",
-    "id": "rss-v2-dda044affabdad41756d50"
+    "titre": "Coupe de France : Bayonne (N1) élimine Angers (L1) 3-0 et rêve du PSG",
+    "id": "rss-v2-972f6daf96c983aa97f080"
    }
   },
   {
-   "q": "Combien de passes décisives Rayan Cherki a-t-il délivrées en FA Cup ?",
+   "q": "Combien de buts Gianluca Prestianni a-t-il inscrits avec Benfica cette saison, selon Foot01 ?",
    "choix": [
-    "Trois",
-    "Une",
-    "Deux",
-    "Quatre"
+    "Six buts",
+    "Huit buts",
+    "Dix buts",
+    "Quatre buts"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que Cherki a livré une prestation avec un but et trois passes décisives en FA Cup.",
+   "bonne": 1,
+   "explication": "Foot01 indique qu'il a inscrit huit buts et délivré quatre passes décisives en 14 matchs cette saison.",
    "source": {
-    "titre": "Manchester City : Maresca calme le jeu autour de Rayan Cherki",
-    "id": "rss-v2-0a1d305839eec17fb46234"
+    "titre": "Le PSG tenté par Gianluca Prestianni, avec une clause de 100 M€",
+    "id": "rss-v2-152666c676d4b56dade04f"
    }
   },
   {
-   "q": "Quel est le bilan de Jack Harrison à New England en MLS ?",
+   "q": "Quelle est l'échéance du contrat de Carlo Ancelotti avec la CBF selon O Globo ?",
    "choix": [
-    "Deux buts et six passes décisives",
-    "Six buts et deux passes décisives",
-    "Deux buts et deux passes décisives",
-    "Trois buts et six passes décisives"
+    "Juin 2026",
+    "2027",
+    "2030",
+    "2028"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que son bilan est de deux buts et six passes décisives sur 862 minutes disputées.",
+   "bonne": 2,
+   "explication": "Le média brésilien indique que le contrat d'Ancelotti avec la CBF le lie jusqu'en 2030.",
    "source": {
-    "titre": "Jack Harrison, ambition et leçons de Leeds avant la finale de MLS avec New England",
-    "id": "rss-v2-6c0339bbe594885aef387a"
+    "titre": "Carlo Ancelotti réfléchit à son avenir avec le Brésil, selon O Globo",
+    "id": "rss-v2-3a5627b83a3d14a5883033"
    }
   }
  ]
