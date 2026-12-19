@@ -1,5 +1,125 @@
 [
  {
+  "id": "actus-edition-20261219-1300",
+  "univers": "actus",
+  "format": "edition",
+  "moment": "midi",
+  "label": "JT 13 h",
+  "titre": "La Pastille Actus - Édition du samedi 19 décembre, 13 heures",
+  "accroche": "Bonjour à tous, voici l'actu du midi.",
+  "duree": 125,
+  "date": "2026-12-19T14:47+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "actus-edition-20261219-1300.mp4",
+  "editorial_revision": "court-v1",
+  "edition_at": "2026-12-19T13:00:00+01:00",
+  "source_start": "2026-12-18T19:00:00+01:00",
+  "source_end": "2026-12-19T13:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-05176ab26822422c8a99fc",
+    "titre": "Restaurateurs parisiens : une baisse de fréquentation signalée depuis la mobilisation du 17 octobre",
+    "publishedAt": "2026-12-19T11:15:12Z",
+    "createdAt": "2026-12-19T11:31:21Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-bd98bb4d9d58b5f397a662",
+    "titre": "Œuvres spoliées : le musée d'Orsay expose ses 225 MNR et leur recherche de provenance",
+    "publishedAt": "2026-12-19T10:56:13Z",
+    "createdAt": "2026-12-19T11:01:20Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/restitution-d-uvres-spoliees-pendant-la-guerre-ines-rotermund-reynard-enquete-pour-le-musee-d-orsay-dans-les-sombres-coulisses-de-l-histoire-de-l-art_8330166.html#xtor=RSS-3-%5Bculture%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-5ec0d3d3834bac14a6598b",
+    "titre": "BHV : le tribunal de Paris rejette la seule offre de reprise, liquidation attendue le 11 janvier",
+    "publishedAt": "2026-12-19T09:31:07Z",
+    "createdAt": "2026-12-19T10:01:12Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-ca4b031a2c4218b4be737a",
+    "titre": "Incendie sur le site industriel Safran de Molsheim, les riverains invités à se confiner",
+    "publishedAt": "2026-12-19T09:21:06Z",
+    "createdAt": "2026-12-19T09:31:22Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-4006276e98d629dae61667",
+    "titre": "Washington autorise près de 7 milliards de dollars de ventes d'armes, dont à Israël",
+    "publishedAt": "2026-12-19T08:46:28Z",
+    "createdAt": "2026-12-19T09:01:29Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-a78d590c235eefa793e3cd",
+    "titre": "Aide à mourir : le CHU de Rennes se prépare à son entrée en vigueur en janvier 2027",
+    "publishedAt": "2026-12-19T08:51:44Z",
+    "createdAt": "2026-12-19T09:01:25Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html#xtor=RSS-3-%5Bsante%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-49a6f8224fb13560fb9c9c",
+    "titre": "Fêtes de fin d'année : pas de virements classiques du 25 au 27 décembre et du 1er au 3 janvier",
+    "publishedAt": "2026-12-19T08:00:05Z",
+    "createdAt": "2026-12-19T08:31:33Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/pour-les-fetes-les-virements-bancaires-classiques-marquent-une-pause_8315613.html#xtor=RSS-3-%5Bculture%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-bde658bde4b7a1be8dade8",
+    "titre": "Budget 2027 : Roland Lescure salue un budget \"ambitieux\" et \"équilibré\"",
+    "publishedAt": "2026-12-19T08:27:42Z",
+    "createdAt": "2026-12-19T08:31:27Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-%5Bpolitique%5D"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "foot-edition-20261219-0800",
   "univers": "foot",
   "format": "edition",
@@ -12794,126 +12914,6 @@
      {
       "nom": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqy0r31kwne0o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "foot-edition-20261030-0800",
-  "univers": "foot",
-  "format": "edition",
-  "moment": "matin",
-  "label": "JT 08 h",
-  "titre": "La Pastille Foot - Édition du vendredi 30 octobre, 08 heures",
-  "accroche": "Bonjour à tous, voici votre JT foot express du matin.",
-  "duree": 148,
-  "date": "2026-10-30T08:59+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "foot-edition-20261030-0800.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-10-30T08:00:00+01:00",
-  "source_start": "2026-10-29T20:00:00+01:00",
-  "source_end": "2026-10-30T08:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-7ef5d01d7ef94687bc6275",
-    "titre": "La CAN se tiendra de nouveau tous les deux ans",
-    "publishedAt": "2026-10-30T06:36:22Z",
-    "createdAt": "2026-10-30T06:39:09Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a2539430389484070950-la-can-se-tiendra-de-nouveau-tous-les-deux-ans"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-e3882b10dda04fa8239749",
-    "titre": "La CAF revient sur sa décision : la CAN again disputée tous les deux ans",
-    "publishedAt": "2026-10-30T06:37:16Z",
-    "createdAt": "2026-10-30T06:39:06Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/la-caf-revient-sur-sa-decision-et-confirme-le-retour-de-la-can-disputee-tous-les-deux-ans_AV-202610300187.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-18f6df04e0e1e52967accb",
-    "titre": "McInnes défend Fernandez avant la demi-finale de Coupe de la Ligue",
-    "publishedAt": "2026-10-29T15:36:21Z",
-    "createdAt": "2026-10-30T05:36:46Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6e3x50p3v1eo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-9fb6d2b04362d66077e8e9",
-    "titre": "Polémique Mbappé-Chine : la Fédération et Marine Tondelier prennent sa défense",
-    "publishedAt": "2026-10-29T16:30:00Z",
-    "createdAt": "2026-10-30T05:36:37Z",
-    "references": [
-     {
-      "nom": "Foot01",
-      "url": "https://www.foot01.com/transfert-mbappe-mercato/aux-cotes-de-mbappe-la-france-defie-la-chine"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-35e7a48f39bcb4d4e9ffb9",
-    "titre": "Kouassi suspendu un match, Cavalli deux matchs : les décisions de la commission de discipline",
-    "publishedAt": "2026-10-29T06:38:00Z",
-    "createdAt": "2026-10-30T04:39:06Z",
-    "references": [
-     {
-      "nom": "Foot National",
-      "url": "https://www.foot-national.com/actus/kouassi-fixe-cavalli-prend-cher-des-supporters-sanctionnes-toutes-les-decisions-de-la-commission-de-discipline-961156"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-c45216c875c4c5dd13caef",
-    "titre": "Ligue 1 : le programme complet de la 9e journée, avec trois matchs décalés",
-    "publishedAt": "2026-10-29T09:50:42Z",
-    "createdAt": "2026-10-30T04:38:59Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-ligue-1-le-programme-complet-de-j9-avec-3-matches-decales_VN-202610290384.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-6dc54c3d2098d684ab370c",
-    "titre": "Scottish Cup : le huis clos pour le Celtic et les Rangers confirmé en appel",
-    "publishedAt": "2026-10-29T17:20:57Z",
-    "createdAt": "2026-10-30T03:39:02Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6n49v9ek1k9o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-69f05c6b27fa9d479910f7",
-    "titre": "Deux jeunes du PSG en discussion pour prolonger leur contrat",
-    "publishedAt": "2026-10-29T21:39:41Z",
-    "createdAt": "2026-10-30T03:38:46Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a6194443928046295454-deux-titis-du-psg-en-discussion-pour-prolonger"
      }
     ]
    }
