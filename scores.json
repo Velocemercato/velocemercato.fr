@@ -462,10 +462,10 @@
    "sport": "basket",
    "dom": "Hornets",
    "ext": "Thunder",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    7,
+    12
    ]
   },
   {
@@ -475,10 +475,10 @@
    "sport": "basket",
    "dom": "Wizards",
    "ext": "Knicks",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    14,
+    7
    ]
   },
   {
@@ -488,10 +488,10 @@
    "sport": "basket",
    "dom": "Raptors",
    "ext": "Warriors",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    6,
+    0
    ]
   },
   {
@@ -517,7 +517,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    1
    ]
   },
   {
@@ -527,10 +527,10 @@
    "sport": "hockey",
    "dom": "Penguins",
    "ext": "Kraken",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    0
    ]
   },
   {
@@ -742,32 +742,6 @@
    ]
   },
   {
-   "id": 565901,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Augsburg",
-   "ext": "SC Paderborn",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 565895,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Elversberg",
-   "ext": "HSV",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 565896,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
@@ -794,6 +768,45 @@
    ]
   },
   {
+   "id": 565901,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Augsburg",
+   "ext": "SC Paderborn",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 565895,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Elversberg",
+   "ext": "HSV",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 560696,
    "date": "2026-12-19T15:00:00Z",
    "comp": "Premier League",
@@ -813,19 +826,6 @@
    "sport": "foot",
    "dom": "Leeds United",
    "ext": "Fulham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -1535,6 +1535,6 @@
    ]
   }
  ],
- "maj": "2026-12-19T00:06:52Z",
- "verifie": "2026-12-19T00:06:52Z"
+ "maj": "2026-12-19T00:15:52Z",
+ "verifie": "2026-12-19T00:15:52Z"
 }
