@@ -462,10 +462,10 @@
    "sport": "basket",
    "dom": "Hornets",
    "ext": "Thunder",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    56,
-    57
+    121,
+    109
    ]
   },
   {
@@ -475,10 +475,10 @@
    "sport": "basket",
    "dom": "Wizards",
    "ext": "Knicks",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    48,
-    39
+    108,
+    105
    ]
   },
   {
@@ -488,10 +488,10 @@
    "sport": "basket",
    "dom": "Raptors",
    "ext": "Warriors",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    37,
-    39
+    115,
+    112
    ]
   },
   {
@@ -501,10 +501,10 @@
    "sport": "hockey",
    "dom": "Rangers",
    "ext": "Predators",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    0
+    1,
+    5
    ]
   },
   {
@@ -514,10 +514,10 @@
    "sport": "hockey",
    "dom": "Flyers",
    "ext": "Red Wings",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    1,
-    1
+    5,
+    2
    ]
   },
   {
@@ -527,10 +527,10 @@
    "sport": "hockey",
    "dom": "Penguins",
    "ext": "Kraken",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    2,
-    1
+    5,
+    4
    ]
   },
   {
@@ -540,10 +540,10 @@
    "sport": "basket",
    "dom": "Celtics",
    "ext": "Jazz",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    16,
-    18
+    144,
+    129
    ]
   },
   {
@@ -553,10 +553,10 @@
    "sport": "basket",
    "dom": "Nets",
    "ext": "Magic",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    17,
-    10
+    97,
+    101
    ]
   },
   {
@@ -566,10 +566,10 @@
    "sport": "basket",
    "dom": "Pistons",
    "ext": "Cavaliers",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    25,
-    23
+    118,
+    109
    ]
   },
   {
@@ -579,10 +579,10 @@
    "sport": "hockey",
    "dom": "Sabres",
    "ext": "Canadiens",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    0
+    4,
+    3
    ]
   },
   {
@@ -592,10 +592,10 @@
    "sport": "basket",
    "dom": "Heat",
    "ext": "Clippers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    117,
+    106
    ]
   },
   {
@@ -605,10 +605,10 @@
    "sport": "basket",
    "dom": "Grizzlies",
    "ext": "Rockets",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    104,
+    131
    ]
   },
   {
@@ -618,10 +618,10 @@
    "sport": "basket",
    "dom": "Bucks",
    "ext": "Suns",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    113,
+    119
    ]
   },
   {
@@ -631,10 +631,10 @@
    "sport": "basket",
    "dom": "Timberwolves",
    "ext": "Lakers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    116,
+    131
    ]
   },
   {
@@ -644,10 +644,10 @@
    "sport": "basket",
    "dom": "Pelicans",
    "ext": "Kings",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    112,
+    123
    ]
   },
   {
@@ -657,10 +657,10 @@
    "sport": "basket",
    "dom": "Spurs",
    "ext": "Bulls",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    107,
+    111
    ]
   },
   {
@@ -670,10 +670,10 @@
    "sport": "hockey",
    "dom": "Wild",
    "ext": "Ducks",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    3,
+    2
    ]
   },
   {
@@ -683,10 +683,10 @@
    "sport": "hockey",
    "dom": "Avalanche",
    "ext": "Hurricanes",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    3,
+    4
    ]
   },
   {
@@ -696,10 +696,10 @@
    "sport": "hockey",
    "dom": "Golden Knights",
    "ext": "Islanders",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -742,19 +742,6 @@
    ]
   },
   {
-   "id": 565896,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 565899,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
@@ -768,12 +755,12 @@
    ]
   },
   {
-   "id": 565895,
+   "id": 565896,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Elversberg",
-   "ext": "HSV",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
    "statut": "TIMED",
    "score": [
     null,
@@ -794,12 +781,12 @@
    ]
   },
   {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
+   "id": 565895,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
+   "dom": "Elversberg",
+   "ext": "HSV",
    "statut": "TIMED",
    "score": [
     null,
@@ -826,6 +813,19 @@
    "sport": "foot",
    "dom": "Man City",
    "ext": "Hull City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -1535,6 +1535,6 @@
    ]
   }
  ],
- "maj": "2026-12-19T01:02:26Z",
- "verifie": "2026-12-19T01:02:26Z"
+ "maj": "2026-12-19T05:11:30Z",
+ "verifie": "2026-12-19T05:11:30Z"
 }
