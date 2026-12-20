@@ -430,6 +430,32 @@
    ]
   },
   {
+   "id": 565896,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 565901,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Augsburg",
+   "ext": "SC Paderborn",
+   "statut": "FINISHED",
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
    "id": 565899,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
@@ -456,28 +482,15 @@
    ]
   },
   {
-   "id": 565901,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
    "sport": "foot",
-   "dom": "Augsburg",
-   "ext": "SC Paderborn",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
    "statut": "FINISHED",
    "score": [
-    3,
-    2
-   ]
-  },
-  {
-   "id": 565896,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
-   "statut": "FINISHED",
-   "score": [
-    4,
+    1,
     1
    ]
   },
@@ -505,19 +518,6 @@
    "score": [
     3,
     0
-   ]
-  },
-  {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
    ]
   },
   {
@@ -846,6 +846,19 @@
    ]
   },
   {
+   "id": 560694,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Everton",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
    "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -872,16 +885,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 558487,
    "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
+   "comp": "Serie A",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Torino",
+   "ext": "Cagliari",
    "statut": "FINISHED",
    "score": [
-    2,
-    1
+    1,
+    0
    ]
   },
   {
@@ -898,26 +911,13 @@
    ]
   },
   {
-   "id": 558487,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
-   ]
-  },
-  {
    "id": 565897,
    "date": "2026-12-20T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
    "dom": "Freiburg",
    "ext": "Stuttgart",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     2,
     1
@@ -930,10 +930,10 @@
    "sport": "foot",
    "dom": "Celta",
    "ext": "Atleti",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     0,
-    1
+    2
    ]
   },
   {
@@ -943,10 +943,10 @@
    "sport": "foot",
    "dom": "Union Berlin",
    "ext": "Hoffenheim",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    5
    ]
   },
   {
@@ -956,10 +956,10 @@
    "sport": "foot",
    "dom": "Arsenal",
    "ext": "Man United",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    3,
+    2
    ]
   },
   {
@@ -969,23 +969,10 @@
    "sport": "foot",
    "dom": "Genoa",
    "ext": "Udinese",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 564789,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
+    0,
+    2
    ]
   },
   {
@@ -995,10 +982,23 @@
    "sport": "foot",
    "dom": "Alavés",
    "ext": "Elche",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    2,
+    0
+   ]
+  },
+  {
+   "id": 564789,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Getafe",
+   "ext": "Levante",
+   "statut": "IN_PLAY",
+   "score": [
+    1,
+    0
    ]
   },
   {
@@ -1008,10 +1008,10 @@
    "sport": "nfl",
    "dom": "Packers",
    "ext": "Dolphins",
-   "statut": "TIMED",
+   "statut": "PAUSED",
    "score": [
-    null,
-    null
+    14,
+    7
    ]
   },
   {
@@ -1021,10 +1021,10 @@
    "sport": "nfl",
    "dom": "Titans",
    "ext": "Colts",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    20,
+    7
    ]
   },
   {
@@ -1034,10 +1034,10 @@
    "sport": "nfl",
    "dom": "Giants",
    "ext": "Browns",
-   "statut": "TIMED",
+   "statut": "PAUSED",
    "score": [
-    null,
-    null
+    0,
+    10
    ]
   },
   {
@@ -1047,10 +1047,10 @@
    "sport": "nfl",
    "dom": "Steelers",
    "ext": "Ravens",
-   "statut": "TIMED",
+   "statut": "PAUSED",
    "score": [
-    null,
-    null
+    10,
+    7
    ]
   },
   {
@@ -1060,10 +1060,10 @@
    "sport": "nfl",
    "dom": "Buccaneers",
    "ext": "Saints",
-   "statut": "TIMED",
+   "statut": "PAUSED",
    "score": [
-    null,
-    null
+    10,
+    3
    ]
   },
   {
@@ -1073,10 +1073,10 @@
    "sport": "nfl",
    "dom": "Commanders",
    "ext": "Falcons",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    7,
+    0
    ]
   },
   {
@@ -1086,10 +1086,10 @@
    "sport": "nfl",
    "dom": "Panthers",
    "ext": "Bengals",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    24,
+    13
    ]
   },
   {
@@ -1099,10 +1099,10 @@
    "sport": "nfl",
    "dom": "Texans",
    "ext": "Jaguars",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    13
    ]
   },
   {
@@ -1112,10 +1112,10 @@
    "sport": "hockey",
    "dom": "Bruins",
    "ext": "Flyers",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    3
    ]
   },
   {
@@ -1125,10 +1125,10 @@
    "sport": "foot",
    "dom": "Schalke",
    "ext": "M'gladbach",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    0
    ]
   },
   {
@@ -1652,6 +1652,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T16:17:08Z",
- "verifie": "2026-12-20T16:17:08Z"
+ "maj": "2026-12-20T19:35:58Z",
+ "verifie": "2026-12-20T19:35:58Z"
 }
