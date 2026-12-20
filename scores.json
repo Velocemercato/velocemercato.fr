@@ -430,19 +430,6 @@
    ]
   },
   {
-   "id": 565896,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    1
-   ]
-  },
-  {
    "id": 565899,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
@@ -479,6 +466,19 @@
    "score": [
     3,
     2
+   ]
+  },
+  {
+   "id": 565896,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    1
    ]
   },
   {
@@ -846,19 +846,6 @@
    ]
   },
   {
-   "id": 560694,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -885,16 +872,16 @@
    ]
   },
   {
-   "id": 558487,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
+   "comp": "Premier League",
    "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "FINISHED",
    "score": [
-    1,
-    0
+    2,
+    1
    ]
   },
   {
@@ -908,6 +895,19 @@
    "score": [
     1,
     2
+   ]
+  },
+  {
+   "id": 558487,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Torino",
+   "ext": "Cagliari",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    0
    ]
   },
   {
@@ -976,19 +976,6 @@
    ]
   },
   {
-   "id": 564790,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Alavés",
-   "ext": "Elche",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
    "id": 564789,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -998,6 +985,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    0
+   ]
+  },
+  {
+   "id": 564790,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Alavés",
+   "ext": "Elche",
+   "statut": "FINISHED",
+   "score": [
+    2,
     0
    ]
   },
@@ -1062,7 +1062,7 @@
    "ext": "Saints",
    "statut": "IN_PLAY",
    "score": [
-    16,
+    17,
     6
    ]
   },
@@ -1652,6 +1652,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T19:59:28Z",
- "verifie": "2026-12-20T19:59:28Z"
+ "maj": "2026-12-20T20:03:24Z",
+ "verifie": "2026-12-20T20:03:24Z"
 }
