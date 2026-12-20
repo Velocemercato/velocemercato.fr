@@ -84,6 +84,12 @@ const events = document.getElementById('schedule');
 if (events) {
   const filter = document.getElementById('sport-filter');
   const status = document.getElementById('schedule-status');
+  const search = document.getElementById('match-search');
+  const period = document.getElementById('date-filter');
+  const dateKey = new Intl.DateTimeFormat('fr-CA', {timeZone:'Europe/Paris', year:'numeric', month:'2-digit', day:'2-digit'});
+  const dayLabel = new Intl.DateTimeFormat('fr-FR', {timeZone:'Europe/Paris', weekday:'long', day:'numeric', month:'long'});
+  const normal = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const sportName = value => /^(basket|basketball)$/i.test(value) ? 'Basketball' : value;
   const formats = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   const text = (tag, value, className) => {
     const node = document.createElement(tag);
@@ -107,20 +113,37 @@ if (events) {
       function render() {
         const now = Date.now();
         const scheduled = matches.filter(row => Date.parse(row.retrait) > now);
-        const sports = [...new Set(scheduled.map(row => row.sport))].sort();
+        const sports = [...new Set(scheduled.map(row => sportName(row.sport)))].sort((a,b)=>a.localeCompare(b,'fr'));
         const selected = filter.value;
         filter.replaceChildren(text('option', 'Tous les sports'));
         filter.firstChild.value = '';
         sports.forEach(sport => { const option = text('option', sport); option.value = sport; filter.append(option); });
         filter.value = sports.includes(selected) ? selected : '';
-        const visible = scheduled.filter(row => !filter.value || row.sport === filter.value);
+        const words = normal(search?.value).trim().split(/\s+/).filter(Boolean);
+        const today = dateKey.format(now);
+        // Derive tomorrow from the Paris calendar so DST does not shift the day.
+        const parts = Object.fromEntries(dateKey.formatToParts(now).filter(p=>p.type!=='literal').map(p=>[p.type,+p.value]));
+        const tomorrow = dateKey.format(new Date(Date.UTC(parts.year,parts.month-1,parts.day+1,12)));
+        const visible = scheduled.filter(row => {
+          const kickoff = Date.parse(row.debut), key = dateKey.format(kickoff);
+          const range = period?.value || '';
+          if (range==='today' && key!==today && kickoff>now) return false;
+          if (range==='tomorrow' && key!==tomorrow) return false;
+          if (range==='future' && kickoff<=now) return false;
+          const haystack = normal([row.titre,row.radio,row.competition,row.sport,sportName(row.sport)].join(' '));
+          return (!filter.value || sportName(row.sport)===filter.value) && words.every(word=>haystack.includes(word));
+        });
         events.replaceChildren();
-        status.textContent = visible.length ? 'Heures de Paris · commentaires annoncés par les sources indiquées.'
-          : 'Aucun commentaire de match confirmé pour le moment. Les radios restent accessibles plus bas.';
+        status.textContent = visible.length ? visible.length + ' direct' + (visible.length===1?'':'s') + ' annoncé' + (visible.length===1?'':'s') + ' · Heures de Paris. L’écoute peut être géolocalisée.'
+          : scheduled.length ? 'Aucun direct ne correspond aux filtres. Modifiez la recherche.' : 'Aucun commentaire de match confirmé pour le moment. Les radios restent accessibles plus bas.';
+        let previous = '';
         visible.forEach(row => {
+          const day = dateKey.format(new Date(row.debut));
+          if (day!==previous) { events.append(text('h3',dayLabel.format(new Date(row.debut)), 'radio-day')); previous=day; }
           const card = document.createElement('article');
-          card.append(text('p', row.sport + ' · ' + row.competition), text('h3', row.titre));
+          card.append(text('p', sportName(row.sport) + ' · ' + row.competition), text('h3', row.titre));
           const airing = Date.parse(row.debut) <= now;
+          card.dataset.started = String(airing);
           const time = text('time', formats.format(new Date(row.debut)));
           time.dateTime = row.debut;
           const info = document.createElement('p');
@@ -133,6 +156,8 @@ if (events) {
         });
       }
       filter.onchange = render;
+      search?.addEventListener('input',render);
+      period?.addEventListener('change',render);
       render();
       setInterval(render, 60000);
     })
