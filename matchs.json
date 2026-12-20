@@ -120,18 +120,6 @@
   ]
  },
  {
-  "id": 560698,
-  "date": "2026-12-19T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Bournemouth",
-  "exterieur": "Coventry City",
-  "statut": "FINISHED",
-  "score": [
-   1,
-   1
-  ]
- },
- {
   "id": 560696,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
@@ -153,6 +141,18 @@
   "score": [
    3,
    0
+  ]
+ },
+ {
+  "id": 560698,
+  "date": "2026-12-19T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Bournemouth",
+  "exterieur": "Coventry City",
+  "statut": "FINISHED",
+  "score": [
+   1,
+   1
   ]
  },
  {
@@ -192,18 +192,6 @@
   ]
  },
  {
-  "id": 565898,
-  "date": "2026-12-19T17:30:00Z",
-  "competition": "Bundesliga",
-  "domicile": "RB Leipzig",
-  "exterieur": "Dortmund",
-  "statut": "FINISHED",
-  "score": [
-   2,
-   0
-  ]
- },
- {
   "id": 560700,
   "date": "2026-12-19T17:30:00Z",
   "competition": "Premier League",
@@ -213,6 +201,18 @@
   "score": [
    2,
    1
+  ]
+ },
+ {
+  "id": 565898,
+  "date": "2026-12-19T17:30:00Z",
+  "competition": "Bundesliga",
+  "domicile": "RB Leipzig",
+  "exterieur": "Dortmund",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   0
   ]
  },
  {
@@ -264,18 +264,6 @@
   ]
  },
  {
-  "id": 560693,
-  "date": "2026-12-20T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Brighton Hove",
-  "exterieur": "Ipswich Town",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 558488,
   "date": "2026-12-20T14:00:00Z",
   "competition": "Serie A",
@@ -293,6 +281,18 @@
   "competition": "Premier League",
   "domicile": "Sunderland",
   "exterieur": "Crystal Palace",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560693,
+  "date": "2026-12-20T14:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Brighton Hove",
+  "exterieur": "Ipswich Town",
   "statut": "TIMED",
   "score": [
    null,
@@ -480,11 +480,11 @@
   ]
  },
  {
-  "id": 560705,
+  "id": 560708,
   "date": "2026-12-26T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Everton",
-  "exterieur": "Sunderland",
+  "domicile": "Fulham",
+  "exterieur": "Brighton Hove",
   "statut": "TIMED",
   "score": [
    null,
@@ -492,11 +492,11 @@
   ]
  },
  {
-  "id": 560708,
+  "id": 560705,
   "date": "2026-12-26T15:00:00Z",
   "competition": "Premier League",
-  "domicile": "Fulham",
-  "exterieur": "Brighton Hove",
+  "domicile": "Everton",
+  "exterieur": "Sunderland",
   "statut": "TIMED",
   "score": [
    null,
