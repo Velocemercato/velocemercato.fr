@@ -1,5 +1,7 @@
 name: Publier VM Univers sur Cloudflare
 # Déploie la révision VM Univers validée sur le domaine public.
+# Les changements de ce fichier déclenchent également une publication immédiate de main.
+# Révision UX du 20/12/2026 : recherche naturelle et cibles tactiles vérifiées côté source.
 on:
   push:
     branches: [main]
