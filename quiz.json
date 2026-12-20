@@ -1,65 +1,50 @@
 {
- "id": "2026-12-19-13",
- "date": "2026-12-19T13:36:36+01:00",
+ "id": "2026-12-20-13",
+ "date": "2026-12-20T13:41:58+01:00",
  "questions": [
   {
-   "q": "Combien d'articles de presse ou de notes d'agents Ollie Watkins évoque-t-il au sujet du transfert à Al-Hilal ?",
+   "q": "Quel était le score de la victoire du PSG face à Mamelodi Sundowns en Coupe intercontinentale ?",
    "choix": [
-    "Il n'y a pas de transfert évoqué",
-    "61 millions d'euros",
-    "55 millions d'euros",
-    "30 millions d'euros"
-   ],
-   "bonne": 1,
-   "explication": "La brève sur Endrick, Haaland et Watkins indique que l'attaquant a été transféré à Al-Hilal pour 61 millions d'euros.",
-   "source": {
-    "titre": "Endrick, Haaland, Watkins : le point sur trois dossiers chauds du mercato",
-    "id": "rss-v2-f86fde881d75ab19fd684b"
-   }
-  },
-  {
-   "q": "Quel score a été obtenu lors du match entre l'Aviron Bayonnais et Angers SCO en Coupe de France ?",
-   "choix": [
-    "2-1",
-    "3-0",
-    "1-1",
+    "1-0",
+    "2-0",
+    "3-1",
     "4-2"
    ],
    "bonne": 1,
-   "explication": "Bayonne (N1) a battu Angers 3-0 au stade Didier-Deschamps, selon Foot Amateur.",
+   "explication": "Selon franceinfo, le PSG a battu Mamelodi Sundowns 2-0 à Al-Rayyan, au Qatar, avec des buts de Ferran Torres et Quentin Ndjantou.",
    "source": {
-    "titre": "Coupe de France : Bayonne (N1) élimine Angers (L1) 3-0 et rêve du PSG",
-    "id": "rss-v2-972f6daf96c983aa97f080"
+    "titre": "Coupe intercontinentale : le PSG bat Mamelodi Sundowns 2-0 et conserve son titre",
+    "id": "rss-v2-af64fa96f569399439bb9d"
    }
   },
   {
-   "q": "Combien de buts Gianluca Prestianni a-t-il inscrits avec Benfica cette saison, selon Foot01 ?",
+   "q": "Combien d'arrêts Titouan Gueguen a-t-il réalisés face au PSG ?",
    "choix": [
-    "Six buts",
-    "Huit buts",
-    "Dix buts",
-    "Quatre buts"
-   ],
-   "bonne": 1,
-   "explication": "Foot01 indique qu'il a inscrit huit buts et délivré quatre passes décisives en 14 matchs cette saison.",
-   "source": {
-    "titre": "Le PSG tenté par Gianluca Prestianni, avec une clause de 100 M€",
-    "id": "rss-v2-152666c676d4b56dade04f"
-   }
-  },
-  {
-   "q": "Quelle est l'échéance du contrat de Carlo Ancelotti avec la CBF selon O Globo ?",
-   "choix": [
-    "Juin 2026",
-    "2027",
-    "2030",
-    "2028"
+    "Cinq arrêts",
+    "Sept arrêts",
+    "Dix arrêts",
+    "Douze arrêts"
    ],
    "bonne": 2,
-   "explication": "Le média brésilien indique que le contrat d'Ancelotti avec la CBF le lie jusqu'en 2030.",
+   "explication": "Selon RMC Sport, le gardien de Milizac, pompier professionnel, a réalisé dix arrêts lors de la défaite 6-0 face au PSG.",
    "source": {
-    "titre": "Carlo Ancelotti réfléchit à son avenir avec le Brésil, selon O Globo",
-    "id": "rss-v2-3a5627b83a3d14a5883033"
+    "titre": "Milizac battu 6-0 par le PSG : le gardien Titouan Gueguen savoure malgré tout",
+    "id": "rss-v2-7df9232afb748957c559a5"
+   }
+  },
+  {
+   "q": "Quel est le nombre de buts encaissés par le Real Madrid en six matchs de Ligue des champions ?",
+   "choix": [
+    "Quatre buts",
+    "Six buts",
+    "Dix buts",
+    "Quatorze buts"
+   ],
+   "bonne": 2,
+   "explication": "Selon BBC Sport, le Real Madrid a encaissé dix buts en six matchs de Ligue des champions, contre 14 en seize journées de Liga.",
+   "source": {
+    "titre": "Real Madrid : redoutable en Ligue des champions, irrégulier en Liga",
+    "id": "rss-v2-e8c0f68887b1ceb673e19a"
    }
   }
  ]
