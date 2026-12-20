@@ -430,6 +430,19 @@
    ]
   },
   {
+   "id": 565896,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
    "id": 565899,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
@@ -466,19 +479,6 @@
    "score": [
     3,
     2
-   ]
-  },
-  {
-   "id": 565896,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    1
    ]
   },
   {
@@ -846,6 +846,19 @@
    ]
   },
   {
+   "id": 560694,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Everton",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
    "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -872,16 +885,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 558487,
    "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
+   "comp": "Serie A",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Torino",
+   "ext": "Cagliari",
    "statut": "FINISHED",
    "score": [
-    2,
-    1
+    1,
+    0
    ]
   },
   {
@@ -895,19 +908,6 @@
    "score": [
     1,
     2
-   ]
-  },
-  {
-   "id": 558487,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
    ]
   },
   {
@@ -976,19 +976,6 @@
    ]
   },
   {
-   "id": 564789,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
-   ]
-  },
-  {
    "id": 564790,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -998,6 +985,19 @@
    "statut": "FINISHED",
    "score": [
     2,
+    0
+   ]
+  },
+  {
+   "id": 564789,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Getafe",
+   "ext": "Levante",
+   "statut": "FINISHED",
+   "score": [
+    1,
     0
    ]
   },
@@ -1063,7 +1063,7 @@
    "statut": "IN_PLAY",
    "score": [
     17,
-    6
+    12
    ]
   },
   {
@@ -1076,7 +1076,7 @@
    "statut": "IN_PLAY",
    "score": [
     14,
-    7
+    14
    ]
   },
   {
@@ -1141,7 +1141,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    1
    ]
   },
   {
@@ -1151,10 +1151,10 @@
    "sport": "foot",
    "dom": "Deportivo",
    "ext": "Real Madrid",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1652,6 +1652,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T20:03:24Z",
- "verifie": "2026-12-20T20:03:24Z"
+ "maj": "2026-12-20T20:07:21Z",
+ "verifie": "2026-12-20T20:07:21Z"
 }
