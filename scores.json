@@ -378,19 +378,6 @@
    ]
   },
   {
-   "id": "espn-401930977",
-   "date": "2026-12-13T20:30Z",
-   "comp": "Match amical international",
-   "sport": "foot",
-   "dom": "États-Unis",
-   "ext": "Jamaïque",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    0
-   ]
-  },
-  {
    "id": "espn-401873124",
    "date": "2026-12-18T01:15Z",
    "comp": "NFL",
@@ -443,16 +430,16 @@
    ]
   },
   {
-   "id": 565899,
+   "id": 565896,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Mainz",
-   "ext": "1. FC Köln",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
    "statut": "FINISHED",
    "score": [
-    2,
-    2
+    4,
+    1
    ]
   },
   {
@@ -482,16 +469,16 @@
    ]
   },
   {
-   "id": 565896,
+   "id": 565899,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
    "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
+   "dom": "Mainz",
+   "ext": "1. FC Köln",
    "statut": "FINISHED",
    "score": [
-    4,
-    1
+    2,
+    2
    ]
   },
   {
@@ -696,10 +683,10 @@
    "sport": "basket",
    "dom": "Hawks",
    "ext": "Magic",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    80,
-    73
+    99,
+    91
    ]
   },
   {
@@ -709,10 +696,10 @@
    "sport": "hockey",
    "dom": "Maple Leafs",
    "ext": "Lightning",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     1,
-    3
+    5
    ]
   },
   {
@@ -722,10 +709,10 @@
    "sport": "hockey",
    "dom": "Capitals",
    "ext": "Blues",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    1,
-    1
+    2,
+    5
    ]
   },
   {
@@ -735,10 +722,10 @@
    "sport": "hockey",
    "dom": "Blue Jackets",
    "ext": "Kings",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    1,
-    3
+    6,
+    5
    ]
   },
   {
@@ -748,10 +735,10 @@
    "sport": "hockey",
    "dom": "Wild",
    "ext": "Canadiens",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    1,
-    2
+    3,
+    4
    ]
   },
   {
@@ -761,10 +748,10 @@
    "sport": "hockey",
    "dom": "Jets",
    "ext": "Stars",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    3,
-    1
+    4,
+    2
    ]
   },
   {
@@ -774,10 +761,10 @@
    "sport": "basket",
    "dom": "Mavericks",
    "ext": "Bulls",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    53,
-    41
+    128,
+    107
    ]
   },
   {
@@ -787,10 +774,10 @@
    "sport": "nfl",
    "dom": "Bills",
    "ext": "Bears",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    6,
-    14
+    34,
+    28
    ]
   },
   {
@@ -800,10 +787,10 @@
    "sport": "basket",
    "dom": "Nuggets",
    "ext": "Lakers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    106,
+    114
    ]
   },
   {
@@ -813,10 +800,10 @@
    "sport": "hockey",
    "dom": "Canucks",
    "ext": "Sharks",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    2
    ]
   },
   {
@@ -859,6 +846,19 @@
    ]
   },
   {
+   "id": 560694,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Everton",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -885,12 +885,12 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 558487,
    "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
+   "comp": "Serie A",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Torino",
+   "ext": "Cagliari",
    "statut": "TIMED",
    "score": [
     null,
@@ -904,19 +904,6 @@
    "sport": "foot",
    "dom": "Venezia FC",
    "ext": "Monza",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 558487,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
    "statut": "TIMED",
    "score": [
     null,
@@ -989,12 +976,12 @@
    ]
   },
   {
-   "id": 564789,
+   "id": 564790,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
    "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
+   "dom": "Alavés",
+   "ext": "Elche",
    "statut": "TIMED",
    "score": [
     null,
@@ -1002,12 +989,12 @@
    ]
   },
   {
-   "id": 564790,
+   "id": 564789,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
    "sport": "foot",
-   "dom": "Alavés",
-   "ext": "Elche",
+   "dom": "Getafe",
+   "ext": "Levante",
    "statut": "TIMED",
    "score": [
     null,
@@ -1650,8 +1637,21 @@
     null,
     null
    ]
+  },
+  {
+   "id": "espn-401931475",
+   "date": "2026-12-27T15:00Z",
+   "comp": "Match amical international",
+   "sport": "foot",
+   "dom": "Arabie saoudite",
+   "ext": "Qatar",
+   "statut": "POSTPONED",
+   "score": [
+    0,
+    0
+   ]
   }
  ],
- "maj": "2026-12-20T02:01:35Z",
- "verifie": "2026-12-20T02:01:35Z"
+ "maj": "2026-12-20T06:53:04Z",
+ "verifie": "2026-12-20T06:53:04Z"
 }
