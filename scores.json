@@ -456,19 +456,6 @@
    ]
   },
   {
-   "id": 560694,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 560693,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -495,16 +482,16 @@
    ]
   },
   {
-   "id": 558488,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
+   "comp": "Premier League",
    "sport": "foot",
-   "dom": "Venezia FC",
-   "ext": "Monza",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "FINISHED",
    "score": [
-    1,
-    2
+    2,
+    1
    ]
   },
   {
@@ -518,6 +505,19 @@
    "score": [
     1,
     0
+   ]
+  },
+  {
+   "id": 558488,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Venezia FC",
+   "ext": "Monza",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 564789,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
-   ]
-  },
-  {
    "id": 564790,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -608,6 +595,19 @@
    "statut": "FINISHED",
    "score": [
     2,
+    0
+   ]
+  },
+  {
+   "id": 564789,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Getafe",
+   "ext": "Levante",
+   "statut": "FINISHED",
+   "score": [
+    1,
     0
    ]
   },
@@ -841,7 +841,7 @@
    "ext": "Cowboys",
    "statut": "IN_PLAY",
    "score": [
-    16,
+    23,
     13
    ]
   },
@@ -868,7 +868,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    2
+    3
    ]
   },
   {
@@ -881,7 +881,7 @@
    "statut": "IN_PLAY",
    "score": [
     17,
-    22
+    25
    ]
   },
   {
@@ -893,8 +893,8 @@
    "ext": "Kings",
    "statut": "IN_PLAY",
    "score": [
-    30,
-    19
+    36,
+    21
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T23:31:14Z",
- "verifie": "2026-12-20T23:31:14Z"
+ "maj": "2026-12-20T23:35:11Z",
+ "verifie": "2026-12-20T23:35:11Z"
 }
