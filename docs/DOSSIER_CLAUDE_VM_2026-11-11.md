@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-20T11:25+01:00.
+État établi le 2026-12-20T13:04+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 172 |
-| Véloce Mercato · instagram | 108 |
-| VM Actus et Pronos · facebook | 145 |
-| VM Univers · facebook | 73 |
+| Véloce Mercato · facebook | 173 |
+| Véloce Mercato · instagram | 109 |
+| VM Actus et Pronos · facebook | 146 |
+| VM Univers · facebook | 74 |
 | VM Univers · instagram | 24 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3494.
-- URL interrogées : 3775.
+- Pages HTML examinées : 3500.
+- URL interrogées : 3787.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1376.
+- Liens protégés/non vérifiables automatiquement : 1598.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -285,6 +285,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.facebook.com/122106465861520366/posts/122115154605520366
 - meta/facebook — Ski alpin : Antoine Azzolin, « Je suis sur mon petit nuage » - ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122117535285520366
 - meta/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/122106465861520366/posts/122115282339520366
+- meta/facebook — Stade Français : les nouvelles ne sont pas rassurantes pour Tanginoa Halaifonua - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118703899520366
 - meta/facebook — Stade Toulousain : Marc-Élie Kouassi prolonge jusqu’en 2030 - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118378657520366
 - meta/facebook — Stade Toulousain : actualités, résultats et calendrier - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122114954997520366
 - meta/facebook — Top 14 : Clermont s’en sort face à Montpellier et enchaîne une troisième victoire - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118597117520366
@@ -346,6 +347,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Jessica Hawkins fait rouler une F1 en Corée du Sud, une première féminine - F1 news — https://www.instagram.com/p/DgZ0v_5l0oa/
 - meta/instagram — Jordie Barrett capitaine des All Blacks contre l’Angleterre - Quinze Ovalie — https://www.instagram.com/p/DgNztl2jdxR/
 - meta/instagram — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.instagram.com/p/DgAc2oukpWr/
+- meta/instagram — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.instagram.com/p/DhKv3g7j29r/
 - meta/instagram — L'ASSE intéresse le jeune défenseur marocain Adam Soudi, selon Foot01 — https://www.instagram.com/p/Dgf1QrjIbEr/
 - meta/instagram — L'OM prévoit de faire monter Ibrahim Gomis en numéro 2 dès janvier — https://www.instagram.com/p/Dgk-1txjrM7/
 - meta/instagram — L1 : Canal+ a bien participé aux discussions sur les droits TV de la Ligue 1 — https://www.instagram.com/p/DhD4Zf9CWXh/
@@ -418,6 +420,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.facebook.com/1757379583055094/posts/1782914030501649
 - meta_pronos/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/1757379583055094/posts/1783428427116876
 - meta_pronos/facebook — Angers SCO : Mael Gernigon, 17 ans, déjà titulaire face à l'OM en Ligue 1 — https://www.facebook.com/1757379583055094/posts/1783077180485334
+- meta_pronos/facebook — Appareils connectés : l'Enisa met en garde contre les cyberattaques domestiques — https://www.facebook.com/1757379583055094/posts/1818083423651376
 - meta_pronos/facebook — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783202150472837
 - meta_pronos/facebook — Bahreïn accuse l'Iran d'une frappe ayant causé un incendie sur un site industriel — https://www.facebook.com/1757379583055094/posts/1783415957118123
 - meta_pronos/facebook — Barcelone-Manchester City : les Catalans favoris au Camp Nou, sans Yamal ni Pedri — https://www.facebook.com/1757379583055094/posts/1803975251728860
@@ -584,6 +587,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — GTA 6 : où trouver Christine, la voiture maléfique inspirée de Stephen King — https://www.facebook.com/122098313661535169/posts/122114851599535169
 - meta_univers/facebook — Guild Wars 3 : une quatrième espèce jouable, les Vahti, dévoilée par ArenaNet — https://www.facebook.com/122098313661535169/posts/122120393967535169
 - meta_univers/facebook — Israël annonce avoir tué le chef militaire du Hamas à Gaza — https://www.facebook.com/122098313661535169/posts/122117336355535169
+- meta_univers/facebook — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.facebook.com/122098313661535169/posts/122120824287535169
 - meta_univers/facebook — Kid Icarus, l'ange oublié de Nintendo dans l'ombre de Metroid — https://www.facebook.com/122098313661535169/posts/122120581173535169
 - meta_univers/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/122098313661535169/posts/122117376303535169
 - meta_univers/facebook — Le PSG porte plainte contre X après des saluts nazis de supporters de la Roma — https://www.facebook.com/122098313661535169/posts/122116660041535169
