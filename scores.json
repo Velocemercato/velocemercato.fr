@@ -482,6 +482,19 @@
    ]
   },
   {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
    "id": 560696,
    "date": "2026-12-19T15:00:00Z",
    "comp": "Premier League",
@@ -505,19 +518,6 @@
    "score": [
     3,
     0
-   ]
-  },
-  {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
    ]
   },
   {
@@ -859,19 +859,6 @@
    ]
   },
   {
-   "id": 560697,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Crystal Palace",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    2
-   ]
-  },
-  {
    "id": 560693,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -882,6 +869,19 @@
    "score": [
     4,
     0
+   ]
+  },
+  {
+   "id": 560697,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Crystal Palace",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    2
    ]
   },
   {
@@ -1179,8 +1179,8 @@
    "ext": "Rockets",
    "statut": "IN_PLAY",
    "score": [
-    102,
-    101
+    106,
+    103
    ]
   },
   {
@@ -1192,8 +1192,8 @@
    "ext": "Suns",
    "statut": "IN_PLAY",
    "score": [
-    76,
-    89
+    81,
+    91
    ]
   },
   {
@@ -1229,7 +1229,7 @@
    "sport": "nfl",
    "dom": "Rams",
    "ext": "Cowboys",
-   "statut": "PAUSED",
+   "statut": "IN_PLAY",
    "score": [
     7,
     13
@@ -1652,6 +1652,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T22:55:50Z",
- "verifie": "2026-12-20T22:55:50Z"
+ "maj": "2026-12-20T22:59:47Z",
+ "verifie": "2026-12-20T22:59:47Z"
 }
