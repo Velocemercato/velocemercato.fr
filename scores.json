@@ -456,19 +456,6 @@
    ]
   },
   {
-   "id": 560693,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Brighton Hove",
-   "ext": "Ipswich Town",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    0
-   ]
-  },
-  {
    "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -479,6 +466,19 @@
    "score": [
     2,
     2
+   ]
+  },
+  {
+   "id": 560693,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Brighton Hove",
+   "ext": "Ipswich Town",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    0
    ]
   },
   {
@@ -789,8 +789,8 @@
    "ext": "Rockets",
    "statut": "IN_PLAY",
    "score": [
-    106,
-    103
+    108,
+    106
    ]
   },
   {
@@ -802,8 +802,8 @@
    "ext": "Suns",
    "statut": "IN_PLAY",
    "score": [
-    84,
-    93
+    89,
+    99
    ]
   },
   {
@@ -826,7 +826,7 @@
    "sport": "nfl",
    "dom": "Raiders",
    "ext": "Broncos",
-   "statut": "PAUSED",
+   "statut": "IN_PLAY",
    "score": [
     20,
     17
@@ -904,10 +904,10 @@
    "sport": "hockey",
    "dom": "Sabres",
    "ext": "Kings",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T23:03:43Z",
- "verifie": "2026-12-20T23:03:43Z"
+ "maj": "2026-12-20T23:07:38Z",
+ "verifie": "2026-12-20T23:07:38Z"
 }
