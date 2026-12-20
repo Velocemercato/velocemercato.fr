@@ -6,9 +6,31 @@
 <meta name="description" content="L’agenda des directs sportifs à écouter, les radios et le lecteur VM Radio Multisport.">
 <link rel="canonical" href="https://velocemercato.fr/vm-radio/">
 <link rel="stylesheet" href="/assets/vm-audio/audio.css">
-<script src="/assets/vm-audio/audio.js" type="module"></script>
+<script src="/assets/vm-audio/audio.js?v=20261220" type="module"></script>
 <title>VM Radio · Directs multisports</title>
-</head>
+<style id="vm-radio-20261220">
+body{--bg:#0b1222;--card:#152138;--line:#40506a;--ink:#f7f9fd;--muted:#c0cde0;--bright:#ffdc68;background:var(--bg)}
+header,main,footer{width:min(1240px,calc(100% - 32px))}
+body:has(#directs) .hero{grid-template-columns:1.1fr 1fr;padding-block:22px;gap:24px}
+.hero h1{font:850 clamp(2rem,4.7vw,3.8rem)/1.07 system-ui;letter-spacing:-.05em}
+.hero h1 em{font-weight:750;font-style:normal}
+.hero p{margin:10px 0 12px;max-width:65ch}
+.hero figure img{max-height:150px!important;border-radius:12px;box-shadow:none}
+h2{font:800 clamp(1.35rem,3vw,2rem)/1.2 system-ui;letter-spacing:-.035em}
+.radio-filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px}
+.radio-filters label{display:grid;gap:6px;min-width:0;font:700 .83rem/1.35 system-ui}
+.radio-filters input,.radio-filters select{color:var(--ink);background:#0b1222;border:1px solid #536682;border-radius:8px;min-height:44px;padding:8px 12px;width:100%;font:500 1rem system-ui;min-width:0}
+.radio-filters input::placeholder{color:#aab8cf}
+.radio-filters input:focus-visible{outline:2px solid #ffdc68;outline-offset:3px}
+#schedule-status{font-size:.87rem}
+#directs .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+#schedule .radio-day{grid-column:1/-1;font:800 1rem/1.35 system-ui;color:#ffdc68;margin:10px 0 2px;padding:8px 0;border-bottom:1px solid #40506a}
+#schedule article{background:#152138;border-radius:10px;padding:15px;gap:8px}
+#schedule article[data-started=true]{border-left:3px solid #ffdc68}
+#schedule article .action{text-align:left;justify-content:flex-start;background:#ffdc68;color:#111927;font-size:.88rem}
+#schedule article .references a{min-height:40px}
+@media(max-width:680px){body:has(#directs) .hero{grid-template-columns:1fr;padding-block:16px;gap:12px}.hero h1 br{display:none}.hero h1 em{display:inline}.hero figure{display:none}.radio-filters{grid-template-columns:1fr 1fr;gap:9px;padding:10px}.radio-filters label:first-child{grid-column:1/-1}#directs .grid{grid-template-columns:1fr}}
+</style></head>
 <body>
 <header><a class="logo" href="https://vmunivers.fr/">VM <b>Univers</b></a><nav aria-label="Audio VM"><a href="/vm-radio/" aria-current="page">VM Radio</a><a href="/vm-musique/">VM Musique</a><a href="/multisport/">Multisport</a></nav></header>
 <main>
@@ -17,7 +39,7 @@
     <figure><img src="/img/vm-art/vm-multisport-hero-768.webp" width="768" height="512" alt="Illustration de l’univers multisport Véloce Mercato"></figure>
   </section>
   <section id="directs" aria-labelledby="direct-title">
-    <div class="section-head"><h2 id="direct-title">Matchs à écouter</h2><div><label for="sport-filter">Sport</label> <select id="sport-filter"><option value="">Tous les sports</option></select></div></div>
+    <div class="section-head"><h2 id="direct-title">Matchs à écouter</h2><a href="/scores/">Scores et calendrier →</a></div><div class="radio-filters" aria-label="Filtrer l’agenda"><label for="match-search">Équipe, compétition ou radio<input id="match-search" type="search" placeholder="Rechercher un direct…" autocomplete="off"></label><label for="sport-filter">Sport<select id="sport-filter"><option value="">Tous les sports</option></select></label><label for="date-filter">Période<select id="date-filter"><option value="">Tous les directs</option><option value="today">Aujourd’hui et horaires passés</option><option value="tomorrow">Demain</option><option value="future">À venir</option></select></label></div>
     <p id="schedule-status" role="status">Chargement des directs confirmés…</p>
     <div class="grid" id="schedule"></div>
     <noscript><p>Activez JavaScript pour consulter l’agenda. Les liens des radios restent disponibles ci-dessous.</p></noscript>
