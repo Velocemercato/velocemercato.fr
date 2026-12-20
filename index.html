@@ -520,6 +520,53 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
 .vm-news li a:focus-visible { outline-offset:1px }
 @media(max-width:480px) { .vm-mast .vm-name { font-size:clamp(.94rem,4.6vw,1.2rem) } }
 </style>
+<style id="vm-editorial-refresh-20261220">
+/* Lecture d'abord, univers graphique accessible sans encombrer la rédaction. */
+body{background:#0b1222!important}
+body main{width:min(100%,1320px);padding-inline:clamp(14px,3vw,40px)}
+.vm-mast{padding:18px 0}
+.vm-mast .vm-name{gap:7px;letter-spacing:-.045em}
+.vm-mast>a:last-child{padding:8px 12px;border:1px solid #40506a;border-radius:8px}
+main .vm-primary .vm-quick-links{gap:0 24px}
+main .vm-primary .vm-quick-links a{min-height:48px;white-space:nowrap;position:relative}
+main .vm-primary .vm-quick-links a[href="/vm-radio/"]{color:#ffdc68}
+.vm-section-label{display:flex;align-items:center;gap:12px;margin:26px 0 12px;color:#f5f7fc;font:800 1.12rem/1.3 system-ui;letter-spacing:-.02em}
+.vm-section-label::before{content:"";width:4px;height:24px;border-radius:2px;background:#ed3451}
+.vm-news{margin:0 0 24px}
+.vm-news>section{border-radius:16px!important;background:#f7f9fc!important;box-shadow:0 12px 30px #03081644}
+.vm-news ul{grid-template-columns:1.15fr 1fr}
+.vm-news li:first-child{background:linear-gradient(145deg,#172e54,#14213d);padding:24px 28px!important}
+.vm-news li:first-child::before{content:none}
+.vm-news li:first-child a::before{letter-spacing:.08em;font-size:.72rem;margin-bottom:12px}
+.vm-news li:first-child a{font-size:clamp(1.55rem,2.4vw,2.2rem)}
+.vm-news li:not(:first-child){border-bottom:1px solid #dfe5ef!important}
+.vm-news li:not(:first-child):hover{background:#eaf0f8}
+.vm-news li span{font-size:.98rem}
+.vm-launchpad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 28px}
+.vm-launchpad a{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:124px;min-width:0;padding:16px;border:1px solid #35435c;border-radius:12px;background:#141f34;color:#f5f7fc;text-decoration:none}
+.vm-launchpad a:hover{border-color:#ffda60;background:#1a2b46}
+.vm-launchpad strong{font:800 1.02rem/1.25 system-ui}
+.vm-launchpad small{color:#bfcce0;display:block;font:400 .85rem/1.4 system-ui;margin-top:6px}
+.vm-launchpad .vm-launch-arrow{color:#ffda60;font-weight:800;font-size:.85rem}
+.vm-launchpad a:nth-child(2){border-color:#a88b3b;background:linear-gradient(135deg,#283044,#1a2539)}
+.vm-desk-fold{border:1px solid #34445c;border-radius:12px;background:#101b2e;margin:20px 0;padding:0 14px}
+.vm-desk-fold>summary{cursor:pointer;min-height:52px;display:list-item;padding:15px 4px;box-sizing:border-box;font:750 1rem/1.4 system-ui;color:#ffdc68}
+.vm-desk-fold[open]>.vm-desk{margin-block:0 14px}
+main .vm-edition-vedette{margin:22px 0 16px;padding:clamp(18px,3vw,28px);border-radius:12px;gap:16px}
+.vm-edition-vedette h2{font:800 clamp(1.45rem,3vw,2.35rem)/1.12 system-ui;letter-spacing:-.035em}
+.vm-fils-edito{gap:8px!important;margin-bottom:12px!important}
+main .vm-fils-edito a{background:#111b2e;border-color:#394a6c}
+main .banniere-argent{margin:10px 0;box-shadow:none;background:#221a2b;border-color:#7b6267;font-size:.7rem;max-width:320px}
+main .reseaux{box-shadow:none;background:#111b2e;border-color:#394a6c}
+.vm-site-footer{border-top:1px solid #35435c;margin:24px 0 0;padding:18px 0;display:flex;flex-wrap:wrap;gap:10px 20px;font-size:.82rem;color:#c5d0e0}
+.vm-site-footer a{color:inherit;text-underline-offset:3px}
+main .vm-sponsor{border:0;border-top:1px solid #394a6c;background:transparent;padding:16px 0;margin-top:24px;border-radius:0}
+main .vm-sponsor a{border:1px solid #6b778f;background:transparent;color:#ffe091!important;border-radius:8px}
+@media(max-width:760px){.vm-launchpad{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.vm-launchpad a{min-height:116px;padding:12px}.vm-news ul{grid-template-columns:1fr}.vm-news li:first-child{padding:20px 16px!important}.vm-mast{padding:12px 0}.vm-mast>a:last-child{padding:7px 8px}main .vm-primary .vm-quick-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 6px}main .vm-primary .vm-quick-links a{white-space:normal;text-align:center;min-height:44px;font-size:.82rem}.vm-section-label{margin-top:20px}}
+@media(max-width:350px){main .vm-primary .vm-quick-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
+main :is(a,summary,button):focus-visible{outline:3px solid #ffdc68;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){main *{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
 <body><h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Véloce Mercato : actu foot, mercato, scores en direct et foot de l’Est</h1><style id="vlt-css">#vm-live-ticker{display:flex;align-items:center;gap:8px;background:#05060c;border-bottom:1px solid #e52643;overflow:hidden;font:700 13px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;padding:6px 0 6px 8px}#vm-live-ticker[hidden]{display:none}#vm-live-ticker .vlt-title{flex:0 0 auto;background:#e52643;color:#fff;border-radius:6px;padding:4px 8px;text-decoration:none;font-size:11px;letter-spacing:.06em}#vm-live-ticker .vlt-view{flex:1 1 auto;min-width:0;overflow:hidden}#vm-live-ticker .vlt-title{position:relative;z-index:1}#vm-live-ticker .vlt-rail{display:flex;width:max-content;animation:vlt-scroll linear infinite}#vm-live-ticker:hover .vlt-rail{animation-play-state:paused}#vm-live-ticker .vlt-track{display:flex;gap:18px;padding-right:18px}#vm-live-ticker .vlt-item{display:inline-flex;gap:6px;align-items:center;color:#fff;text-decoration:none;white-space:nowrap}#vm-live-ticker .vlt-tag{color:#f4cf55;font-size:11px}#vm-live-ticker .vlt-live .vlt-tag{color:#ff5a72}#vm-live-ticker .vlt-comp{color:#9aa6c2;font-weight:600;font-size:11px}#vm-live-ticker .vlt-cfg{flex:0 0 auto;background:#1b2033;color:#fff;border:0;border-radius:6px;padding:4px 8px;margin-right:6px;font:700 11px system-ui;cursor:pointer}#vlt-panel{position:fixed;top:38px;right:8px;z-index:9999;background:#11131d;color:#fff;border:1px solid #e52643;border-radius:12px;padding:10px 12px;font:600 14px/1.5 system-ui;box-shadow:0 8px 30px #000a}#vlt-panel label{display:flex;gap:8px;align-items:center;min-height:36px}#vlt-panel b{display:block;margin-bottom:4px}#vlt-panel button{margin-top:6px;background:#f4cf55;color:#111;border:0;border-radius:8px;padding:7px 12px;font-weight:800;cursor:pointer}@keyframes vlt-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#vm-live-ticker .vlt-rail{animation:none}#vm-live-ticker{overflow-x:auto}}</style><div id="vm-live-ticker" role="region" aria-label="Scores en direct et matchs à venir" hidden></div>
   <main aria-label="Véloce Mercato">
@@ -536,6 +583,7 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
     <a href="/notifications/">Mes alertes</a>
     <a href="/vm-radio/">VM Radio</a>
   </nav></div>
+<h2 class="vm-section-label">Les dernières actualités</h2>
 <div class="vm-news">
   
     <!-- VM_ACTUS_VISIBLES_START -->
@@ -552,7 +600,16 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
 <!-- VM_ACTUS_VISIBLES_END -->
   
 </div>
-<div class="vm-desk" id="bureau">
+<section aria-labelledby="vm-launch-title"><h2 class="vm-section-label" id="vm-launch-title">Suivre le sport et les passions VM</h2><nav class="vm-launchpad" aria-label="Services et rubriques">
+<a href="/scores/"><div><strong>Scores &amp; calendrier</strong><small>Résultats et rencontres à venir.</small></div><span class="vm-launch-arrow">Voir les matchs →</span></a>
+<a href="/vm-radio/"><div><strong>VM Radio Multisport</strong><small>Directs audio annoncés par les radios officielles.</small></div><span class="vm-launch-arrow">Écouter →</span></a>
+<a href="/multisport/"><div><strong>Tous les sports</strong><small>Basket, tennis, F1, rugby et plus.</small></div><span class="vm-launch-arrow">Explorer →</span></a>
+<a href="/notifications/"><div><strong>Mes alertes</strong><small>Retrouver les sujets qui vous intéressent.</small></div><span class="vm-launch-arrow">Choisir mes alertes →</span></a>
+<a href="/foot/"><div><strong>Football &amp; mercato</strong><small>Actualités, analyses et transferts.</small></div><span class="vm-launch-arrow">Lire →</span></a>
+<a href="/actus/"><div><strong>Actualités générales</strong><small>France, monde et vie locale.</small></div><span class="vm-launch-arrow">S’informer →</span></a>
+<a href="/vm-gaming/"><div><strong>Gaming</strong><small>Jeux vidéo et nouveautés.</small></div><span class="vm-launch-arrow">Découvrir →</span></a>
+<a href="/mangas/"><div><strong>Mangas &amp; séries</strong><small>Collections et divertissement.</small></div><span class="vm-launch-arrow">Explorer →</span></a></nav></section>
+<details class="vm-desk-fold" id="bureau-interactif"><summary>Découvrir le bureau interactif VM</summary><div class="vm-desk" id="bureau">
     <nav class="desktop-rubriques desktop-rubriques--gauche" aria-label="Sport, actualités et gaming"><a class="desktop-rubrique acces-cadre" data-cadre="ordinateur" href="https://velocemercato.fr/foot/" aria-label="VM Foot" data-rubrique="foot" tabindex="0">
         <svg viewBox="0 0 82 43" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><defs data-cadres="large">
         <clipPath id="menu-foot-cadre-large"><rect x="1" y="1" width="80" height="41" rx="6"/></clipPath>
@@ -988,7 +1045,7 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
           <text x="6" y="38" fill="#fff" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="bold">PASTILLE</text>
         </svg>
       </a><a class="desktop-rubrique" href="/conseils/" aria-label="Ouvrir les conseils du jour — 18 ans et plus"><svg viewBox="0 0 82 43" aria-hidden="true"><defs><linearGradient id="menu-prono-fond"><stop stop-color="#221222"/><stop offset="1" stop-color="#4e2a3c"/></linearGradient></defs><rect x="1" y="1" width="80" height="41" rx="6" fill="url(#menu-prono-fond)" stroke="#ffd181" stroke-width="1.4"/><image href="img/vm-actus-pronos-globe.webp" x="43" y="3" width="37" height="37"/><text x="6" y="18" fill="#ffd181" font-family="DejaVu Sans,sans-serif" font-size="7" font-weight="bold">VM</text><text x="6" y="31" fill="white" font-family="DejaVu Sans,sans-serif" font-size="8.5" font-weight="bold">PRONOS</text></svg></a></nav>
-</div>
+</div></details>
     <aside class="banniere-argent" aria-label="Les jeux d’argent, réservés aux 18 ans et plus">
       <span aria-hidden="true">LES JEUX D’ARGENT</span>
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -1053,7 +1110,8 @@ main .vm-sponsor { background:#101e3a; border:1px solid #394a6c; box-shadow:none
       </a>
   <a class="actus-sur-site" href="/actus/">Lire les actus sur le site</a>
 </nav>
-  </main>
+  <footer class="vm-site-footer" aria-label="Informations et contact"><a href="https://vmunivers.fr/">VM Univers</a><a href="/en/" lang="en">English</a><a href="/pub/">Partenariats et publicité</a><a href="/mentions-legales.html">Mentions légales</a><a href="/politique-de-confidentialite.html">Confidentialité</a></footer>
+</main>
   <dialog class="espace-accueil espace-rubrique" id="rubrique-foot" aria-labelledby="titre-foot">
     <h2 class="titre-espace" id="titre-foot">VM Foot</h2>
     <form method="dialog"><button aria-label="Fermer VM Foot" autofocus>×</button></form>
