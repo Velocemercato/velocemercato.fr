@@ -456,16 +456,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Sunderland",
+   "ext": "Crystal Palace",
    "statut": "FINISHED",
    "score": [
     2,
-    1
+    2
    ]
   },
   {
@@ -482,29 +482,16 @@
    ]
   },
   {
-   "id": 560697,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Crystal Palace",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "FINISHED",
    "score": [
     2,
-    2
-   ]
-  },
-  {
-   "id": 558488,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Venezia FC",
-   "ext": "Monza",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    2
+    1
    ]
   },
   {
@@ -518,6 +505,19 @@
    "score": [
     1,
     0
+   ]
+  },
+  {
+   "id": 558488,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Venezia FC",
+   "ext": "Monza",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 564789,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
-   ]
-  },
-  {
    "id": 564790,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -608,6 +595,19 @@
    "statut": "FINISHED",
    "score": [
     2,
+    0
+   ]
+  },
+  {
+   "id": 564789,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Getafe",
+   "ext": "Levante",
+   "statut": "FINISHED",
+   "score": [
+    1,
     0
    ]
   },
@@ -800,10 +800,10 @@
    "sport": "basket",
    "dom": "Grizzlies",
    "ext": "Suns",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    92,
-    103
+    96,
+    105
    ]
   },
   {
@@ -816,7 +816,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    20
+    27
    ]
   },
   {
@@ -828,7 +828,7 @@
    "ext": "Broncos",
    "statut": "IN_PLAY",
    "score": [
-    20,
+    27,
     24
    ]
   },
@@ -841,7 +841,7 @@
    "ext": "Cowboys",
    "statut": "IN_PLAY",
    "score": [
-    10,
+    16,
     13
    ]
   },
@@ -855,7 +855,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    1
    ]
   },
   {
@@ -881,7 +881,7 @@
    "statut": "IN_PLAY",
    "score": [
     5,
-    8
+    15
    ]
   },
   {
@@ -893,8 +893,8 @@
    "ext": "Kings",
    "statut": "IN_PLAY",
    "score": [
-    13,
-    6
+    19,
+    11
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T23:19:27Z",
- "verifie": "2026-12-20T23:19:27Z"
+ "maj": "2026-12-20T23:23:23Z",
+ "verifie": "2026-12-20T23:23:23Z"
 }
