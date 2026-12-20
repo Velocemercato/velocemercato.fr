@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-19T21:17:35.207010+01:00.
+État mesuré le 2026-12-20T11:24:59.703877+01:00.
 
 ## Périmètre et limites
 
-3471 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3775 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+3494 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3775 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -18,14 +18,14 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 60. Certaines sont gérées par JavaScript.
 - Articles à relire pour leur classement, 0.
-- Replays réellement publiés par genre, {"actus": 29, "foot": 53, "gaming": 8}.
+- Replays réellement publiés par genre, {"foot": 54, "actus": 28, "gaming": 8}.
 
 Le fichier JSON associé contient toutes les références, pages et lignes. Les chemins correspondent au commit indiqué dans ce rapport.
 
 ## Liens introuvables
 
-- https://embed.radiofrance.fr/fip/player?id_station=7 — HTTP 404 — vm-radio/index.html ligne 31
-- https://embed.radiofrance.fr/franceinfo/player?id_station=2 — HTTP 404 — vm-radio/index.html ligne 30
+- https://embed.radiofrance.fr/fip/player?id_station=7 — HTTP 404 — vm-radio/index.html ligne 53
+- https://embed.radiofrance.fr/franceinfo/player?id_station=2 — HTTP 404 — vm-radio/index.html ligne 52
 - https://velocemercato.fr/a/rss-v2-0fe323c23f7a612ca6c326.html — HTTP 404 — a/rss-v2-65cd3432c413223448c834.html ligne 98
 - https://velocemercato.fr/a/rss-v2-15cc0d0c1fb945e13acd04.html — HTTP 404 — a/rss-v2-66cd7ed54591009030f93b.html ligne 98, a/rss-v2-6ab3de48dc62885beb0171.html ligne 98, a/rss-v2-a743813a8606f84a2f669b.html ligne 98, a/rss-v2-0e56b6523267e7888732b1.html ligne 98
 - https://velocemercato.fr/a/rss-v2-380707bcad068798301a11.html — HTTP 404 — a/rss-v2-e1d41ac5a71fabc8bdbdc5.html ligne 98, a/rss-v2-c8fa11a66a1d4139905c49.html ligne 98, a/rss-v2-f6167c62a059f48c78c4b8.html ligne 98
@@ -37,7 +37,7 @@ Le fichier JSON associé contient toutes les références, pages et lignes. Les 
 - https://velocemercato.fr/a/rss-v2-be40daf45e2ddae12fdf85.html — HTTP 404 — a/rss-v2-6dbd59cb85d4514f745cf9.html ligne 98, a/rss-v2-1ab5f194879d8575932335.html ligne 98, a/rss-v2-e6c865520eebb34fd34d74.html ligne 98, a/rss-v2-f6b6af0c2c170ed5c07372.html ligne 98, a/rss-v2-152c9d56a991307afd9761.html ligne 98, a/rss-v2-ac4c29696df906c79462d1.html ligne 98
 - https://velocemercato.fr/a/rss-v2-d35d05b8dc173e17198673.html — HTTP 404 — a/rss-v2-50b89266996a4a99045a00.html ligne 98
 - https://velocemercato.fr/a/rss-v2-eb6dfe25fa63d6afffd5a5.html — HTTP 404 — a/rss-v2-601c30dead8041c6f17800.html ligne 98, a/rss-v2-32c1cf9bc59edfdf838d25.html ligne 98, a/rss-v2-800049823dcd3f491efd0a.html ligne 98, a/rss-v2-52588fcc963c22713a6bde.html ligne 98, a/rss-v2-8cbee2801d8e889ee256c3.html ligne 98, a/rss-v2-2ce2d9fab9ff0b8a423f0d.html ligne 98
-- https://www.arte.tv/fr/videos/130279-000-A/manga-tout-un-art/ — HTTP 404 — index.html ligne 1107
+- https://www.arte.tv/fr/videos/130279-000-A/manga-tout-un-art/ — HTTP 404 — index.html ligne 1165
 - https://www.bbc.co.uk/sounds/play/p0phk7vv?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-9867cda669795253a23231.html ligne 91
 - https://www.bbc.co.uk/sounds/play/p0pm5xwv?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-52863dbec13741a99e5b15.html ligne 92
 
