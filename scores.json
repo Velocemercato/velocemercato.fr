@@ -456,16 +456,16 @@
    ]
   },
   {
-   "id": 560697,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Crystal Palace",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "FINISHED",
    "score": [
     2,
-    2
+    1
    ]
   },
   {
@@ -482,29 +482,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Sunderland",
+   "ext": "Crystal Palace",
    "statut": "FINISHED",
    "score": [
     2,
-    1
-   ]
-  },
-  {
-   "id": 558487,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
+    2
    ]
   },
   {
@@ -518,6 +505,19 @@
    "score": [
     1,
     2
+   ]
+  },
+  {
+   "id": 558487,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Torino",
+   "ext": "Cagliari",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    0
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 564790,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Alavés",
-   "ext": "Elche",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
    "id": 564789,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -608,6 +595,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    0
+   ]
+  },
+  {
+   "id": 564790,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Alavés",
+   "ext": "Elche",
+   "statut": "FINISHED",
+   "score": [
+    2,
     0
    ]
   },
@@ -815,7 +815,7 @@
    "ext": "Jets",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    7,
     27
    ]
   },
@@ -880,8 +880,8 @@
    "ext": "Jazz",
    "statut": "IN_PLAY",
    "score": [
-    5,
-    15
+    15,
+    20
    ]
   },
   {
@@ -893,8 +893,8 @@
    "ext": "Kings",
    "statut": "IN_PLAY",
    "score": [
-    19,
-    11
+    28,
+    17
    ]
   },
   {
@@ -907,7 +907,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    0
+    1
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T23:23:23Z",
- "verifie": "2026-12-20T23:23:23Z"
+ "maj": "2026-12-20T23:27:20Z",
+ "verifie": "2026-12-20T23:27:20Z"
 }
