@@ -413,9 +413,9 @@
   "competition": "Bundesliga",
   "domicile": "Schalke",
   "exterieur": "M'gladbach",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
-   1,
+   2,
    1
   ]
  },
@@ -427,8 +427,8 @@
   "exterieur": "Napoli",
   "statut": "IN_PLAY",
   "score": [
-   0,
-   1
+   1,
+   2
   ]
  },
  {
@@ -440,19 +440,7 @@
   "statut": "IN_PLAY",
   "score": [
    0,
-   0
-  ]
- },
- {
-  "id": 564788,
-  "date": "2026-12-21T20:00:00Z",
-  "competition": "Liga",
-  "domicile": "Athletic",
-  "exterieur": "Real Betis",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
+   1
   ]
  },
  {
@@ -461,6 +449,18 @@
   "competition": "Premier League",
   "domicile": "Chelsea",
   "exterieur": "Aston Villa",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 564788,
+  "date": "2026-12-21T20:00:00Z",
+  "competition": "Liga",
+  "domicile": "Athletic",
+  "exterieur": "Real Betis",
   "statut": "TIMED",
   "score": [
    null,
