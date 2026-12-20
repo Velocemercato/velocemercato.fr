@@ -456,16 +456,16 @@
    ]
   },
   {
-   "id": 560697,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Crystal Palace",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "FINISHED",
    "score": [
     2,
-    2
+    1
    ]
   },
   {
@@ -482,29 +482,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Sunderland",
+   "ext": "Crystal Palace",
    "statut": "FINISHED",
    "score": [
     2,
-    1
-   ]
-  },
-  {
-   "id": 558487,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
+    2
    ]
   },
   {
@@ -518,6 +505,19 @@
    "score": [
     1,
     2
+   ]
+  },
+  {
+   "id": 558487,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Torino",
+   "ext": "Cagliari",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    0
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 564790,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Alavés",
-   "ext": "Elche",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
    "id": 564789,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -608,6 +595,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    0
+   ]
+  },
+  {
+   "id": 564790,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Alavés",
+   "ext": "Elche",
+   "statut": "FINISHED",
+   "score": [
+    2,
     0
    ]
   },
@@ -787,7 +787,7 @@
    "sport": "basket",
    "dom": "Raptors",
    "ext": "Rockets",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     108,
     106
@@ -803,7 +803,7 @@
    "statut": "IN_PLAY",
    "score": [
     89,
-    99
+    103
    ]
   },
   {
@@ -878,10 +878,10 @@
    "sport": "basket",
    "dom": "Cavaliers",
    "ext": "Jazz",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T23:07:38Z",
- "verifie": "2026-12-20T23:07:38Z"
+ "maj": "2026-12-20T23:11:34Z",
+ "verifie": "2026-12-20T23:11:34Z"
 }
