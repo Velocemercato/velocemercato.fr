@@ -430,19 +430,6 @@
    ]
   },
   {
-   "id": 565896,
-   "date": "2026-12-19T14:30:00Z",
-   "comp": "Bundesliga",
-   "sport": "foot",
-   "dom": "Leverkusen",
-   "ext": "Frankfurt",
-   "statut": "FINISHED",
-   "score": [
-    4,
-    1
-   ]
-  },
-  {
    "id": 565899,
    "date": "2026-12-19T14:30:00Z",
    "comp": "Bundesliga",
@@ -482,6 +469,32 @@
    ]
   },
   {
+   "id": 565896,
+   "date": "2026-12-19T14:30:00Z",
+   "comp": "Bundesliga",
+   "sport": "foot",
+   "dom": "Leverkusen",
+   "ext": "Frankfurt",
+   "statut": "FINISHED",
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 560698,
+   "date": "2026-12-19T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Bournemouth",
+   "ext": "Coventry City",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
    "id": 560696,
    "date": "2026-12-19T15:00:00Z",
    "comp": "Premier League",
@@ -505,19 +518,6 @@
    "score": [
     3,
     0
-   ]
-  },
-  {
-   "id": 560698,
-   "date": "2026-12-19T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Bournemouth",
-   "ext": "Coventry City",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
    ]
   },
   {
@@ -846,12 +846,12 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 560693,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Brighton Hove",
+   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -872,25 +872,12 @@
    ]
   },
   {
-   "id": 560693,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Brighton Hove",
-   "ext": "Ipswich Town",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 558487,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Cagliari",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "TIMED",
    "score": [
     null,
@@ -904,6 +891,19 @@
    "sport": "foot",
    "dom": "Venezia FC",
    "ext": "Monza",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 558487,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Torino",
+   "ext": "Cagliari",
    "statut": "TIMED",
    "score": [
     null,
@@ -976,12 +976,12 @@
    ]
   },
   {
-   "id": 564790,
+   "id": 564789,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
    "sport": "foot",
-   "dom": "Alavés",
-   "ext": "Elche",
+   "dom": "Getafe",
+   "ext": "Levante",
    "statut": "TIMED",
    "score": [
     null,
@@ -989,12 +989,12 @@
    ]
   },
   {
-   "id": 564789,
+   "id": 564790,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
    "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
+   "dom": "Alavés",
+   "ext": "Elche",
    "statut": "TIMED",
    "score": [
     null,
@@ -1652,6 +1652,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T07:12:37Z",
- "verifie": "2026-12-20T07:12:37Z"
+ "maj": "2026-12-20T07:16:31Z",
+ "verifie": "2026-12-20T07:16:31Z"
 }
