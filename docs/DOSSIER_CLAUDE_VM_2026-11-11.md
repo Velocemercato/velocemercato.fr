@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-20T13:04+01:00.
+État établi le 2026-12-20T21:37+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 173 |
-| Véloce Mercato · instagram | 109 |
-| VM Actus et Pronos · facebook | 146 |
-| VM Univers · facebook | 74 |
-| VM Univers · instagram | 24 |
+| Véloce Mercato · facebook | 170 |
+| Véloce Mercato · instagram | 108 |
+| VM Actus et Pronos · facebook | 144 |
+| VM Univers · facebook | 75 |
+| VM Univers · instagram | 25 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,13 +103,13 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3500.
-- URL interrogées : 3787.
+- Pages HTML examinées : 3524.
+- URL interrogées : 3828.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1598.
+- Liens protégés/non vérifiables automatiquement : 1579.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
-- Classements à relire : 0.
+- Classements à relire : 1.
 
 Le détail exhaustif des contrôles effectués, avec fichiers et lignes, est dans docs/AUDIT_CLAUDE_2026-11-11.json et son résumé Markdown. Un refus 403/429 ne prouve pas un lien mort. Cet audit ne certifie pas tous les faits d’actualité, la disponibilité géographique des vidéos, les paiements ou les espaces authentifiés.
 
@@ -153,7 +153,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Barça : nouvelle inquiétude physique pour Jules Koundé face à l'Atlético — https://www.facebook.com/122106465861520366/posts/122115635973520366
 - meta/facebook — Basket : porté par Victor Wembanyama, San Antonio se hisse en finale de la NBA Cup et affrontera Boston - Le Figaro — https://www.facebook.com/122106465861520366/posts/122116724439520366
 - meta/facebook — Biathlon : Grand-Bornand, de nouvelles places en vente lundi 23 novembre à 9h - ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122112980247520366
-- meta/facebook — Billet d’humeur. Rugby : on attend quoi, exactement ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122112929907520366
 - meta/facebook — Bordeaux revendique près de 6.000 abonnés en Régional 1 avant Boulazac — https://www.facebook.com/122106465861520366/posts/122112964893520366
 - meta/facebook — Botman suspendu six mois du permis après une utilisation de téléphone au volant — https://www.facebook.com/122106465861520366/posts/122114313693520366
 - meta/facebook — Brighton : Luka Vušković, la recrue à 55 M€ qui s'impose en Premier League — https://www.facebook.com/122106465861520366/posts/122113038219520366
@@ -164,7 +163,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Championnat des Nations - À quelle heure et sur quelle chaîne voir le duel au sommet Angleterre - Nouvelle-Zélande - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112942219520366
 - meta/facebook — Chapecoense : comment le club brésilien s'est reconstruit après le crash de 2016 — https://www.facebook.com/122106465861520366/posts/122114505435520366
 - meta/facebook — Cherki sur le banc ? Chanot conseille Zidane avant l'Espagne — https://www.facebook.com/122106465861520366/posts/122112944643520366
-- meta/facebook — Coupe du Portugal : Francisco Moura marque contre son camp avec Porto — https://www.facebook.com/122106465861520366/posts/122112928419520366
+- meta/facebook — Coupe de France : Monaco élimine Riviera 6-0 et se qualifie pour les 16es — https://www.facebook.com/122106465861520366/posts/122118773397520366
 - meta/facebook — Cyclisme : Picnic PostNL du Breton Warren Barguil perd sa licence World Team : quelles conséquences ? - Actu.fr — https://www.facebook.com/122106465861520366/posts/122117281371520366
 - meta/facebook — DNCG : trois clubs placés en sursis à statuer, d'autres soumis à un encadrement — https://www.facebook.com/122106465861520366/posts/122113767021520366
 - meta/facebook — Daouda Weidmann, ancien du PSG, s'illustre à Twente et attire des clubs européens — https://www.facebook.com/122106465861520366/posts/122112962787520366
@@ -273,8 +272,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.facebook.com/122106465861520366/posts/122113055673520366
 - meta/facebook — Rennes : Mathieu Le Scornet pourrait rejoindre le staff de Walid Regragui — https://www.facebook.com/122106465861520366/posts/122116026225520366
 - meta/facebook — Rennes : Nordin, Merlin et Blas pourraient quitter le club au mercato d'hiver — https://www.facebook.com/122106465861520366/posts/122112933687520366
-- meta/facebook — Russell hausse le ton face à Verstappen après leur accrochage à Las Vegas - F1 news — https://www.facebook.com/122106465861520366/posts/122112926661520366
-- meta/facebook — Ryan Kavuma-McQueen, 17 ans, impressionne en prêt à Portsmouth — https://www.facebook.com/122106465861520366/posts/122112931065520366
 - meta/facebook — Santos : Neymar critique sévèrement l'arbitre après la défaite face à Grêmio — https://www.facebook.com/122106465861520366/posts/122113646103520366
 - meta/facebook — Seahawks-Cowboys (36-10) : Charbonnet et Seattle roulent sur Dallas - DAZN — https://www.facebook.com/122106465861520366/posts/122116577541520366
 - meta/facebook — Senna Agius prend la pole au Portugal en Moto2 alors que Guevara devance González - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113035849520366
@@ -390,8 +387,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Real Madrid : Tchouaméni en difficulté physique et mentale selon Kiko Casilla — https://www.instagram.com/p/DgcZhyRDQzq/
 - meta/instagram — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.instagram.com/p/DgA_KA7kbpc/
 - meta/instagram — Rennes : Nordin, Merlin et Blas pourraient quitter le club au mercato d'hiver — https://www.instagram.com/p/Df_3DdUmtB_/
-- meta/instagram — Russell hausse le ton face à Verstappen après leur accrochage à Las Vegas - F1 news — https://www.instagram.com/p/Df_yeFimjRs/
-- meta/instagram — Ryan Kavuma-McQueen, 17 ans, impressionne en prêt à Portsmouth — https://www.instagram.com/p/Df_znGLGj4f/
 - meta/instagram — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.instagram.com/p/DgBQTzECX8i/
 - meta/instagram — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.instagram.com/p/DgYG0vbo1fF/
 - meta/instagram — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.instagram.com/p/DgnjqYoEWnH/
@@ -409,6 +404,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Transferts : C'est officiel pour Samuel Ezeala - Rugby Scope — https://www.instagram.com/p/DgstKtOlTzb/
 - meta/instagram — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.instagram.com/p/DgAl-QVIWzT/
 - meta/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIb2aF1HI/
+- meta/instagram — Verchaix - À Joux Plane, le Haute-Savoie Nordic Opening lance la saison de ski de fond - Savoie News — https://www.instagram.com/p/DhLm0GVD48z/
 - meta/instagram — Will Jordan forfait pour Angleterre – All Blacks - Quinze Ovalie — https://www.instagram.com/p/DgIqGmRoOdE/
 - meta/instagram — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.instagram.com/p/DgA6k1ZF3Dn/
 - meta/instagram — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.instagram.com/p/DhILDFhGkDT/
@@ -478,11 +474,9 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — L'IBEX 35 ouvre en hausse puis revient à l'équilibre après les législatives espagnoles — https://www.facebook.com/1757379583055094/posts/1793536402772745
 - meta_pronos/facebook — L'UE et l'Indonésie signent un accord commercial visant à ouvrir leurs marchés — https://www.facebook.com/1757379583055094/posts/1783294967130222
 - meta_pronos/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/1757379583055094/posts/1804767908316261
-- meta_pronos/facebook — La CIJ reconnaît un génocide commis contre les Rohingyas en Birmanie — https://www.facebook.com/1757379583055094/posts/1782668650526187
 - meta_pronos/facebook — La princesse Kate partage son expérience du cancer dans le documentaire « Heal » — https://www.facebook.com/1757379583055094/posts/1783086710484381
 - meta_pronos/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/1757379583055094/posts/1783262627133456
 - meta_pronos/facebook — Le Maine-et-Loire gagne 24 572 habitants entre 2019 et 2025, selon l’Insee — https://www.facebook.com/1757379583055094/posts/1815118650614520
-- meta_pronos/facebook — Le Pape ouvre ses bras au monde du cyclisme - Vatican News — https://www.facebook.com/1757379583055094/posts/1782660697193649
 - meta_pronos/facebook — Le Real Madrid dépasse le Bayern avec plus de 1,2 milliard d'euros de revenus — https://www.facebook.com/1757379583055094/posts/1783184523807933
 - meta_pronos/facebook — Le nageur britannique Lewis Pugh a nagé dans le détroit d'Ormuz pour alerter sur la guerre — https://www.facebook.com/1757379583055094/posts/1783254100467642
 - meta_pronos/facebook — Le nombre de loups en France estimé à 1 360 en 2026, en hausse de 25 % — https://www.facebook.com/1757379583055094/posts/1805988948194157
@@ -525,7 +519,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Red Dead Redemption 2 reçoit un mod ajoutant le ray tracing sur PC — https://www.facebook.com/1757379583055094/posts/1782799280513124
 - meta_pronos/facebook — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.facebook.com/1757379583055094/posts/1783302440462808
 - meta_pronos/facebook — Romancing SaGa 3 : Destinies United sortira le 4 février avec cinq compagnons présentés — https://www.facebook.com/1757379583055094/posts/1788757609917291
-- meta_pronos/facebook — Ryan Kavuma-McQueen, 17 ans, impressionne en prêt à Portsmouth — https://www.facebook.com/1757379583055094/posts/1782675373858848
 - meta_pronos/facebook — Réparations de l'esclavage : que disent les orientations de l'ONU sur la responsabilité européenne ? — https://www.facebook.com/1757379583055094/posts/1811449374314781
 - meta_pronos/facebook — Saint-Nazaire : un adolescent de 16 ans meurt après une fusillade — https://www.facebook.com/1757379583055094/posts/1805260514933667
 - meta_pronos/facebook — Saint-Étienne : des chèques-cadeaux à moitié prix pour soutenir les commerces du centre-ville — https://www.facebook.com/1757379583055094/posts/1783012130491839
@@ -537,6 +530,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/1757379583055094/posts/1795272932599092
 - meta_pronos/facebook — Struffoli et mostaccioli : le Noël gourmand de Naples — https://www.facebook.com/1757379583055094/posts/1817402613719457
 - meta_pronos/facebook — Séisme dans le nord-ouest de la Chine : au moins 62 morts, la course contre le froid — https://www.facebook.com/1757379583055094/posts/1812207804238938
+- meta_pronos/facebook — THEA1200 : premiers tests entre enthousiasme et déception — https://www.facebook.com/1757379583055094/posts/1818509246942127
 - meta_pronos/facebook — TeddyBear évoque les médicaments qui aident à vivre dans son titre « Les Monstres » — https://www.facebook.com/1757379583055094/posts/1783212893805096
 - meta_pronos/facebook — The Chronicles of Riddick : l'annulation cachée aux développeurs — https://www.facebook.com/1757379583055094/posts/1782934730499579
 - meta_pronos/facebook — The Duskbloods : une Switch 2 en édition limitée et une Collector's Edition annoncées — https://www.facebook.com/1757379583055094/posts/1807243754735343
@@ -626,6 +620,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Un policier auteur d'un livre sur l'affaire libyenne visé par une enquête administrative — https://www.facebook.com/122098313661535169/posts/122118417141535169
 - meta_univers/facebook — Un village du Maine-et-Loire reçoit un legs de 400 000 euros pour l'entretien de son église — https://www.facebook.com/122098313661535169/posts/122114750451535169
 - meta_univers/facebook — Une extension gratuite récupère automatiquement les jeux PC offerts sur Steam et l'Epic Games Store — https://www.facebook.com/122098313661535169/posts/122119453323535169
+- meta_univers/facebook — Une pellicule blanchâtre apparue sur des fresques de la chapelle Sixtine — https://www.facebook.com/122098313661535169/posts/122120895561535169
 - meta_univers/facebook — VM Studio · Votre activité en ligne — https://www.facebook.com/122098313661535169/posts/122112997491535169
 - meta_univers/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/122098313661535169/posts/122112980025535169
 - meta_univers/facebook — Vindictus : Defying Fate lance une bêta ouverte en janvier 2027 — https://www.facebook.com/122098313661535169/posts/122118670311535169
@@ -637,6 +632,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — 170 auteurs demandent de ne plus appeler « livre » les textes générés par l'IA — https://www.instagram.com/p/Dg78Ra5Gum-/
 - meta_univers/instagram — Amadou Fall, 17 ans, poursuit son apprentissage avec Cholet Basket — https://www.instagram.com/p/DhGPgC3D8yK/
 - meta_univers/instagram — Basalt : The Cursed Vein, un match-3 roguelite hanté annoncé par Devolver — https://www.instagram.com/p/Dgp6t87j_hr/
+- meta_univers/instagram — Bortoleto choisit Hülkenberg et Verstappen pour son équipage idéal en endurance - f1news.fr — https://www.instagram.com/p/DhLZDMppVHG/
 - meta_univers/instagram — Call of Duty: Modern Warfare 4 gratuit ce week-end, mode DMZ complet inclus — https://www.instagram.com/p/DhI0Pl-juPF/
 - meta_univers/instagram — Coupe de France : Versailles accueille Nantes à Charléty, Pierre Gasly attendu — https://www.instagram.com/p/DhDqrdKG_qB/
 - meta_univers/instagram — DNCG : l'OCPAM placé en sursis, encadrements de masse salariale pour plusieurs clubs de N2 — https://www.instagram.com/p/DgvETJ8F-Xn/
