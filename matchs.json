@@ -120,6 +120,18 @@
   ]
  },
  {
+  "id": 560692,
+  "date": "2026-12-19T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Leeds United",
+  "exterieur": "Fulham",
+  "statut": "FINISHED",
+  "score": [
+   3,
+   0
+  ]
+ },
+ {
   "id": 560698,
   "date": "2026-12-19T15:00:00Z",
   "competition": "Premier League",
@@ -141,18 +153,6 @@
   "score": [
    2,
    1
-  ]
- },
- {
-  "id": 560692,
-  "date": "2026-12-19T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Leeds United",
-  "exterieur": "Fulham",
-  "statut": "FINISHED",
-  "score": [
-   3,
-   0
   ]
  },
  {
@@ -288,6 +288,18 @@
   ]
  },
  {
+  "id": 560697,
+  "date": "2026-12-20T14:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Sunderland",
+  "exterieur": "Crystal Palace",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   2
+  ]
+ },
+ {
   "id": 560693,
   "date": "2026-12-20T14:00:00Z",
   "competition": "Premier League",
@@ -308,18 +320,6 @@
   "statut": "FINISHED",
   "score": [
    1,
-   2
-  ]
- },
- {
-  "id": 560697,
-  "date": "2026-12-20T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Sunderland",
-  "exterieur": "Crystal Palace",
-  "statut": "FINISHED",
-  "score": [
-   2,
    2
   ]
  },
@@ -437,22 +437,10 @@
   "competition": "Liga",
   "domicile": "Deportivo",
   "exterieur": "Real Madrid",
-  "statut": "IN_PLAY",
+  "statut": "PAUSED",
   "score": [
    0,
    1
-  ]
- },
- {
-  "id": 560701,
-  "date": "2026-12-21T20:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Chelsea",
-  "exterieur": "Aston Villa",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
   ]
  },
  {
@@ -461,6 +449,18 @@
   "competition": "Liga",
   "domicile": "Athletic",
   "exterieur": "Real Betis",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560701,
+  "date": "2026-12-21T20:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Chelsea",
+  "exterieur": "Aston Villa",
   "statut": "TIMED",
   "score": [
    null,
