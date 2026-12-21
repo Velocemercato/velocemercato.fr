@@ -456,19 +456,6 @@
    ]
   },
   {
-   "id": 560697,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Crystal Palace",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    2
-   ]
-  },
-  {
    "id": 560693,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -479,6 +466,19 @@
    "score": [
     4,
     0
+   ]
+  },
+  {
+   "id": 560697,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Crystal Palace",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    2
    ]
   },
   {
@@ -1047,10 +1047,10 @@
    "sport": "hockey",
    "dom": "Maple Leafs",
    "ext": "Capitals",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-21T09:05:34Z",
- "verifie": "2026-12-21T09:05:34Z"
+ "maj": "2026-12-21T19:40:35Z",
+ "verifie": "2026-12-21T19:40:35Z"
 }
