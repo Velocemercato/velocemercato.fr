@@ -456,16 +456,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 560697,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Sunderland",
+   "ext": "Crystal Palace",
    "statut": "FINISHED",
    "score": [
     2,
-    1
+    2
    ]
   },
   {
@@ -482,29 +482,16 @@
    ]
   },
   {
-   "id": 560697,
+   "id": 560694,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Crystal Palace",
+   "dom": "Nottingham",
+   "ext": "Everton",
    "statut": "FINISHED",
    "score": [
     2,
-    2
-   ]
-  },
-  {
-   "id": 558488,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Venezia FC",
-   "ext": "Monza",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    2
+    1
    ]
   },
   {
@@ -518,6 +505,19 @@
    "score": [
     1,
     0
+   ]
+  },
+  {
+   "id": 558488,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Venezia FC",
+   "ext": "Monza",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 564789,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Getafe",
-   "ext": "Levante",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
-   ]
-  },
-  {
    "id": 564790,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -608,6 +595,19 @@
    "statut": "FINISHED",
    "score": [
     2,
+    0
+   ]
+  },
+  {
+   "id": 564789,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Getafe",
+   "ext": "Levante",
+   "statut": "FINISHED",
+   "score": [
+    1,
     0
    ]
   },
@@ -919,8 +919,8 @@
    "ext": "Thunder",
    "statut": "IN_PLAY",
    "score": [
-    90,
-    97
+    98,
+    103
    ]
   },
   {
@@ -932,8 +932,8 @@
    "ext": "Spurs",
    "statut": "IN_PLAY",
    "score": [
-    71,
-    85
+    74,
+    90
    ]
   },
   {
@@ -958,7 +958,7 @@
    "ext": "Rangers",
    "statut": "IN_PLAY",
    "score": [
-    2,
+    3,
     2
    ]
   },
@@ -971,7 +971,7 @@
    "ext": "Ducks",
    "statut": "IN_PLAY",
    "score": [
-    1,
+    2,
     1
    ]
   },
@@ -984,8 +984,8 @@
    "ext": "Pistons",
    "statut": "IN_PLAY",
    "score": [
-    61,
-    54
+    63,
+    60
    ]
   },
   {
@@ -995,7 +995,7 @@
    "sport": "basket",
    "dom": "Bucks",
    "ext": "Warriors",
-   "statut": "IN_PLAY",
+   "statut": "PAUSED",
    "score": [
     53,
     47
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-21T02:05:50Z",
- "verifie": "2026-12-21T02:05:50Z"
+ "maj": "2026-12-21T02:09:45Z",
+ "verifie": "2026-12-21T02:09:45Z"
 }
