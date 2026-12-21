@@ -37,7 +37,7 @@ function allNews(data){
   if(!(sport in configs)||(!portal&&sport!==selected)||!Array.isArray(items))continue;
   for(const item of items){
    if(!window.VM_Multisport?.isRelevant(sport,item?.titre))continue;
-   out.push({sport,title:item.titre,url:item.url,date:item.date,source:item.source,tags:item.rubriques||['international']});
+   out.push({sport,title:item.titre,url:item.url,date:item.date,source:item.source,summary:typeof item.resume==='string'?item.resume:typeof item.summary==='string'?item.summary:'',tags:item.rubriques||['international']});
   }
  }
  const unique=new Set();
@@ -48,7 +48,7 @@ function feature(prefix,row,alt){
  const a=$(prefix+'-url'),title=$(prefix+'-title'),summary=$(prefix+'-summary'),button=$(prefix+'-cta'),image=$(prefix+'-img');
  const tag=$(prefix+'-tag'),meta=$(prefix+'-meta');
  if(!row){title.textContent=prefix==='feature-a'?'Pas encore d’actu aujourd’hui':'Retrouve ton sport sur Véloce Mercato';summary.textContent='Reviens un peu plus tard : les titres sourcés du jour s’affichent dès la prochaine mise à jour.';if(meta)meta.textContent='';if(tag)tag.textContent='ACTU';external(a,'/multisport/');external(button,'/multisport/');image.src=art(selected);return}
- title.textContent=row.title;summary.textContent=portal&&meta?'Source : '+row.source+' · '+fmt(row.date):'📰 '+row.source+' · '+fmt(row.date);
+ title.textContent=row.title;summary.textContent=(row.summary?row.summary+' · ':'')+'Source : '+row.source+' · '+fmt(row.date);
  if(meta)meta.textContent='◷ '+rel(row.date);if(tag)tag.textContent=row.source==='La Pastille TV'?'PASTILLE TV':sportName(row.sport);
  image.src=art(row.sport);image.alt='Illustration originale '+(configs[row.sport]?.name||'Véloce Mercato');
  external(a,linkFor(row));external(button,linkFor(row));button.textContent=portal?'LIRE L’ACTU':'LIRE L’ACTU →';
@@ -58,8 +58,8 @@ function listNews(targetId,items,count,numbered){
  if(!items.length){el.append(create('p','empty',EMPTY));return}
  items.slice(0,count).forEach((r,i)=>{
   const a=create('a');external(a,linkFor(r));
-  if(numbered){const li=create('li'),badge=create('b','',i+1);a.textContent=r.title;li.append(badge,a);el.append(li)}
-  else{const ic=create('i','',icon(r.sport)),body=create('span','',r.title),small=create('small','',(r.source||'Source')+' · '+fmt(r.date));body.append(small);a.append(ic,body);el.append(a)}
+  if(numbered){const li=create('li'),badge=create('b','',i+1);a.textContent=r.title;if(r.summary)a.append(create('span','vm-archive-summary',r.summary));li.append(badge,a);el.append(li)}
+  else{const ic=create('i','',icon(r.sport)),body=create('span','',r.title),small=create('small','',(r.source||'Source')+' · '+fmt(r.date));body.append(small);if(r.summary)body.append(create('span','vm-archive-summary',r.summary));a.append(ic,body);el.append(a)}
  });
 }
 /* Portail (maquette 01) : vignette + sport + heure réelle de publication, sans durée inventée. */
@@ -68,7 +68,7 @@ function recentPortal(items){
  if(!items.length){el.append(create('p','empty',EMPTY));return}
  items.slice(0,4).forEach((r,i)=>{const a=create('a');external(a,linkFor(r));
   const th=create('span','ms-thumb'),img=create('img');img.src=r.sport==='foot'&&i%2?'/img/vm-art/vm-carte-france.webp':art(r.sport);img.alt='';img.loading='lazy';img.width=1000;img.height=750;th.append(img,create('em','',(configs[r.sport]?.icon||'')+' '+sportName(r.sport)));
-  const body=create('span'),t=create('span','t',r.title),small=create('small','',rel(r.date)+' · '+r.source);body.append(t,small);
+  const body=create('span'),t=create('span','t',r.title),small=create('small','',rel(r.date)+' · '+r.source);body.append(t,small);if(r.summary)body.append(create('span','vm-archive-summary',r.summary));
   const chev=document.createElementNS('http://www.w3.org/2000/svg','svg');chev.setAttribute('aria-hidden','true');const use=document.createElementNS('http://www.w3.org/2000/svg','use');use.setAttribute('href','#i-chev');chev.append(use);
   a.append(th,body,chev);el.append(a)});
 }
