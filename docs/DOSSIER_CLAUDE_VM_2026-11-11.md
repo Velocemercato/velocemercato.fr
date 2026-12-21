@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-21T16:02+01:00.
+État établi le 2026-12-22T00:35+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 170 |
+| Véloce Mercato · facebook | 169 |
 | Véloce Mercato · instagram | 107 |
-| VM Actus et Pronos · facebook | 143 |
-| VM Univers · facebook | 77 |
-| VM Univers · instagram | 25 |
+| VM Actus et Pronos · facebook | 142 |
+| VM Univers · facebook | 78 |
+| VM Univers · instagram | 26 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3567.
-- URL interrogées : 3863.
+- Pages HTML examinées : 3585.
+- URL interrogées : 3902.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1389.
+- Liens protégés/non vérifiables automatiquement : 1608.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 1.
 
@@ -134,11 +134,11 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 
 - meta/facebook —  — https://www.facebook.com/122106465861520366/posts/122113259493520366
 - meta/facebook — AC Milan : Gonçalo Ramos traverse une passe très difficile devant le but — https://www.facebook.com/122106465861520366/posts/122113068327520366
-- meta/facebook — AS Monaco : Filipe Luis répond aux propos de Folarin Balogun — https://www.facebook.com/122106465861520366/posts/122112937077520366
 - meta/facebook — ASSE : Ian Cathro salue la trêve hivernale alors que l'infirmerie se remplit — https://www.facebook.com/122106465861520366/posts/122118195531520366
 - meta/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/122106465861520366/posts/122112988269520366
 - meta/facebook — Adrien Rabiot évoque à nouveau son départ de l’OM, qu’il dit avoir tourné la page — https://www.facebook.com/122106465861520366/posts/122113167927520366
 - meta/facebook — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.facebook.com/122106465861520366/posts/122112972123520366
+- meta/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/122106465861520366/posts/122118941583520366
 - meta/facebook — Aguerd assure n'avoir jamais voulu quitter l'OM l'été dernier — https://www.facebook.com/122106465861520366/posts/122117447463520366
 - meta/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/122106465861520366/posts/122113079799520366
 - meta/facebook — Alicia Keys et John Legend annoncés, possible apparition de Rihanna : le show de la mi-temps du Super Bowl de Jay-Z se précise - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113009233520366
@@ -263,7 +263,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Protoxyde d'azote dans le football : un usage jugé répandu chez les pros — https://www.facebook.com/122106465861520366/posts/122114079657520366
 - meta/facebook — Provence Rugby perd l’un de ses joyaux, direction Toulon - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122116820445520366
 - meta/facebook — Pérez durcit le ton chez Cadillac : être en F1 ne suffit plus - F1 news — https://www.facebook.com/122106465861520366/posts/122112969897520366
-- meta/facebook — Qatar : Pirelli limite chaque train de pneus à 27 tours - F1 news — https://www.facebook.com/122106465861520366/posts/122112935883520366
 - meta/facebook — Qatar — Course : Kimi Antonelli en tête à l’arrivée - F1 news — https://www.facebook.com/122106465861520366/posts/122114829549520366
 - meta/facebook — Rafael Nadal proposé au conseil d'administration du Real Madrid — https://www.facebook.com/122106465861520366/posts/122112940695520366
 - meta/facebook — Rams : Matthew Stafford joue malgré une blessure au coude - DAZN — https://www.facebook.com/122106465861520366/posts/122117661693520366
@@ -312,6 +311,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Aymeric Laporte se félicite d'avoir choisi l'Espagne plutôt que la France — https://www.instagram.com/p/Dg-uzmImCpB/
 - meta/instagram — Basket : le Paris Basketball écrase Dunkerque et conforte sa place de leader - Le Figaro — https://www.instagram.com/p/DgDggVbGDTz/
 - meta/instagram — Basket-ball (NBA) : Wembanyama impérial et vers un premier titre ? - La Voix du Nord — https://www.instagram.com/p/DgubHD3l8EE/
+- meta/instagram — Bayern : un homme s'évade de l'hôpital psychiatrique et se rend au domicile de Kimmich — https://www.instagram.com/p/DhOLlQBGW1x/
 - meta/instagram — Blackpool nomme Travis Binnion, ancien coach de Manchester United, comme entraîneur — https://www.instagram.com/p/DgarrC8DTE9/
 - meta/instagram — Brest : Giovani Versini évoque son passé à l'OM avant le choc de janvier — https://www.instagram.com/p/DgLO44CCQmz/
 - meta/instagram — Brighton : Luka Vušković, la recrue à 55 M€ qui s'impose en Premier League — https://www.instagram.com/p/DgA03PSDf4w/
@@ -407,12 +407,12 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Will Jordan forfait pour Angleterre – All Blacks - Quinze Ovalie — https://www.instagram.com/p/DgIqGmRoOdE/
 - meta/instagram — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.instagram.com/p/DgA6k1ZF3Dn/
 - meta/instagram — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.instagram.com/p/DhILDFhGkDT/
-- meta/instagram — À quelle heure et sur quelle chaîne voir Philadephia Sixers - Milwaukee Bucks en NBA ? - L'Équipe — https://www.instagram.com/p/Df_5V46CZFc/
 - meta/instagram — À quelle heure et sur quelle chaîne voir San Antonio Spurs - New Orleans Pelicans en NBA ? - L'Équipe — https://www.instagram.com/p/DgADoyjl4eK/
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
 - meta_pronos/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/1757379583055094/posts/1782973883828997
 - meta_pronos/facebook — Affaire JonBenét Ramsey : une mini-série Netflix relance un crime non élucidé — https://www.facebook.com/1757379583055094/posts/1791160189677033
 - meta_pronos/facebook — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.facebook.com/1757379583055094/posts/1782914030501649
+- meta_pronos/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/1757379583055094/posts/1819599740166411
 - meta_pronos/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/1757379583055094/posts/1783428427116876
 - meta_pronos/facebook — Angers SCO : Mael Gernigon, 17 ans, déjà titulaire face à l'OM en Ligue 1 — https://www.facebook.com/1757379583055094/posts/1783077180485334
 - meta_pronos/facebook — Appareils connectés : l'Enisa met en garde contre les cyberattaques domestiques — https://www.facebook.com/1757379583055094/posts/1818083423651376
@@ -539,7 +539,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Un chauffeur VTC reconnu coupable dans l'incendie de Pacific Palisades à Los Angeles — https://www.facebook.com/1757379583055094/posts/1782832130509839
 - meta_pronos/facebook — Un enfant aurait tiré trois Mew RGB d'un seul booster Pokémon, sans preuve vidéo — https://www.facebook.com/1757379583055094/posts/1819166306876421
 - meta_pronos/facebook — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.facebook.com/1757379583055094/posts/1783056177154101
-- meta_pronos/facebook — Un policier condamné à 18 mois de prison ferme pour un tir mortel à Sevran en 2022 — https://www.facebook.com/1757379583055094/posts/1782728997186819
 - meta_pronos/facebook — Une loi sur la « réparation résiliente » après catastrophe naturelle promulguée au Journal officiel — https://www.facebook.com/1757379583055094/posts/1808958854563833
 - meta_pronos/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/1757379583055094/posts/1784251100367942
 - meta_pronos/facebook — Vitraux de Notre-Dame : une ancienne directrice du patrimoine critique leur installation — https://www.facebook.com/1757379583055094/posts/1802729615186757
@@ -548,7 +547,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1783245773801808
 - meta_pronos/facebook — Zverev - Alcaraz, ATP Finals, Masters (Turin), Finale, match en direct le 22-11-2026 - L'Équipe — https://www.facebook.com/1757379583055094/posts/1784002537059465
 - meta_pronos/facebook — À Saint-Étienne, des chèques-cadeaux pour relancer le commerce avant Noël — https://www.facebook.com/1757379583055094/posts/1783401330452919
-- meta_pronos/facebook — À quelle heure et sur quelle chaîne voir Philadephia Sixers - Milwaukee Bucks en NBA ? - L'Équipe — https://www.facebook.com/1757379583055094/posts/1782698810523171
 - meta_pronos/facebook — À quelle heure et sur quelle chaîne voir San Antonio Spurs - New Orleans Pelicans en NBA ? - L'Équipe — https://www.facebook.com/1757379583055094/posts/1782848590508193
 - meta_pronos/facebook — À quelle heure et sur quelle chaîne voir pays de Galles - Australie, le match de la sixième journée - Rugbyrama — https://www.facebook.com/1757379583055094/posts/1782763917183327
 - meta_pronos/facebook — Égypte : le média indépendant Mada Masr visé par une fermeture ordonnée par la justice — https://www.facebook.com/1757379583055094/posts/1782815987178120
@@ -578,6 +576,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Ferrari reconnaît une erreur sur la couleur de sa Luce électrique — https://www.facebook.com/122098313661535169/posts/122118218895535169
 - meta_univers/facebook — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.facebook.com/122098313661535169/posts/122117950047535169
 - meta_univers/facebook — GTA 6 : où trouver Christine, la voiture maléfique inspirée de Stephen King — https://www.facebook.com/122098313661535169/posts/122114851599535169
+- meta_univers/facebook — God of War Laufey : Sony annule les précommandes de l'édition collector — https://www.facebook.com/122098313661535169/posts/122121107751535169
 - meta_univers/facebook — Guild Wars 3 : une quatrième espèce jouable, les Vahti, dévoilée par ArenaNet — https://www.facebook.com/122098313661535169/posts/122120393967535169
 - meta_univers/facebook — Israël annonce avoir tué le chef militaire du Hamas à Gaza — https://www.facebook.com/122098313661535169/posts/122117336355535169
 - meta_univers/facebook — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.facebook.com/122098313661535169/posts/122120824287535169
@@ -641,6 +640,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Gala du Cyclisme UCI: Pogacar, Seixas, Vingegaard, Vollering… présents ce jeudi - Cyclism'Actu — https://www.instagram.com/p/DgsfgzIIGMK/
 - meta_univers/instagram — Grand Prix du Portugal de F1 : un carton plein ! - Vivre le Portugal — https://www.instagram.com/p/DhBF4drD9A9/
 - meta_univers/instagram — La légende Israel Adesanya : The Last Stylebender - UFC Fans — https://www.instagram.com/p/DgX5JQ_CRT3/
+- meta_univers/instagram — Le Barça suivrait Tornike Kvaratskhelia, petit frère de Khvicha, selon Foot Mercato — https://www.instagram.com/p/DhN92nigPiM/
 - meta_univers/instagram — Le Kenya se sépare de Benni McCarthy, sept mois avant la CAN 2027 — https://www.instagram.com/p/Dgad762D4il/
 - meta_univers/instagram — Le saxophoniste américain Maceo Parker est mort à 83 ans — https://www.instagram.com/p/DgdCux3Gj-6/
 - meta_univers/instagram — MaPrimeRénov' amputée de 30 % en 2027, la filière de la rénovation s'inquiète — https://www.instagram.com/p/DgxpGUum6W8/
