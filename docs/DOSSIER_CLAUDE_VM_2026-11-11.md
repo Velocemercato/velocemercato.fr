@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-21T13:19+01:00.
+État établi le 2026-12-21T16:02+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,9 +35,9 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 172 |
-| Véloce Mercato · instagram | 108 |
-| VM Actus et Pronos · facebook | 144 |
+| Véloce Mercato · facebook | 170 |
+| Véloce Mercato · instagram | 107 |
+| VM Actus et Pronos · facebook | 143 |
 | VM Univers · facebook | 77 |
 | VM Univers · instagram | 25 |
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3556.
-- URL interrogées : 3848.
+- Pages HTML examinées : 3567.
+- URL interrogées : 3863.
 - HTTP 404/410 confirmés : 16.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1415.
+- Liens protégés/non vérifiables automatiquement : 1389.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 1.
 
@@ -273,7 +273,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Real Madrid-Celta Vigo : Mbappé et les Merengues reprennent la Liga ce samedi — https://www.facebook.com/122106465861520366/posts/122113042497520366
 - meta/facebook — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.facebook.com/122106465861520366/posts/122113055673520366
 - meta/facebook — Rennes : Mathieu Le Scornet pourrait rejoindre le staff de Walid Regragui — https://www.facebook.com/122106465861520366/posts/122116026225520366
-- meta/facebook — Rennes : Nordin, Merlin et Blas pourraient quitter le club au mercato d'hiver — https://www.facebook.com/122106465861520366/posts/122112933687520366
 - meta/facebook — Santos : Neymar critique sévèrement l'arbitre après la défaite face à Grêmio — https://www.facebook.com/122106465861520366/posts/122113646103520366
 - meta/facebook — Seahawks-Cowboys (36-10) : Charbonnet et Seattle roulent sur Dallas - DAZN — https://www.facebook.com/122106465861520366/posts/122116577541520366
 - meta/facebook — Senna Agius prend la pole au Portugal en Moto2 alors que Guevara devance González - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113035849520366
@@ -301,7 +300,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — XV de France : Thomas Ramos avoue avoir « failli arrêter » - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122114392587520366
 - meta/facebook — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122113044321520366
 - meta/facebook — Zverev - Alcaraz, ATP Finals, Masters (Turin), Finale, match en direct le 22-11-2026 - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113207611520366
-- meta/facebook — À quelle heure et sur quelle chaîne voir Philadephia Sixers - Milwaukee Bucks en NBA ? - L'Équipe — https://www.facebook.com/122106465861520366/posts/122112932481520366
 - meta/facebook — À quelle heure et sur quelle chaîne voir San Antonio Spurs - New Orleans Pelicans en NBA ? - L'Équipe — https://www.facebook.com/122106465861520366/posts/122112952077520366
 - meta/facebook — À quelle heure et sur quelle chaîne voir pays de Galles - Australie, le match de la sixième journée - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112939159520366
 - meta/instagram — AS Rome : Matias Soulé s'offre un doublé face à Monza — https://www.instagram.com/p/DgViD2_DZbc/
@@ -387,7 +385,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.instagram.com/p/DgBBcWXDYSa/
 - meta/instagram — Real Madrid : Tchouaméni en difficulté physique et mentale selon Kiko Casilla — https://www.instagram.com/p/DgcZhyRDQzq/
 - meta/instagram — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.instagram.com/p/DgA_KA7kbpc/
-- meta/instagram — Rennes : Nordin, Merlin et Blas pourraient quitter le club au mercato d'hiver — https://www.instagram.com/p/Df_3DdUmtB_/
 - meta/instagram — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.instagram.com/p/DgBQTzECX8i/
 - meta/instagram — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.instagram.com/p/DgYG0vbo1fF/
 - meta/instagram — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.instagram.com/p/DgnjqYoEWnH/
@@ -423,7 +420,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Bahreïn accuse l'Iran d'une frappe ayant causé un incendie sur un site industriel — https://www.facebook.com/1757379583055094/posts/1783415957118123
 - meta_pronos/facebook — Barcelone-Manchester City : les Catalans favoris au Camp Nou, sans Yamal ni Pedri — https://www.facebook.com/1757379583055094/posts/1803975251728860
 - meta_pronos/facebook — Belgique : après la démission du gouvernement De Wever, vers de nouvelles élections ? — https://www.facebook.com/1757379583055094/posts/1809720897820962
-- meta_pronos/facebook — Billet d’humeur. Rugby : on attend quoi, exactement ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1782691300523922
 - meta_pronos/facebook — Brésil : une quinzaine d'Awás-Guajás sort de l'isolement en Amazonie, selon franceinfo — https://www.facebook.com/1757379583055094/posts/1783329560460096
 - meta_pronos/facebook — Budget 2027 : le Sénat adopte la partie recettes, avant des négociations à Matignon — https://www.facebook.com/1757379583055094/posts/1792789859514066
 - meta_pronos/facebook — Budget de l'UE : Antonio Costa propose 204 milliards d'euros d'économies, rejeté par la France — https://www.facebook.com/1757379583055094/posts/1782859657173753
