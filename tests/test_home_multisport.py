@@ -9,11 +9,14 @@ SPORTS=("nba","nfl","f1","motogp","tennis","rugby","cyclisme","nhl","mlb","mma",
 class AccueilMultisportTests(unittest.TestCase):
  def test_foot_restored_with_robots(self):
   home=read("index.html")
-  self.assertIn('id="feed-title"',home)
-  self.assertIn('id="pastille-tv"',home)
-  self.assertIn('id="feed"',home)
+  foot=read("foot/index.html")
+  self.assertIn('id="actualites-du-jour"',home)
+  self.assertIn('href="/foot/"',home)
+  self.assertIn('id="feed-title"',foot)
+  self.assertIn('id="pastille-tv"',foot)
+  self.assertIn('id="feed"',foot)
   self.assertNotIn('id="vitrine"',home)
-  self.assertIn('class="v2-hero"',home)
+  self.assertIn('class="v2-hero"',foot)
   self.assertEqual(home.count('<!-- VM_ACTUS_VISIBLES_START -->'),1)
   self.assertEqual(home.count('<!-- VM_ACTUS_VISIBLES_END -->'),1)
   self.assertNotIn('id="vm-wow-app"',home)
@@ -41,7 +44,8 @@ class AccueilMultisportTests(unittest.TestCase):
    self.assertIn('>87</text>',svg)
  def test_no_fabricated_videos_or_scores(self):
   js=read("multisport/univers.js")
-  for path in ('/fil.json','/multisport/actualites.json','/studio/diffusions.json'):self.assertIn(path,js)
+  for path in ('/multisport/actualites.json','/studio/diffusions.json'):self.assertIn(path,js)
+  self.assertNotIn('/fil.json',js)
   self.assertIn("status==='published'",js)
   self.assertIn('textContent',js)
   self.assertIn('localStorage',js)

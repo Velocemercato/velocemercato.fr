@@ -9,8 +9,11 @@ home=read("index.html")
 portal=read("multisport/index.html")
 js=read("multisport/univers.js")
 sports=("nba","nfl","f1","motogp","tennis","rugby","cyclisme","nhl","mlb","mma","ski")
-assert 'id="feed-title"' in home
-assert 'id="pastille-tv"' in home
+foot=read("foot/index.html")
+assert 'id="actualites-du-jour"' in home
+assert 'id="feed-title"' in foot
+assert 'id="pastille-tv"' in foot
+assert 'href="/foot/"' in home
 assert 'href="/multisport/"' in home
 assert 'href="/mangas/"' in home
 assert 'data-mode="portal"' in portal
@@ -27,7 +30,7 @@ for sport in sports:
  assert f"{sport}:" in js or f"{sport}:" in js
 assert 'textContent' in js
 assert "/multisport/actualites.json" in js
-assert "/fil.json" in js
+assert "/fil.json" not in js  # Le portail est désormais exclusivement multisport
 assert "status==='published'" in js
 assert '7*86400000' in js
 data=json.loads(read("multisport/actualites.json"))
