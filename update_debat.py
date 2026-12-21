@@ -179,7 +179,7 @@ def speak(text, perso, out, use_piper):
         try:
             name, quality, speaker = p['voix']
             cmd = [sys.executable, '-m', 'piper', '--model', str(voice_model(name, quality)), '--output_file', str(out),
-                   '--length-scale', str(0.84 / media.speech_rate()), '--sentence-silence', '0.10']
+                   '--length-scale', str(1.0 / media.speech_rate()), '--sentence-silence', '0.19']
             if speaker is not None:
                 cmd += ['--speaker', str(speaker)]
             subprocess.run(cmd, input=media.spoken_text(text).encode('utf-8'), check=True, capture_output=True, timeout=180)
@@ -275,14 +275,90 @@ def scarf(im, box, club):
     d.text(((x0 + x1 - tw) / 2, y0 + 7), name, font=f, fill='white')
 
 
-def frame(bg, perso, sub, title, order, scene=0):
+
+def editorial_panel(im, topic, perso, scene=0):
+    """Illustration originale, explicitement éditoriale ; jamais une photo du match."""
+    headline = str(topic.get('titre', 'Actualité football'))
+    source = str(topic.get('media', '') or 'Véloce Mercato')
+    subject = headline
+    d = ImageDraw.Draw(im)
+    p = PERSOS[perso]
+    x, y, w, h = 40, 70, 470, 590
+    d.rectangle((x+5,y+5,x+w+5,y+h+5), fill=(0,0,0))
+    d.rectangle((x,y,x+w,y+h), fill=(18,30,49), outline=p['couleur'], width=5)
+    # Trame de BD, couleurs et symbole réellement adaptés à la brève.
+    for yy in range(y+16,y+290,16):
+        for xx in range(x+12,x+w-10,16):
+            d.ellipse((xx,yy,xx+2,yy+2),fill=(43,60,78))
+    if re.search(r'\bVAR\b|arbitr|penalty|pénalty|pénalti', subject, re.I):
+        label = 'ARBITRAGE'
+        d.rounded_rectangle((118,120,432,285),14,fill=(9,16,30),outline=(244,207,85),width=5)
+        d.rectangle((140,140,410,262),fill=(29,97,68))
+        d.line((275,140,275,262),fill='white',width=3)
+        d.ellipse((247,171,303,227),outline='white',width=3)
+        d.line((230,297,320,297),fill=(244,207,85),width=7)
+        d.text((275,201),'VAR',font=font('Poppins-Bold.ttf',35),anchor='mm',fill='white')
+    elif re.search(r'mercato|transfert|recrue|contrat|prêt',subject,re.I):
+        label = 'MERCATO'
+        d.rounded_rectangle((174,113,366,282),10,fill=(247,241,213),outline=(244,207,85),width=4)
+        for yy in (158,184,210):
+            d.line((195,yy,341,yy),fill=(53,68,88),width=4)
+        d.line((202,245,236,230,257,248,303,228),fill=(26,77,160),width=5)
+        d.polygon([(327,268),(390,194),(403,206),(340,280)],fill=(244,207,85))
+    elif re.search(r'classement|championnat|leader|en tête|titre|trêve',subject,re.I):
+        label='CHAMPIONNATS'
+        for i,(xx,hh) in enumerate(((144,75),(235,140),(326,105))):
+            d.rounded_rectangle((xx,285-hh,xx+72,285),5,fill=[(107,147,198),(244,207,85),(201,72,97)][i])
+        d.line((123,295,426,295),fill='white',width=3)
+    elif re.search(r'blessure|blessé|forfait|opération',subject,re.I):
+        label='INFIRMERIE'
+        d.rounded_rectangle((184,139,366,268),18,fill=(248,241,218),outline=p['couleur'],width=4)
+        d.rectangle((253,157,297,249),fill=(199,42,66))
+        d.rectangle((229,181,321,225),fill=(199,42,66))
+    elif re.search(r'recours|réclamation|fédération|sanction|disciplin',subject,re.I):
+        label='DOSSIER'
+        d.rounded_rectangle((164,118,385,285),10,fill=(247,241,213))
+        for yy in (158,188,218):
+            d.line((190,yy,355,yy),fill=(53,68,88),width=5)
+        d.ellipse((324,227,380,283),outline=(199,42,66),width=6)
+    else:
+        label='FOOTBALL'
+        d.rounded_rectangle((111,120,439,286),15,fill=(29,97,68),outline='white',width=3)
+        d.line((275,121,275,285),fill='white',width=3)
+        d.ellipse((241,169,309,237),outline='white',width=3)
+        d.rectangle((111,160,156,246),outline='white',width=3)
+        d.rectangle((394,160,439,246),outline='white',width=3)
+        d.ellipse((258,186,292,220),fill='white',outline=(15,22,32),width=2)
+    d.text((58,82),label,font=font('Poppins-BoldItalic.ttf',22),fill=(244,207,85))
+    d.text((492,302),'ILLUSTRATION VM',font=font('Poppins-Medium.ttf',12),fill=(220,230,240),anchor='rs')
+    # Le titre provient de la brève, et non d'une image générique ou inventée.
+    tf=font('Poppins-Bold.ttf',25)
+    lines=wrap(headline,tf,420,d)
+    if len(lines)>4:
+        lines=lines[:4]
+        lines[-1]=lines[-1][:max(1,len(lines[-1])-2)]+'…'
+    for i,line in enumerate(lines):
+        d.text((60,322+i*32),line,font=tf,fill='white')
+    if topic.get('media'):
+        d.text((60,460),'Source : '+source[:38],font=font('Poppins-Medium.ttf',16),fill=(244,207,85))
+    # Portrait du vrai personnage VM : alternance gauche/droite du cadrage.
+    port=cover(Image.open(ROOT / p['img']).convert('RGB'),100,100)
+    mask=Image.new('L',(100,100),0)
+    ImageDraw.Draw(mask).ellipse((0,0,99,99),fill=255)
+    px=68 if scene % 2 == 0 else 384
+    d.ellipse((px-4,478,px+104,586),fill=p['couleur'])
+    im.paste(port,(px,482),mask)
+
+def frame(bg, perso, sub, title, order, scene=0, topic=None):
     p = PERSOS[perso]
     im = bg.copy()
     d = ImageDraw.Draw(im)
     club = club_of(sub)
     if club:
         CURRENT_CLUB[0] = club
-    if FOOT_MODE:
+    if FOOT_MODE and topic:
+        editorial_panel(im, topic, perso, scene)
+    elif FOOT_MODE:
         # Grande image de foot, portrait du chroniqueur en médaillon, écharpe du club dont on parle
         src, crop = FOOT_SCENES[scene % len(FOOT_SCENES)]
         pic = cover(Image.open(ROOT / src).convert('RGB').crop(crop), 470, 590)
@@ -377,6 +453,7 @@ def build_video(script, out_mp4):
     intro.save(tmp / 'intro.png')
     segs.append(('intro.png', media.INTRO_SECONDS, None))
     scene = 0
+    topics = script.get('topics', [])
     CURRENT_CLUB[0] = None
     for i, (perso, text) in enumerate(script['repliques']):
         if perso == 'PRESENTATEUR' and i:
@@ -389,7 +466,10 @@ def build_video(script, out_mp4):
         weights = [len(c) for c in parts]
         for j, c in enumerate(parts):
             name = f'f{i:03d}_{j}.png'
-            frame(bg, perso, c, script['titre'], order, scene).save(tmp / name)
+            topic = topics[i] if i < len(topics) else None
+            if FOOT_MODE and topics and not topic:
+                topic = {'titre': 'Le plateau VM'}
+            frame(bg, perso, c, topic['titre'] if topic else script['titre'], order, scene+j, topic=topic).save(tmp / name)
             segs.append((name, total * weights[j] / sum(weights), wav if j == 0 else None))
     outro = card(bg, OUTRO_BIG, OUTRO_SMALL,
                  'Fiction humoristique générée par IA · aucune déclaration réelle de joueurs')
@@ -411,11 +491,12 @@ def build_video(script, out_mp4):
             f.write(f"file '{name}'\nduration {dur:.3f}\n")
         f.write(f"file '{segs[-1][0]}'\n")
     total = sum(d_ for _, d_, _ in segs)
-    media.encode_video(tmp, out_mp4, total, ASSETS / 'beat.m4a')
+    media.encode_video(tmp, out_mp4, total, ASSETS / 'beat.m4a', animated=FOOT_MODE and bool(topics))
     if os.getenv('VM_KEEP_HD_MASTER') == '1':
-        media.encode_hd_master(tmp, ROOT / 'studio/tmp/masters' / out_mp4.name, total, ASSETS / 'beat.m4a')
+        media.encode_hd_master(tmp, ROOT / 'studio/tmp/masters' / out_mp4.name, total, ASSETS / 'beat.m4a', animated=FOOT_MODE and bool(topics))
     first_perso, first_text = script['repliques'][0]
-    poster = frame(bg, first_perso, chunks(first_text)[0], script['titre'], order)
+    first_topic = topics[0] if topics else None
+    poster = frame(bg, first_perso, chunks(first_text)[0], first_topic['titre'] if first_topic else script['titre'], order, topic=first_topic)
     poster.save(out_mp4.with_suffix('.jpg'), quality=92, optimize=True, progressive=True)
     shutil.rmtree(tmp, ignore_errors=True)
     return total, sorted(engines)

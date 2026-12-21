@@ -59,7 +59,7 @@ UNIVERS = {
     'gaming': {'file': 'vm-gaming/news.json', 'persos': GAMING_PERSOS, 'bg': 'vm-gaming/img/vm-gaming.webp', 'nom': 'La Pastille Gaming',
                'sujet': 'les jeux vidéo (Warzone, Battlefield REDSEC, EA SPORTS FC, GTA VI, les autres jeux, consoles et esport)'},
 }
-EDITORIAL_REVISION = 'court-v1'
+EDITORIAL_REVISION = 'bd-sources-v2'
 FORMATS = {
     'edition': {'mots': (380, 480), 'max_words': 520, 'repliques': (12, 18), 'heures': 14, 'max_news': 8, 'tokens': 3000},
     'speciale': {'mots': (2400, 3000), 'repliques': (55, 75), 'heures': 40, 'max_news': 30, 'tokens': 12000},
@@ -125,12 +125,15 @@ def write_script(univers, fmt, moment, news, fixtures=None):
         'Véloce Mercato pour le foot, VM Actus pour l’actu et VM Gaming pour les jeux. '
         f'Longueur : {F["mots"][0]} à {F["mots"][1]} mots au total, entre {F["repliques"][0]} et {F["repliques"][1]} répliques '
         'de 10 à 70 mots. Chaque personnage parle plusieurs fois. '
-        'Réponds UNIQUEMENT en JSON : {"titre": "...", "accroche": "...", "repliques": [{"perso": "CLE", "texte": "..."}]} '
+        'Pour le foot, chaque réplique factuelle porte source_index : le numéro exact de la brève fournie (commence à 1). '
+        'Les transitions sans fait ou introductions/conclusions portent 0. Une réplique = un sujet ; regroupe les répliques par sujet. '
+        'Parle comme un journaliste naturel : respirations ponctuées, une idée par phrase, mots courts, pas de slogans criés. '
+        'Réponds UNIQUEMENT en JSON : {"titre": "...", "accroche": "...", "repliques": [{"perso": "CLE", "texte": "...", "source_index": 1}]} '
         'avec perso parmi ' + ', '.join(persos) + '.'
     )
-    briefs = [{'titre': a['titre'], 'date_source': a.get('publishedAt', ''), 'resume': a.get('resume', ''),
+    briefs = [{'source_index': i+1, 'titre': a['titre'], 'date_source': a.get('publishedAt', ''), 'resume': a.get('resume', ''),
                **({'texte': a.get('texte', '')} if fmt != 'edition' else {}),
-               'rubrique': a.get('championnat', ''), 'media': (a.get('sources') or [{}])[0].get('nom', '')} for a in news]
+               'rubrique': a.get('championnat', ''), 'media': (a.get('sources') or [{}])[0].get('nom', '')} for i, a in enumerate(news)]
     user = json.dumps({'moment': moment, 'date_paris': dt.datetime.now(D.PARIS).strftime('%A %d/%m %H:%M'), 'breves': briefs, 'matchs_confirmes': fixtures or []},
                       ensure_ascii=False)
     for attempt in range(3):
@@ -138,19 +141,29 @@ def write_script(univers, fmt, moment, news, fixtures=None):
         raw = ''.join(p.get('text', '') for p in reply.get('content', []) if p.get('type') == 'text').strip()
         raw = re.sub(r'^```(?:json)?\s*|\s*```$', '', raw)
         data = json.loads(raw[raw.find('{'):raw.rfind('}') + 1])
-        lines = [(str(r.get('perso', '')).upper(), re.sub(r'\s+', ' ', str(r.get('texte', ''))).strip()) for r in data.get('repliques', [])]
-        lines = [(p, t) for p, t in lines if p in persos and 3 <= len(t.split()) <= 90 and not re.search(r'https?://|<', t)]
+        lines = []
+        topics = []
+        for r in data.get('repliques', []):
+            p = str(r.get('perso', '')).upper()
+            t = re.sub(r'\s+', ' ', str(r.get('texte', ''))).strip()
+            if p not in persos or not 3 <= len(t.split()) <= 90 or re.search(r'https?://|<', t):
+                continue
+            index = r.get('source_index')
+            topic = briefs[index-1] if univers == 'foot' and type(index) is int and 1 <= index <= len(briefs) else None
+            lines.append((p, t))
+            topics.append(topic)
         if len(lines) < F['repliques'][0] * 0.6:
             raise RuntimeError(f'Script trop court ({len(lines)} répliques) : pas de vidéo.')
         words = sum(len(text.split()) for _, text in lines)
         if words <= F.get('max_words', float('inf')):
-            return {'titre': str(data.get('titre', U['nom']))[:90], 'accroche': str(data.get('accroche', ''))[:180], 'repliques': lines}
+            return {'titre': str(data.get('titre', U['nom']))[:90], 'accroche': str(data.get('accroche', ''))[:180], 'repliques': lines, 'topics': topics}
         if attempt == 0:
             user += f'\nLa réponse précédente avait {words} mots. Recompose un journal complet de {F["mots"][0]} à {F["mots"][1]} mots, limite absolue {F["max_words"]}. Pas de phrase coupée ; conserve des sujets complets et les sources.'
         elif attempt == 1:
             # Dernier essai : moins de brèves fournies, donc moins de sujets et un journal naturellement plus court.
             fewer = json.loads(user.split('\n', 1)[0])
             fewer['breves'] = fewer['breves'][:4]
+            briefs = fewer['breves']
             user = json.dumps(fewer, ensure_ascii=False) + (
                 f'\nLes deux réponses précédentes étaient trop longues (encore {words} mots). Ne garde que 3 ou 4 sujets complets, '
                 f'vise {F["mots"][0]} mots, limite absolue {F["max_words"]}. Pas de phrase coupée.')
