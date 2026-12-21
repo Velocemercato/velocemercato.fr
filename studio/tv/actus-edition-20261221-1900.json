@@ -1,0 +1,120 @@
+{
+ "id": "actus-edition-20261221-1900",
+ "univers": "actus",
+ "format": "edition",
+ "moment": "soir",
+ "label": "JT 19 h",
+ "titre": "La Pastille Actus du 21 décembre",
+ "accroche": "Ce soir, six brèves de l'actualité, avec les explications de nos équipes.",
+ "duree": 142,
+ "date": "2026-12-21T19:23+01:00",
+ "publie": false,
+ "voix": [
+  "piper"
+ ],
+ "speech_rate": 1.12,
+ "fichier": "actus-edition-20261221-1900.mp4",
+ "editorial_revision": "bd-sources-v2",
+ "edition_at": "2026-12-21T19:00:00+01:00",
+ "source_start": "2026-12-21T13:00:00+01:00",
+ "source_end": "2026-12-21T19:00:00+01:00",
+ "sources": [
+  {
+   "id": "rss-v2-3f8ee248a262484bfdf509",
+   "titre": "Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec LFI",
+   "publishedAt": "2026-12-21T17:08:16Z",
+   "createdAt": "2026-12-21T17:31:35Z",
+   "references": [
+    {
+     "nom": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-b5c79c6166287c3f5e01bb",
+   "titre": "Art Basel Qatar veut structurer le marché de l'art du pays",
+   "publishedAt": "2026-12-21T17:00:17Z",
+   "createdAt": "2026-12-21T17:01:29Z",
+   "references": [
+    {
+     "nom": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/21/art-basel-au-qatar-contribue-a-faconner-le-marche-de-lart-du-pays"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-416f969c2c34431e9d2688",
+   "titre": "Sud-Liban : le départ prévu des Casques bleus français de la Finul inquiète les habitants",
+   "publishedAt": "2026-12-21T15:58:54Z",
+   "createdAt": "2026-12-21T16:01:29Z",
+   "references": [
+    {
+     "nom": "franceinfo",
+     "url": "https://www.franceinfo.fr/societe/armee-securite-defense/ce-qui-va-se-passer-demain-on-n-en-sait-rien-au-sud-liban-le-depart-des-casques-bleus-en-2027-inquiete-la-population_8338712.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-aa8e7990f27201817dae23",
+   "titre": "Royaume-Uni : Philip Young va être condamné à la prison à vie pour viols",
+   "publishedAt": "2026-12-21T15:25:20Z",
+   "createdAt": "2026-12-21T15:31:28Z",
+   "references": [
+    {
+     "nom": "RFI",
+     "url": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-1c9444a77887ab9ef4e0a3",
+   "titre": "Voitures électriques d'occasion : les ventes en forte hausse en France",
+   "publishedAt": "2026-12-21T14:56:17Z",
+   "createdAt": "2026-12-21T15:01:28Z",
+   "references": [
+    {
+     "nom": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/voitures-electriques-le-boom-de-l-occasion_8338739.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-780b6853ff5b57b416df9d",
+   "titre": "Serbie : l'ancien Premier ministre Miloš Vučević placé en garde à vue pour corruption présumée",
+   "publishedAt": "2026-12-21T13:54:28Z",
+   "createdAt": "2026-12-21T14:01:22Z",
+   "references": [
+    {
+     "nom": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/21/serbie-lancien-premier-ministre-milos-vucevic-arrete-pour-des-faits-presumes-de-corruption"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-22c84645655bff2cca2729",
+   "titre": "OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer",
+   "publishedAt": "2026-12-21T13:17:53Z",
+   "createdAt": "2026-12-21T13:31:30Z",
+   "references": [
+    {
+     "nom": "RFI",
+     "url": "https://www.rfi.fr/fr/science/20261221-math%C3%A9matiques-openai-dit-avoir-r%C3%A9solu-un-nouveau-probl%C3%A8me-du-mill%C3%A9naire"
+    }
+   ]
+  },
+  {
+   "id": "rss-v2-77c11ffb414e2c28b572b7",
+   "titre": "Vol de données présumé à la Commission de la carte de presse, des dizaines de milliers de journalistes concernés",
+   "publishedAt": "2026-12-21T12:57:56Z",
+   "createdAt": "2026-12-21T13:01:15Z",
+   "references": [
+    {
+     "nom": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-commission-de-la-carte-de-presse-victime-d-un-vol-de-donnees-touchant-les-informations-personnelles-de-dizaines-de-milliers-de-journalistes_8338631.html#xtor=RSS-3-%5Binternet%5D"
+    }
+   ]
+  }
+ ],
+ "diffusion": "youtube"
+}
