@@ -77,7 +77,7 @@ Coca 33 cl | 2,50 €"></textarea>
 <label for="col">Couleur</label><input id="col" type="color" value="#7a1e2c" style="height:44px;padding:4px">
 <h2 style="margin-top:16px">📱 Ton QR code</h2>
 <div class="qr" id="qr" aria-label="QR code de la carte"></div>
-<p class="link" id="lien"></p>
+<p class="link" id="lien"></p><p class="tip" id="qrStatus" role="status" aria-live="polite"></p><p class="tip">Le lien QR contient le texte de la carte. Ne saisis que les informations destinées à tes clients.</p>
 <button class="btn" type="button" id="cp">🔗 Copier le lien</button><button class="btn w" type="button" id="dl">⬇️ Télécharger le QR</button>
 <p class="tip">Imprime le QR code et pose-le sur les tables ou la vitrine. Les clients scannent et voient ta carte. ⚠️ Si tu changes la carte, un nouveau QR code est créé : réimprime-le.</p>
 </div>
@@ -109,10 +109,10 @@ var qrObj=null;
 function update(){var d={n:$('nom').value,i:$('infos').value,t:$('txt').value,c:$('col').value};render(d);
  try{localStorage.setItem('vm-menu',JSON.stringify(d))}catch(e){}
  var url=location.origin+location.pathname+'#m='+enc(d);$('lien').textContent=url;$('cp').dataset.u=url;
- var q=$('qr');q.innerHTML='';$('dl').disabled=true;
- if(url.length>1800){q.innerHTML='<p style="color:#7a1e2c;margin:0;text-align:center"><b>Carte trop longue pour un QR code lisible.</b><br>Raccourcis-la, ou passe à la version pro (QR code fixe, sans limite).</p>';return}
- if(window.QRCode){try{qrObj=new QRCode(q,{text:url,width:880,height:880,correctLevel:QRCode.CorrectLevel.L});$('dl').disabled=false;return}catch(e){}}
- q.textContent='Le QR code ne peut pas être créé pour le moment. Vous pouvez copier le lien de votre carte.';}
+ var q=$('qr');q.innerHTML='';$('dl').disabled=true;$('cp').textContent='🔗 Copier le lien';$('qrStatus').textContent='Création du QR code…';
+ if(url.length>1800){$('qrStatus').textContent='Carte trop longue : raccourcis le texte.';q.innerHTML='<p style="color:#7a1e2c;margin:0;text-align:center"><b>Carte trop longue pour un QR code lisible.</b><br>Raccourcis-la, ou passe à la version pro (QR code fixe, sans limite).</p>';return}
+ if(window.QRCode){try{qrObj=new QRCode(q,{text:url,width:880,height:880,correctLevel:QRCode.CorrectLevel.L});$('dl').disabled=false;$('qrStatus').textContent='QR code prêt à télécharger.';return}catch(e){}}
+ $('qrStatus').textContent='QR indisponible : le lien reste utilisable.';q.textContent='Le QR code ne peut pas être créé pour le moment. Vous pouvez copier le lien de votre carte.';}
 try{var s=JSON.parse(localStorage.getItem('vm-menu')||'null');if(s){$('nom').value=s.n||'';$('infos').value=s.i||'';$('txt').value=s.t||'';$('col').value=s.c||'#7a1e2c'}}catch(e){}
 var tm;['nom','infos','txt','col'].forEach(function(k){$(k).addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(update,300)})});
 $('cp').onclick=function(){var b=this,u=b.dataset.u;function fallback(){prompt('Copie ce lien :',u)}if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){b.textContent='✅ Lien copié'},fallback);else fallback()};

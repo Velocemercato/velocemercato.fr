@@ -55,8 +55,8 @@ h2{color:#f4cf55;font:italic 800 1.4rem Poppins,sans-serif;margin:26px 0 10px}
 <header class="hero vmt-hero"><img src="/img/logo-vm-officiel.png" alt="VM" width="110" height="110"><h1>VM EMPLOI</h1><p>Tape ton métier et ta ville : on cherche sur tous les grands sites d'emploi en un clic. Puis fais ton CV gratuitement avec VM CV.</p></header>
 <main>
 <div class="srch"><input id="job" aria-label="Métier recherché" placeholder="Métier (cariste, vendeur, aide-soignant…)"><input id="ville" aria-label="Ville ou code postal" placeholder="Ville ou code postal"></div>
-<div class="sites" id="sites"></div>
-<p class="note">Les offres sont sur les sites officiels : on t'y emmène directement, déjà filtré. VM Emploi n'enregistre rien.</p>
+<div class="vm-tool-actions"><button class="btn" type="button" id="clearSearch">Effacer la recherche</button><span id="searchStatus" role="status" aria-live="polite"></span></div><div class="sites" id="sites"></div>
+<p class="note">Les offres sont publiées sur les sites partenaires ou publics : seuls les critères de recherche sont transmis à l’ouverture du site choisi, et les résultats peuvent varier selon le site. Tes derniers critères restent sur cet appareil ; tu peux les effacer.</p>
 <h2>📄 Ton CV en 5 minutes</h2>
 <p>Gratuit, sans inscription, tes infos restent sur ton téléphone. <a class="btn" href="/cv/">Faire mon CV</a></p>
 <h2>💡 Les conseils qui marchent</h2>
@@ -77,9 +77,9 @@ var S=[['France Travail','Le service public de l’emploi',function(j,v){return 
 ['Apec','Cadres et techniciens',function(j,v){return 'https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles='+E(j)+(v?'&lieux='+E(v):'')}],
 ['Choisir le service public','Emplois publics',function(j,v){return 'https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/'+E(j||'emploi')+'/'}],
 ['Google','Toutes les offres',function(j,v){return 'https://www.google.com/search?q='+E('offre emploi '+j+' '+v)+'&ibp=htl;jobs'}]];
-function draw(){var j=$('job').value.trim(),v=$('ville').value.trim();$('sites').innerHTML=S.map(function(s){return '<a href="'+s[2](j,v)+'" target="_blank" rel="noopener"><b>'+s[0]+' ›</b><small>'+s[1]+'</small></a>'}).join('');try{localStorage.setItem('vm-emploi',JSON.stringify([j,v]))}catch(e){}}
+function draw(){var j=$('job').value.trim(),v=$('ville').value.trim();$('searchStatus').textContent=(j||v)?'Recherche : '+[j,v].filter(Boolean).join(' · '):'Choisis un métier ou une ville pour affiner les résultats.';$('sites').innerHTML=S.map(function(s){return '<a href="'+s[2](j,v)+'" target="_blank" rel="noopener"><b>'+s[0]+' ›</b><small>'+s[1]+'</small></a>'}).join('');try{localStorage.setItem('vm-emploi',JSON.stringify([j,v]))}catch(e){}}
 try{var s=JSON.parse(localStorage.getItem('vm-emploi')||'[]');$('job').value=s[0]||'';$('ville').value=s[1]||''}catch(e){}
-$('job').oninput=draw;$('ville').oninput=draw;draw();})();
+$('job').oninput=draw;$('ville').oninput=draw;$('clearSearch').onclick=function(){$('job').value='';$('ville').value='';try{localStorage.removeItem('vm-emploi')}catch(e){}draw();$('job').focus()};draw();})();
 </script>
 <button type="button" class="vmfab" id="vmFab" aria-haspopup="dialog">📤 Partager</button>
 <button type="button" class="vminst" id="vmInst">📲 Installer l'app</button>

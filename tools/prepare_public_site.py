@@ -454,6 +454,20 @@ def _reading_archive(text, root):
     return re.sub(r'(<li><a href="/a/([A-Za-z0-9_-]+\.html)">.*?</a>\s*<small>.*?</small>)(</li>)', item, text)
 
 
+
+VM_TOOLS = {'emploi','cv','recettes','sport','comparateur','menu','shop','pro','immo','rdv','allolivre',
+            'pepite','produits-locaux','creer','meteo','region','notifications','web-studio.html'}
+
+def _prepare_vm_tool(text):
+    """Navigation commune, sans toucher aux formulaires ni au mode impression."""
+    if 'data-vm-tool="true"' not in text:
+        text = re.sub(r'<body\b', '<body data-vm-tool="true"', text, count=1)
+    if 'class="vm-tool-nav"' not in text:
+        nav = '<nav class="vm-tool-nav" aria-label="Naviguer entre les outils VM"><a class="vm-retour-accueil" href="/">← Véloce Mercato</a><a href="https://vmunivers.fr/#projets">Tous les outils VM →</a></nav>'
+        text = re.sub(r'(<body\b[^>]*>)', lambda m: m[1]+nav, text, count=1)
+    return text
+
+
 def prepare(root):
     _canonicaliser_sitemap(root)
     _prepare_scores_snapshot(root)
@@ -510,13 +524,15 @@ def prepare(root):
         if parser.depth:
             raise ValueError(f'Bloc de navigation non fermé dans {path.relative_to(root)}')
         text = ''.join(parser.output)
-        css = '<link rel="stylesheet" href="/assets/vm-lecture.css?v=20261221-reading">'
-        text = re.sub(r'/assets/vm-lecture\.css(?:\?[^"\']*)?', '/assets/vm-lecture.css?v=20261221-reading', text)
+        css = '<link rel="stylesheet" href="/assets/vm-lecture.css?v=20261221-tools">'
+        text = re.sub(r'/assets/vm-lecture\.css(?:\?[^"\']*)?', '/assets/vm-lecture.css?v=20261221-tools', text)
         if '/assets/vm-lecture.css' not in text:
             text = text.replace('</head>', css + '\n</head>', 1)
         if 'multisport/univers.js' in text or 'assets/accueil-rubriques.js' in text:
             if '/assets/multisport-pertinence.js' not in text:
                 text = text.replace('</head>', '<script src="/assets/multisport-pertinence.js"></script>\n</head>', 1)
+        if relative.parts[0] in VM_TOOLS and (path.name == 'index.html' or path.name == 'web-studio.html'):
+            text = _prepare_vm_tool(text)
         if path != root/'index.html' and 'class="vm-retour-accueil"' not in text:
             text = re.sub(r'(<body\b[^>]*>)', r'\1<a class="vm-retour-accueil" href="/">← Accueil</a>', text, count=1)
         for asset in ('assets/broadcast-feed.js', 'assets/accueil-rubriques.js', 'multisport/univers.js'):

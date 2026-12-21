@@ -56,3 +56,20 @@ html body[data-vm-reading="article"] article .rel a {background:#f0f3f7!importan
 html body[data-vm-reading="article"] article .src {border-color:#d6deea!important;}
 html body .vm-section-label::after {content:none!important;}
 html body :is(.vm-section-label,.titre-espace) {filter:none!important;}
+
+/* VM Tools — ergonomie commune, indépendante des calculs et données. */
+html body[data-vm-tool="true"] .vm-tool-nav{max-width:1180px;margin:0 auto;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}
+html body[data-vm-tool="true"] .vm-tool-nav a{min-height:44px;display:inline-flex;align-items:center;padding:8px 12px;border:1px solid #d5b966;border-radius:8px;background:#172439;color:#fff!important;font:700 14px/1.3 system-ui,sans-serif;text-shadow:none!important;text-decoration:none;margin:0;}
+html body[data-vm-tool="true"] .vm-tool-nav a:last-child{background:#fff3cf;color:#172439!important;}
+html body[data-vm-tool="true"] .vm-tool-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;}
+html body[data-vm-tool="true"] :is(main,form,.wrap){min-width:0;}
+html body[data-vm-tool="true"] :is(input,textarea,select){max-width:100%;box-sizing:border-box;}
+html body[data-vm-tool="true"] :is(input,textarea,select,button,a):focus-visible{outline:3px solid #f4c430!important;outline-offset:3px;}
+html body[data-vm-tool="true"] :is(p,label,legend,small){overflow-wrap:break-word;}
+html body[data-vm-tool="true"] :is(h1,h2,h3){text-shadow:none!important;line-height:1.25;overflow-wrap:break-word;}
+html body[data-vm-tool="true"] :is(.vm-tool-actions,#offerStatus,#photoStatus,#qrStatus){white-space:normal;overflow-wrap:anywhere;}
+html body[data-vm-tool="true"] #tableWrap{overflow-x:auto;}
+html body[data-vm-tool="true"] .link{overflow-wrap:anywhere;}
+html body[data-vm-tool="true"].viewer .vm-tool-nav{display:none!important;}
+@media(max-width:640px){html body[data-vm-tool="true"] :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),select,textarea){font-size:16px!important;}html body[data-vm-tool="true"] .vm-tool-nav a{flex:1;justify-content:center;text-align:center;}}
+@media print{html body[data-vm-tool="true"] :is(.vm-tool-nav,.vm-retour-accueil,.vmfab,.vminst){display:none!important;}}
