@@ -1,11 +1,10 @@
-Passage du 2026-12-21 10:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 11 gardees.
+Passage du 2026-12-21 11:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 12 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 11 articles conservés et 11 flashs existants.
+Départ : 12 articles conservés et 12 flashs existants.
 RSS Foot National / LIGUE_2 : 1 actualités récentes.
 RSS Foot National / NATIONAL : 1 actualités récentes.
 RSS Foot National / NATIONAL : 1 actualités récentes.
-RSS Foot National / LIGUE_1 : 5 actualités récentes.
 RSS RMC Sport / FRANCE : 30 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 2 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
@@ -13,24 +12,26 @@ RSS BBC Sport / INTERNATIONAL : 32 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / FEMININ : 8 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 6 actualités récentes.
-RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS Foot01 / FRANCE : 44 actualités récentes.
-RSS franceinfo / FRANCE : 7 actualités récentes.
 RSS Foot Amateur / NATIONAL : 5 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS franceinfo / FRANCE : 7 actualités récentes.
 RSS Foot Amateur / NATIONAL : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-187 titres collectés, 15 nouveaux liens, quota 2.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot National / LIGUE_1 : 5 actualités récentes.
+188 titres collectés, 15 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : RMC Sport - Kevin De Bruyne sur le départ de Naples, selon RMC Sport
-Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=12, sujet_deja_traite=1
-Publié : 1 brèves (total 12). Flash : 12.
+Brève ignorée (Foot Mercato) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève ignorée (BBC Sport) : ValueError - Résumé IA incomplet ou trop long : non publié
+Bilan : non_pertinent=1, rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=12
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Accueil VM : actualités inchangées.
 Pages : 12 brèves avec leur propre page, sitemap à jour.
 Agenda : 46 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 3 vidéos de buts gardées.
@@ -42,22 +43,22 @@ LaLiga : 15 vidéos lues, 4 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 8 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 11 vidéos de buts gardées.
 Vidéos publiées : 2.
-Fil express : gaming 70, actus 200, foot 65
-L'Est Républicain territoire-de-belfort : 11 titres
+Fil express : actus 200, foot 68, gaming 68
 macommune.info  : 25 titres
+L'Est Républicain haute-saone : 14 titres
+L'Est Républicain territoire-de-belfort : 11 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
 L'Est Républicain www.estrepublicain.fr : 3 titres
-L'Est Républicain haute-saone : 14 titres
-VM Belfort : 19 titres
+VM Belfort : 23 titres
 Auvergne-Rhône-Alpes : 77 titres
-Bourgogne-Franche-Comté : 86 titres
-Bretagne : 77 titres
-Centre-Val de Loire : 30 titres
-Corse : 24 titres
-Grand Est : 87 titres
+::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
+Bretagne : 76 titres
+Centre-Val de Loire : 29 titres
+Corse : 22 titres
+Grand Est : 88 titres
 Hauts-de-France : 78 titres
 Île-de-France : 79 titres
-Normandie : 36 titres
+Normandie : 35 titres
 Nouvelle-Aquitaine : 72 titres
 Occitanie : 88 titres
 Pays de la Loire : 92 titres
@@ -67,4 +68,4 @@ Outre-mer : 76 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 16 titres
 Foot National : 16 titres
-Foot amateur : ARA 9, BRE 2, COR 6, CVL 3, GES 7, NOR 4, OCC 1, PAC 2, PDL 1 — 35 titres
+Foot amateur : ARA 9, BRE 2, COR 6, CVL 3, GES 8, NOR 4, OCC 1, PAC 2, PDL 1 — 36 titres
