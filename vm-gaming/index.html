@@ -350,7 +350,7 @@ Les actus sont des résumés courts écrits avec l'aide d'une IA, avec un lien v
       var d=el('details','item'),s=el('summary'),meta=el('div','meta'),k=NOMS[a.championnat]?a.championnat:'GAMING';
       d.id='a-'+a.id;
       meta.appendChild(el('span','tag t-'+k,NOMS[k]));meta.appendChild(el('span',null,ago(a.publishedAt)));
-      s.appendChild(meta);s.appendChild(el('h3',null,a.titre));s.appendChild(el('span','more','Lire la suite ▾'));d.appendChild(s);
+      if(a.sources&&a.sources[0]&&a.sources[0].nom)meta.appendChild(el('span',null,a.sources[0].nom));s.appendChild(meta);s.appendChild(el('h3',null,a.titre));if(a.resume)s.appendChild(el('p','vm-archive-summary',a.resume));s.appendChild(el('span','more','Lire la suite ▾'));d.appendChild(s);
       var body=el('div','body');String(a.texte||'').split(/\n\s*\n/).forEach(function(p){if(p.trim())body.appendChild(el('p',null,p.trim()));});
       var src=(a.sources||[])[0],u=src&&safeUrl(src.url);
       if(u){var p=el('p','src','Source : '),l=el('a',null,src.nom||'article');l.href=u;l.target='_blank';l.rel='noopener noreferrer';p.appendChild(l);body.appendChild(p);}

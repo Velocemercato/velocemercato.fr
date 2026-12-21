@@ -112,6 +112,8 @@ mark{background:var(--gold-hi);color:#0b1533;border-radius:3px;padding:0 2px}
       var it=el('a','item');it.href='/a/'+safe(a.id)+'.html';
       it.appendChild(el('small',null,d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'})+' · '+(N[a.championnat]||'Foot')+' · '+(a.tag||a.categorie||'')));
       var b=el('b');highlight(b,a.titre||'',q);it.appendChild(b);
+      if(a.resume)it.appendChild(el('p','vm-archive-summary',a.resume));
+      if(a.sources&&a.sources[0]&&a.sources[0].nom)it.appendChild(el('small',null,'Source : '+a.sources[0].nom));
       root.appendChild(it);
     });
     $('more').hidden=list.length<=shown;

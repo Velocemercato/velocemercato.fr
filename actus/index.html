@@ -214,7 +214,7 @@ VM Actus du jour : des brèves courtes, neutres et sourcées, rédigées avec l'
   $('ed').textContent=h>=5&&h<11?'☀️ Édition du matin':h>=11&&h<17?'🕛 Édition du midi':'🌙 Édition du soir';
   function open(id){var a=all.find(function(x){return String(x.id)===id;});if(!a)return;
     $('mMeta').textContent=rub(a)[0]+' · '+when(a.publishedAt);$('mT').textContent=a.titre;
-    var b=$('mBody');b.textContent='';String(a.texte||'').split(/\n\s*\n/).forEach(function(p){if(p.trim())b.appendChild(el('p',null,p.trim()));});
+    var b=$('mBody');b.textContent='';if(a.resume)b.appendChild(el('p','vm-reading-summary',a.resume));String(a.texte||'').split(/\n\s*\n/).forEach(function(p){if(p.trim())b.appendChild(el('p',null,p.trim()));});
     var s=$('mSrc');s.textContent='Source : ';(a.sources||[]).forEach(function(x,i){if(i)s.appendChild(document.createTextNode(', '));if(x&&/^https:\/\//.test(x.url)){var l=el('a',null,x.nom||'article');l.href=x.url;l.target='_blank';l.rel='noopener nofollow';s.appendChild(l);}else s.appendChild(document.createTextNode((x&&x.nom)||''));});
     $('modal').hidden=false;try{history.replaceState(null,'','#a='+encodeURIComponent(a.id));}catch(e){}$('mClose').focus();}
   function close(){$('modal').hidden=true;try{history.replaceState(null,'',location.pathname);}catch(e){}}
@@ -222,7 +222,7 @@ VM Actus du jour : des brèves courtes, neutres et sourcées, rédigées avec l'
   $('mShare').onclick=function(){var d={title:$('mT').textContent+' – VM Actus du jour',url:location.href};if(navigator.share)navigator.share(d).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){alert('Lien copié !');});};
   function card(a,big){var r=rub(a);
     if(big){var u=el('button','une');u.type='button';u.appendChild(el('div','band','À la une · '+r[0]));var i=el('div','in');i.appendChild(el('p','meta',when(a.publishedAt)+' · selon '+((a.sources&&a.sources[0]&&a.sources[0].nom)||'')));i.appendChild(el('h2','une-t',a.titre));i.appendChild(el('p',null,a.resume||''));u.appendChild(i);u.onclick=function(){open(String(a.id));};return u;}
-    var c=el('button','card');c.type='button';c.style.setProperty('--c',r[1]);c.appendChild(el('span','meta',r[0]+' · '+when(a.publishedAt)));c.appendChild(el('b',null,a.titre));c.appendChild(el('span','r',a.resume||''));c.onclick=function(){open(String(a.id));};return c;}
+    var c=el('button','card');c.type='button';c.style.setProperty('--c',r[1]);c.appendChild(el('span','meta',r[0]+' · '+when(a.publishedAt)+(a.sources&&a.sources[0]&&a.sources[0].nom?' · '+a.sources[0].nom:'')));c.appendChild(el('b',null,a.titre));c.appendChild(el('span','r',a.resume||''));c.onclick=function(){open(String(a.id));};return c;}
   function draw(){var q=norm($('q').value.trim()),note='',title=cat?R[cat][0]:"Le fil de l'actu";
     var une=$('uneWrap');une.textContent='';var root=$('list');root.textContent='';
     // Rien n'est encore chargé : le fil et les filtres restent cachés (la presse en continu prend le relais)

@@ -107,6 +107,7 @@
       const strong = document.createElement('b'); strong.textContent = item.title;
       const small = document.createElement('small'); small.textContent = [depuis(item.date), item.source].filter(Boolean).join(' · ');
       txt.append(strong, small);
+      if (item.summary) { const summary = document.createElement('span'); summary.className = 'vm-card-summary'; summary.textContent = item.summary; txt.append(summary); }
       const chev = document.createElement('span'); chev.className = 'vm-card-chev'; chev.textContent = '›'; chev.setAttribute('aria-hidden', 'true');
       a.append(fig, txt, chev); li.append(a);
       return li;

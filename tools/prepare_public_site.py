@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 import json
-from html import escape
+from html import escape, unescape
 import sys
 import datetime as dt
 from decimal import Decimal
@@ -17,16 +17,19 @@ VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param
 
 
 class RemoveNavigation(HTMLParser):
-    def __init__(self, multisport=False):
+    def __init__(self, multisport=False, editorial=False):
         super().__init__(convert_charrefs=False)
         self.output = []
         self.depth = 0
         self.multisport = multisport
+        self.editorial = editorial
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         discard = bool(REMOVE_CLASSES.intersection(attrs.get('class', '').split()))
         discard = discard or attrs.get('aria-label') == 'Annonce VM MANGAS' or (self.multisport and tag == 'a' and attrs.get('data-sport') == 'foot')
+        if self.editorial:
+            discard = discard or bool({'vu-pub', 'vm-sponsor', 'vm-world-commercial', 'adsbygoogle'}.intersection(attrs.get('class', '').split())) or attrs.get('aria-label') in {'Emplacement partenaire', 'Contenu sponsorisé', 'Publicité'}
         if self.depth or discard:
             if tag not in VOID:
                 self.depth += 1
@@ -420,6 +423,37 @@ def _canonicaliser_sitemap(root):
     path.write_text(xml, encoding='utf-8')
 
 
+
+def _reading_description(text):
+    """Réutiliser le résumé éditorial publié, jamais un fait inventé."""
+    match = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', text, re.I)
+    return ' '.join(unescape(match[1]).split()) if match else ''
+
+
+def _reading_article(text):
+    if '<article' not in text or 'noindex' in text[:600]:
+        return text
+    if 'data-vm-reading="article"' not in text:
+        text = re.sub(r'<body\b', '<body data-vm-reading="article"', text, count=1)
+    if 'class="chapo"' in text or 'class="vm-reading-summary"' in text:
+        return text
+    summary = _reading_description(text)
+    if summary:
+        text = re.sub(r'(</h1>)', lambda m: m[1] + '<p class="vm-reading-summary"><strong>L’essentiel</strong> ' + escape(summary) + '</p>', text, count=1)
+    return text
+
+
+def _reading_archive(text, root):
+    def item(match):
+        path = root / 'a' / match[2]
+        if not path.is_file():
+            return match[0]
+        with path.open(encoding='utf-8') as stream:
+            summary = _reading_description(stream.read(20000))
+        return match[1] + ('<p class="vm-archive-summary">' + escape(summary) + '</p>' if summary else '') + match[3]
+    return re.sub(r'(<li><a href="/a/([A-Za-z0-9_-]+\.html)">.*?</a>\s*<small>.*?</small>)(</li>)', item, text)
+
+
 def prepare(root):
     _canonicaliser_sitemap(root)
     _prepare_scores_snapshot(root)
@@ -441,6 +475,13 @@ def prepare(root):
             if 'class="rel"' in text:
                 text, retires = nettoyer_articles_associes(text, articles)
                 liens_retires += retires
+        editorial = relative.parts[0] in {'a', 'foot', 'actus', 'vm-gaming', 'multisport', 'reportages', 'archives.html'}
+        if relative.parts[0] == 'a' and path.name != 'index.html':
+            text = _reading_article(text)
+        if path == root/'a/index.html':
+            text = _reading_archive(text, root)
+        if relative.parts[0] == 'reportages' and path.name != 'index.html':
+            text = _reading_article(text)
         if path == root/'index.html':
             text = _liens_publications_meta(root, text)
             # Garder les marqueurs du robot dans le dépôt. La une publique
@@ -451,8 +492,8 @@ def prepare(root):
                 text = text.replace('id="actualites-du-jour"', 'id="feed-title"', 1)
                 text = text.replace('href="/#feed-title"', 'href="/foot/#feed-title"', 1)
         if path == root/'foot/index.html':
-            articles = json.loads((root/'articles.json').read_text(encoding='utf-8'))
-            rows = sorted((a for a in articles if isinstance(a, dict) and a.get('titre') and a.get('id')),
+            foot_articles = json.loads((root/'articles.json').read_text(encoding='utf-8'))
+            rows = sorted((a for a in foot_articles if isinstance(a, dict) and a.get('titre') and a.get('id')),
                           key=lambda a: str(a.get('publishedAt', '')), reverse=True)[:4]
             items = []
             for article in rows:
@@ -464,12 +505,13 @@ def prepare(root):
             snapshot = '<section id="actualites-du-jour" aria-label="Dernières actualités football sourcées"><h3>Les dernières actualités foot</h3><ul>'+''.join(items)+'</ul><a href="#feed-title">Voir toutes les actualités mises à jour</a></section>'
             text = re.sub(r'(<!-- VM_ACTUS_VISIBLES_START -->)(?s:.*?)(<!-- VM_ACTUS_VISIBLES_END -->)',
                           lambda match: match[1]+snapshot+match[2], text, count=1)
-        parser = RemoveNavigation('multisport' in path.relative_to(root).parts)
+        parser = RemoveNavigation('multisport' in path.relative_to(root).parts, editorial)
         parser.feed(text)
         if parser.depth:
             raise ValueError(f'Bloc de navigation non fermé dans {path.relative_to(root)}')
         text = ''.join(parser.output)
-        css = '<link rel="stylesheet" href="/assets/vm-lecture.css?v=20261111b">'
+        css = '<link rel="stylesheet" href="/assets/vm-lecture.css?v=20261221-reading">'
+        text = re.sub(r'/assets/vm-lecture\.css(?:\?[^"\']*)?', '/assets/vm-lecture.css?v=20261221-reading', text)
         if '/assets/vm-lecture.css' not in text:
             text = text.replace('</head>', css + '\n</head>', 1)
         if 'multisport/univers.js' in text or 'assets/accueil-rubriques.js' in text:
