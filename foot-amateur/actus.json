@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T18:42:40Z",
+  "maj": "2026-12-21T19:02:56Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -26,7 +26,15 @@
       "d": "2026-12-21T18:33:09Z"
     },
     {
-      "l": "CVL",
+      "l": "PAC",
+      "n": "COUPE",
+      "t": "Coupe de France : le tirage complet des 16es de finale",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3JBc3lDbVZIQnFFT2hVVjl6MGRzR256cUdyWEhGUXZaOTJmSEdSUWpvVVljeWFoLXk2U1lLOTY3VndqZkwzSEszYWhtcGlSak5RMVdKRHZQSXZNQTJvazdtdnVTUXlDZ2RGR1ZjV01IRUdIanZOUkhXZHY2Yml1cnNWT0M5ZXVLTnAzTzJsRHpCNWVWa2IxSUNCRTREb0VFR2RtYzZCR0ZTbjctcjQwX2k3anZhZ2N0RGc?oc=5",
+      "s": "Foot Mercato",
+      "d": "2026-12-21T18:32:02Z"
+    },
+    {
+      "l": "BRE",
       "n": "COUPE",
       "t": "On connaît la date et l’heure du match de Coupe de France de Saint-Pryvé/Saint-Hilaire contre Sochaux",
       "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZHZyeElXMk1VYVh0RkFNemhnOHNkZDZJNzdPUzd1aDc1Y0xxMVRPa1ZJU2FMV2pib2FYWFBsaUhaTzdBMEY4YVBMMWZSTjNFSG9LNXRWZUhjUnBiNWQ1SVZJTEREQWEzTHlqTS0zem1tZlN5X003MGU0VUVJbUhIVU0tdjM0ME9kNG9xUmlQM0lFSWppU3liT2duclp0VmFILUgxWGh5VEdRaC0xUDRWMXM4eTRkaUpFdGdoUW9JYks3ckZxQ3dxQUFCdW9UcnhDeHI4ZlhTRWVleGlhaGhiQ3M0UXlkTUxzU0RaMUtlbw?oc=5",
@@ -272,14 +280,6 @@
       "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUDJPdWlJczc3S2E3UUdZNjQ3TmlKX1N4dFAxQ3FLQ1BRNGo3M0xDc0FnMTZXNG91eDFUTnpzZlQwODBJYVFhRkNtTTFkd0dXNkp5Ty1fVkpjVDkwN3BSME1tSXJURngySnM1SV9xb29MNEZDLXFUcGtBampBUllsNkx4TVZJSXRQSEctUlhiWTN2dkh6aUNEUjlJVkctV19LZDI1dzROMkFvQmo4ZkVMamVZQm45UzZPLTRuTlA4VVFjTTVrQjlIRWREQW9xandaN3NKYXk1cU9JX2NqVGxuUGs5MkdhRGd1clNGMmp1c2V4RFlSbU0tT3dVNnN1Vmd2U25LNS00SFB2d3VZdjFIWC1QdjljVmFvRjA0bnFTZWItSk9RZnFnaGFxMmktMEVhOTI5eW5pd0pOY0VNM2tKaW16UDk?oc=5",
       "s": "Ouest-France",
       "d": "2026-12-21T15:03:10Z"
-    },
-    {
-      "l": "PAC",
-      "n": "COUPE",
-      "t": "Coupe de France : le tirage complet des 16es de finale",
-      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3JBc3lDbVZIQnFFT2hVVjl6MGRzR256cUdyWEhGUXZaOTJmSEdSUWpvVVljeWFoLXk2U1lLOTY3VndqZkwzSEszYWhtcGlSak5RMVdKRHZQSXZNQTJvazdtdnVTUXlDZ2RGR1ZjV01IRUdIanZOUkhXZHY2Yml1cnNWT0M5ZXVLTnAzTzJsRHpCNWVWa2IxSUNCRTREb0VFR2RtYzZCR0ZTbjctcjQwX2k3anZhZ2N0RGc?oc=5",
-      "s": "Foot Mercato",
-      "d": "2026-12-21T14:46:02Z"
     },
     {
       "l": "COR",
@@ -664,14 +664,6 @@
       "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcVNpQk9GXzZaVGhLa2o2VEVZbFNoOHVBSnV2RGpQYnItVVZUc3VfT21RN0NwLV80dU9uMFVWTWZLWnJab1ZFVFpJMFlxVTZNdUhpdlY0RFMyUzI4ekZpQVh6enlnZlZxSDk3eldaQWNLZDZyQy1SbDNpNzlDcERib0Jza0FZQXpTTFZlVVdHRkVJU3B4amFwbDVFWGRCNjVIbk1fMUlFbnd3dzcyaWE5VV8xcnpyWkxiU0hoZDJRQWFRUWNIaWRiZTFXaEVIaHhBRUwxZWh5SmhZU01IWTlrNWZaYV9tLTRodUZpWGtpSDM3WDhndjltZGdDNUpVTm04bksyaENyMUhSWEdGV0YzZF90LUF5V1VmQmhYSzVB?oc=5",
       "s": "maville.com",
       "d": "2026-12-21T06:31:00Z"
-    },
-    {
-      "l": "GES",
-      "n": "COUPE",
-      "t": "32e de finale : Olympique Lyonnais vs AS Nancy-Lorraine en replay - Coupe de France de football",
-      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM2xUNFFHeGJsTXNIbkVmVzN0YVNRZktheEF0dWpKMHlhLV9SdFhpdDRKRTJibWl4NVllNm5nMFlUeDZ2eWJJZlJnVmRoYUIydnhjdS1XN3g2eWo0U2Q5SHJiRlBCbXdnREIzNEZVc0hLN01fZG5zNmhCQ0lZMEpON3haWmJtbUxYd2l4WXRwUVpJOTluaThyaU5mdll6MFlpSl9xSkdFbVNTbC1EaTJuc2VSNDFJYzc0TWIydS1vSVNxZ2NLb0VZS0pVRWxBdms?oc=5",
-      "s": "France TV",
-      "d": "2026-12-21T06:20:50Z"
     },
     {
       "l": "CVL",
