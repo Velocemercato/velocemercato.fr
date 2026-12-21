@@ -456,6 +456,19 @@
    ]
   },
   {
+   "id": 560694,
+   "date": "2026-12-20T14:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Everton",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
    "id": 560693,
    "date": "2026-12-20T14:00:00Z",
    "comp": "Premier League",
@@ -482,16 +495,16 @@
    ]
   },
   {
-   "id": 560694,
+   "id": 558488,
    "date": "2026-12-20T14:00:00Z",
-   "comp": "Premier League",
+   "comp": "Serie A",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Everton",
+   "dom": "Venezia FC",
+   "ext": "Monza",
    "statut": "FINISHED",
    "score": [
-    2,
-    1
+    1,
+    2
    ]
   },
   {
@@ -505,19 +518,6 @@
    "score": [
     1,
     0
-   ]
-  },
-  {
-   "id": 558488,
-   "date": "2026-12-20T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Venezia FC",
-   "ext": "Monza",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    2
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 564790,
-   "date": "2026-12-20T17:30:00Z",
-   "comp": "Liga",
-   "sport": "foot",
-   "dom": "Alavés",
-   "ext": "Elche",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
    "id": 564789,
    "date": "2026-12-20T17:30:00Z",
    "comp": "Liga",
@@ -608,6 +595,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    0
+   ]
+  },
+  {
+   "id": 564790,
+   "date": "2026-12-20T17:30:00Z",
+   "comp": "Liga",
+   "sport": "foot",
+   "dom": "Alavés",
+   "ext": "Elche",
+   "statut": "FINISHED",
+   "score": [
+    2,
     0
    ]
   },
@@ -813,10 +813,10 @@
    "sport": "nfl",
    "dom": "Cardinals",
    "ext": "Jets",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    7,
-    27
+    14,
+    35
    ]
   },
   {
@@ -826,10 +826,10 @@
    "sport": "nfl",
    "dom": "Raiders",
    "ext": "Broncos",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    27,
-    24
+    30,
+    31
    ]
   },
   {
@@ -839,10 +839,10 @@
    "sport": "nfl",
    "dom": "Rams",
    "ext": "Cowboys",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    23,
-    13
+    30,
+    23
    ]
   },
   {
@@ -852,9 +852,9 @@
    "sport": "hockey",
    "dom": "Red Wings",
    "ext": "Lightning",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    1,
+    4,
     1
    ]
   },
@@ -865,10 +865,10 @@
    "sport": "hockey",
    "dom": "Jets",
    "ext": "Stars",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    3
+    3,
+    5
    ]
   },
   {
@@ -878,10 +878,10 @@
    "sport": "basket",
    "dom": "Cavaliers",
    "ext": "Jazz",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    17,
-    25
+    119,
+    115
    ]
   },
   {
@@ -891,10 +891,10 @@
    "sport": "basket",
    "dom": "Heat",
    "ext": "Kings",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    36,
-    21
+    119,
+    107
    ]
   },
   {
@@ -904,10 +904,10 @@
    "sport": "hockey",
    "dom": "Sabres",
    "ext": "Kings",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    1,
-    1
+    5,
+    2
    ]
   },
   {
@@ -917,10 +917,10 @@
    "sport": "basket",
    "dom": "Hawks",
    "ext": "Thunder",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    81,
+    89
    ]
   },
   {
@@ -930,10 +930,10 @@
    "sport": "basket",
    "dom": "Pelicans",
    "ext": "Spurs",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    60,
+    77
    ]
   },
   {
@@ -943,10 +943,10 @@
    "sport": "hockey",
    "dom": "Devils",
    "ext": "Predators",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    2,
+    1
    ]
   },
   {
@@ -956,10 +956,10 @@
    "sport": "hockey",
    "dom": "Islanders",
    "ext": "Rangers",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    2,
+    2
    ]
   },
   {
@@ -969,10 +969,10 @@
    "sport": "hockey",
    "dom": "Oilers",
    "ext": "Ducks",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -982,10 +982,10 @@
    "sport": "basket",
    "dom": "Celtics",
    "ext": "Pistons",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    39,
+    42
    ]
   },
   {
@@ -995,10 +995,10 @@
    "sport": "basket",
    "dom": "Bucks",
    "ext": "Warriors",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    37,
+    36
    ]
   },
   {
@@ -1008,10 +1008,10 @@
    "sport": "hockey",
    "dom": "Avalanche",
    "ext": "Kraken",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -1021,10 +1021,10 @@
    "sport": "nfl",
    "dom": "Vikings",
    "ext": "Lions",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    7,
+    3
    ]
   },
   {
@@ -1470,6 +1470,6 @@
    ]
   }
  ],
- "maj": "2026-12-20T23:35:11Z",
- "verifie": "2026-12-20T23:35:11Z"
+ "maj": "2026-12-21T01:50:10Z",
+ "verifie": "2026-12-21T01:50:10Z"
 }
