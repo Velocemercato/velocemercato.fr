@@ -1,50 +1,80 @@
 {
- "id": "2026-12-21-16",
- "date": "2026-12-21T16:53:03+01:00",
+ "id": "2026-12-22-15",
+ "date": "2026-12-22T15:25:55+01:00",
  "questions": [
   {
-   "q": "Combien de buts Nicolas Jackson a-t-il inscrits avec Aston Villa lors de la victoire 6-0 face à Coventry City ?",
+   "q": "Selon Foot Mercato, combien le RB Leipzig serait-il prêt à débourser pour recruter Ryan Augusto ?",
    "choix": [
-    "Deux",
-    "Trois",
-    "Quatre",
-    "Un"
+    "environ 15 millions d'euros",
+    "environ 5 millions d'euros",
+    "environ 30 millions d'euros",
+    "environ 50 millions d'euros"
    ],
-   "bonne": 1,
-   "explication": "Selon Foot Mercato, Nicolas Jackson a inscrit un triplé lors de la victoire d'Aston Villa face à Coventry City (6-0).",
+   "bonne": 0,
+   "explication": "La brève indique que Leipzig serait prêt à débourser environ 15 millions d'euros pour recruter le joueur.",
    "source": {
-    "titre": "Aston Villa : Nicolas Jackson, triplé et revanche sur Chelsea",
-    "id": "rss-v2-9f8636c51635c12c570930"
+    "titre": "Ryan Augusto : Leipzig prend une longueur d'avance sur le Barça",
+    "id": "rss-v2-9b161571c1ae3fb03f9a09"
    }
   },
   {
-   "q": "Quel est le score de la rencontre entre Burton Albion et Blackpool en League One ?",
+   "q": "Quel est le montant de la clause libératoire de Roberto Fernandez selon Foot Mercato ?",
    "choix": [
-    "2-0",
-    "1-0",
-    "0-0",
-    "3-1"
+    "entre 30 et 35 M€",
+    "entre 10 et 15 M€",
+    "entre 50 et 60 M€",
+    "entre 5 et 8 M€"
    ],
-   "bonne": 1,
-   "explication": "Selon BBC Sport, Burton Albion s'est imposé 1-0 à Blackpool grâce à un but de Kyran Lofthouse.",
+   "bonne": 0,
+   "explication": "Foot Mercato estime la clause libératoire de l'Espagnol entre 30 et 35 M€.",
    "source": {
-    "titre": "Burton s'impose à Blackpool (1-0) grâce à un but de Kyran Lofthouse",
-    "id": "rss-v2-076dadcd91258f2df1c332"
+    "titre": "Manchester United : Roberto Fernandez, cible des Red Devils, reste à l'Espanyol pour l'instant",
+    "id": "rss-v2-6a0f88f3285871fb74a341"
    }
   },
   {
-   "q": "Combien de buts Kylian Mbappé a-t-il inscrits en Liga cette saison ?",
+   "q": "Selon Foot01, combien la Juventus aurait-elle proposé pour Pierre-Emile Hojbjerg ?",
    "choix": [
-    "8",
-    "15",
-    "17",
-    "24"
+    "2 M€",
+    "10 M€",
+    "20 M€",
+    "5 M€"
    ],
-   "bonne": 2,
-   "explication": "Selon Foot Mercato, Mbappé compte 17 buts en Liga cette saison, dont 8 en Ligue des Champions.",
+   "bonne": 0,
+   "explication": "Foot01 indique que la Juventus aurait formulé une offre de 2 M€, correspondant à la clause du contrat du Danois.",
    "source": {
-    "titre": "Mbappé buteur à La Corogne, mais la presse espagnole attend plus de lui",
-    "id": "rss-v2-40997a81d277f4fe5fbd67"
+    "titre": "OM : la Juventus aurait formulé une offre de 2 M€ pour Hojbjerg",
+    "id": "rss-v2-b56fd280fc226f13b2bb4b"
+   }
+  },
+  {
+   "q": "Quel club a été désigné comme le plus sous-performant de Ligue 2 selon Opta, avec 17 points pour 25,1 xPts ?",
+   "choix": [
+    "Nantes",
+    "Laval",
+    "Montpellier",
+    "Reims"
+   ],
+   "bonne": 0,
+   "explication": "Selon Opta, Nantes cumule 25,1 xPts pour 17 points réels, soit l'une des plus fortes sous-performances.",
+   "source": {
+    "titre": "Opta : Nantes, roi de la sous-performance en Ligue 2, l'OM surperforme en Ligue 1",
+    "id": "rss-v2-e91480d4b4716ad1b7b58c"
+   }
+  },
+  {
+   "q": "Quelle peine de prison a été requise contre les soignants dans le procès de la mort de Maradona ?",
+   "choix": [
+    "de quatre à douze ans",
+    "de un à trois ans",
+    "de vingt à trente ans",
+    "de deux à quatre ans"
+   ],
+   "bonne": 0,
+   "explication": "Selon RMC Sport, des peines de quatre à douze ans de prison ont été requises contre les soignants.",
+   "source": {
+    "titre": "Mort de Maradona : le verdict du procès des soignants attendu en Argentine",
+    "id": "rss-v2-1666f9e83c6bc602f48eed"
    }
   }
  ]
