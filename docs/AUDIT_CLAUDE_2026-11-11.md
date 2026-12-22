@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-22T13:04:16.363351+01:00.
+État mesuré le 2026-12-22T14:56:07.761465+01:00.
 
 ## Périmètre et limites
 
-3601 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3890 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+3611 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 3903 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -14,7 +14,7 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 
 ## Résultats
 
-- Liens confirmés introuvables en HTTP, 16.
+- Liens confirmés introuvables en HTTP, 17.
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 60. Certaines sont gérées par JavaScript.
 - Articles à relire pour leur classement, 0.
@@ -40,6 +40,7 @@ Le fichier JSON associé contient toutes les références, pages et lignes. Les 
 - https://www.arte.tv/fr/videos/130279-000-A/manga-tout-un-art/ — HTTP 404 — index.html ligne 1286
 - https://www.bbc.co.uk/sounds/play/p0phk7vv?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-9867cda669795253a23231.html ligne 91
 - https://www.bbc.co.uk/sounds/play/p0pm5xwv?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-52863dbec13741a99e5b15.html ligne 92
+- https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss — HTTP 404 — a/rss-v2-cc02eb2e7c36bd4f6ebd6b.html ligne 95
 
 ## Articles à relire
 
