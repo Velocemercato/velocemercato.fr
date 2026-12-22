@@ -1,32 +1,32 @@
-Passage du 2026-12-22 00:40 UTC (workflow_dispatch)
+Passage du 2026-12-22 01:00 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 48 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 48 articles conservés et 45 flashs existants.
-RSS Foot National / LIGUE_1 : 5 actualités récentes.
+RSS Foot National / LIGUE_2 : 4 actualités récentes.
 RSS Foot National / NATIONAL : 3 actualités récentes.
+RSS Foot National / NATIONAL : 4 actualités récentes.
 RSS RMC Sport / FRANCE : 29 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 4 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS Foot Mercato / INTERNATIONAL : 44 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 44 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 4 actualités récentes.
+RSS Foot Mercato / INTERNATIONAL : 44 actualités récentes.
 RSS Foot Amateur / NATIONAL : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 7 actualités récentes.
-RSS RMC Sport / BLEUS : 1 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 4 actualités récentes.
+RSS Foot01 / FRANCE : 44 actualités récentes.
 RSS BBC Sport / FEMININ : 9 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 7 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS franceinfo / FRANCE : 12 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / NATIONAL : 4 actualités récentes.
-RSS Foot National / LIGUE_2 : 4 actualités récentes.
-RSS Foot01 / FRANCE : 44 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-214 titres collectés, 23 nouveaux liens, quota 2.
+RSS Foot National / LIGUE_1 : 5 actualités récentes.
+214 titres collectés, 22 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : source_inaccessible_ou_trop_courte=19, sujet_deja_traite=4
+Bilan : source_inaccessible_ou_trop_courte=19, sujet_deja_traite=3
 Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités inchangées.
@@ -43,8 +43,8 @@ Bundesliga : 15 vidéos lues, 10 vidéos de buts gardées.
 Vidéos publiées : 8.
 Fil express : actus 200, foot 200, gaming 120
 macommune.info  : 25 titres
-L'Est Républicain territoire-de-belfort : 10 titres
 L'Est Républicain haute-saone : 14 titres
+L'Est Républicain territoire-de-belfort : 10 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
 VM Belfort : 46 titres
@@ -56,14 +56,14 @@ Corse : 14 titres
 Grand Est : 91 titres
 Hauts-de-France : 73 titres
 Île-de-France : 79 titres
-Normandie : 24 titres
-::warning::Nouvelle-Aquitaine : flux muet (HTTPError)
+::warning::Normandie : flux muet (HTTPError)
+Nouvelle-Aquitaine : 71 titres
 Occitanie : 88 titres
-Pays de la Loire : 92 titres
+::warning::Pays de la Loire : flux muet (HTTPError)
 Provence-Alpes-Côte d'Azur : 88 titres
 Outre-mer : 76 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/feed/) : flux muet (ParseError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 13 titres
 Foot National : 16 titres
-Foot amateur : ARA 24, BFC 1, BRE 6, COR 6, CVL 21, FR 1, GES 11, NOR 19, OCC 7, PAC 10, PDL 3 — 109 titres
+Foot amateur : ARA 26, BRE 7, COR 6, CVL 24, FR 1, GES 11, OCC 8, PAC 11 — 94 titres
