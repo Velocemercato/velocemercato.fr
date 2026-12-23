@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-22T22:57+01:00.
+État établi le 2026-12-23T12:50+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 168 |
-| Véloce Mercato · instagram | 106 |
+| Véloce Mercato · facebook | 169 |
+| Véloce Mercato · instagram | 107 |
 | VM Actus et Pronos · facebook | 140 |
-| VM Univers · facebook | 81 |
+| VM Univers · facebook | 83 |
 | VM Univers · instagram | 27 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3635.
-- URL interrogées : 3945.
+- Pages HTML examinées : 3666.
+- URL interrogées : 3955.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1390.
+- Liens protégés/non vérifiables automatiquement : 1618.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -249,6 +249,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — OM : De Zerbi évoque des tensions entre Longoria et Benatia pendant son passage — https://www.facebook.com/122106465861520366/posts/122112976425520366
 - meta/facebook — Océane Dodin - Mina Hodzic EN DIRECT 03/12/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122115604005520366
 - meta/facebook — Ohtani, joueur vedette de la MLB, revient sur sa saison décevante - NHKニュース — https://www.facebook.com/122106465861520366/posts/122114117247520366
+- meta/facebook — PSG : Anis Hadj Moussa, plan B possible derrière Antonio Nusa — https://www.facebook.com/122106465861520366/posts/122119206771520366
 - meta/facebook — PSG : Dominique Sévérac suggère un prêt de six mois de Bradley Barcola — https://www.facebook.com/122106465861520366/posts/122114757321520366
 - meta/facebook — PSG : Rothen salue le sacre mais tire la sonnette d'alarme — https://www.facebook.com/122106465861520366/posts/122118165849520366
 - meta/facebook — PSG : pas de recrue inutile cet hiver, Rabiot décisif avec l'AC Milan — https://www.facebook.com/122106465861520366/posts/122115185913520366
@@ -257,7 +258,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Pedro Acosta – « Il avait déjà assez sur la moto pour atteindre le prochain virage. » - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113065759520366
 - meta/facebook — Penalty contre Chelsea : la décision de l'arbitre Michael Oliver expliquée — https://www.facebook.com/122106465861520366/posts/122113049685520366
 - meta/facebook — Premier League : Chelsea s'effondre face à Leeds, Tottenham s'impose — https://www.facebook.com/122106465861520366/posts/122113030557520366
-- meta/facebook — Premier League : La légende du football américain Tom Brady devient actionnaire de Chelsea - DHnet — https://www.facebook.com/122106465861520366/posts/122112946821520366
 - meta/facebook — Pro D2 : Alban Placines (Biarritz) mettra un terme à sa carrière à l’issue de la saison - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119043505520366
 - meta/facebook — Pro D2 – Béziers : Gurthrö Steenkamp poussé vers la sortie par les joueurs ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122116947303520366
 - meta/facebook — Pro D2. Dix défaites et un vestiaire à reconstruire : les coulisses du réveil de Nevers - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122112955857520366
@@ -281,6 +281,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.facebook.com/122106465861520366/posts/122113074531520366
 - meta/facebook — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.facebook.com/122106465861520366/posts/122115154605520366
 - meta/facebook — Ski alpin : Antoine Azzolin, « Je suis sur mon petit nuage » - ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122117535285520366
+- meta/facebook — Sochaux négocierait un improbable retour de Cédric Bakambu — https://www.facebook.com/122106465861520366/posts/122119170903520366
 - meta/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/122106465861520366/posts/122115282339520366
 - meta/facebook — Stade Français : les nouvelles ne sont pas rassurantes pour Tanginoa Halaifonua - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118703899520366
 - meta/facebook — Stade Toulousain : Marc-Élie Kouassi prolonge jusqu’en 2030 - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122118378657520366
@@ -326,6 +327,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Dijon lance Footix+, un abonnement mensuel sans engagement pour ses matchs à domicile — https://www.instagram.com/p/DgvSDzuGIC8/
 - meta/instagram — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.instagram.com/p/DgBE4EkF6-V/
 - meta/instagram — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.instagram.com/p/DgAfGgWjbKQ/
+- meta/instagram — F1 : Hamilton dans la peau de l’arroseur arrosé à cause du GP du Rwanda ? Un gros souci pourrait se poser pour le pilote - Sports Auto Moto — https://www.instagram.com/p/DhSePBWjRaP/
 - meta/instagram — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.instagram.com/p/Dgr2WZgoaXa/
 - meta/instagram — Formule 1 : un nouveau circuit en Europe bientôt au calendrier ? Un pays se porte candidat ! - Sports Auto Moto — https://www.instagram.com/p/DhQwZAPF_jF/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.instagram.com/p/DgAiitEF7ts/
@@ -484,9 +486,9 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Ligue 3 : La Roche-sur-Yon prend le large, Versailles grimpe sur le podium — https://www.facebook.com/1757379583055094/posts/1783129243813461
 - meta_pronos/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/1757379583055094/posts/1783363037123415
 - meta_pronos/facebook — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.facebook.com/1757379583055094/posts/1783164240476628
+- meta_pronos/facebook — Livret A : les dépôts restent négatifs en novembre, selon la Caisse des dépôts — https://www.facebook.com/1757379583055094/posts/1821494073310311
 - meta_pronos/facebook — Lorient-Lille : Alexsandro jette le crampon d'Isaak Touré, carton jaune insolite — https://www.facebook.com/1757379583055094/posts/1810193337773718
 - meta_pronos/facebook — Losc : Ethan Mbappé de retour dans le groupe, Ancelotti lui garde sa confiance — https://www.facebook.com/1757379583055094/posts/1816251953834523
-- meta_pronos/facebook — Lyon : les commerçants de Bellecour inquiets du retour des manifestations en centre-ville — https://www.facebook.com/1757379583055094/posts/1782773550515697
 - meta_pronos/facebook — L’Angleterre surclasse les All Blacks et met la pression sur le XV de France - Quinze Mondial — https://www.facebook.com/1757379583055094/posts/1783279577131761
 - meta_pronos/facebook — Malaisie : hausse de la haine en ligne visant les Rohingyas et expulsions de Birmans — https://www.facebook.com/1757379583055094/posts/1785149140278138
 - meta_pronos/facebook — Marathon de Paris : la nouvelle directrice détaille ses projets pour la 50e édition — https://www.facebook.com/1757379583055094/posts/1797250732401312
@@ -568,6 +570,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — En Corée du Sud, le quotidien des habitants attire de plus en plus de touristes — https://www.facebook.com/122098313661535169/posts/122120168013535169
 - meta_univers/facebook — En Turquie, des milliers de personnes manifestent à Ankara contre la pauvreté et pour la démocratie — https://www.facebook.com/122098313661535169/posts/122119056855535169
 - meta_univers/facebook — Explosion du port de Beyrouth : l'ancien commandant de l'armée libanaise arrêté — https://www.facebook.com/122098313661535169/posts/122121043143535169
+- meta_univers/facebook — F1 : Hamilton dans la peau de l’arroseur arrosé à cause du GP du Rwanda ? Un gros souci pourrait se poser pour le pilote - Sports Auto Moto — https://www.facebook.com/122098313661535169/posts/122121498369535169
 - meta_univers/facebook — F1 au Rwanda : un Grand Prix signé pour dix ans · SNA - Sport News Africa — https://www.facebook.com/122098313661535169/posts/122120792523535169
 - meta_univers/facebook — Ferrari reconnaît une erreur sur la couleur de sa Luce électrique — https://www.facebook.com/122098313661535169/posts/122118218895535169
 - meta_univers/facebook — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.facebook.com/122098313661535169/posts/122117950047535169
@@ -586,6 +589,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Ligue 3 : le programme et les enjeux de la 15e journée — https://www.facebook.com/122098313661535169/posts/122118156651535169
 - meta_univers/facebook — Manchester United en crise : 19e de Premier League après 13 journées — https://www.facebook.com/122098313661535169/posts/122117085363535169
 - meta_univers/facebook — Mega Man Legends : un possible retour se dessine chez Capcom selon Gamekult — https://www.facebook.com/122098313661535169/posts/122121258411535169
+- meta_univers/facebook — Mortal Shell 2 dépasse le million de ventes selon son studio — https://www.facebook.com/122098313661535169/posts/122121458355535169
 - meta_univers/facebook — MotoGP : Bezzecchi remporte la course sprint à Valence, la moto de Marquez en feu - Yahoo Actualités — https://www.facebook.com/122098313661535169/posts/122115165999535169
 - meta_univers/facebook — Mémoire cash : Unreal Tournament face à Quake III Arena à la fin de 1999 — https://www.facebook.com/122098313661535169/posts/122116530159535169
 - meta_univers/facebook — NFL Christmas Games : trois revanches de playoffs, onze points d’écart - DAZN — https://www.facebook.com/122098313661535169/posts/122121332121535169
