@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T12:22:02Z",
+  "maj": "2026-12-23T13:02:07Z",
   "regions": {
     "ARA": "Auvergne-Rhône-Alpes",
     "BFC": "Bourgogne-Franche-Comté",
@@ -18,20 +18,20 @@
   },
   "titres": [
     {
+      "l": "ARA",
+      "n": "COUPE",
+      "t": "Coupe de France : le Red Star débouté, c’est bien Clermont qui affrontera Le Mans en 16e de finale",
+      "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNd1A5X3d3UVg5ZmR4b0s5eG1NbnFKWHBQdHhQZmxjTHktUnlVR3hXdGQ3Q0FhMF9WT3RJaTFpX2FNQjM2YUtqX0thTU1sTGJFc2JKVmVTSEpfNnI2RWNVOEhVdmZ1WHlMMlNsWFFPNHRDaGxjbE9XNXd5MWNtUXYyempHY2JETkIxZXEyNjFJWHpjaEZxanlJOGhFOTMyN3F0V184di1sLUxUY0pSVHNXZGZEdW4zZHNzS2drR2VZa19vd2lMOWljeVdfTTFYbXhNU01fRExVVlNjNGxnc3IxNzhIQ1dnenFvTlVSWlFqSjRsemxJc051d0hSOU5rbmx0X0pfcDdyNG42UQ?oc=5",
+      "s": "Le Parisien",
+      "d": "2026-12-23T12:59:24Z"
+    },
+    {
       "l": "BRE",
       "n": "AMATEUR",
       "t": "Les affiches des 32es de finale de la Coupe de Bretagne sont connues",
       "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0p4UU0xRTkxWm1aWnJfc0x3RW5OaV9GWGVLb19fblllU2c3ZzJCY19keXA2Y3hTNG9VRGVqUDRkMGY3anNYS3lYU2hVcTA1LVdsdi1Xcnc0VTQtVzNocmE4ejVBVTBkM3plX09jRGloWU5OcENYR0RSbmdXWXVoNG1la0ZwOEMtQlFiZnA1dlBndGNkM3h0VElfVktNbC1hY0NsSERDVktHNHU2dHpLYVBXQ2lRUkxpQ0xBckdILXJTMzQ?oc=5",
       "s": "Foot Amateur Bretagne",
       "d": "2026-12-23T12:13:41Z"
-    },
-    {
-      "l": "NOR",
-      "n": "AMATEUR",
-      "t": "Football. Idrissa Dia, grande promesse du SM Caen, signe professionnel à 17 ans",
-      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGJjWmJHdGZSUUl3eWl0WHNTOFp2Yi1YRkhIU1JnTS13NnJ2ODNLNzgyanFUS0xRcVhnVEFSWG9ELWxFbHFLUnhwZnNlM1ZGb0hUZjVhU0NWLXdoRnUwaHVqVXRRclZOWFJfaGhuUkRObjhmbUtGRHJoT2lpQUZVQnh4MG9uSENpNTVzYnVGQjE2SVpqWUJYb1JUR3RJaGtTd3hvUGk0Tlgtb3pzNUxYLTBlS21xT1RCSnc3eWVPOEc?oc=5",
-      "s": "tendanceouest.com",
-      "d": "2026-12-23T11:20:00Z"
     },
     {
       "l": "COR",
@@ -50,14 +50,6 @@
       "d": "2026-12-23T10:39:00Z"
     },
     {
-      "l": "CVL",
-      "n": "AMATEUR",
-      "t": "Arbitrage : Deux occitans en 8es de finale",
-      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JOFB4TW9vMmYzcFlBQlA5SlNFU0hpLXRiTXFuSlVURWVsSHdaNWtzM1BVbG4wY2F2SVk1bDh1aFd5QWtjWTFScW1vR0V6aXdtU0FvdjVjUzJiTWdqcmxvM2JhNFRUU3NOM1BLRXhDRDV1bnE5ZkpUVVBKQ3Y4Zw?oc=5",
-      "s": "LIGUE DE FOOTBALL D'OCCITANIE",
-      "d": "2026-12-23T09:46:35Z"
-    },
-    {
       "l": "BRE",
       "n": "REGIONAL",
       "t": "Football. Les Cracks de R1 en Bretagne (groupe A) : « Omniprésent », malgré la défaite Pierre Larnicol grimpe à la deuxième place",
@@ -74,7 +66,7 @@
       "d": "2026-12-23T09:06:46Z"
     },
     {
-      "l": "CVL",
+      "l": "COR",
       "n": "AMATEUR",
       "t": "Football : à VA, sous Sport Republic, des intérimaires cuisinés à toutes les sauces",
       "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0xrdnloNjh5c0hrb25EbUszS292cThsdVBoRDBBV1NBN2Vqd0pkY3Q4ZmtyeHlMMFF5SV9rc0d4ZGdGM3VKYUtNN3RHRW9VVFhPSHNNQkJvSDBJNW9sUXlJcmlFNUtkWUM0UFU3UkVXeDRaMUsyMDVPQWZneTBRaEpjZ2cxYjV1ZEdQYkJTajZ6TldWbWx3RW1iQUx0RWczeGpqdVVwNThXaHY3TlNHMjJEaVpNQXZ6X0pFNGtnOTFQVmNWZllGMnB3?oc=5",
@@ -98,52 +90,20 @@
       "d": "2026-12-23T08:31:00Z"
     },
     {
-      "l": "NOR",
-      "n": "AMATEUR",
-      "t": "Stade vide : quand le football cherche son douzième homme",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEZHQjFaN2htejhpcldpZHVjbUE5VDBGTnkwck5sWnE5Y1d1Qlo4YTVuN3VMTjhDUUZDYlJiVmVZOGcyX04waUdqQTZLbDZlemJReEMyM1otSE50YVczZGk3Ny1DM0s5bDQ1ejVzZElOWTl4bzlqbkZmX09YZlJyRzdJU19lcU5vOWxXeExHaWxnYVBEMGww?oc=5",
-      "s": "Foot Amateur",
-      "d": "2026-12-23T08:30:18Z"
-    },
-    {
-      "l": "NOR",
+      "l": "OCC",
       "n": "COUPE",
       "t": "Coupe de France. Un match des 16es de finale décalé à la demande de la préfecture",
-      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPci1LQnZfdXBIeE83bmhtc2ZwR2ZFS0lBdHpwXzhfS1ZTWHVocUxyLW90ZEtLVXlybVoyWlVjOUF5YV9qVndfWHR2ZDJ5c2FNOVpYVUpKNTRGZExPakV1NERsbHpnZzIzcHRBNXF4RmdiR0dSWVBldjNwN2VSbG45TE5ObFk0eXctY1pxbExsSUxWUjVfZHpJMkFCQXRBeFNhLTh0bHJRZi1Yd09CUE9HSTVKa0E3STR4c0h1dlpKQ0RhdHZOSU1Ec1MxbVNEZ00wV01V?oc=5",
-      "s": "maville.com",
-      "d": "2026-12-23T08:25:00Z"
-    },
-    {
-      "l": "ARA",
-      "n": "COUPE",
-      "t": "[Coupe de France] Endoume recevra Lyon au stade Francis-Turcan de Martigues",
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORXFvbUhqUVd5WVd5N0RTMnhBLWRhZXhiM2FrZV82aWdpREQwUjVpekp5NHJYYVMwTVJNRnNJOTRIdnpzZjBKVkNLc3UyTlAwd3hCbXZCQTR2SUtpTmpMZ1gxcVlEZ2pSeXRTekEtQ1YtSXhJTWRnakFZM2FlbFNRRGZna3YwOXAtNTdwMk0xR1BVSjRSOHhBclFHcnVfaWNLRTM5WGVfTFlPNmdUd1VrUXczdnlPLVlqTkE3eWNR?oc=5",
-      "s": "www.lamarseillaise.fr",
-      "d": "2026-12-23T07:29:00Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Bayonne - Nice (Coupe de France) : score en direct, actions et statistiques du match de 16èmes de finale en temps réel",
-      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0RGYnhleVlraF95VTFNYko0WjhvVG85YTN5Xzh5VHJSM0JobEtIODdYaVgyWlYzRHJQZlBBaU1qR19yWFRaNVpRRWcwSU5XSWFmcGJWQ1ExNmlYOE9rR3lfbGllX1BhNzJiQl9CWmJKdFVoODlZMFhIS3hvMTdKTVZBX2VKZkNBbjJpVEVsYjRCTkk?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOV0hpdUVlYl83QnJQbU1Cb0pudlk3TWtZWVlOZEtvMXRYMkZMaVA5V0FxVm5iQ3Nfel9KX2ZHbFZqUW81dFF2ZHp4SXJlNlN6ZkFtU05tX2hHYUNYb21aYlp3RV9iZEtoTmtGUkNBN0JTZDBPbm5uX2hTM0xlQ2FUVkR3QWhHVDk0UEZ2dzBZTzI2ZnJITndGTWt3eHc2aTZMUVN1blZ6YkMtX2hBbWt0NVF6VFBFZC1CNzVQUmtNTnpOcjk4eUFnOEpnSnoxdE80U3czLVlBLTREYmpZd3lrdHZYY3VXREdoT1FDM1BaQWI0RWRTRF8xR193M09YamQxamVPZlpScTZLMDlua2FJaGlyR3lkaTE4ekVaX1JtMTVpdHNuMkN4OC16RnEtbDRwWVA0MWxOWlFpSUtUTXFpZVU0SHpaNk9TMjAtZnJVbEwzR2dGdllGUXBpbGZVNGtrbC1FQUxIRmNyQQ?oc=5",
       "s": "Ouest-France",
       "d": "2026-12-23T07:25:58Z"
     },
     {
       "l": "OCC",
       "n": "COUPE",
-      "t": "Nîmes-Montpellier en Coupe de France : le derby avancé au vendredi 8 janvier- Actualité",
+      "t": "Nîmes-Montpellier en Coupe de France : le derby avancé au vendredi 8 janvier",
       "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORFk2dUhLbkRsVTlBRndlcWJ0U1ZJckZrNXhyb2k2RDkxN1RJdWhydGJodklKNzFFYXkzU2s3Z1k3TVdBajJBRE5TSy1fejVsQkR4ZW9QMzgybHhWckp5Nl9wQ09IempmeDlSb0laUVItNUxIM0UzQ2JITldiaUYxenAxZW9YWDhCUG43ZG9hR3dKUFN3a3JFdThORmVQcXRmLTV3OHo0emtIQ09mbE1ET1d4VTRjRTk0Y2NYa2F5RDlHQkl4c0NyVg?oc=5",
       "s": "Le réveil de midi",
       "d": "2026-12-23T07:18:46Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Football. Buteur en Coupe de France, l’ancien joueur du Mans FC Jean-Philippe Krasso sur le départ au Paris FC",
-      "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNenFtY3dYVHFFS2ZnbkYzNlRpcUY4STFPSGxwU0hHcGM3dFVoQ1c2LUhzeFBFN2l1Q1BSZm9IOV9VdUxXMDNlWms2aUh2WkpwOEI4bjRzbTdWMGtyWVZqUmx2UE1JQThKQk10LVE3dzFMRnByRnhQQzk1N3ZQTGtPWmw3UTF0eFo0aVBxWFlVMnNMejFtSjFRQmpQQk8wT0E0UTdXa3dNYTZpbnlPdkhOa1hPQVRaVVV0bnJTUl9vQmdDWGdjQVE3SXc3RHZmMXRYZmo4VE1pZTF5TktxSkhCaGVlWUxrNTkySUR0TmRSWWZSaGdZU3M2OTJhMlBWU2xSOGNTYlpVcDRPam9TNFhYUms5d0lUZDY1OXc?oc=5",
-      "s": "Ouest-France",
-      "d": "2026-12-23T06:16:02Z"
     },
     {
       "l": "OCC",
@@ -152,14 +112,6 @@
       "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTTEyejlZcHBJRWtjc2tEUE1nRW1YTWwwMGVVTk1PN3diX0Jua1lONUEza1JjMXlPck9Cb3VLclVLMXMyZS1BWHpvckNENlZERkk3OE9ENHpJUTd2R2lWNDVPVko2VXptenI2dlhKclVoTjJRb2tUckppYzJPTkMxbTF5Q2psX2Q4TnU5OGdlQkhGd2o0VFpZUThRVnMwQVNwbkk3WUVFUmZnN0dOMmZGRFJxRlFjQWxxZFduTllCdEJvdlZFWHpOYkpqemJDODJHZC1LYTBFQkNRcWNsWlRYME9tQzNMaUpmT1hlVXJDRGVQVTY1SWcxSVpxOHhlV0ZVZklPUk5DWnh2U1owSHhOZ3ZMMFNMVzVIOWdJUGJB?oc=5",
       "s": "ladepeche.fr",
       "d": "2026-12-23T05:30:00Z"
-    },
-    {
-      "l": "NOR",
-      "n": "COUPE",
-      "t": "Pétanque : Magnanac et Montberon logés à la même enseigne pour le prochain tour de Coupe de France",
-      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdy13eXdsYlhNQVM2QXNHUWlYb09CQVdIeG1yT2tpY05hejNVdE9MS2VpckdteWZldThqbjdaTVl5cTBQMk5ueHJRTkdQM3FJNldPUllTZVpnOWJVQThsa21FUWFYX0R2Z1Myak05bnQ3NDhUcUxpZzFSQUM2WFFaWnRrd0czclBoVWxVN1ZWUkdwSXh1c3pDdXJrNmV5WTVTWW5LQnVkTnltY0NtYXUwTnN4T1lzUXZYVFlFNy1heUFWd2VzVmFwSG91OEdwMTBHeVZ2TjFBNkhaN3ZCa1E?oc=5",
-      "s": "ladepeche.fr",
-      "d": "2026-12-23T04:11:00Z"
     }
   ]
 }
