@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-24T14:46+01:00.
+État établi le 2026-12-24T23:00+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 166 |
+| Véloce Mercato · facebook | 165 |
 | Véloce Mercato · instagram | 105 |
-| VM Actus et Pronos · facebook | 136 |
-| VM Univers · facebook | 86 |
-| VM Univers · instagram | 28 |
+| VM Actus et Pronos · facebook | 135 |
+| VM Univers · facebook | 87 |
+| VM Univers · instagram | 29 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3740.
-- URL interrogées : 4036.
+- Pages HTML examinées : 3750.
+- URL interrogées : 4062.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1756.
+- Liens protégés/non vérifiables automatiquement : 1720.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -193,7 +193,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Grille définitive à Las Vegas : Verstappen en pole, les Ferrari 10e et 11e - f1news.fr — https://www.facebook.com/122106465861520366/posts/122113040175520366
 - meta/facebook — Guillaume Restes, du Téfécé aux Bleus : la confiance et la régularité au cœur de sa progression — https://www.facebook.com/122106465861520366/posts/122115794451520366
 - meta/facebook — Guy Novès réagit à l’éviction de Servat du XV de France - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122118263193520366
-- meta/facebook — HAC : Rauzier annonce un mercato hivernal agité après la défaite contre Troyes — https://www.facebook.com/122106465861520366/posts/122112960657520366
 - meta/facebook — Headway relance l'idée de remplaçants temporaires pour commotion — https://www.facebook.com/122106465861520366/posts/122117739483520366
 - meta/facebook — INTERVIEW: Jai Hindley : «L'objectif principal reste évidemment le Giro d'Italia» - Cyclism'Actu — https://www.facebook.com/122106465861520366/posts/122117185797520366
 - meta/facebook — Indice UEFA : le Danemark double la France et prend la tête du classement — https://www.facebook.com/122106465861520366/posts/122118353301520366
@@ -205,6 +204,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Kevin De Bruyne sur le départ de Naples, selon RMC Sport — https://www.facebook.com/122106465861520366/posts/122118872643520366
 - meta/facebook — L'Américain Jimmy Connors, ancien numéro 1 mondial de tennis, souffre d'un cancer de l'oreille - franceinfo — https://www.facebook.com/122106465861520366/posts/122112986541520366
 - meta/facebook — L'US Pays de Cassel menacé de quitter son terrain synthétique à Noordpeene — https://www.facebook.com/122106465861520366/posts/122117122527520366
+- meta/facebook — LFP : Gallot, Negroni et Gerlinger candidats pour deux postes vacants au conseil d'administration — https://www.facebook.com/122106465861520366/posts/122119447671520366
 - meta/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/122106465861520366/posts/122116752363520366
 - meta/facebook — LOSC : Tanguy Nianzou sort en pleurs lors du match face à Lyon — https://www.facebook.com/122106465861520366/posts/122113081119520366
 - meta/facebook — La LFP condamne les propos racistes tenus lors d'OM-Nice et ouvre une procédure — https://www.facebook.com/122106465861520366/posts/122116399575520366
@@ -233,7 +233,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Manchester City : Rayan Cherki retrouve les terrains après deux matchs sans jouer — https://www.facebook.com/122106465861520366/posts/122116180017520366
 - meta/facebook — Mara Guth - Maria Andrienko EN DIRECT 22/11/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122113072989520366
 - meta/facebook — Marc Marquez chute à un tour et demi du titre tandis que Bezzecchi remporte le sprint au Portugal et maintient le championnat en vie - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113032759520366
-- meta/facebook — Mercato : l'Atlético Madrid relancerait son intérêt pour Mason Greenwood — https://www.facebook.com/122106465861520366/posts/122112958833520366
 - meta/facebook — Messi confie avoir perdu la joie de jouer après le décès de son père — https://www.facebook.com/122106465861520366/posts/122116540905520366
 - meta/facebook — Monaco-Auxerre : Faivre ouvre le score pour l'AJA sur une frappe puissante — https://www.facebook.com/122106465861520366/posts/122113064415520366
 - meta/facebook — MotoGP 2027 : les nouvelles motos 850cc déjà plus rapides que le record du tour en course des 1000cc à Valence - Le Mag Sport Auto — https://www.facebook.com/122106465861520366/posts/122116359765520366
@@ -374,7 +373,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Penalty contre Chelsea : la décision de l'arbitre Michael Oliver expliquée — https://www.instagram.com/p/DgA7udIDM3J/
 - meta/instagram — Pierre Gasly avant le GP du Qatar de F1 : "J'espère que nous pourrons conserver cette dynamique" - Turbo.fr — https://www.instagram.com/p/DgKX-MvoMg4/
 - meta/instagram — Pierre Mignoni se ressource entre le Var et la Corse : Peut-il vraiment intégrer le staff du XV de France - Blog RCT — https://www.instagram.com/p/DhGdMIujaMO/
-- meta/instagram — Pro D2. Dix défaites et un vestiaire à reconstruire : les coulisses du réveil de Nevers - Rugby Scope — https://www.instagram.com/p/DgAHFjrgIat/
 - meta/instagram — Préformation : hausse des indemnités pour les clubs amateurs, selon Foot Amateur — https://www.instagram.com/p/DhAcqeqABAU/
 - meta/instagram — Pérez durcit le ton chez Cadillac : être en F1 ne suffit plus - F1 news — https://www.instagram.com/p/DgAN8EIIGFg/
 - meta/instagram — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.instagram.com/p/DgBBcWXDYSa/
@@ -402,6 +400,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Verchaix - À Joux Plane, le Haute-Savoie Nordic Opening lance la saison de ski de fond - Savoie News — https://www.instagram.com/p/DhLm0GVD48z/
 - meta/instagram — Will Jordan forfait pour Angleterre – All Blacks - Quinze Ovalie — https://www.instagram.com/p/DgIqGmRoOdE/
 - meta/instagram — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.instagram.com/p/DgA6k1ZF3Dn/
+- meta/instagram — Zakk Wylde jouera l'hymne US au match de Noël de la NFL - KarloBag.eu — https://www.instagram.com/p/DhV59wImoB_/
 - meta/instagram — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.instagram.com/p/DhILDFhGkDT/
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
 - meta_pronos/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/1757379583055094/posts/1782973883828997
@@ -444,7 +443,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783387753787610
 - meta_pronos/facebook — GTA 6 : Vicki, la barmaid gothique, séduit déjà les joueurs — https://www.facebook.com/1757379583055094/posts/1782891427170576
 - meta_pronos/facebook — GTA 6 : l'actrice Jesse James Rose révèle jouer le premier personnage non-binaire de la série — https://www.facebook.com/1757379583055094/posts/1782991983827187
-- meta_pronos/facebook — GTA 6 : la version japonaise censure nudité et violence, selon Jeuxvideo.com — https://www.facebook.com/1757379583055094/posts/1782840280509024
 - meta_pronos/facebook — GTA 6 : où trouver la Mitsubishi Eclipse façon Fast and Furious — https://www.facebook.com/1757379583055094/posts/1782943223832063
 - meta_pronos/facebook — GTA 6 : un OVNI et un mystère extraterrestre à découvrir à Kelly County — https://www.facebook.com/1757379583055094/posts/1783147673811618
 - meta_pronos/facebook — GTA 6 : un easter egg Super Mario Bros permet de gagner deux casquettes exclusives — https://www.facebook.com/1757379583055094/posts/1793993612727024
@@ -452,6 +450,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — GTA 6 sur PC : aucune annonce officielle à ce jour, selon JV France — https://www.facebook.com/1757379583055094/posts/1783316800461372
 - meta_pronos/facebook — GTA VI réalise un lancement record avec plus de 3,79 milliards de dollars en 24 heures — https://www.facebook.com/1757379583055094/posts/1783097477149971
 - meta_pronos/facebook — Gran Turismo 7 à 33,49 € sur PS5 pendant le Black Friday 2026 — https://www.facebook.com/1757379583055094/posts/1788009926658726
+- meta_pronos/facebook — Grenoble : un refus d'obtempérer se termine par des tirs de policiers et une interpellation — https://www.facebook.com/1757379583055094/posts/1823098196483232
 - meta_pronos/facebook — Grille définitive à Las Vegas : Verstappen en pole, les Ferrari 10e et 11e - F1 news — https://www.facebook.com/1757379583055094/posts/1783350653791320
 - meta_pronos/facebook — Grille définitive à Las Vegas : Verstappen en pole, les Ferrari 10e et 11e - f1news.fr — https://www.facebook.com/1757379583055094/posts/1783237563802629
 - meta_pronos/facebook — Hassan Hajjaj expose « My Rock Stars » au Musée de la musique à Paris — https://www.facebook.com/1757379583055094/posts/1782982927161426
@@ -526,7 +525,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Tournoi des six nations : les arbitres pour les matchs du XV de France dévoilés - Le Figaro — https://www.facebook.com/1757379583055094/posts/1814667737326278
 - meta_pronos/facebook — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1813966524063066
 - meta_pronos/facebook — Un cargo russe attaqué par drone dans le golfe de Finlande — https://www.facebook.com/1757379583055094/posts/1783309480462104
-- meta_pronos/facebook — Un chauffeur VTC reconnu coupable dans l'incendie de Pacific Palisades à Los Angeles — https://www.facebook.com/1757379583055094/posts/1782832130509839
 - meta_pronos/facebook — Un enfant aurait tiré trois Mew RGB d'un seul booster Pokémon, sans preuve vidéo — https://www.facebook.com/1757379583055094/posts/1819166306876421
 - meta_pronos/facebook — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.facebook.com/1757379583055094/posts/1783056177154101
 - meta_pronos/facebook — Une loi sur la « réparation résiliente » après catastrophe naturelle promulguée au Journal officiel — https://www.facebook.com/1757379583055094/posts/1808958854563833
@@ -601,6 +599,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Roger Craig Smith serait aussi la voix de Batman dans le prochain Arkham — https://www.facebook.com/122098313661535169/posts/122119303005535169
 - meta_univers/facebook — Salt and Sacrilege : le troisième opus annoncé pour 2027 sur PC et consoles — https://www.facebook.com/122098313661535169/posts/122118470643535169
 - meta_univers/facebook — Serbie : Radomir Saicic désigné candidat du mouvement étudiant à la présidentielle — https://www.facebook.com/122098313661535169/posts/122115021093535169
+- meta_univers/facebook — SpaceX reconnaît avoir restreint l'accès de l'armée ukrainienne à Starlink — https://www.facebook.com/122098313661535169/posts/122121780615535169
 - meta_univers/facebook — Square Enix relance son programme Collective pour soutenir des créateurs hors du Japon — https://www.facebook.com/122098313661535169/posts/122118296667535169
 - meta_univers/facebook — Steam enregistre une baisse de revenus en novembre, un recul attribué à GTA 6 — https://www.facebook.com/122098313661535169/posts/122116301463535169
 - meta_univers/facebook — Stephan veut la VAR en Championnat pour des situations précises — https://www.facebook.com/122098313661535169/posts/122119795629535169
@@ -646,6 +645,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Path of Exile 2 : un build Chasseresse permet de progresser presque sans attaquer — https://www.instagram.com/p/DhTHcUAiXuX/
 - meta_univers/instagram — Rougeole : plus de 70 personnes placées en quarantaine près de Bâle, en Suisse — https://www.instagram.com/p/DhQiplnGnUY/
 - meta_univers/instagram — RuneScape : Jagex confirme une fuite de données et demande de changer ses mots de passe — https://www.instagram.com/p/DgVUV1HDRew/
+- meta_univers/instagram — Sainz refuse de faire de Vowles le seul responsable de l’échec de Williams - F1 news — https://www.instagram.com/p/DhVsOI1jGEq/
 - meta_univers/instagram — Savio absent des fêtes de Noël avec Tottenham après une nouvelle blessure — https://www.instagram.com/p/DgQKvykHIVR/
 - meta_univers/instagram — Shinji Mikami revient avec Project Sanguis, chez le studio Unbound — https://www.instagram.com/p/Dg0N6b7jNhg/
 - meta_univers/instagram — Tomb Raider : Legacy of Atlantis proposera deux époques reliées par le manoir Croft — https://www.instagram.com/p/Dg-hEbqDU5R/
