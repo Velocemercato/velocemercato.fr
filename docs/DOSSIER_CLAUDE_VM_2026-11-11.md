@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-23T22:58+01:00.
+État établi le 2026-12-24T12:57+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -37,8 +37,8 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 |---|---|
 | Véloce Mercato · facebook | 167 |
 | Véloce Mercato · instagram | 106 |
-| VM Actus et Pronos · facebook | 137 |
-| VM Univers · facebook | 84 |
+| VM Actus et Pronos · facebook | 138 |
+| VM Univers · facebook | 86 |
 | VM Univers · instagram | 28 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,13 +103,13 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3699.
-- URL interrogées : 4008.
-- HTTP 404/410 confirmés : 18.
+- Pages HTML examinées : 3731.
+- URL interrogées : 4023.
+- HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1685.
+- Liens protégés/non vérifiables automatiquement : 1687.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
-- Classements à relire : 1.
+- Classements à relire : 0.
 
 Le détail exhaustif des contrôles effectués, avec fichiers et lignes, est dans docs/AUDIT_CLAUDE_2026-11-11.json et son résumé Markdown. Un refus 403/429 ne prouve pas un lien mort. Cet audit ne certifie pas tous les faits d’actualité, la disponibilité géographique des vidéos, les paiements ou les espaces authentifiés.
 
@@ -148,6 +148,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Antonio Nusa : le RB Leipzig fixerait son prix à 100 M€ pour un départ cet hiver — https://www.facebook.com/122106465861520366/posts/122117872131520366
 - meta/facebook — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113018137520366
 - meta/facebook — Arsenal : Ezri Konsa salue le retour de William Saliba — https://www.facebook.com/122106465861520366/posts/122115496725520366
+- meta/facebook — Atlético : Diego Simeone fête ses 15 ans sur le banc du club madrilène — https://www.facebook.com/122106465861520366/posts/122119341993520366
 - meta/facebook — Barcelone-Manchester City : les Catalans favoris au Camp Nou, sans Yamal ni Pedri — https://www.facebook.com/122106465861520366/posts/122116649703520366
 - meta/facebook — Barça : Joao Cancelo exclu pour un geste envers l'arbitre à Saragosse — https://www.facebook.com/122106465861520366/posts/122117998185520366
 - meta/facebook — Barça : nouvelle inquiétude physique pour Jules Koundé face à l'Atlético — https://www.facebook.com/122106465861520366/posts/122115635973520366
@@ -259,7 +260,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Premier League : Chelsea s'effondre face à Leeds, Tottenham s'impose — https://www.facebook.com/122106465861520366/posts/122113030557520366
 - meta/facebook — Pro D2 : Alban Placines (Biarritz) mettra un terme à sa carrière à l’issue de la saison - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119043505520366
 - meta/facebook — Pro D2 – Béziers : Gurthrö Steenkamp poussé vers la sortie par les joueurs ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122116947303520366
-- meta/facebook — Pro D2. Dix défaites et un vestiaire à reconstruire : les coulisses du réveil de Nevers - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122112955857520366
 - meta/facebook — Protoxyde d'azote dans le football : un usage jugé répandu chez les pros — https://www.facebook.com/122106465861520366/posts/122114079657520366
 - meta/facebook — Provence Rugby perd l’un de ses joyaux, direction Toulon - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122116820445520366
 - meta/facebook — Pérez durcit le ton chez Cadillac : être en F1 ne suffit plus - F1 news — https://www.facebook.com/122106465861520366/posts/122112969897520366
@@ -343,6 +343,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Jordie Barrett capitaine des All Blacks contre l’Angleterre - Quinze Ovalie — https://www.instagram.com/p/DgNztl2jdxR/
 - meta/instagram — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.instagram.com/p/DgAc2oukpWr/
 - meta/instagram — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.instagram.com/p/DhKv3g7j29r/
+- meta/instagram — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.instagram.com/p/DhVDDQdDz5e/
 - meta/instagram — L'ASSE intéresse le jeune défenseur marocain Adam Soudi, selon Foot01 — https://www.instagram.com/p/Dgf1QrjIbEr/
 - meta/instagram — L'OM prévoit de faire monter Ibrahim Gomis en numéro 2 dès janvier — https://www.instagram.com/p/Dgk-1txjrM7/
 - meta/instagram — L1 : Canal+ a bien participé aux discussions sur les droits TV de la Ligue 1 — https://www.instagram.com/p/DhD4Zf9CWXh/
@@ -404,7 +405,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Will Jordan forfait pour Angleterre – All Blacks - Quinze Ovalie — https://www.instagram.com/p/DgIqGmRoOdE/
 - meta/instagram — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.instagram.com/p/DgA6k1ZF3Dn/
 - meta/instagram — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.instagram.com/p/DhILDFhGkDT/
-- meta/instagram — À quelle heure et sur quelle chaîne voir San Antonio Spurs - New Orleans Pelicans en NBA ? - L'Équipe — https://www.instagram.com/p/DgADoyjl4eK/
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
 - meta_pronos/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/1757379583055094/posts/1782973883828997
 - meta_pronos/facebook — Affaire JonBenét Ramsey : une mini-série Netflix relance un crime non élucidé — https://www.facebook.com/1757379583055094/posts/1791160189677033
@@ -462,6 +462,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Jordie Barrett capitaine des All Blacks contre l’Angleterre - Quinze Ovalie — https://www.facebook.com/1757379583055094/posts/1789238953202490
 - meta_pronos/facebook — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.facebook.com/1757379583055094/posts/1783023150490737
 - meta_pronos/facebook — Justin Tucker va rejouer en NFL, avec les Kansas City Chiefs - L'Équipe — https://www.facebook.com/1757379583055094/posts/1796037992522586
+- meta_pronos/facebook — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.facebook.com/1757379583055094/posts/1822647886528263
 - meta_pronos/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/1757379583055094/posts/1800982268694825
 - meta_pronos/facebook — L'ASSE intéresse le jeune défenseur marocain Adam Soudi, selon Foot01 — https://www.facebook.com/1757379583055094/posts/1797700052356380
 - meta_pronos/facebook — L'IBEX 35 ouvre en hausse puis revient à l'équilibre après les législatives espagnoles — https://www.facebook.com/1757379583055094/posts/1793536402772745
@@ -574,6 +575,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Israël annonce avoir tué le chef militaire du Hamas à Gaza — https://www.facebook.com/122098313661535169/posts/122117336355535169
 - meta_univers/facebook — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.facebook.com/122098313661535169/posts/122120824287535169
 - meta_univers/facebook — Kid Icarus, l'ange oublié de Nintendo dans l'ombre de Metroid — https://www.facebook.com/122098313661535169/posts/122120581173535169
+- meta_univers/facebook — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.facebook.com/122098313661535169/posts/122121715029535169
 - meta_univers/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/122098313661535169/posts/122117376303535169
 - meta_univers/facebook — Le PSG porte plainte contre X après des saluts nazis de supporters de la Roma — https://www.facebook.com/122098313661535169/posts/122116660041535169
 - meta_univers/facebook — Le Tour de France crée un nouveau prix pour récompenser un Français à chaque étape - Le Figaro — https://www.facebook.com/122098313661535169/posts/122116576245535169
@@ -622,6 +624,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/122098313661535169/posts/122112980025535169
 - meta_univers/facebook — Vindictus : Defying Fate lance une bêta ouverte en janvier 2027 — https://www.facebook.com/122098313661535169/posts/122118670311535169
 - meta_univers/facebook — XV de France : William Servat, les raisons d’un départ soudain et inattendu - Rugby Scope — https://www.facebook.com/122098313661535169/posts/122118937113535169
+- meta_univers/facebook — Yuka Matsumoto - Arina Arifullina EN DIRECT 24/12/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122098313661535169/posts/122121676743535169
 - meta_univers/facebook — Yémen : l'ONU redoute une « catastrophe humanitaire » à Taëz, ville assiégée — https://www.facebook.com/122098313661535169/posts/122120356065535169
 - meta_univers/facebook — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.facebook.com/122098313661535169/posts/122120619471535169
 - meta_univers/facebook — « Ne touchez pas à notre frère, il est mi-Géorgien mi-Fidjien » : le Rochelais Watisoni Waqanisaravi raconte son parcours, de l’Australie au Top 14 en passant par la Géorgie - Sud Ouest — https://www.facebook.com/122098313661535169/posts/122116805295535169
