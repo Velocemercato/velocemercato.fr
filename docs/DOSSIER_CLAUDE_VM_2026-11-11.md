@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-24T12:57+01:00.
+État établi le 2026-12-24T14:46+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,9 +35,9 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 167 |
-| Véloce Mercato · instagram | 106 |
-| VM Actus et Pronos · facebook | 138 |
+| Véloce Mercato · facebook | 166 |
+| Véloce Mercato · instagram | 105 |
+| VM Actus et Pronos · facebook | 136 |
 | VM Univers · facebook | 86 |
 | VM Univers · instagram | 28 |
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3731.
-- URL interrogées : 4023.
+- Pages HTML examinées : 3740.
+- URL interrogées : 4036.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1687.
+- Liens protégés/non vérifiables automatiquement : 1756.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -242,7 +242,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — National 2 : Noham Bensoula offre la victoire à l'AS Vitré face à Saint-Brieuc — https://www.facebook.com/122106465861520366/posts/122117630565520366
 - meta/facebook — National 2 : le FC Bourgoin-Jallieu ne s'inquiète pas après sa première défaite de la saison — https://www.facebook.com/122106465861520366/posts/122114720145520366
 - meta/facebook — Neymar atteint les 500 buts en carrière selon son propre décompte — https://www.facebook.com/122106465861520366/posts/122114919063520366
-- meta/facebook — Nice : Elye Wahi se dit épanoui et ouvert à un avenir au Gym — https://www.facebook.com/122106465861520366/posts/122112957729520366
 - meta/facebook — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.facebook.com/122106465861520366/posts/122113034199520366
 - meta/facebook — Nicolas Bruna - Lorenzo Gagliardo EN DIRECT 27/11/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122114281779520366
 - meta/facebook — OL - OM : date, heure et chaîne de l’Olympico de Ligue 1 — https://www.facebook.com/122106465861520366/posts/122117092551520366
@@ -366,7 +365,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Naples : Massimiliano Allegri s'emporte après une attente en zone mixte — https://www.instagram.com/p/Dg7TFpPDnmM/
 - meta/instagram — National 2 : Cestas change d'entraîneur, Philippe Ollier remplace Vincent Bourhis — https://www.instagram.com/p/DgAZYCsFy54/
 - meta/instagram — Netflix acquiert les droits de diffusion aux États-Unis des deux prochaines Coupes du monde — https://www.instagram.com/p/Dg0bp0qGsrI/
-- meta/instagram — Nice : Elye Wahi se dit épanoui et ouvert à un avenir au Gym — https://www.instagram.com/p/DgAEzF3ErfK/
 - meta/instagram — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.instagram.com/p/DgAxbORl4rN/
 - meta/instagram — OM : De Zerbi évoque des tensions entre Longoria et Benatia pendant son passage — https://www.instagram.com/p/DgASh1hoanI/
 - meta/instagram — OM-Nice : les gardes-à-vue de deux membres de la délégation niçoise prolongées — https://www.instagram.com/p/DgqIbcwHMiw/
@@ -489,7 +487,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Malaisie : hausse de la haine en ligne visant les Rohingyas et expulsions de Birmans — https://www.facebook.com/1757379583055094/posts/1785149140278138
 - meta_pronos/facebook — Marathon de Paris : la nouvelle directrice détaille ses projets pour la 50e édition — https://www.facebook.com/1757379583055094/posts/1797250732401312
 - meta_pronos/facebook — Marathon retrouve de l'affluence avec la mise à jour Symbiose — https://www.facebook.com/1757379583055094/posts/1806507924808926
-- meta_pronos/facebook — Mercato : l'Atlético Madrid relancerait son intérêt pour Mason Greenwood — https://www.facebook.com/1757379583055094/posts/1782823557177363
 - meta_pronos/facebook — Mexique : arrestation d'un chef de cartel suivie de violences à Guasave — https://www.facebook.com/1757379583055094/posts/1783066390486413
 - meta_pronos/facebook — Monaco-Auxerre : Faivre ouvre le score pour l'AJA sur une frappe puissante — https://www.facebook.com/1757379583055094/posts/1783369863789399
 - meta_pronos/facebook — Naples : Massimiliano Allegri s'emporte après une attente en zone mixte — https://www.facebook.com/1757379583055094/posts/1810940424365676
@@ -542,7 +539,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Zverev - Alcaraz, ATP Finals, Masters (Turin), Finale, match en direct le 22-11-2026 - L'Équipe — https://www.facebook.com/1757379583055094/posts/1784002537059465
 - meta_pronos/facebook — À Saint-Étienne, des chèques-cadeaux pour relancer le commerce avant Noël — https://www.facebook.com/1757379583055094/posts/1783401330452919
 - meta_pronos/facebook — À quelle heure et sur quelle chaîne voir San Antonio Spurs - New Orleans Pelicans en NBA ? - L'Équipe — https://www.facebook.com/1757379583055094/posts/1782848590508193
-- meta_pronos/facebook — Égypte : le média indépendant Mada Masr visé par une fermeture ordonnée par la justice — https://www.facebook.com/1757379583055094/posts/1782815987178120
 - meta_univers/facebook —  — https://www.facebook.com/122098313661535169/posts/122112986463535169
 - meta_univers/facebook — "Sale boulot", leaders appelés à s'imposer... Le MHR passe un test au Michelin - Rugbyrama — https://www.facebook.com/122098313661535169/posts/122120469741535169
 - meta_univers/facebook — 61 % des joueurs Steam jugent Valve en situation de monopole — https://www.facebook.com/122098313661535169/posts/122116077057535169
