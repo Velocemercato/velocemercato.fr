@@ -2,15 +2,15 @@
 const $=id=>document.getElementById(id);
 /* Vignettes : illustrations de la mascotte VM (maquette 01 du propriétaire), sans durée ni chiffre inventé. */
 const ART=['/img/vm-art/vm-carte-foot.webp','/img/vm-art/vm-carte-france.webp','/img/vm-art/vm-carte-europe.webp','/img/vm-art/vm-carte-international.webp'];
-const safe=url=>{try{const u=new URL(url,location.origin);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
+const safe=url=>{if(typeof url!=='string'||!url.trim())return null;try{const u=new URL(url,location.origin);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
 const time=s=>{const d=new Date(s);return Number.isNaN(d.getTime())?'':d.toLocaleString('fr-FR',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})};
 const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=String(text);return x};
 function putLink(element,url){const v=safe(url);if(!v)return;element.href=v;if(new URL(v).origin!==location.origin){element.target='_blank';element.rel='noopener noreferrer'}}
 function fresh(v){const d=Date.parse(v);return Number.isFinite(d)&&Date.now()-d>=-60000&&Date.now()-d<=7*86400000}
 async function get(path){const r=await fetch(path+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(path);return r.json()}
-function homeRows(json){return (Array.isArray(json)?json:[]).filter(x=>x&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(x.id||'')&&x.titre&&typeof x.resume==='string'&&x.resume.trim().length>=60&&typeof x.texte==='string'&&x.texte.trim().length>=300&&fresh(x.publishedAt)&&Array.isArray(x.sources)&&x.sources.some(s=>s&&safe(s.url))).map(x=>({t:x.titre,u:'/a/'+x.id+'.html',d:x.publishedAt,s:'VM · '+(x.sources[0]?.nom||'Presse'),resume:x.resume})).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d)).slice(0,12)}
+function homeRows(json){return (Array.isArray(json)?json:[]).filter(x=>x&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(x.id||'')&&x.titre&&typeof x.resume==='string'&&x.resume.trim().length>=60&&typeof x.texte==='string'&&x.texte.trim().length>=300&&fresh(x.publishedAt)&&Array.isArray(x.sources)&&x.sources.some(s=>s&&typeof s.url==='string'&&/^https:\/\//.test(s.url)&&safe(s.url))).map(x=>({t:x.titre,u:'/a/'+x.id+'.html',d:x.publishedAt,s:'VM · '+(x.sources.find(s=>s&&/^https:\/\//.test(s.url||''))?.nom||'Presse'),resume:x.resume})).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d)).slice(0,12)}
 function latestVids(json){return (Array.isArray(json)?json:[]).filter(x=>(x.universes||[]).includes('foot')&&x.plateformes?.youtube?.status==='published'&&/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}/.test(x.plateformes.youtube.url)).sort((a,b)=>Date.parse(b.date_publication)-Date.parse(a.date_publication));}
-function drawRows(rows){if(!rows.length)return;
+function drawRows(rows){if(!rows.length){$('vm-cinema-new-list').replaceChildren(el('p','','Aucun article VM récent à afficher.'));$('vm-cinema-trends').replaceChildren();return;}
 const a=rows[0];
 $('vm-cinema-lead-title').textContent=a.t;
 $('vm-cinema-lead-description').textContent=a.resume+' · '+time(a.d);

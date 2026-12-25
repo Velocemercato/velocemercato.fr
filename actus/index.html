@@ -247,7 +247,7 @@ VM Actus du jour : des brèves courtes, neutres et sourcées, rédigées avec l'
   $('q').addEventListener('input',function(){shown=18;draw();});
   $('more').onclick=function(){shown+=18;draw();};
   function load(){return fetch('news.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():[];}).then(function(rows){
-    var ok=(Array.isArray(rows)?rows:[]).filter(function(a){return a&&a.id&&a.titre&&a.publishedAt&&!isNaN(Date.parse(a.publishedAt));}).sort(function(a,b){return String(b.publishedAt).localeCompare(String(a.publishedAt));});
+    var ok=(Array.isArray(rows)?rows:[]).filter(a=>a&&typeof a.titre==='string'&&a.titre.trim()&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(a.id||'')&&Number.isFinite(Date.parse(a.publishedAt))&&typeof a.resume==='string'&&a.resume.trim().length>=60&&typeof a.texte==='string'&&a.texte.trim().length>=180&&!/résumé vm en attente|uniquement sur le titre|flux disponible ne contient/i.test(a.texte+' '+a.resume)&&Array.isArray(a.sources)&&a.sources.some(s=>s&&typeof s.url==='string'&&/^https:\/\//.test(s.url))).sort(function(a,b){return String(b.publishedAt).localeCompare(String(a.publishedAt));});
     var seenIds=new Set(),seenTitles=new Set();ok=ok.filter(function(a){var id=String(a.id),title=norm(String(a.titre)).trim().replace(/\s+/g,' ');if(!title||seenIds.has(id)||seenTitles.has(title)||Date.parse(a.publishedAt)>Date.now()+300000)return false;seenIds.add(id);seenTitles.add(title);return true;});if(ok.length||!all.length)all=ok;loaded=true;prune();draw();}).catch(function(){loaded=true;draw();});}
   load().then(function(){var m=location.hash.match(/^#a=(.+)$/);if(m)open(decodeURIComponent(m[1]));});
   setInterval(load,5*60*1000);

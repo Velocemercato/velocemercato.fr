@@ -3,6 +3,16 @@
   const negative = {"nba": "Kardashian|OnlyFans|Tissot|Mbappé|Real Madrid|programme TV|TV-Programme|sneakers", "nfl": "programme TV|sneakers|casquette", "f1": "parfum|montre de luxe|jeu vidéo", "motogp": "jeu vidéo|moto électrique.*prix"};
   const gaming = new RegExp("\\b(?:gta(?:\\s*(?:vi|[56]))?|grand theft auto|playstation|xbox|nintendo|fortnite|minecraft|roblox|esports?|e-sports?|nba\\s*2k\\w*|madden|ea\\s*(?:sports\\s*)?fc|fifa\\s*2[0-9]|jeux? vid[eé]o|gaming|steam|ubisoft|activision|call of duty)\\b", 'i');
   window.VM_Multisport = {
+    editorialRows(articles){
+      const valid=a=>a&&typeof a.titre==='string'&&a.titre.trim()&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(a.id||'')&&Number.isFinite(Date.parse(a.publishedAt))&&typeof a.resume==='string'&&a.resume.trim().length>=60&&typeof a.texte==='string'&&a.texte.trim().length>=180&&!/résumé vm en attente|uniquement sur le titre|flux disponible ne contient/i.test(a.texte+' '+a.resume)&&Array.isArray(a.sources)&&a.sources.some(s=>s&&typeof s.url==='string'&&/^https:\/\//.test(s.url));
+      const now=Date.now();
+      return (Array.isArray(articles)?articles:[]).filter(valid).filter(a=>a.championnat==='SPORT'&&now-Date.parse(a.publishedAt)>=-60000&&now-Date.parse(a.publishedAt)<=7*86400000).flatMap(a=>{
+        const title=a.titre, source=a.sources.find(s=>s&&/^https:\/\//.test(s.url||''));
+        const sport=Object.keys(relevant).find(k=>this.isRelevant(k,title));
+        if(!sport||!source)return [];
+        return [{sport,title,summary:a.resume,date:a.publishedAt,source:'VM · '+(source.nom||'Presse'),url:'/actus/#a='+encodeURIComponent(a.id),editorial:true,tags:['international',...(/\b(?:WTA|WNBA|PWHL|féminin|féminine|femmes)\b/i.test(title)?['feminin']:[])]}];
+      }).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+    },
     isRelevant(sport, title) {
       if (typeof title !== 'string' || !Object.hasOwn(relevant, sport)) return false;
       return !gaming.test(title) && new RegExp(relevant[sport], 'i').test(title)

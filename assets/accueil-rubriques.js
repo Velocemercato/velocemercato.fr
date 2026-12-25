@@ -6,7 +6,7 @@
   const footWindow = 48 * 60 * 60_000;
   const feeds = {
     foot: ['/articles.json'],
-    multisport: ['/multisport/actualites.json'],
+    multisport: ['/multisport/actualites.json', '/actus/news.json'],
     actus: ['/actus/news.json', '/belfort/actus.json', '/actus/regions-accueil.json'],
     gaming: ['/vm-gaming/news.json'],
     pastille: ['/studio/diffusions.json'],
@@ -35,12 +35,14 @@
     }
   }
 
+  const isEditorial = a=>a&&typeof a.titre==='string'&&a.titre.trim()&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(a.id||'')&&Number.isFinite(Date.parse(a.publishedAt))&&typeof a.resume==='string'&&a.resume.trim().length>=60&&typeof a.texte==='string'&&a.texte.trim().length>=180&&!/résumé vm en attente|uniquement sur le titre|flux disponible ne contient/i.test(a.texte+' '+a.resume)&&Array.isArray(a.sources)&&a.sources.some(s=>s&&typeof s.url==='string'&&/^https:\/\//.test(s.url));
   function fromArticle(item, key) {
-    const source = (Array.isArray(item?.sources) ? item.sources : []).find(row => safeLink(row?.url));
-    const ownLink = key === 'foot' && /^[a-z0-9][a-z0-9-]{1,99}$/i.test(item?.id ?? '')
-      ? site + '/a/' + item.id + '.html' : null;
-    return {title: item?.titre, source: source?.nom, date: item?.publishedAt, summary: item?.resume, url: ownLink || source?.url, original: source?.url,
-      championnat: item?.championnat, zone: item?.zone};
+    const source = item.sources.find(row => safeLink(row?.url));
+    const ownLink = key === 'foot' ? '/a/' + item.id + '.html'
+      : key === 'actus' ? '/actus/#a=' + encodeURIComponent(item.id)
+      : '/vm-gaming/#a=' + encodeURIComponent(item.id);
+    return {title: item.titre, source: source.nom, date: item.publishedAt, summary: item.resume, url: site + ownLink, original: source.url,
+      championnat: item.championnat, zone: item.zone};
   }
 
   function recentFoot(rows) {
@@ -51,15 +53,17 @@
     });
   }
 
-  function formatRows(key, primary) {
+  function formatRows(key, primary, editorial) {
     if (key === 'multisport') {
-      return Object.entries(primary?.sports ?? {}).flatMap(([sport, items]) =>
+      const articles = (window.VM_Multisport?.editorialRows(editorial) || []).map(x=>({title:x.title,source:x.source,date:x.date,url:site+x.url,summary:x.summary,theme:x.sport.toUpperCase()}));
+      const press = Object.entries(primary?.sports ?? {}).flatMap(([sport, items]) =>
         (Array.isArray(items) ? items : [])
           .filter(item => sportsSources.test(item?.source?.trim() ?? '') && window.VM_Multisport?.isRelevant(sport, item?.titre))
           .slice(0, 3)
           .map(item => ({title: item.titre, source: item.source, date: item.date,
-            url: item.url, theme: sport.toUpperCase()})))
+            url: item.url, theme: sport.toUpperCase()+' · Presse externe'})))
         .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      return articles.concat(press).slice(0, VOLET_ARTICLES);
     }
     if (key === 'pastille') {
       return (Array.isArray(primary) ? primary : [])
@@ -67,7 +71,7 @@
         .map(item => ({title: item.titre, date: item.date_publication, source: 'La Pastille TV',
           url: item.plateformes.youtube.url, genres: item.universes}));
     }
-    const rows = (Array.isArray(primary) ? primary : []).map(item => fromArticle(item, key));
+    const rows = (Array.isArray(primary) ? primary : []).filter(isEditorial).filter(item=>item.sources.some(row=>safeLink(row?.url))).map(item => fromArticle(item, key));
     return (key === 'foot' ? recentFoot(rows) : rows).slice(0, VOLET_ARTICLES);
   }
 
@@ -244,7 +248,7 @@
         updateRegion();
       }
       if (main.status !== 'fulfilled') throw new Error('Flux indisponible');
-      const rows = formatRows(key, main.value);
+      const rows = formatRows(key, main.value, local?.status==='fulfilled'?local.value:[]);
       if (rows.some(row => typeof row.title === 'string' && row.title.trim() && safeLink(row.url))) {
         render(panel, key, rows);
         status.textContent = 'Dernières informations disponibles';
@@ -267,11 +271,9 @@
     clearInterval(timer);
     const expectedVersion = ++version;
     const saved = snapshots[key] ?? [];
-    const initialRows = key === 'multisport'
-      ? saved.filter(row => window.VM_Multisport?.isRelevant(String(row.theme ?? '').toLowerCase(), row.title))
-      : key === 'foot' ? recentFoot(saved) : saved;
+    const initialRows = key === 'pastille' ? saved : [];
     render(panel, key, initialRows);
-    if (key === 'foot') panel.querySelector('.etat-rubrique').textContent = 'Chargement des dernières actualités…';
+    if (key !== 'pastille') panel.querySelector('.etat-rubrique').textContent = 'Chargement des dernières actualités…';
     if (key === 'actus' && belfortList && !belfortList.children.length) {
       renderList(belfortList, snapshots.belfort ?? []);
       updateRegion();

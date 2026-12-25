@@ -31,17 +31,17 @@ const rel=t=>{const d=Date.now()-Date.parse(t);if(!Number.isFinite(d))return fmt
 const sportName=s=>configs[s]?.name||'SPORT';
 function linkFor(row){const url=target(row);if(!url)return '/multisport/';return url}
 function external(a,url){a.href=url;const u=new URL(url,location.origin);if(u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}}
-function allNews(data){
- const out=[];
+function allNews(data,editorial){
+ const out=(window.VM_Multisport?.editorialRows(editorial)||[]).filter(r=>portal||r.sport===selected);
  for(const [sport,items]of Object.entries(data?.sports||{})){
   if(!(sport in configs)||(!portal&&sport!==selected)||!Array.isArray(items))continue;
   for(const item of items){
    if(!window.VM_Multisport?.isRelevant(sport,item?.titre))continue;
-   out.push({sport,title:item.titre,url:item.url,date:item.date,source:item.source,summary:typeof item.resume==='string'?item.resume:typeof item.summary==='string'?item.summary:'',tags:item.rubriques||['international']});
+   out.push({sport,title:item.titre,url:item.url,date:item.date,source:item.source+' · Presse externe',summary:typeof item.resume==='string'?item.resume:typeof item.summary==='string'?item.summary:'',tags:item.rubriques||['international']});
   }
  }
  const unique=new Set();
- return out.filter(x=>x.title&&x.source&&target(x)&&recent(x)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).filter(x=>{const key=x.sport+'|'+x.title.toLowerCase();if(unique.has(key))return false;unique.add(key);return true}).slice(0,90);
+ return out.filter(x=>x.title&&x.source&&target(x)&&recent(x)).sort((a,b)=>Number(!!b.editorial)-Number(!!a.editorial)||Date.parse(b.date)-Date.parse(a.date)).filter(x=>{const key=x.sport+'|'+x.title.toLowerCase();if(unique.has(key))return false;unique.add(key);return true}).slice(0,90);
 }
 
 function feature(prefix,row,alt){
@@ -51,7 +51,7 @@ function feature(prefix,row,alt){
  title.textContent=row.title;summary.textContent=(row.summary?row.summary+' · ':'')+'Source : '+row.source+' · '+fmt(row.date);
  if(meta)meta.textContent='◷ '+rel(row.date);if(tag)tag.textContent=row.source==='La Pastille TV'?'PASTILLE TV':sportName(row.sport);
  image.src=art(row.sport);image.alt='Illustration originale '+(configs[row.sport]?.name||'Véloce Mercato');
- external(a,linkFor(row));external(button,linkFor(row));button.textContent=portal?'LIRE L’ACTU':'LIRE L’ACTU →';
+ external(a,linkFor(row));external(button,linkFor(row));button.textContent=row.editorial?'LIRE L’ARTICLE VM →':'LIRE CHEZ LA SOURCE ↗';
 }
 function listNews(targetId,items,count,numbered){
  const el=$(targetId);el.replaceChildren();
@@ -85,7 +85,7 @@ function trendsPortal(items){
 function stories(items){
  const el=$('news-list');el.replaceChildren();
  if(!items.length){el.append(create('p','empty',EMPTY));return}
- items.slice(0,24).forEach(r=>{const box=create('article','story'),a=create('a','',r.title),small=create('small','',icon(r.sport)+' '+(configs[r.sport]?.name||'Sport')+' · '+r.source+' · '+fmt(r.date));external(a,linkFor(r));box.append(a,small);el.append(box)});
+ items.slice(0,24).forEach(r=>{const box=create('article','story'),a=create('a','',r.title),small=create('small','',icon(r.sport)+' '+(configs[r.sport]?.name||'Sport')+' · '+r.source+' · '+fmt(r.date));external(a,linkFor(r));box.append(a,small);if(r.summary)box.append(create('p','vm-archive-summary',r.summary));el.append(box)});
 }
 function fill(){
  feature('feature-a',rows[0]);feature('feature-b',rows[1]||rows[0]);
@@ -122,10 +122,10 @@ function pickRegion(reg){
  stories(data);$('list-title').textContent=reg==='france'?'🇫🇷 ACTUS FRANCE':reg==='europe'?'🇪🇺 ACTUS EUROPE':'🌍 ACTUS INTERNATIONALES';
 }
 async function load(){
-const urls=['/multisport/actualites.json','/studio/diffusions.json'];
+const urls=['/multisport/actualites.json','/studio/diffusions.json','/actus/news.json'];
 const results=await Promise.allSettled(urls.map(url=>fetch(url+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(url);return r.json()})));
 const json=i=>results[i].status==='fulfilled'?results[i].value:null;
-rows=allNews(json(0));
+rows=allNews(json(0),json(2));
 const videos=json(1);video=Array.isArray(videos)?videos.find(x=>(x.universes||[]).includes('multisport')&&x.plateformes?.youtube?.status==='published'):null;
 fill();
 if(mode==='portal'&&video&&/^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(video.plateformes.youtube.url)){

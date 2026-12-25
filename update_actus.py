@@ -25,6 +25,12 @@ robot.FEEDS = [
     ('FRANCE', 'ECONOMIE', 'franceinfo', 'https://www.francetvinfo.fr/economie.rss'),
     ('FRANCE', 'SANTE', 'franceinfo', 'https://www.francetvinfo.fr/sante.rss'),
     ('FRANCE', 'CULTURE', 'franceinfo', 'https://www.francetvinfo.fr/culture.rss'),
+    # Sports : réutilise le budget quotidien existant, sans nouveau service payant.
+    ('FRANCE', 'SPORT', 'franceinfo', 'https://www.francetvinfo.fr/sports.rss'),
+    ('MONDE', 'SPORT', 'France 24', 'https://www.france24.com/fr/sports/rss'),
+    ('MONDE', 'SPORT', 'RFI', 'https://www.rfi.fr/fr/sports/rss'),
+    ('FRANCE', 'REGIONS', "L'Est Républicain", 'https://www.estrepublicain.fr/territoire-de-belfort/rss'),
+    ('FRANCE', 'REGIONS', "L'Est Républicain", 'https://www.estrepublicain.fr/edition-belfort-hericourt-montbeliard/rss'),
     ('MONDE', 'INTERNATIONAL', 'franceinfo', 'https://www.francetvinfo.fr/monde.rss'),
     ('FRANCE', 'TECH', 'franceinfo', 'https://www.francetvinfo.fr/internet.rss'),
     ('FRANCE', 'FRANCE', '20 Minutes', 'https://www.20minutes.fr/feeds/rss-une.xml'),
@@ -38,7 +44,7 @@ robot.FEEDS = [
 ]
 robot.ALLOWED_HOSTS = {
     'francetvinfo.fr', 'franceinfo.fr', '20minutes.fr', 'france24.com', 'rfi.fr', 'ouest-france.fr',
-    'theguardian.com', 'bbc.co.uk', 'bbci.co.uk', 'bbc.com', 'euronews.com',
+    'theguardian.com', 'bbc.co.uk', 'bbci.co.uk', 'bbc.com', 'euronews.com', 'estrepublicain.fr',
 }
 from tools.sources_supplementaires import feeds as extra_source_feeds
 _extra_feeds, _extra_hosts = extra_source_feeds('actus')

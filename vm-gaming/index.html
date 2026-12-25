@@ -362,7 +362,7 @@ Les actus sont des résumés courts écrits avec l'aide d'une IA, avec un lien v
   document.getElementById('gMore').onclick=function(){shownG+=12;draw();};
   fetch('./news.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():[];}).then(function(rows){
     if(!Array.isArray(rows))return;
-    all=rows.filter(function(a){return a&&a.titre&&a.publishedAt;}).sort(function(a,b){return String(b.publishedAt).localeCompare(String(a.publishedAt));});
+    all=rows.filter(a=>a&&typeof a.titre==='string'&&a.titre.trim()&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(a.id||'')&&Number.isFinite(Date.parse(a.publishedAt))&&typeof a.resume==='string'&&a.resume.trim().length>=60&&typeof a.texte==='string'&&a.texte.trim().length>=180&&!/résumé vm en attente|uniquement sur le titre|flux disponible ne contient/i.test(a.texte+' '+a.resume)&&Array.isArray(a.sources)&&a.sources.some(s=>s&&typeof s.url==='string'&&/^https:\/\//.test(s.url))).sort(function(a,b){return String(b.publishedAt).localeCompare(String(a.publishedAt));});
     var selected='';try{selected=decodeURIComponent((location.hash.match(/^#a=(.+)$/)||[,''])[1]);}catch(e){}
     var selectedIndex=all.findIndex(function(a){return a.id===selected;});
     if(selectedIndex>=0)shownG=Math.max(shownG,selectedIndex+1);
