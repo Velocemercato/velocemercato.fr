@@ -397,10 +397,10 @@
    "sport": "basket",
    "dom": "Knicks",
    "ext": "Spurs",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    22,
-    29
+    91,
+    93
    ]
   },
   {
@@ -410,10 +410,10 @@
    "sport": "nfl",
    "dom": "Bears",
    "ext": "Packers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    21,
+    19
    ]
   },
   {
@@ -423,10 +423,10 @@
    "sport": "basket",
    "dom": "Celtics",
    "ext": "Heat",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    124,
+    79
    ]
   },
   {
@@ -436,10 +436,10 @@
    "sport": "nfl",
    "dom": "Broncos",
    "ext": "Bills",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    3,
+    0
    ]
   },
   {
@@ -911,6 +911,6 @@
    ]
   }
  ],
- "maj": "2026-12-25T17:48:14Z",
- "verifie": "2026-12-25T17:48:14Z"
+ "maj": "2026-12-25T21:57:20Z",
+ "verifie": "2026-12-25T21:57:20Z"
 }
