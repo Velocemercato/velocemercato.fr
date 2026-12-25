@@ -1,37 +1,34 @@
-Passage actus du 2026-12-25 08:31 UTC (workflow_dispatch, main)
-Départ : 17 articles conservés et 9 flashs existants.
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible France 24 : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible RFI : HTTPError - HTTP Error 403: Forbidden
+Passage actus du 2026-12-25 08:53 UTC (schedule, main)
+Départ : 19 articles conservés et 11 flashs existants.
+RSS franceinfo / ECONOMIE : 17 actualités récentes.
+RSS franceinfo / FRANCE : 29 actualités récentes.
+RSS franceinfo / SANTE : 7 actualités récentes.
+RSS franceinfo / POLITIQUE : 9 actualités récentes.
+RSS franceinfo / CULTURE : 19 actualités récentes.
+RSS franceinfo / TECH : 11 actualités récentes.
+RSS France 24 / INTERNATIONAL : 23 actualités récentes.
+RSS RFI / INTERNATIONAL : 22 actualités récentes.
+RSS 20 Minutes / FRANCE : 22 actualités récentes.
+RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
 RSS BBC News / INTERNATIONAL : 9 actualités récentes.
 RSS Euronews / INTERNATIONAL : 45 actualités récentes.
-RSS inaccessible Ouest-France : HTTPError - HTTP Error 403: Forbidden
-RSS 20 Minutes / FRANCE : 22 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
-76 titres collectés, 36 nouveaux liens, quota 2.
+RSS Ouest-France / REGIONS : 10 actualités récentes.
+243 titres collectés, 98 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Euronews - Rome : un concert du chœur du monastère Sretensky transféré après des protestations
-Brève prête : 20 Minutes - Guadeloupe : un homme de 29 ans tué par des gendarmes après un braquage
+Brève prête : Euronews - Rosalía sort le film de concert de sa tournée LUX sur Amazon Music
+Brève prête : franceinfo - Plusieurs maires refusent la prime de 500 euros versée par l'État
 Bilan : brèves_rédigées=2
-Publié : 2 brèves (total 19). Flash : 11.
+Publié : 2 brèves (total 21). Flash : 13.
 --- Papiers Sans Galère ---
 Départ : 6 articles conservés et 6 flashs existants.
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-Traceback (most recent call last):
-  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_demarches.py", line 74, in <module>
-    robot.main()
-  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_news.py", line 434, in main
-    raise RuntimeError('Aucun flux RSS accessible : aucun article modifié')
-RuntimeError: Aucun flux RSS accessible : aucun article modifié
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / IMPOTS : 2 actualités récentes.
+RSS franceinfo / RETRAITE : 1 actualités récentes.
+RSS franceinfo / TRAVAIL : 15 actualités récentes.
+RSS franceinfo / LOGEMENT : 3 actualités récentes.
+61 titres collectés, 0 nouveaux liens, quota 1.
+Bilan : 
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
