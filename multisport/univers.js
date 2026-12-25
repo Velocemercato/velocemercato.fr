@@ -32,7 +32,7 @@ const sportName=s=>configs[s]?.name||'SPORT';
 function linkFor(row){const url=target(row);if(!url)return '/multisport/';return url}
 function external(a,url){a.href=url;const u=new URL(url,location.origin);if(u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}else{a.removeAttribute('target');a.removeAttribute('rel')}}
 function allNews(data,editorial){
- const out=(window.VM_Multisport?.editorialRows(editorial)||[]).filter(r=>portal||r.sport===selected);
+ const out=(window.VM_Multisport?.editorialRows?.(editorial)||[]).filter(r=>portal||r.sport===selected);
  for(const [sport,items]of Object.entries(data?.sports||{})){
   if(!(sport in configs)||(!portal&&sport!==selected)||!Array.isArray(items))continue;
   for(const item of items){
