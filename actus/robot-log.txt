@@ -1,37 +1,37 @@
-Passage actus du 2026-12-25 08:00 UTC (workflow_dispatch, main)
-Départ : 15 articles conservés et 7 flashs existants.
-RSS franceinfo / FRANCE : 29 actualités récentes.
-RSS franceinfo / CULTURE : 19 actualités récentes.
-RSS franceinfo / POLITIQUE : 10 actualités récentes.
-RSS franceinfo / ECONOMIE : 17 actualités récentes.
-RSS franceinfo / SANTE : 7 actualités récentes.
-RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
-RSS franceinfo / TECH : 11 actualités récentes.
-RSS 20 Minutes / FRANCE : 24 actualités récentes.
-RSS France 24 / INTERNATIONAL : 23 actualités récentes.
-RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS Euronews / INTERNATIONAL : 43 actualités récentes.
+Passage actus du 2026-12-25 08:31 UTC (workflow_dispatch, main)
+Départ : 17 articles conservés et 9 flashs existants.
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible France 24 : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible RFI : HTTPError - HTTP Error 403: Forbidden
 RSS BBC News / INTERNATIONAL : 9 actualités récentes.
-RSS Ouest-France / REGIONS : 10 actualités récentes.
+RSS Euronews / INTERNATIONAL : 45 actualités récentes.
+RSS inaccessible Ouest-France : HTTPError - HTTP Error 403: Forbidden
+RSS 20 Minutes / FRANCE : 22 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
-245 titres collectés, 107 nouveaux liens, quota 2.
+76 titres collectés, 36 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : 20 Minutes - Playmobil : une artiste bretonne réclame un couple de figurines en costume traditionnel
-Brève ignorée (franceinfo) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : Euronews - Une étude lie la diversité des oiseaux au bien-être des Européens
-Bilan : brèves_rédigées=2, non_pertinent=2, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=2, sujet_deja_traite=1
-Publié : 2 brèves (total 17). Flash : 9.
+Brève prête : Euronews - Rome : un concert du chœur du monastère Sretensky transféré après des protestations
+Brève prête : 20 Minutes - Guadeloupe : un homme de 29 ans tué par des gendarmes après un braquage
+Bilan : brèves_rédigées=2
+Publié : 2 brèves (total 19). Flash : 11.
 --- Papiers Sans Galère ---
 Départ : 6 articles conservés et 6 flashs existants.
-RSS franceinfo / TRAVAIL : 16 actualités récentes.
-RSS franceinfo / AUTRE : 20 actualités récentes.
-RSS franceinfo / IMPOTS : 4 actualités récentes.
-RSS franceinfo / LOGEMENT : 3 actualités récentes.
-RSS franceinfo / JUSTICE : 20 actualités récentes.
-RSS franceinfo / RETRAITE : 1 actualités récentes.
-64 titres collectés, 1 nouveaux liens, quota 1.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
-  warnings.warn(
-Bilan : non_pertinent=1
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_demarches.py", line 74, in <module>
+    robot.main()
+  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_news.py", line 434, in main
+    raise RuntimeError('Aucun flux RSS accessible : aucun article modifié')
+RuntimeError: Aucun flux RSS accessible : aucun article modifié
