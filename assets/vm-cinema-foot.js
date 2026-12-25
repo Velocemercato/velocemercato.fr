@@ -8,12 +8,12 @@ const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className
 function putLink(element,url){const v=safe(url);if(!v)return;element.href=v;if(new URL(v).origin!==location.origin){element.target='_blank';element.rel='noopener noreferrer'}}
 function fresh(v){const d=Date.parse(v);return Number.isFinite(d)&&Date.now()-d>=-60000&&Date.now()-d<=7*86400000}
 async function get(path){const r=await fetch(path+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(path);return r.json()}
-function homeRows(json){return (json?.titres||[]).filter(x=>x.k==='foot'&&x.t&&x.u&&x.d&&fresh(x.d)&&safe(x.u)).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d)).slice(0,12)}
+function homeRows(json){return (Array.isArray(json)?json:[]).filter(x=>x&&/^[a-z0-9][a-z0-9-]{1,99}$/i.test(x.id||'')&&x.titre&&typeof x.resume==='string'&&x.resume.trim().length>=60&&typeof x.texte==='string'&&x.texte.trim().length>=300&&fresh(x.publishedAt)&&Array.isArray(x.sources)&&x.sources.some(s=>s&&safe(s.url))).map(x=>({t:x.titre,u:'/a/'+x.id+'.html',d:x.publishedAt,s:'VM · '+(x.sources[0]?.nom||'Presse'),resume:x.resume})).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d)).slice(0,12)}
 function latestVids(json){return (Array.isArray(json)?json:[]).filter(x=>(x.universes||[]).includes('foot')&&x.plateformes?.youtube?.status==='published'&&/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}/.test(x.plateformes.youtube.url)).sort((a,b)=>Date.parse(b.date_publication)-Date.parse(a.date_publication));}
 function drawRows(rows){if(!rows.length)return;
 const a=rows[0];
 $('vm-cinema-lead-title').textContent=a.t;
-$('vm-cinema-lead-description').textContent='📰 '+(a.s||'Source vérifiée')+' · '+time(a.d);
+$('vm-cinema-lead-description').textContent=a.resume+' · '+time(a.d);
 putLink($('vm-cinema-lead-url'),a.u);putLink($('vm-cinema-lead-cta'),a.u);
 const rec=$('vm-cinema-new-list'),trend=$('vm-cinema-trends');rec.replaceChildren();trend.replaceChildren();
 for(const [i,item] of rows.slice(0,5).entries()){
@@ -29,7 +29,7 @@ $('vm-cinema-video-cta').textContent='▶ REGARDER LE JT';
 }
 function init(){
 document.querySelectorAll('[data-cinema-filter]').forEach(a=>a.addEventListener('click',()=>{const id=a.dataset.cinemaFilter;const b=document.querySelector('#cats button[data-cat="'+id+'"]');if(b)b.click()}));
-Promise.allSettled([get('/fil.json'),get('/studio/diffusions.json')]).then(([news,vids])=>{
+Promise.allSettled([get('/articles.json'),get('/studio/diffusions.json')]).then(([news,vids])=>{
 if(news.status==='fulfilled')drawRows(homeRows(news.value));
 if(vids.status==='fulfilled')drawVideo(latestVids(vids.value));
 }).catch(()=>{});
