@@ -1,5 +1,125 @@
 [
  {
+  "id": "foot-edition-20261225-2000",
+  "univers": "foot",
+  "format": "edition",
+  "moment": "soir",
+  "label": "JT 20 h",
+  "titre": "La Pastille Foot - Mercato et actus du soir",
+  "accroche": "Le mercato s'agite, on fait le point ce soir.",
+  "duree": 140,
+  "date": "2026-12-25T21:52+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "foot-edition-20261225-2000.mp4",
+  "editorial_revision": "bd-sources-v2",
+  "edition_at": "2026-12-25T20:00:00+01:00",
+  "source_start": "2026-12-25T12:00:00+01:00",
+  "source_end": "2026-12-25T20:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-b47ec1b288ca82b882a2d6",
+    "titre": "Manchester City envisage un prêt à Gérone pour la pépite américaine Cavan Sullivan",
+    "publishedAt": "2026-12-25T18:20:00Z",
+    "createdAt": "2026-12-25T18:41:08Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a3710447519819492712-manchester-city-le-plan-des-cityzens-pour-leur-pepite-americaine-cavan-sullivan"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-99f696d387c902fab15e49",
+    "titre": "Zuriko Davitashvili : Rennes parmi les clubs intéressés par l'ailier de Saint-Étienne",
+    "publishedAt": "2026-12-25T18:30:00Z",
+    "createdAt": "2026-12-25T18:41:04Z",
+    "references": [
+     {
+      "nom": "Foot01",
+      "url": "https://www.foot01.com/st-etienne/rennes-dans-la-boucle-pour-recruter-zuriko-davitashvili"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-218f6d3b9671b34ea19f3f",
+    "titre": "Ferran Torres veut rester au PSG et viser la Ligue des Champions",
+    "publishedAt": "2026-12-25T18:17:23Z",
+    "createdAt": "2026-12-25T18:21:06Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a2409269466012799874-ferran-torres-a-fait-un-choix-clair-pour-son-avenir-au-psg"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-bd061c72d1f277be6d95bd",
+    "titre": "Mercato : le Celtic Glasgow veut devancer l’OM pour Simon Ebonog",
+    "publishedAt": "2026-12-25T17:46:23Z",
+    "createdAt": "2026-12-25T18:01:14Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a8181960937879667295-mercato-le-celtic-glasgow-veut-devancer-lom-pour-simon-ebonog"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-7e197ea3207eb82e720661",
+    "titre": "L'OM aurait Mohamed Ali Diadié, défenseur de Torreense, dans son viseur",
+    "publishedAt": "2026-12-25T17:30:00Z",
+    "createdAt": "2026-12-25T17:41:20Z",
+    "references": [
+     {
+      "nom": "Foot01",
+      "url": "https://www.foot01.com/marseille/lom-a-une-touche-avec-un-defenseur-international"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-71590dab13faba72b7d52d",
+    "titre": "Le PSG intéresserait Alex Baena pour renforcer son attaque, selon El Fichajes",
+    "publishedAt": "2026-12-25T17:00:00Z",
+    "createdAt": "2026-12-25T17:21:06Z",
+    "references": [
+     {
+      "nom": "Foot01",
+      "url": "https://www.foot01.com/paris/le-psg-convoite-alex-baena-pour-remplacer-kvaratskhelia"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-f6a070313189037574d496",
+    "titre": "Shaï Nkeng Etamé, la révélation tricolore U17 suivie par plusieurs clubs",
+    "publishedAt": "2026-12-25T17:20:00Z",
+    "createdAt": "2026-12-25T17:21:02Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a382229986105797164-equipe-de-france-u17-shai-nkeng-etame-la-revelation-tricolore-qui-plait-en-france-et-a-letranger"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-3956125ef9cb965472c775",
+    "titre": "Feyenoord officialise l’arrivée de Pascal Jansen sur son banc",
+    "publishedAt": "2026-12-25T16:54:38Z",
+    "createdAt": "2026-12-25T17:01:05Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a7640422800028681072-feyenoord-annonce-larrivee-de-son-nouvel-entraineur"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "foot-edition-20261225-0800",
   "univers": "foot",
   "format": "edition",
@@ -12698,102 +12818,6 @@
      {
       "nom": "franceinfo",
       "url": "https://www.franceinfo.fr/economie/pouvoir-achat/tarif-fixe-ou-indexe-on-vous-explique-comment-s-y-retrouver-dans-la-jungle-des-prix-du-gaz-au-moment-ou-les-prix-flambent_8257390.html#xtor=RSS-3-%5Bgeneral%5D"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "foot-edition-20261101-1200",
-  "univers": "foot",
-  "format": "edition",
-  "moment": "midi",
-  "label": "JT 12 h",
-  "titre": "La Pastille Foot - JT de midi",
-  "accroche": "Le foot du dimanche 1er novembre, en six brèves.",
-  "duree": 134,
-  "date": "2026-11-01T12:35+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "foot-edition-20261101-1200.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-11-01T12:00:00+01:00",
-  "source_start": "2026-11-01T08:00:00+01:00",
-  "source_end": "2026-11-01T12:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-0220e75c97f9d6b56f57a4",
-    "titre": "Keelan Williams, frère de Neco, met un terme à sa carrière à 22 ans pour raisons cardiaques",
-    "publishedAt": "2026-11-01T05:01:19Z",
-    "createdAt": "2026-11-01T10:30:35Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckn8wxdp83g9o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-65b47f5ef722930b84ba91",
-    "titre": "Nîmes accroche Limonest 2-2 grâce à un but acrobatique de Sory Doumbouya",
-    "publishedAt": "2026-11-01T09:31:00Z",
-    "createdAt": "2026-11-01T10:30:23Z",
-    "references": [
-     {
-      "nom": "Foot National",
-      "url": "https://www.foot-national.com/actus/nimes-le-but-acrobatique-de-sory-doumbouya-contre-limonest-961683"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-0a3051a88e409d1a968880",
-    "titre": "OL : le possible retour de Pierre Sage à Lyon divise les supporters",
-    "publishedAt": "2026-11-01T09:00:00Z",
-    "createdAt": "2026-11-01T09:36:11Z",
-    "references": [
-     {
-      "nom": "Foot01",
-      "url": "https://www.foot01.com/ol/ol-pierre-sage-de-retour-a-lyon-ca-fait-debat"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-6a86a5f7623574b6332e2f",
-    "titre": "Ballon d'or 2026 : un journaliste marocain affirme avoir subi des tentatives d'influence",
-    "publishedAt": "2026-11-01T09:27:54Z",
-    "createdAt": "2026-11-01T09:36:07Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/ballon-d-or/ballon-d-or-on-a-tente-de-me-convaincre-de-voter-contre-hakimi-les-inquietantes-revelations-d-un-journaliste-marocain_AV-202611010194.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-43ad434a8b440f063593dc",
-    "titre": "Fishlock veut prolonger sa carrière en play-offs NWSL avec Seattle",
-    "publishedAt": "2026-11-01T05:15:00Z",
-    "createdAt": "2026-11-01T08:40:28Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmewe7ee1djzo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-bb335c02437dc92598ca41",
-    "titre": "Saint-Maximin buteur puis exclu après un geste obscène en MLS",
-    "publishedAt": "2026-11-01T08:36:42Z",
-    "createdAt": "2026-11-01T08:40:14Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/major-league-soccer/but-genial-penalty-manque-et-geste-obscene-l-improbable-soiree-de-saint-maximin-en-mls_AN-202611010179.html"
      }
     ]
    }
