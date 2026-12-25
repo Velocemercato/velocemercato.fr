@@ -30,7 +30,7 @@ const EMPTY='Pas encore d’actu aujourd’hui pour ce sport — reviens un peu 
 const rel=t=>{const d=Date.now()-Date.parse(t);if(!Number.isFinite(d))return fmt(t);const m=Math.max(0,Math.round(d/60000));if(m<1)return 'À l’instant';if(m<60)return 'Il y a '+m+' min';const h=Math.round(m/60);if(h<24)return 'Il y a '+h+(h>1?' heures':' heure');const j=Math.round(h/24);return 'Il y a '+j+(j>1?' jours':' jour')};
 const sportName=s=>configs[s]?.name||'SPORT';
 function linkFor(row){const url=target(row);if(!url)return '/multisport/';return url}
-function external(a,url){a.href=url;const u=new URL(url,location.origin);if(u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}}
+function external(a,url){a.href=url;const u=new URL(url,location.origin);if(u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}else{a.removeAttribute('target');a.removeAttribute('rel')}}
 function allNews(data,editorial){
  const out=(window.VM_Multisport?.editorialRows(editorial)||[]).filter(r=>portal||r.sport===selected);
  for(const [sport,items]of Object.entries(data?.sports||{})){
@@ -121,17 +121,30 @@ function pickRegion(reg){
  const data=rows.filter(r=>reg==='international'||r.tags.includes(reg));
  stories(data);$('list-title').textContent=reg==='france'?'🇫🇷 ACTUS FRANCE':reg==='europe'?'🇪🇺 ACTUS EUROPE':'🌍 ACTUS INTERNATIONALES';
 }
+// Un flux vidéo ou éditorial indisponible ne doit jamais bloquer les autres.
+let loadVersion=0;
+async function fetchFeed(url){
+ const r=await fetch(url+'?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(6500)});
+ if(!r.ok)throw Error(url);return r.json();
+}
 async function load(){
-const urls=['/multisport/actualites.json','/studio/diffusions.json','/actus/news.json'];
-const results=await Promise.allSettled(urls.map(url=>fetch(url+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(url);return r.json()})));
-const json=i=>results[i].status==='fulfilled'?results[i].value:null;
-rows=allNews(json(0),json(2));
-const videos=json(1);video=Array.isArray(videos)?videos.find(x=>(x.universes||[]).includes('multisport')&&x.plateformes?.youtube?.status==='published'):null;
-fill();
-if(mode==='portal'&&video&&/^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(video.plateformes.youtube.url)){
-const row={sport:'multisport',title:video.titre,date:video.date_publication,url:video.plateformes.youtube.url,source:'La Pastille TV'};feature('feature-a',row);$('feature-a-img').src='/img/studio/plateau-veloce-600.webp';$('feature-a-play').hidden=false;$('feature-a-cta').textContent=portal?'REGARDER L’ÉPISODE':'▶ REGARDER LA PASTILLE';
+ const version=++loadVersion;
+ const result=(p)=>p.catch(()=>null);
+ const press=result(fetchFeed('/multisport/actualites.json'));
+ const editorial=result(fetchFeed('/actus/news.json'));
+ const videos=result(fetchFeed('/studio/diffusions.json'));
+ const [raw,articles]=await Promise.all([press,editorial]);
+ if(version!==loadVersion)return;
+ if(raw||articles||!rows.length)rows=allNews(raw,articles);
+ fill();
+ const list=await videos;
+ if(version!==loadVersion)return;
+ if(Array.isArray(list))video=list.find(x=>(x.universes||[]).includes('multisport')&&x.plateformes?.youtube?.status==='published');
+ if(mode==='portal'&&video&&/^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(video.plateformes.youtube.url)){
+  const row={sport:'multisport',title:video.titre,date:video.date_publication,url:video.plateformes.youtube.url,source:'La Pastille TV'};feature('feature-a',row);$('feature-a-img').src='/img/studio/plateau-veloce-600.webp';$('feature-a-play').hidden=false;$('feature-a-cta').textContent=portal?'REGARDER L’ÉPISODE':'▶ REGARDER LA PASTILLE';
+ }
 }
-}
+
 function init(){
  const qp=new URL(location.href).searchParams;
  if(mode==='portal'&&configs[qp.get('sport')]){
