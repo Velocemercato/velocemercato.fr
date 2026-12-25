@@ -55,7 +55,7 @@
 
   function formatRows(key, primary, editorial) {
     if (key === 'multisport') {
-      const articles = (window.VM_Multisport?.editorialRows(editorial) || []).map(x=>({title:x.title,source:x.source,date:x.date,url:site+x.url,summary:x.summary,theme:x.sport.toUpperCase()}));
+      const articles = (window.VM_Multisport?.editorialRows?.(editorial) || []).map(x=>({title:x.title,source:x.source,date:x.date,url:site+x.url,summary:x.summary,theme:x.sport.toUpperCase()}));
       const press = Object.entries(primary?.sports ?? {}).flatMap(([sport, items]) =>
         (Array.isArray(items) ? items : [])
           .filter(item => sportsSources.test(item?.source?.trim() ?? '') && window.VM_Multisport?.isRelevant(sport, item?.titre))
