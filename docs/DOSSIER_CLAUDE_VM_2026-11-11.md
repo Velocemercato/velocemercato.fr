@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-25T14:38+01:00.
+État établi le 2026-12-25T22:59+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 165 |
+| Véloce Mercato · facebook | 164 |
 | Véloce Mercato · instagram | 104 |
-| VM Actus et Pronos · facebook | 134 |
-| VM Univers · facebook | 89 |
-| VM Univers · instagram | 29 |
+| VM Actus et Pronos · facebook | 133 |
+| VM Univers · facebook | 90 |
+| VM Univers · instagram | 30 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3769.
-- URL interrogées : 4057.
+- Pages HTML examinées : 3791.
+- URL interrogées : 4091.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1511.
+- Liens protégés/non vérifiables automatiquement : 1506.
 - Ancres à relire : 60. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -171,6 +171,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122113060041520366
 - meta/facebook — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112996759520366
 - meta/facebook — Ezri Konsa en difficulté face à Mbappé, Arteta défend son choix de plan de jeu — https://www.facebook.com/122106465861520366/posts/122116913043520366
+- meta/facebook — Ferrari : le moteur de la SF-27 pourrait gagner 25 chevaux en 2027 - Formula Live Pulse — https://www.facebook.com/122106465861520366/posts/122119615713520366
 - meta/facebook — Football amateur : Pierre Samsonoff dénonce le recul de la FFF sur le terrain — https://www.facebook.com/122106465861520366/posts/122119017339520366
 - meta/facebook — France U17 : Alcocer regrette la défaite face à l'Arabie saoudite — https://www.facebook.com/122106465861520366/posts/122113286307520366
 - meta/facebook — GP d'Abu Dhabi de F1 - La réaction de Laurent Mekies après les qualifications : "Isack mérite amplement la pole" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122116098507520366
@@ -220,7 +221,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.facebook.com/122106465861520366/posts/122113058619520366
 - meta/facebook — Ligue 1 : Rennes renverse Brest 4-3 dans un derby breton spectaculaire — https://www.facebook.com/122106465861520366/posts/122116277115520366
 - meta/facebook — Ligue 2 : Montpellier surpris 1-0 à Laval, Kanté décisif à la 21e minute — https://www.facebook.com/122106465861520366/posts/122113013709520366
-- meta/facebook — Ligue 2 : Noah Fatar ouvre le score d'une frappe somptueuse à Metz — https://www.facebook.com/122106465861520366/posts/122112966135520366
 - meta/facebook — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.facebook.com/122106465861520366/posts/122113071543520366
 - meta/facebook — Ligue 3 : La Roche-sur-Yon prend le large, Versailles grimpe sur le podium — https://www.facebook.com/122106465861520366/posts/122113016577520366
 - meta/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/122106465861520366/posts/122113066281520366
@@ -259,7 +259,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Pro D2 – Béziers : Gurthrö Steenkamp poussé vers la sortie par les joueurs ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122116947303520366
 - meta/facebook — Protoxyde d'azote dans le football : un usage jugé répandu chez les pros — https://www.facebook.com/122106465861520366/posts/122114079657520366
 - meta/facebook — Provence Rugby perd l’un de ses joyaux, direction Toulon - Quinze Ovalie — https://www.facebook.com/122106465861520366/posts/122116820445520366
-- meta/facebook — Pérez durcit le ton chez Cadillac : être en F1 ne suffit plus - F1 news — https://www.facebook.com/122106465861520366/posts/122112969897520366
 - meta/facebook — Qatar — Course : Kimi Antonelli en tête à l’arrivée - F1 news — https://www.facebook.com/122106465861520366/posts/122114829549520366
 - meta/facebook — Rams : Matthew Stafford joue malgré une blessure au coude - DAZN — https://www.facebook.com/122106465861520366/posts/122117661693520366
 - meta/facebook — Raul Fernandez deuxième du Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113054509520366
@@ -358,7 +357,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — L’Angleterre surclasse les All Blacks et met la pression sur le XV de France - Quinze Mondial — https://www.instagram.com/p/DgA-AlqF1UL/
 - meta/instagram — Manchester City - Fulham : Anderson sauve un point d'une volée somptueuse — https://www.instagram.com/p/DgAgQSKlyLQ/
 - meta/instagram — Mbappé éblouit face à Arsenal, Le Parisien pointe trois cadres du PSG — https://www.instagram.com/p/Dgw_5yVoEAB/
-- meta/instagram — Mercato : l'Atlético Madrid relancerait son intérêt pour Mason Greenwood — https://www.instagram.com/p/DgALoTNF4KT/
 - meta/instagram — Monaco-Auxerre : Faivre ouvre le score pour l'AJA sur une frappe puissante — https://www.instagram.com/p/DgBGBEWjXfD/
 - meta/instagram — Naples : Massimiliano Allegri s'emporte après une attente en zone mixte — https://www.instagram.com/p/Dg7TFpPDnmM/
 - meta/instagram — National 2 : Cestas change d'entraîneur, Philippe Ollier remplace Vincent Bourhis — https://www.instagram.com/p/DgAZYCsFy54/
@@ -400,6 +398,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Will Jordan forfait pour Angleterre – All Blacks - Quinze Ovalie — https://www.instagram.com/p/DgIqGmRoOdE/
 - meta/instagram — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.instagram.com/p/DgA6k1ZF3Dn/
 - meta/instagram — Zakk Wylde jouera l'hymne US au match de Noël de la NFL - KarloBag.eu — https://www.instagram.com/p/DhV59wImoB_/
+- meta/instagram — Zuriko Davitashvili : Rennes parmi les clubs intéressés par l'ailier de Saint-Étienne — https://www.instagram.com/p/DhYeviNGmtV/
 - meta/instagram — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.instagram.com/p/DhILDFhGkDT/
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
 - meta_pronos/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/1757379583055094/posts/1782973883828997
@@ -424,13 +423,13 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Colorants et contaminants alimentaires : deux études françaises évoquent un risque accru de maladies chroniques — https://www.facebook.com/1757379583055094/posts/1803504218442630
 - meta_pronos/facebook — Cyberpunk 2077 : un mod ajoute Capri d'Edgerunners 2 dans la tête de V — https://www.facebook.com/1757379583055094/posts/1800224322103953
 - meta_pronos/facebook — Cyclisme : Picnic PostNL du Breton Warren Barguil perd sa licence World Team : quelles conséquences ? - Actu.fr — https://www.facebook.com/1757379583055094/posts/1808497151276670
-- meta_pronos/facebook — Daouda Weidmann, ancien du PSG, s'illustre à Twente et attire des clubs européens — https://www.facebook.com/1757379583055094/posts/1782868943839491
 - meta_pronos/facebook — Députés et sénateurs trouvent un accord sur le projet de loi de fin de gestion 2026 — https://www.facebook.com/1757379583055094/posts/1782963887163330
 - meta_pronos/facebook — En Espagne, Santiago Abascal (Vox) en position de faiseur de roi avant les législatives — https://www.facebook.com/1757379583055094/posts/1784440650348987
 - meta_pronos/facebook — Endrick, Haaland, Watkins : le point sur trois dossiers chauds du mercato — https://www.facebook.com/1757379583055094/posts/1816945630431822
 - meta_pronos/facebook — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1783344410458611
 - meta_pronos/facebook — Europe : la droite et l'extrême droite veulent réviser les directives Oiseaux et Habitats — https://www.facebook.com/1757379583055094/posts/1790445703081815
 - meta_pronos/facebook — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.facebook.com/1757379583055094/posts/1783033177156401
+- meta_pronos/facebook — Fable : un nombre illimité de conquêtes amoureuses, avec des risques — https://www.facebook.com/1757379583055094/posts/1824289573030761
 - meta_pronos/facebook — Fallout 1 : un fan développe un remaster HD complet, seul — https://www.facebook.com/1757379583055094/posts/1783229937136725
 - meta_pronos/facebook — GP de Las Vegas de F1 - La réaction d'Isack Hadjar après les qualifications : "Ça va être la guerre demain avec toutes les lignes droites" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783106980482354
 - meta_pronos/facebook — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783045473821838
@@ -507,7 +506,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Réparations de l'esclavage : que disent les orientations de l'ONU sur la responsabilité européenne ? — https://www.facebook.com/1757379583055094/posts/1811449374314781
 - meta_pronos/facebook — Saint-Nazaire : un adolescent de 16 ans meurt après une fusillade — https://www.facebook.com/1757379583055094/posts/1805260514933667
 - meta_pronos/facebook — Saint-Étienne : des chèques-cadeaux à moitié prix pour soutenir les commerces du centre-ville — https://www.facebook.com/1757379583055094/posts/1783012130491839
-- meta_pronos/facebook — Sainte-Sophie : 420 mètres de galeries souterraines dégagés à Istanbul — https://www.facebook.com/1757379583055094/posts/1782878720505180
 - meta_pronos/facebook — Salah Abdeslam mis en examen pour recel après une clé USB remise en prison — https://www.facebook.com/1757379583055094/posts/1796536155806103
 - meta_pronos/facebook — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.facebook.com/1757379583055094/posts/1783408097118909
 - meta_pronos/facebook — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1801466838646368
@@ -559,6 +557,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Explosion du port de Beyrouth : l'ancien commandant de l'armée libanaise arrêté — https://www.facebook.com/122098313661535169/posts/122121043143535169
 - meta_univers/facebook — F1 : Hamilton dans la peau de l’arroseur arrosé à cause du GP du Rwanda ? Un gros souci pourrait se poser pour le pilote - Sports Auto Moto — https://www.facebook.com/122098313661535169/posts/122121498369535169
 - meta_univers/facebook — F1 au Rwanda : un Grand Prix signé pour dix ans · SNA - Sport News Africa — https://www.facebook.com/122098313661535169/posts/122120792523535169
+- meta_univers/facebook — Fable : un nombre illimité de conquêtes amoureuses, avec des risques — https://www.facebook.com/122098313661535169/posts/122121978567535169
 - meta_univers/facebook — Ferrari reconnaît une erreur sur la couleur de sa Luce électrique — https://www.facebook.com/122098313661535169/posts/122118218895535169
 - meta_univers/facebook — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.facebook.com/122098313661535169/posts/122117950047535169
 - meta_univers/facebook — GTA 6 : où trouver Christine, la voiture maléfique inspirée de Stephen King — https://www.facebook.com/122098313661535169/posts/122114851599535169
@@ -640,6 +639,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Le Kenya se sépare de Benni McCarthy, sept mois avant la CAN 2027 — https://www.instagram.com/p/Dgad762D4il/
 - meta_univers/instagram — Le saxophoniste américain Maceo Parker est mort à 83 ans — https://www.instagram.com/p/DgdCux3Gj-6/
 - meta_univers/instagram — MaPrimeRénov' amputée de 30 % en 2027, la filière de la rénovation s'inquiète — https://www.instagram.com/p/DgxpGUum6W8/
+- meta_univers/instagram — Mastantuono : le Real Madrid et la Fiorentina font le point sur le prêt — https://www.instagram.com/p/DhYRDqyj4ah/
 - meta_univers/instagram — Nintendo privilégierait le numérique : les cartes-clés seraient moins rentables — https://www.instagram.com/p/DgfniOMj1I5/
 - meta_univers/instagram — OL : Tyler Morton toujours très populaire à Liverpool malgré sa blessure — https://www.instagram.com/p/DgkxIHjjPJL/
 - meta_univers/instagram — Path of Exile 2 : un build Chasseresse permet de progresser presque sans attaquer — https://www.instagram.com/p/DhTHcUAiXuX/
