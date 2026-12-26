@@ -3,8 +3,8 @@
   const $ = id => document.getElementById(id);
   const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const read = () => {try {return JSON.parse(localStorage.getItem('vm-next-read') || '[]').filter(x => x && typeof x.href === 'string' && typeof x.title === 'string')}catch{return []}};
-  const root = $('actualites-du-jour');
-  if (root) {
+  const root = $('actualites-du-jour') || $('feed-title');
+  if (root?.querySelector('ul')) {
     let saved = read(), only = false;
     const rows = [...root.querySelectorAll('li')].filter(li => li.querySelector('a[href]'));
     const controls = document.createElement('div');controls.className='vm-next-reading';
