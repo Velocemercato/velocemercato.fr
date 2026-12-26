@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-26T13:55+01:00.
+État établi le 2026-12-26T21:52+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 165 |
+| Véloce Mercato · facebook | 164 |
 | Véloce Mercato · instagram | 103 |
-| VM Actus et Pronos · facebook | 132 |
-| VM Univers · facebook | 92 |
-| VM Univers · instagram | 30 |
+| VM Actus et Pronos · facebook | 131 |
+| VM Univers · facebook | 93 |
+| VM Univers · instagram | 31 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3811.
-- URL interrogées : 4096.
+- Pages HTML examinées : 3839.
+- URL interrogées : 4140.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1746.
+- Liens protégés/non vérifiables automatiquement : 1556.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -181,7 +181,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Pierre Gasly après les qualifications : "La bagarre se fera avec les Racing Bulls" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112992637520366
 - meta/facebook — GP de Valence de MotoGP : le classement des Essais Libres 2, Johann Zarco et Fabio Quartararo à la peine avant la Q1, Marc Marquez discret - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122114538027520366
 - meta/facebook — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113076523520366
-- meta/facebook — GP du Portugal de MotoGP : Le crash de Diogo Moreira en vidéo en Q1 - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112973941520366
 - meta/facebook — GP du Portugal de MotoGP : chaînes TV et horaires du week-end pour la France, le Sprint avancé de 30 minutes - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113011933520366
 - meta/facebook — GP du Portugal de MotoGP : la grille de départ, pas de coup d'éclat pour Johann Zarco, Fabio Quartararo nulle part - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112978261520366
 - meta/facebook — GP du Portugal de MotoGP : le classement des Essais Libres 2, Johann Zarco se rassure sur le mouillé, bilan plus mitigé pour Fabio Quartararo - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112990003520366
@@ -243,7 +242,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.facebook.com/122106465861520366/posts/122113034199520366
 - meta/facebook — Nicolas Bruna - Lorenzo Gagliardo EN DIRECT 27/11/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122114281779520366
 - meta/facebook — OL - OM : date, heure et chaîne de l’Olympico de Ligue 1 — https://www.facebook.com/122106465861520366/posts/122117092551520366
-- meta/facebook — OM : De Zerbi évoque des tensions entre Longoria et Benatia pendant son passage — https://www.facebook.com/122106465861520366/posts/122112976425520366
 - meta/facebook — Océane Dodin - Mina Hodzic EN DIRECT 03/12/2026 | Tennis - Flashscore.fr — https://www.facebook.com/122106465861520366/posts/122115604005520366
 - meta/facebook — Ohtani, joueur vedette de la MLB, revient sur sa saison décevante - NHKニュース — https://www.facebook.com/122106465861520366/posts/122114117247520366
 - meta/facebook — PSG : Anis Hadj Moussa, plan B possible derrière Antonio Nusa — https://www.facebook.com/122106465861520366/posts/122119206771520366
@@ -255,6 +253,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Pedro Acosta – « Il avait déjà assez sur la moto pour atteindre le prochain virage. » - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113065759520366
 - meta/facebook — Penalty contre Chelsea : la décision de l'arbitre Michael Oliver expliquée — https://www.facebook.com/122106465861520366/posts/122113049685520366
 - meta/facebook — Perpignan – Lyon : à quelle heure et sur quelle chaîne suivre la rencontre ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119703529520366
+- meta/facebook — Pierre Ménès désigne Ousmane Dembélé comme « le flop des flops » de la Ligue 1 — https://www.facebook.com/122106465861520366/posts/122119781553520366
 - meta/facebook — Premier League : Chelsea s'effondre face à Leeds, Tottenham s'impose — https://www.facebook.com/122106465861520366/posts/122113030557520366
 - meta/facebook — Pro D2 : Alban Placines (Biarritz) mettra un terme à sa carrière à l’issue de la saison - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119043505520366
 - meta/facebook — Pro D2 – Béziers : Gurthrö Steenkamp poussé vers la sortie par les joueurs ? - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122116947303520366
@@ -329,7 +328,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.instagram.com/p/DgAwRwNFPE2/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Pierre Gasly après les qualifications : "La bagarre se fera avec les Racing Bulls" - Turbo.fr — https://www.instagram.com/p/DgAbrOHDQRf/
 - meta/instagram — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.instagram.com/p/DgBSm8sDY8L/
-- meta/instagram — GP du Portugal de MotoGP : Le crash de Diogo Moreira en vidéo en Q1 - Turbo.fr — https://www.instagram.com/p/DgARXeQiUN6/
 - meta/instagram — GP du Portugal de MotoGP : la grille de départ, pas de coup d'éclat pour Johann Zarco, Fabio Quartararo nulle part - Turbo.fr — https://www.instagram.com/p/DgAYO8HCbiX/
 - meta/instagram — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.instagram.com/p/DgApZ0dHNuo/
 - meta/instagram — GP du Portugal – Sprint : Bezzecchi vainqueur, Márquez au tapis ! - AutoHebdo — https://www.instagram.com/p/DgAzs2ijXwS/
@@ -394,6 +392,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.instagram.com/p/DgAl-QVIWzT/
 - meta/instagram — Upamecano au PSG : un salaire au Bayern qui freine le transfert — https://www.instagram.com/p/DhTVKqeiUar/
 - meta/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIb2aF1HI/
+- meta/instagram — Val Thorens en hiver — 2 300 m, plus haute station d’Europe, Cime Caron 3 195 m, coeur des 3 Vallées 600 km - ski-nordique.net — https://www.instagram.com/p/DhbDiwTDkUa/
 - meta/instagram — Verchaix - À Joux Plane, le Haute-Savoie Nordic Opening lance la saison de ski de fond - Savoie News — https://www.instagram.com/p/DhLm0GVD48z/
 - meta/instagram — Will Jordan forfait pour Angleterre – All Blacks - Quinze Ovalie — https://www.instagram.com/p/DgIqGmRoOdE/
 - meta/instagram — XV de France : vers un forfait de Jean-Baptiste Gros, Rodrigue Neti titulaire ? - Rugby Scope — https://www.instagram.com/p/DgA6k1ZF3Dn/
@@ -403,7 +402,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
 - meta_pronos/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/1757379583055094/posts/1782973883828997
 - meta_pronos/facebook — Affaire JonBenét Ramsey : une mini-série Netflix relance un crime non élucidé — https://www.facebook.com/1757379583055094/posts/1791160189677033
-- meta_pronos/facebook — Affaire Negreira : Florentino Pérez attaque le Barça et Javier Tebas — https://www.facebook.com/1757379583055094/posts/1782914030501649
 - meta_pronos/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/1757379583055094/posts/1819599740166411
 - meta_pronos/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/1757379583055094/posts/1783428427116876
 - meta_pronos/facebook — Angers SCO : Mael Gernigon, 17 ans, déjà titulaire face à l'OM en Ligue 1 — https://www.facebook.com/1757379583055094/posts/1783077180485334
@@ -488,7 +486,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.facebook.com/1757379583055094/posts/1783221723804213
 - meta_pronos/facebook — Nintendo Switch Online accueille Mr. Nutz, mascotte française, avec deux jeux peu connus en Europe — https://www.facebook.com/1757379583055094/posts/1812707877522264
 - meta_pronos/facebook — Nioh 3 : une Complete Edition repérée sur des classifications en Corée du Sud et au Japon — https://www.facebook.com/1757379583055094/posts/1783271110465941
-- meta_pronos/facebook — OM : De Zerbi évoque des tensions entre Longoria et Benatia pendant son passage — https://www.facebook.com/1757379583055094/posts/1782924313833954
 - meta_pronos/facebook — OverBlood Collection pourrait arriver sur PS5 et Switch via Limited Run Games — https://www.facebook.com/1757379583055094/posts/1794753699317682
 - meta_pronos/facebook — PSG : Dominique Sévérac suggère un prêt de six mois de Bradley Barcola — https://www.facebook.com/1757379583055094/posts/1792347062891679
 - meta_pronos/facebook — Pedro Acosta – « Il avait déjà assez sur la moto pour atteindre le prochain virage. » - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783356383790747
@@ -526,6 +523,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Une loi sur la « réparation résiliente » après catastrophe naturelle promulguée au Journal officiel — https://www.facebook.com/1757379583055094/posts/1808958854563833
 - meta_pronos/facebook — Upamecano au PSG : un salaire au Bayern qui freine le transfert — https://www.facebook.com/1757379583055094/posts/1821969779929407
 - meta_pronos/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/1757379583055094/posts/1784251100367942
+- meta_pronos/facebook — Val Thorens en hiver — 2 300 m, plus haute station d’Europe, Cime Caron 3 195 m, coeur des 3 Vallées 600 km - ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1825391896253862
 - meta_pronos/facebook — Vitraux de Notre-Dame : une ancienne directrice du patrimoine critique leur installation — https://www.facebook.com/1757379583055094/posts/1802729615186757
 - meta_pronos/facebook — Warrants : A Ready or Not Story, un thriller narratif en civil annoncé sur PC — https://www.facebook.com/1757379583055094/posts/1813488754110843
 - meta_pronos/facebook — Washington adopte une interdiction de 15 ans sur les voitures chinoises, Mercedes-Benz pourrait être épargné — https://www.facebook.com/1757379583055094/posts/1815798533879865
@@ -568,6 +566,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Kid Icarus, l'ange oublié de Nintendo dans l'ombre de Metroid — https://www.facebook.com/122098313661535169/posts/122120581173535169
 - meta_univers/facebook — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.facebook.com/122098313661535169/posts/122121715029535169
 - meta_univers/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/122098313661535169/posts/122117376303535169
+- meta_univers/facebook — Lawson vise Daytona pour élargir son programme au-delà de la F1 - F1 news — https://www.facebook.com/122098313661535169/posts/122122208811535169
 - meta_univers/facebook — Le PSG porte plainte contre X après des saluts nazis de supporters de la Roma — https://www.facebook.com/122098313661535169/posts/122116660041535169
 - meta_univers/facebook — Le Tour de France crée un nouveau prix pour récompenser un Français à chaque étape - Le Figaro — https://www.facebook.com/122098313661535169/posts/122116576245535169
 - meta_univers/facebook — Le nombre de nouvelles contaminations au VIH stagne malgré les progrès du dépistage — https://www.facebook.com/122098313661535169/posts/122115985629535169
@@ -629,6 +628,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Basalt : The Cursed Vein, un match-3 roguelite hanté annoncé par Devolver — https://www.instagram.com/p/Dgp6t87j_hr/
 - meta_univers/instagram — Bortoleto choisit Hülkenberg et Verstappen pour son équipage idéal en endurance - f1news.fr — https://www.instagram.com/p/DhLZDMppVHG/
 - meta_univers/instagram — Call of Duty: Modern Warfare 4 gratuit ce week-end, mode DMZ complet inclus — https://www.instagram.com/p/DhI0Pl-juPF/
+- meta_univers/instagram — Chine : la collecte d'impôt sur le revenu en hausse de 22 % en 2026 — https://www.instagram.com/p/Dha1zt-DIIj/
 - meta_univers/instagram — Coupe de France : Versailles accueille Nantes à Charléty, Pierre Gasly attendu — https://www.instagram.com/p/DhDqrdKG_qB/
 - meta_univers/instagram — DNCG : l'OCPAM placé en sursis, encadrements de masse salariale pour plusieurs clubs de N2 — https://www.instagram.com/p/DgvETJ8F-Xn/
 - meta_univers/instagram — Des centaines d'opposants tentent de bloquer un banquet du Canon français à Biarritz — https://www.instagram.com/p/DgSvkMAkv65/
