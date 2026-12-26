@@ -508,19 +508,6 @@
    ]
   },
   {
-   "id": 560705,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Everton",
-   "ext": "Sunderland",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
-   ]
-  },
-  {
    "id": 560708,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -534,16 +521,16 @@
    ]
   },
   {
-   "id": 560711,
+   "id": 560705,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Brentford",
+   "dom": "Everton",
+   "ext": "Sunderland",
    "statut": "FINISHED",
    "score": [
     0,
-    0
+    2
    ]
   },
   {
@@ -556,6 +543,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    0
+   ]
+  },
+  {
+   "id": 560711,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Ipswich Town",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
     0
    ]
   },
@@ -579,7 +579,7 @@
    "sport": "basket",
    "dom": "Wizards",
    "ext": "Trail Blazers",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     123,
     113
@@ -1249,6 +1249,6 @@
    ]
   }
  ],
- "maj": "2026-12-26T20:31:44Z",
- "verifie": "2026-12-26T20:31:44Z"
+ "maj": "2026-12-26T20:35:44Z",
+ "verifie": "2026-12-26T20:35:44Z"
 }
