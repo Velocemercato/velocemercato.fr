@@ -33,7 +33,7 @@ def render(articles, now=None, max_cards=4):
         if pub.tzinfo is None or not dt.timedelta(0) <= now - pub <= dt.timedelta(hours=48):
             continue
         sources = row.get("sources") or []
-        if not row.get("titre") or not row.get("resume") or not isinstance(sources, list):
+        if not row.get("titre") or not row.get("resume") or not str(row.get("texte") or "").strip() or not isinstance(sources, list):
             continue
         source = next((s for s in sources if isinstance(s, dict) and s.get("nom") and
                        str(s.get("url") or "").startswith("https://")), None)
@@ -45,7 +45,7 @@ def render(articles, now=None, max_cards=4):
             break
     out = [
         START,
-        '<section id="actualites-du-jour" aria-label="Dernières actualités football sourcées" '
+        '<section id="actualites-du-jour" data-vm-reader aria-label="Dernières actualités football sourcées" '
         'style="margin:0 0 20px;padding:14px;background:var(--surface);border:2px solid var(--line);border-radius:14px">',
         '<h3 style="font-family:Anton,Impact,sans-serif;margin:0 0 10px;color:var(--ink);font-size:1.35rem">⚡ À LA UNE — ACTUALITÉS SOURCÉES</h3>',
     ]
@@ -68,7 +68,7 @@ def render(articles, now=None, max_cards=4):
                 f'<span style="display:block;color:var(--muted)">{summary}</span>'
                 '</li>')
         out.append('</ul>')
-        out.append('<p style="margin:10px 0 0"><a href="/#feed-title" style="color:var(--royal);font-weight:700">Voir toutes les actualités mises à jour</a></p>')
+        out.append('<p style="margin:10px 0 0"><a href="/foot/" style="color:var(--royal);font-weight:700">Voir toutes les actualités mises à jour</a></p>')
     out += ['</section>', END]
     return "\n".join(out)
 
