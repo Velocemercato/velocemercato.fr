@@ -514,7 +514,7 @@
    "sport": "foot",
    "dom": "Ipswich Town",
    "ext": "Brentford",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     0,
     0
@@ -527,7 +527,7 @@
    "sport": "foot",
    "dom": "Tottenham",
    "ext": "Bournemouth",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     1,
     0
@@ -540,7 +540,7 @@
    "sport": "foot",
    "dom": "Everton",
    "ext": "Sunderland",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     0,
     2
@@ -553,10 +553,10 @@
    "sport": "foot",
    "dom": "Fulham",
    "ext": "Brighton Hove",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     0,
-    3
+    4
    ]
   },
   {
@@ -566,10 +566,10 @@
    "sport": "foot",
    "dom": "Hull City",
    "ext": "Liverpool",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -579,10 +579,10 @@
    "sport": "basket",
    "dom": "Wizards",
    "ext": "Trail Blazers",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    104,
+    86
    ]
   },
   {
@@ -592,10 +592,10 @@
    "sport": "foot",
    "dom": "Newcastle",
    "ext": "Man City",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1249,6 +1249,6 @@
    ]
   }
  ],
- "maj": "2026-12-26T16:45:16Z",
- "verifie": "2026-12-26T16:45:16Z"
+ "maj": "2026-12-26T20:08:01Z",
+ "verifie": "2026-12-26T20:08:01Z"
 }
