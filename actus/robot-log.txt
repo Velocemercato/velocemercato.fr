@@ -1,43 +1,16 @@
-Passage actus du 2026-12-26 10:00 UTC (workflow_dispatch, main)
-Départ : 23 articles conservés et 15 flashs existants.
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible France 24 : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible RFI : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible France 24 : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible RFI : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible Ouest-France : HTTPError - HTTP Error 403: Forbidden
-RSS BBC News / INTERNATIONAL : 2 actualités récentes.
-RSS 20 Minutes / FRANCE : 18 actualités récentes.
-RSS The Guardian / INTERNATIONAL : 1 actualités récentes.
-RSS Euronews / INTERNATIONAL : 29 actualités récentes.
-RSS L'Est Républicain / REGIONS : 9 actualités récentes.
-RSS L'Est Républicain / REGIONS : 5 actualités récentes.
-64 titres collectés, 17 nouveaux liens, quota 2.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
-  warnings.warn(
-Brève ignorée (20 Minutes) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : Euronews - La Finlande signale une nouvelle incursion présumée d'un avion militaire russe
-Brève prête : 20 Minutes - Apple présente un « âge biologique » dans son application Santé, sans valeur de diagnostic
-Bilan : brèves_rédigées=2, rejet_lecture_ou_ia=1
-Publié : 2 brèves (total 25). Flash : 17.
+Passage actus du 2026-12-26 10:30 UTC (workflow_dispatch, main)
+Départ : 25 articles conservés et 17 flashs existants.
+Limite de 36 brèves par jour atteinte, aucune nouvelle publication.
 --- Papiers Sans Galère ---
 Départ : 4 articles conservés et 2 flashs existants.
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-RSS inaccessible franceinfo : HTTPError - HTTP Error 403: Forbidden
-Traceback (most recent call last):
-  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_demarches.py", line 74, in <module>
-    robot.main()
-  File "/home/runner/work/velocemercato.fr/velocemercato.fr/update_news.py", line 434, in main
-    raise RuntimeError('Aucun flux RSS accessible : aucun article modifié')
-RuntimeError: Aucun flux RSS accessible : aucun article modifié
+RSS franceinfo / TRAVAIL : 14 actualités récentes.
+RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / AUTRE : 20 actualités récentes.
+RSS franceinfo / IMPOTS : 2 actualités récentes.
+RSS franceinfo / LOGEMENT : 4 actualités récentes.
+RSS franceinfo / RETRAITE : 1 actualités récentes.
+61 titres collectés, 1 nouveaux liens, quota 1.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+Bilan : non_pertinent=1
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
