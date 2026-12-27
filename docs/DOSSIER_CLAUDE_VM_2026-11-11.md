@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-26T21:52+01:00.
+État établi le 2026-12-27T12:28+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 164 |
-| Véloce Mercato · instagram | 103 |
+| Véloce Mercato · facebook | 165 |
+| Véloce Mercato · instagram | 104 |
 | VM Actus et Pronos · facebook | 131 |
-| VM Univers · facebook | 93 |
+| VM Univers · facebook | 95 |
 | VM Univers · instagram | 31 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3839.
-- URL interrogées : 4140.
+- Pages HTML examinées : 3866.
+- URL interrogées : 4147.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1556.
+- Liens protégés/non vérifiables automatiquement : 1543.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -155,6 +155,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Basket : porté par Victor Wembanyama, San Antonio se hisse en finale de la NBA Cup et affrontera Boston - Le Figaro — https://www.facebook.com/122106465861520366/posts/122116724439520366
 - meta/facebook — Biathlon : Grand-Bornand, de nouvelles places en vente lundi 23 novembre à 9h - ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122112980247520366
 - meta/facebook — Botman suspendu six mois du permis après une utilisation de téléphone au volant — https://www.facebook.com/122106465861520366/posts/122114313693520366
+- meta/facebook — Boxing Day : le Top 14 se mobilise pour offrir des vacances aux enfants - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119849371520366
 - meta/facebook — Brighton : Luka Vušković, la recrue à 55 M€ qui s'impose en Premier League — https://www.facebook.com/122106465861520366/posts/122113038219520366
 - meta/facebook — Bundesliga : Dortmund prend la tête, Leverkusen écrase Paderborn avec un doublé de Moreira — https://www.facebook.com/122106465861520366/posts/122113061271520366
 - meta/facebook — CAF Awards 2026 : la CAF dévoile les finalistes masculins, le Cap-Vert en lice — https://www.facebook.com/122106465861520366/posts/122113912017520366
@@ -182,7 +183,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — GP de Valence de MotoGP : le classement des Essais Libres 2, Johann Zarco et Fabio Quartararo à la peine avant la Q1, Marc Marquez discret - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122114538027520366
 - meta/facebook — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113076523520366
 - meta/facebook — GP du Portugal de MotoGP : chaînes TV et horaires du week-end pour la France, le Sprint avancé de 30 minutes - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113011933520366
-- meta/facebook — GP du Portugal de MotoGP : la grille de départ, pas de coup d'éclat pour Johann Zarco, Fabio Quartararo nulle part - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112978261520366
 - meta/facebook — GP du Portugal de MotoGP : le classement des Essais Libres 2, Johann Zarco se rassure sur le mouillé, bilan plus mitigé pour Fabio Quartararo - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112990003520366
 - meta/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113015065520366
 - meta/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113066935520366
@@ -194,6 +194,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Headway relance l'idée de remplaçants temporaires pour commotion — https://www.facebook.com/122106465861520366/posts/122117739483520366
 - meta/facebook — INTERVIEW: Jai Hindley : «L'objectif principal reste évidemment le Giro d'Italia» - Cyclism'Actu — https://www.facebook.com/122106465861520366/posts/122117185797520366
 - meta/facebook — Indice UEFA : le Danemark double la France et prend la tête du classement — https://www.facebook.com/122106465861520366/posts/122118353301520366
+- meta/facebook — JJ Gabriel au Real Madrid : la signature attendue dès janvier — https://www.facebook.com/122106465861520366/posts/122119872039520366
 - meta/facebook — Jamal Musiala : Rummenigge doute d'un retour à son meilleur niveau au Bayern — https://www.facebook.com/122106465861520366/posts/122113010667520366
 - meta/facebook — Johanna Puff enfin de retour : IBU Cup à Obertilliach puis Coupe du monde à Pokljuka - www.ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122117936799520366
 - meta/facebook — Jokić et Morant expulsés après un incident en NBA - KarloBag.eu — https://www.facebook.com/122106465861520366/posts/122118023163520366
@@ -346,6 +347,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.instagram.com/p/DgA4SP-oz4E/
 - meta/instagram — Le Mans : Sébastien Sirot annonce son départ du club après sept saisons — https://www.instagram.com/p/DgAqjwgF3Ff/
 - meta/instagram — Le Tour de France crée un nouveau prix pour récompenser un Français à chaque étape - Le Figaro — https://www.instagram.com/p/Dge-VHlEQUZ/
+- meta/instagram — Le contrat de Raúl Fernández remet en question la fenêtre de transfert de MotoGP - Motorcycle Sports — https://www.instagram.com/p/DhcxcPDmO1R/
 - meta/instagram — Leandro Paredes élu sportif argentin de l'année 2026, devant Messi — https://www.instagram.com/p/DhP5b7gD7fN/
 - meta/instagram — Lens-Le Havre : vive explication entre Didier Digard et Yacine Alaoui — https://www.instagram.com/p/DgmsuVwD_iM/
 - meta/instagram — Les Hawks d'Atlanta s'imposent face aux Pistons de Detroit en NBA, match manqué pour Cade Cunningham - L'Équipe — https://www.instagram.com/p/DgFOX5iF29a/
@@ -463,6 +465,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/1757379583055094/posts/1783262627133456
 - meta_pronos/facebook — Le Maine-et-Loire gagne 24 572 habitants entre 2019 et 2025, selon l’Insee — https://www.facebook.com/1757379583055094/posts/1815118650614520
 - meta_pronos/facebook — Le Real Madrid dépasse le Bayern avec plus de 1,2 milliard d'euros de revenus — https://www.facebook.com/1757379583055094/posts/1783184523807933
+- meta_pronos/facebook — Le contrat de Raúl Fernández remet en question la fenêtre de transfert de MotoGP - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1826305616162490
 - meta_pronos/facebook — Le nageur britannique Lewis Pugh a nagé dans le détroit d'Ormuz pour alerter sur la guerre — https://www.facebook.com/1757379583055094/posts/1783254100467642
 - meta_pronos/facebook — Le nombre de loups en France estimé à 1 360 en 2026, en hausse de 25 % — https://www.facebook.com/1757379583055094/posts/1805988948194157
 - meta_pronos/facebook — Le testament de Gaudí, rendu public, révèle qu'il a légué ses biens à la Sagrada Familia — https://www.facebook.com/1757379583055094/posts/1787526366707082
@@ -511,7 +514,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Séisme dans le nord-ouest de la Chine : au moins 62 morts, la course contre le froid — https://www.facebook.com/1757379583055094/posts/1812207804238938
 - meta_pronos/facebook — THEA1200 : premiers tests entre enthousiasme et déception — https://www.facebook.com/1757379583055094/posts/1818509246942127
 - meta_pronos/facebook — TeddyBear évoque les médicaments qui aident à vivre dans son titre « Les Monstres » — https://www.facebook.com/1757379583055094/posts/1783212893805096
-- meta_pronos/facebook — The Chronicles of Riddick : l'annulation cachée aux développeurs — https://www.facebook.com/1757379583055094/posts/1782934730499579
 - meta_pronos/facebook — The Duskbloods : une Switch 2 en édition limitée et une Collector's Edition annoncées — https://www.facebook.com/1757379583055094/posts/1807243754735343
 - meta_pronos/facebook — Top 14 : Lyon a-t-il un vrai coup à jouer cette saison ? - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1789977089795343
 - meta_pronos/facebook — Top 14 : l’international anglais Jonny Hill s’engage pour les deux prochaines saisons à l’Aviron Bayonnais - Sud Ouest — https://www.facebook.com/1757379583055094/posts/1802249318568120
@@ -569,6 +571,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Lawson vise Daytona pour élargir son programme au-delà de la F1 - F1 news — https://www.facebook.com/122098313661535169/posts/122122208811535169
 - meta_univers/facebook — Le PSG porte plainte contre X après des saluts nazis de supporters de la Roma — https://www.facebook.com/122098313661535169/posts/122116660041535169
 - meta_univers/facebook — Le Tour de France crée un nouveau prix pour récompenser un Français à chaque étape - Le Figaro — https://www.facebook.com/122098313661535169/posts/122116576245535169
+- meta_univers/facebook — Le contrat de Raúl Fernández remet en question la fenêtre de transfert de MotoGP - Motorcycle Sports — https://www.facebook.com/122098313661535169/posts/122122361109535169
 - meta_univers/facebook — Le nombre de nouvelles contaminations au VIH stagne malgré les progrès du dépistage — https://www.facebook.com/122098313661535169/posts/122115985629535169
 - meta_univers/facebook — Les créateurs de Mortal Kombat soutiennent une campagne pour un enfant malade — https://www.facebook.com/122098313661535169/posts/122117203305535169
 - meta_univers/facebook — Liga : Mourinho dénonce une « main noire » après le retard du Real sur le Barça — https://www.facebook.com/122098313661535169/posts/122121009969535169
@@ -584,6 +587,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — No Man's Sky : la mise à niveau QSSR arrive sur PS5 — https://www.facebook.com/122098313661535169/posts/122115322233535169
 - meta_univers/facebook — Noël 1914 : le fameux match de football entre soldats est-il un mythe ? — https://www.facebook.com/122098313661535169/posts/122121887451535169
 - meta_univers/facebook — OM-Nice : deux auteurs de propos racistes en garde à vue, invoquant l'humour — https://www.facebook.com/122098313661535169/posts/122117711625535169
+- meta_univers/facebook — Order of the Sinking Star : Jonathan Blow sort son puzzle game ambitieux — https://www.facebook.com/122098313661535169/posts/122122321671535169
 - meta_univers/facebook — Oxford United privé de recrutement payant en janvier par l'EFL — https://www.facebook.com/122098313661535169/posts/122121564795535169
 - meta_univers/facebook — PSG : Rothen salue le sacre mais tire la sonnette d'alarme — https://www.facebook.com/122098313661535169/posts/122120130027535169
 - meta_univers/facebook — PSG : le Parc des Princes pourrait passer à 70.000 places, selon Foot01 — https://www.facebook.com/122098313661535169/posts/122118799113535169
