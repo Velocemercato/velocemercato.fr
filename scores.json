@@ -456,19 +456,6 @@
    ]
   },
   {
-   "id": 560711,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Brentford",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    0
-   ]
-  },
-  {
    "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -492,6 +479,19 @@
    "score": [
     0,
     2
+   ]
+  },
+  {
+   "id": 560711,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Ipswich Town",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    0
    ]
   },
   {
@@ -698,7 +698,7 @@
    "ext": "Pistons",
    "statut": "IN_PLAY",
    "score": [
-    91,
+    93,
     95
    ]
   },
@@ -711,8 +711,8 @@
    "ext": "Suns",
    "statut": "IN_PLAY",
    "score": [
-    94,
-    96
+    98,
+    101
    ]
   },
   {
@@ -748,10 +748,10 @@
    "sport": "hockey",
    "dom": "Flames",
    "ext": "Canucks",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -761,10 +761,10 @@
    "sport": "hockey",
    "dom": "Kings",
    "ext": "Mammoth",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -774,10 +774,10 @@
    "sport": "hockey",
    "dom": "Sharks",
    "ext": "Golden Knights",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    1
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T03:08:20Z",
- "verifie": "2026-12-27T03:08:20Z"
+ "maj": "2026-12-27T03:12:17Z",
+ "verifie": "2026-12-27T03:12:17Z"
 }
