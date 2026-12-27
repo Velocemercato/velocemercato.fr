@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-27T12:28+01:00.
+État établi le 2026-12-27T14:06+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,9 +35,9 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 165 |
-| Véloce Mercato · instagram | 104 |
-| VM Actus et Pronos · facebook | 131 |
+| Véloce Mercato · facebook | 163 |
+| Véloce Mercato · instagram | 103 |
+| VM Actus et Pronos · facebook | 130 |
 | VM Univers · facebook | 95 |
 | VM Univers · instagram | 31 |
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3866.
-- URL interrogées : 4147.
+- Pages HTML examinées : 3873.
+- URL interrogées : 4159.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1543.
+- Liens protégés/non vérifiables automatiquement : 1843.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -153,7 +153,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Barça : Joao Cancelo exclu pour un geste envers l'arbitre à Saragosse — https://www.facebook.com/122106465861520366/posts/122117998185520366
 - meta/facebook — Barça : nouvelle inquiétude physique pour Jules Koundé face à l'Atlético — https://www.facebook.com/122106465861520366/posts/122115635973520366
 - meta/facebook — Basket : porté par Victor Wembanyama, San Antonio se hisse en finale de la NBA Cup et affrontera Boston - Le Figaro — https://www.facebook.com/122106465861520366/posts/122116724439520366
-- meta/facebook — Biathlon : Grand-Bornand, de nouvelles places en vente lundi 23 novembre à 9h - ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122112980247520366
 - meta/facebook — Botman suspendu six mois du permis après une utilisation de téléphone au volant — https://www.facebook.com/122106465861520366/posts/122114313693520366
 - meta/facebook — Boxing Day : le Top 14 se mobilise pour offrir des vacances aux enfants - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119849371520366
 - meta/facebook — Brighton : Luka Vušković, la recrue à 55 M€ qui s'impose en Premier League — https://www.facebook.com/122106465861520366/posts/122113038219520366
@@ -209,7 +208,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — La Juventus pourrait relancer Patrick Dorgu, peu utilisé à Manchester United — https://www.facebook.com/122106465861520366/posts/122119680105520366
 - meta/facebook — La LFP condamne les propos racistes tenus lors d'OM-Nice et ouvre une procédure — https://www.facebook.com/122106465861520366/posts/122116399575520366
 - meta/facebook — La franchise de Newark poursuit son impressionnante série en NHL avec un nouveau succès, décroché samedi à Boston (3-5). Timo Meier a été l'homme du match. - Facebook — https://www.facebook.com/122106465861520366/posts/122117416869520366
-- meta/facebook — La nuit des Français en NBA : Moussa Diabaté égale son record, Nolan Traoré sort sur blessure - L'Équipe — https://www.facebook.com/122106465861520366/posts/122112982869520366
 - meta/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/122106465861520366/posts/122113046115520366
 - meta/facebook — Lamouchi raconte son éviction express de la Tunisie après le Mondial 2026 — https://www.facebook.com/122106465861520366/posts/122114191875520366
 - meta/facebook — Le Mans : Sébastien Sirot annonce son départ du club après sept saisons — https://www.facebook.com/122106465861520366/posts/122113020237520366
@@ -363,7 +361,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — National 2 : Cestas change d'entraîneur, Philippe Ollier remplace Vincent Bourhis — https://www.instagram.com/p/DgAZYCsFy54/
 - meta/instagram — Netflix acquiert les droits de diffusion aux États-Unis des deux prochaines Coupes du monde — https://www.instagram.com/p/Dg0bp0qGsrI/
 - meta/instagram — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.instagram.com/p/DgAxbORl4rN/
-- meta/instagram — OM : De Zerbi évoque des tensions entre Longoria et Benatia pendant son passage — https://www.instagram.com/p/DgASh1hoanI/
 - meta/instagram — OM-Nice : les gardes-à-vue de deux membres de la délégation niçoise prolongées — https://www.instagram.com/p/DgqIbcwHMiw/
 - meta/instagram — PSG : Senny Mayulu impliqué sur sept buts en six matchs, selon Foot Mercato — https://www.instagram.com/p/DgM8w7PoFZZ/
 - meta/instagram — PSG : une série documentaire de 12 épisodes sur Disney+ à partir du 29 janvier — https://www.instagram.com/p/Dg2JeJHDMQU/
@@ -438,7 +435,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783156060477446
 - meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783387753787610
 - meta_pronos/facebook — GTA 6 : l'actrice Jesse James Rose révèle jouer le premier personnage non-binaire de la série — https://www.facebook.com/1757379583055094/posts/1782991983827187
-- meta_pronos/facebook — GTA 6 : où trouver la Mitsubishi Eclipse façon Fast and Furious — https://www.facebook.com/1757379583055094/posts/1782943223832063
 - meta_pronos/facebook — GTA 6 : un OVNI et un mystère extraterrestre à découvrir à Kelly County — https://www.facebook.com/1757379583055094/posts/1783147673811618
 - meta_pronos/facebook — GTA 6 : un easter egg Super Mario Bros permet de gagner deux casquettes exclusives — https://www.facebook.com/1757379583055094/posts/1793993612727024
 - meta_pronos/facebook — GTA 6 et Zelda visés par une guerre de notes sur Metacritic — https://www.facebook.com/1757379583055094/posts/1783193793807006
