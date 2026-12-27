@@ -443,6 +443,19 @@
    ]
   },
   {
+   "id": 560708,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brighton Hove",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    4
+   ]
+  },
+  {
    "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -479,19 +492,6 @@
    "score": [
     0,
     0
-   ]
-  },
-  {
-   "id": 560708,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brighton Hove",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    4
    ]
   },
   {
@@ -800,10 +800,10 @@
    "sport": "foot",
    "dom": "Coventry City",
    "ext": "Chelsea",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    3
    ]
   },
   {
@@ -826,10 +826,10 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "Nottingham",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T10:33:39Z",
- "verifie": "2026-12-27T10:33:39Z"
+ "maj": "2026-12-27T16:48:46Z",
+ "verifie": "2026-12-27T16:48:46Z"
 }
