@@ -456,19 +456,6 @@
    ]
   },
   {
-   "id": 560711,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Brentford",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    0
-   ]
-  },
-  {
    "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -492,6 +479,19 @@
    "score": [
     0,
     2
+   ]
+  },
+  {
+   "id": 560711,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Ipswich Town",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    0
    ]
   },
   {
@@ -644,7 +644,7 @@
    "sport": "hockey",
    "dom": "Canadiens",
    "ext": "Maple Leafs",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     3,
     2
@@ -711,8 +711,8 @@
    "ext": "Suns",
    "statut": "IN_PLAY",
    "score": [
-    86,
-    92
+    89,
+    94
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T03:00:25Z",
- "verifie": "2026-12-27T03:00:25Z"
+ "maj": "2026-12-27T03:04:23Z",
+ "verifie": "2026-12-27T03:04:23Z"
 }
