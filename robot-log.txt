@@ -1,62 +1,62 @@
-Passage du 2026-12-27 07:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 55 gardees.
+Passage du 2026-12-27 08:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 2 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 55 articles conservés et 45 flashs existants.
-RSS Foot National / LIGUE_2 : 6 actualités récentes.
-RSS Foot National / LIGUE_1 : 10 actualités récentes.
+Départ : 2 articles conservés et 2 flashs existants.
+RSS Foot National / NATIONAL : 2 actualités récentes.
 RSS Foot National / NATIONAL : 7 actualités récentes.
+RSS Foot National / LIGUE_2 : 7 actualités récentes.
+RSS Foot National / LIGUE_1 : 10 actualités récentes.
 RSS RMC Sport / FRANCE : 29 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 0 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 0 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 28 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 1 actualités récentes.
-RSS Foot Amateur / NATIONAL : 0 actualités récentes.
-RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS BBC Sport / FEMININ : 0 actualités récentes.
+RSS Foot01 / FRANCE : 35 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS franceinfo / FRANCE : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / NATIONAL : 2 actualités récentes.
-RSS Foot01 / FRANCE : 36 actualités récentes.
-165 titres collectés, 19 nouveaux liens, quota 2.
+165 titres collectés, 25 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Foot Mercato - Jules Koundé accueilli en star lors de ses vacances au Bénin
-Brève prête : RMC Sport - Manuel Akanji juge le calendrier trop chargé et réclame une trêve estivale
-Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=1
-Publié : 2 brèves (total 2). Flash : 2.
+Brève prête : Foot Mercato - FC Barcelone : Alejandro Baldé pourrait finalement rester au club cet hiver
+Brève prête : BBC Sport - Pochettino demande à ses joueurs d'ignorer les rumeurs de mercato
+Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=9
+Publié : 2 brèves (total 4). Flash : 2.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités sourcées visibles en HTML, mises à jour.
-Pages : 2 brèves avec leur propre page, sitemap à jour.
+Pages : 4 brèves avec leur propre page, sitemap à jour.
 Agenda : 42 matchs enregistrés.
-Ligue 1 : flux illisible (HTTPError)
+Ligue 1 : 15 vidéos lues, 0 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
 FFF : 15 vidéos lues, 1 vidéos de buts gardées.
-UEFA : flux illisible (HTTPError)
-Premier League : flux illisible (HTTPError)
+UEFA : 15 vidéos lues, 3 vidéos de buts gardées.
+Premier League : 15 vidéos lues, 1 vidéos de buts gardées.
 LaLiga : 15 vidéos lues, 2 vidéos de buts gardées.
-Serie A : flux illisible (HTTPError)
-Bundesliga : flux illisible (HTTPError)
+Serie A : 15 vidéos lues, 6 vidéos de buts gardées.
+Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
 Vidéos publiées : 0.
-Fil express : actus 92, foot 21, gaming 4
-L'Est Républicain territoire-de-belfort : 9 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
-macommune.info  : 25 titres
+Fil express : actus 96, gaming 7, foot 22
 L'Est Républicain haute-saone : 11 titres
+macommune.info  : 25 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+L'Est Républicain territoire-de-belfort : 9 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
-VM Belfort : 10 titres
+VM Belfort : 12 titres
 Auvergne-Rhône-Alpes : 85 titres
 Bourgogne-Franche-Comté : 87 titres
 Bretagne : 78 titres
-Centre-Val de Loire : 2 titres
+::warning::Centre-Val de Loire : flux muet (HTTPError)
 Corse : 4 titres
 Grand Est : 89 titres
-Hauts-de-France : 80 titres
+::warning::Hauts-de-France : flux muet (HTTPError)
 Île-de-France : 77 titres
 Normandie : 3 titres
 Nouvelle-Aquitaine : 74 titres
