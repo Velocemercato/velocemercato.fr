@@ -443,6 +443,19 @@
    ]
   },
   {
+   "id": 560708,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brighton Hove",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    4
+   ]
+  },
+  {
    "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -479,19 +492,6 @@
    "score": [
     0,
     0
-   ]
-  },
-  {
-   "id": 560708,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brighton Hove",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    4
    ]
   },
   {
@@ -568,7 +568,7 @@
    "ext": "Pacers",
    "statut": "IN_PLAY",
    "score": [
-    94,
+    95,
     103
    ]
   },
@@ -579,10 +579,10 @@
    "sport": "basket",
    "dom": "Nets",
    "ext": "Pelicans",
-   "statut": "IN_PLAY",
+   "statut": "PAUSED",
    "score": [
-    51,
-    49
+    57,
+    55
    ]
   },
   {
@@ -594,7 +594,7 @@
    "ext": "Lightning",
    "statut": "IN_PLAY",
    "score": [
-    1,
+    2,
     0
    ]
   },
@@ -618,10 +618,10 @@
    "sport": "hockey",
    "dom": "Bruins",
    "ext": "Islanders",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -631,10 +631,10 @@
    "sport": "hockey",
    "dom": "Sabres",
    "ext": "Devils",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -657,10 +657,10 @@
    "sport": "hockey",
    "dom": "Hurricanes",
    "ext": "Penguins",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -670,10 +670,10 @@
    "sport": "hockey",
    "dom": "Predators",
    "ext": "Red Wings",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T00:04:21Z",
- "verifie": "2026-12-27T00:04:21Z"
+ "maj": "2026-12-27T00:08:20Z",
+ "verifie": "2026-12-27T00:08:20Z"
 }
