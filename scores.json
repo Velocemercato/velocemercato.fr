@@ -456,19 +456,6 @@
    ]
   },
   {
-   "id": 560705,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Everton",
-   "ext": "Sunderland",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
-   ]
-  },
-  {
    "id": 560711,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -492,6 +479,19 @@
    "score": [
     1,
     0
+   ]
+  },
+  {
+   "id": 560705,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Everton",
+   "ext": "Sunderland",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    2
    ]
   },
   {
@@ -722,10 +722,10 @@
    "sport": "nfl",
    "dom": "Vikings",
    "ext": "Commanders",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     10,
-    10
+    17
    ]
   },
   {
@@ -735,9 +735,9 @@
    "sport": "hockey",
    "dom": "Capitals",
    "ext": "Blue Jackets",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    5,
+    6,
     4
    ]
   },
@@ -748,10 +748,10 @@
    "sport": "hockey",
    "dom": "Flames",
    "ext": "Canucks",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {
@@ -761,9 +761,9 @@
    "sport": "hockey",
    "dom": "Kings",
    "ext": "Mammoth",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
+    4,
     0
    ]
   },
@@ -774,10 +774,10 @@
    "sport": "hockey",
    "dom": "Sharks",
    "ext": "Golden Knights",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
-    1
+    4,
+    3
    ]
   },
   {
@@ -787,10 +787,10 @@
    "sport": "basket",
    "dom": "Clippers",
    "ext": "Grizzlies",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    100,
+    122
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T03:36:01Z",
- "verifie": "2026-12-27T03:36:01Z"
+ "maj": "2026-12-27T09:50:51Z",
+ "verifie": "2026-12-27T09:50:51Z"
 }
