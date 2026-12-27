@@ -443,16 +443,16 @@
    ]
   },
   {
-   "id": 560708,
+   "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brighton Hove",
+   "dom": "Tottenham",
+   "ext": "Bournemouth",
    "statut": "FINISHED",
    "score": [
-    0,
-    4
+    1,
+    0
    ]
   },
   {
@@ -482,16 +482,16 @@
    ]
   },
   {
-   "id": 560709,
+   "id": 560708,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Tottenham",
-   "ext": "Bournemouth",
+   "dom": "Fulham",
+   "ext": "Brighton Hove",
    "statut": "FINISHED",
    "score": [
-    1,
-    0
+    0,
+    4
    ]
   },
   {
@@ -833,19 +833,6 @@
    ]
   },
   {
-   "id": "espn-401873149",
-   "date": "2026-12-27T18:00Z",
-   "comp": "NFL",
-   "sport": "nfl",
-   "dom": "Ravens",
-   "ext": "Browns",
-   "statut": "IN_PLAY",
-   "score": [
-    20,
-    20
-   ]
-  },
-  {
    "id": "espn-401873146",
    "date": "2026-12-27T18:00Z",
    "comp": "NFL",
@@ -911,6 +898,19 @@
    ]
   },
   {
+   "id": "espn-401873149",
+   "date": "2026-12-27T18:00Z",
+   "comp": "NFL",
+   "sport": "nfl",
+   "dom": "Ravens",
+   "ext": "Browns",
+   "statut": "FINISHED",
+   "score": [
+    23,
+    20
+   ]
+  },
+  {
    "id": 560704,
    "date": "2026-12-27T19:00:00Z",
    "comp": "Premier League",
@@ -945,8 +945,8 @@
    "ext": "Thunder",
    "statut": "IN_PLAY",
    "score": [
-    47,
-    45
+    51,
+    49
    ]
   },
   {
@@ -958,7 +958,7 @@
    "ext": "Titans",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    3,
     0
    ]
   },
@@ -972,7 +972,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    3
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T21:31:03Z",
- "verifie": "2026-12-27T21:31:03Z"
+ "maj": "2026-12-27T21:35:00Z",
+ "verifie": "2026-12-27T21:35:00Z"
 }
