@@ -1,80 +1,80 @@
 {
- "id": "2026-12-26-14",
- "date": "2026-12-26T14:30:47+01:00",
+ "id": "2026-12-27-14",
+ "date": "2026-12-27T14:44:17+01:00",
  "questions": [
   {
-   "q": "Qui a marqué le deuxième but d'Aston Villa contre Leeds, selon la brève ?",
+   "q": "Combien de mois de suspension ferme la FFF a-t-elle prononcés contre Olivier Létang ?",
    "choix": [
-    "Ilia Gruev",
-    "Nicolas Jackson",
-    "Trafford",
-    "Leeds lui-même"
+    "Deux mois",
+    "Quatre mois",
+    "Six mois",
+    "Un an"
+   ],
+   "bonne": 1,
+   "explication": "Selon la brève, Olivier Létang fait l'objet d'une suspension de quatre mois ferme prononcée par la FFF le 5 novembre.",
+   "source": {
+    "titre": "Lille : Olivier Létang assume son caractère et ses coups de colère",
+    "id": "rss-v2-eb974f1c1a87d60bbc3bb3"
+   }
+  },
+  {
+   "q": "Quel montant Gonçalo Oliveira a-t-il coûté au Stade Rennais à son arrivée de Benfica ?",
+   "choix": [
+    "1,5 million d'euros",
+    "3,5 millions d'euros",
+    "5 millions d'euros",
+    "8 millions d'euros"
+   ],
+   "bonne": 1,
+   "explication": "La brève indique qu'il est arrivé de Benfica cet été contre 3,5 millions d'euros.",
+   "source": {
+    "titre": "Rennes : l'AC Milan et l'Atlético suivraient Gonçalo Oliveira",
+    "id": "rss-v2-3269335bca3a6080b48f8f"
+   }
+  },
+  {
+   "q": "Combien de buts Boulaye Dia a-t-il inscrits en 19 matchs sous le maillot rennais ?",
+   "choix": [
+    "Sept",
+    "Neuf",
+    "Onze",
+    "Douze"
+   ],
+   "bonne": 1,
+   "explication": "Selon Foot01, l'attaquant sénégalais a inscrit neuf buts en 19 matchs sous le maillot breton.",
+   "source": {
+    "titre": "Rennes : Boulaye Dia pourrait coûter 8 M€ à la Lazio pour un achat définitif",
+    "id": "rss-v2-51de600de281ef4722c4d8"
+   }
+  },
+  {
+   "q": "Quel est le nom du club qui a reçu le plus de buts ?",
+   "choix": [
+    "Manchester United",
+    "Tottenham",
+    "Liverpool",
+    "Chelsea"
    ],
    "bonne": 0,
-   "explication": "Le but a été marqué par Ilia Gruev, qui a adressé une passe mal ajustée vers son gardien, le ballon finissant au fond des filets de Leeds.",
+   "explication": "Cette question est invalide : la brève ne fournit pas ce fait précis (à écarter).",
    "source": {
-    "titre": "Premier League : Leeds s'incline à Aston Villa sur un contre-son-camp",
-    "id": "rss-v2-23100b8ac3c920a0aa218d"
+    "titre": "Pochettino demande à ses joueurs d'ignorer les rumeurs de mercato",
+    "id": "rss-v2-210abd4acae6a6d9f01bf3"
    }
   },
   {
-   "q": "Combien Arsenal, Manchester United et Chelsea suivraient-ils Marcus Thuram ?",
+   "q": "Combien de buts Cody Gakpo a-t-il marqués en 16 matchs toutes compétitions confondues cette saison ?",
    "choix": [
-    "Tottenham uniquement",
-    "Arsenal, Manchester United et Chelsea",
-    "Everton et Newcastle",
-    "Le Bayern Munich"
+    "3",
+    "5",
+    "7",
+    "9"
    ],
    "bonne": 1,
-   "explication": "Selon Calciomercato cité par BBC Sport, Arsenal, Manchester United et Chelsea suivraient également le joueur.",
+   "explication": "La brève indique que Gakpo affiche 5 buts et 6 passes décisives en 16 matches toutes compétitions confondues.",
    "source": {
-    "titre": "Alexander-Arnold lié au Bayern, Quansah et Thuram sur le marché des transferts",
-    "id": "rss-v2-13d42d9184c675a8dbeca5"
-   }
-  },
-  {
-   "q": "Quel club a déboursé 25 millions d'euros pour recruter Denzel Dumfries ?",
-   "choix": [
-    "L'Inter Milan",
-    "Le Real Madrid",
-    "Le Bayern Munich",
-    "Manchester City"
-   ],
-   "bonne": 1,
-   "explication": "Arrivé l'été dernier de l'Inter Milan pour 25 millions d'euros, Dumfries a été recruté par le Real Madrid.",
-   "source": {
-    "titre": "Real Madrid : Denzel Dumfries reconnaît jouer moins qu'il ne le souhaiterait",
-    "id": "rss-v2-a580b80a3c7de7e68dc879"
-   }
-  },
-  {
-   "q": "Quel est le salaire que le Real Madrid veut offrir à Bellingham ?",
-   "choix": [
-    "Celui de Mbappé",
-    "Celui de Vinicius Jr",
-    "Celui de Modric",
-    "Celui de Valverde"
-   ],
-   "bonne": 1,
-   "explication": "La direction souhaiterait faire de Bellingham l'un des joueurs les mieux payés d'Europe, avec un salaire équivalent à celui de Vinicius Jr.",
-   "source": {
-    "titre": "Real Madrid : prolongations de Mbappé et Bellingham, un dossier plus délicat pour l'un",
-    "id": "rss-v2-b5557a05496f2053a377fa"
-   }
-  },
-  {
-   "q": "Combien de buts Estéban Lepaul a-t-il inscrits en Ligue 1 en 2026 ?",
-   "choix": [
-    "12 buts",
-    "24 buts",
-    "29 buts",
-    "443 buts"
-   ],
-   "bonne": 1,
-   "explication": "Le joueur de 26 ans a inscrit 24 buts en 29 matchs de Ligue 1 en 2026, selon Foot01.",
-   "source": {
-    "titre": "Lepaul seul non-Parisien de l'équipe-type 2026 de Ligue 1 selon L'Équipe",
-    "id": "rss-v2-fd1841fb35b5927afdcd2f"
+    "titre": "Tottenham envisage de tenter Cody Gakpo à Liverpool dès cet hiver",
+    "id": "rss-v2-52d8702fdaf18a125d28d9"
    }
   }
  ]
