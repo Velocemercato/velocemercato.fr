@@ -826,9 +826,9 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "Nottingham",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
+    2,
     0
    ]
   },
@@ -839,10 +839,10 @@
    "sport": "nfl",
    "dom": "Falcons",
    "ext": "Buccaneers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    9,
+    26
    ]
   },
   {
@@ -852,10 +852,10 @@
    "sport": "nfl",
    "dom": "Dolphins",
    "ext": "Chargers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    20,
+    22
    ]
   },
   {
@@ -865,23 +865,10 @@
    "sport": "nfl",
    "dom": "Saints",
    "ext": "Cardinals",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "espn-401873151",
-   "date": "2026-12-27T18:00Z",
-   "comp": "NFL",
-   "sport": "nfl",
-   "dom": "Jets",
-   "ext": "Patriots",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
+    41,
+    16
    ]
   },
   {
@@ -891,10 +878,10 @@
    "sport": "nfl",
    "dom": "Steelers",
    "ext": "Panthers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    6,
+    16
    ]
   },
   {
@@ -904,10 +891,23 @@
    "sport": "nfl",
    "dom": "Ravens",
    "ext": "Browns",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    20,
+    20
+   ]
+  },
+  {
+   "id": "espn-401873151",
+   "date": "2026-12-27T18:00Z",
+   "comp": "NFL",
+   "sport": "nfl",
+   "dom": "Jets",
+   "ext": "Patriots",
+   "statut": "FINISHED",
+   "score": [
+    34,
+    0
    ]
   },
   {
@@ -917,10 +917,10 @@
    "sport": "foot",
    "dom": "Crystal Palace",
    "ext": "Arsenal",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    1,
+    1
    ]
   },
   {
@@ -930,10 +930,10 @@
    "sport": "hockey",
    "dom": "Blackhawks",
    "ext": "Flyers",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -943,10 +943,10 @@
    "sport": "basket",
    "dom": "Rockets",
    "ext": "Thunder",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    31,
+    38
    ]
   },
   {
@@ -956,10 +956,10 @@
    "sport": "nfl",
    "dom": "Raiders",
    "ext": "Titans",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T17:28:10Z",
- "verifie": "2026-12-27T17:28:10Z"
+ "maj": "2026-12-27T21:15:16Z",
+ "verifie": "2026-12-27T21:15:16Z"
 }
