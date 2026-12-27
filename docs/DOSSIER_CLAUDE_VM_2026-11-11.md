@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-27T14:06+01:00.
+État établi le 2026-12-27T22:28+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 163 |
-| Véloce Mercato · instagram | 103 |
-| VM Actus et Pronos · facebook | 130 |
-| VM Univers · facebook | 95 |
-| VM Univers · instagram | 31 |
+| Véloce Mercato · facebook | 162 |
+| Véloce Mercato · instagram | 104 |
+| VM Actus et Pronos · facebook | 128 |
+| VM Univers · facebook | 96 |
+| VM Univers · instagram | 32 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3873.
-- URL interrogées : 4159.
+- Pages HTML examinées : 3894.
+- URL interrogées : 4196.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1843.
+- Liens protégés/non vérifiables automatiquement : 1538.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -200,7 +200,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.facebook.com/122106465861520366/posts/122112995151520366
 - meta/facebook — Justin Tucker va rejouer en NFL, avec les Kansas City Chiefs - L'Équipe — https://www.facebook.com/122106465861520366/posts/122115406437520366
 - meta/facebook — Kevin De Bruyne sur le départ de Naples, selon RMC Sport — https://www.facebook.com/122106465861520366/posts/122118872643520366
-- meta/facebook — L'Américain Jimmy Connors, ancien numéro 1 mondial de tennis, souffre d'un cancer de l'oreille - franceinfo — https://www.facebook.com/122106465861520366/posts/122112986541520366
 - meta/facebook — L'US Pays de Cassel menacé de quitter son terrain synthétique à Noordpeene — https://www.facebook.com/122106465861520366/posts/122117122527520366
 - meta/facebook — LFP : Gallot, Negroni et Gerlinger candidats pour deux postes vacants au conseil d'administration — https://www.facebook.com/122106465861520366/posts/122119447671520366
 - meta/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/122106465861520366/posts/122116752363520366
@@ -233,6 +232,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Messi confie avoir perdu la joie de jouer après le décès de son père — https://www.facebook.com/122106465861520366/posts/122116540905520366
 - meta/facebook — Monaco-Auxerre : Faivre ouvre le score pour l'AJA sur une frappe puissante — https://www.facebook.com/122106465861520366/posts/122113064415520366
 - meta/facebook — MotoGP 2027 : les nouvelles motos 850cc déjà plus rapides que le record du tour en course des 1000cc à Valence - Le Mag Sport Auto — https://www.facebook.com/122106465861520366/posts/122116359765520366
+- meta/facebook — NFL : Monangai (Bears) évite la grave blessure - PenseBet — https://www.facebook.com/122106465861520366/posts/122119939755520366
 - meta/facebook — NFL : quand Noël doit attendre le retour des joueurs - DAZN — https://www.facebook.com/122106465861520366/posts/122119271661520366
 - meta/facebook — National 2 : Cestas change d'entraîneur, Philippe Ollier remplace Vincent Bourhis — https://www.facebook.com/122106465861520366/posts/122112991263520366
 - meta/facebook — National 2 : Noham Bensoula offre la victoire à l'AS Vitré face à Saint-Brieuc — https://www.facebook.com/122106465861520366/posts/122117630565520366
@@ -284,7 +284,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Tottenham manque de finition et réclame un penalty à Anfield — https://www.facebook.com/122106465861520366/posts/122118673725520366
 - meta/facebook — Tour d'horizon des matchs du 18 décembre - NHL.com — https://www.facebook.com/122106465861520366/posts/122118510357520366
 - meta/facebook — UFC Fight Night : à quelle heure et sur quelle chaîne regarder le combat Adesanya – Kopylov ce samedi ? - Ariase — https://www.facebook.com/122106465861520366/posts/122115996759520366
-- meta/facebook — UFC Qatar – Procházka vs Stirling : Tous les résultats - ActuMMA — https://www.facebook.com/122106465861520366/posts/122112984657520366
 - meta/facebook — Un combattant de MMA provoque la controverse en utilisant son... aine pour mettre son adversaire KO. - Vietnam.vn — https://www.facebook.com/122106465861520366/posts/122113868553520366
 - meta/facebook — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.facebook.com/122106465861520366/posts/122113001997520366
 - meta/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/122106465861520366/posts/122113255347520366
@@ -301,6 +300,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Angers SCO : Mael Gernigon, 17 ans, déjà titulaire face à l'OM en Ligue 1 — https://www.instagram.com/p/DgAjsGLjRWd/
 - meta/instagram — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.instagram.com/p/DgAs2BPlybq/
 - meta/instagram — Auxerre : Will Still salue la réaction de ses joueurs après le nul à Monaco — https://www.instagram.com/p/DgCpkiElfGy/
+- meta/instagram — Auxerre : le stade Abbé-Deschamps rouvre avec la nouvelle tribune Louault pour Troyes — https://www.instagram.com/p/DhdoWk0jUbI/
 - meta/instagram — Aymeric Laporte se félicite d'avoir choisi l'Espagne plutôt que la France — https://www.instagram.com/p/Dg-uzmImCpB/
 - meta/instagram — Barça : Ter Stegen face à un casse-tête économique à l'Ajax — https://www.instagram.com/p/DhaMmowjaus/
 - meta/instagram — Basket : le Paris Basketball écrase Dunkerque et conforte sa place de leader - Le Figaro — https://www.instagram.com/p/DgDggVbGDTz/
@@ -399,7 +399,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Zuriko Davitashvili : Rennes parmi les clubs intéressés par l'ailier de Saint-Étienne — https://www.instagram.com/p/DhYeviNGmtV/
 - meta/instagram — « C'est un match de merde » : Sébastien Tillous-Borde ne mâche pas ses mots après la défaite de Montauban - Rugby Scope — https://www.instagram.com/p/DhILDFhGkDT/
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
-- meta_pronos/facebook — ASSE à Reims : des supporters stéphanois interdits de déplacement veulent malgré tout se rendre au stade — https://www.facebook.com/1757379583055094/posts/1782973883828997
 - meta_pronos/facebook — Affaire JonBenét Ramsey : une mini-série Netflix relance un crime non élucidé — https://www.facebook.com/1757379583055094/posts/1791160189677033
 - meta_pronos/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/1757379583055094/posts/1819599740166411
 - meta_pronos/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/1757379583055094/posts/1783428427116876
@@ -416,11 +415,11 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — CAN 2025 : le TAS attribue le titre au Sénégal, le Maroc va contester — https://www.facebook.com/1757379583055094/posts/1786777323448653
 - meta_pronos/facebook — Carlos Alcaraz s'impose au tie-break contre Ben Shelton et rallie la finale des Finales ATP - L'Équipe — https://www.facebook.com/1757379583055094/posts/1783395153786870
 - meta_pronos/facebook — Chine : la noix de bétel, classée cancérigène par l'OMS, fait l'objet de restrictions de vente — https://www.facebook.com/1757379583055094/posts/1799742065485512
+- meta_pronos/facebook — Chine : une cyberattaque assistée par IA vise plus de cinquante sociétés de paiement — https://www.facebook.com/1757379583055094/posts/1826740066119045
 - meta_pronos/facebook — Colombie-Maroc au Mondial de personnes de petite taille : bagarre générale après le coup de sifflet final — https://www.facebook.com/1757379583055094/posts/1786313996828319
 - meta_pronos/facebook — Colorants et contaminants alimentaires : deux études françaises évoquent un risque accru de maladies chroniques — https://www.facebook.com/1757379583055094/posts/1803504218442630
 - meta_pronos/facebook — Cyberpunk 2077 : un mod ajoute Capri d'Edgerunners 2 dans la tête de V — https://www.facebook.com/1757379583055094/posts/1800224322103953
 - meta_pronos/facebook — Cyclisme : Picnic PostNL du Breton Warren Barguil perd sa licence World Team : quelles conséquences ? - Actu.fr — https://www.facebook.com/1757379583055094/posts/1808497151276670
-- meta_pronos/facebook — Députés et sénateurs trouvent un accord sur le projet de loi de fin de gestion 2026 — https://www.facebook.com/1757379583055094/posts/1782963887163330
 - meta_pronos/facebook — En Espagne, Santiago Abascal (Vox) en position de faiseur de roi avant les législatives — https://www.facebook.com/1757379583055094/posts/1784440650348987
 - meta_pronos/facebook — Endrick, Haaland, Watkins : le point sur trois dossiers chauds du mercato — https://www.facebook.com/1757379583055094/posts/1816945630431822
 - meta_pronos/facebook — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1783344410458611
@@ -492,7 +491,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Pro D2 : Alban Placines (Biarritz) mettra un terme à sa carrière à l’issue de la saison - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1820278363431882
 - meta_pronos/facebook — Près de 100 compositeurs dévoilent leurs bandes-son préférées de 2026 — https://www.facebook.com/1757379583055094/posts/1824961509630234
 - meta_pronos/facebook — Présidentielle 2027 : cinq candidats débattent de l’intelligence artificielle — https://www.facebook.com/1757379583055094/posts/1798954338897618
-- meta_pronos/facebook — Pérez durcit le ton chez Cadillac : être en F1 ne suffit plus - F1 news — https://www.facebook.com/1757379583055094/posts/1782954430497609
 - meta_pronos/facebook — Quand Sochaux a changé le foot français — https://www.facebook.com/1757379583055094/posts/1784313670361685
 - meta_pronos/facebook — Raul Fernandez deuxième du Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783323277127391
 - meta_pronos/facebook — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783286863797699
@@ -564,6 +562,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Kid Icarus, l'ange oublié de Nintendo dans l'ombre de Metroid — https://www.facebook.com/122098313661535169/posts/122120581173535169
 - meta_univers/facebook — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.facebook.com/122098313661535169/posts/122121715029535169
 - meta_univers/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/122098313661535169/posts/122117376303535169
+- meta_univers/facebook — L'OM suivrait le gardien bulgare du Levski Sofia Svetoslav Vutsov — https://www.facebook.com/122098313661535169/posts/122122436481535169
 - meta_univers/facebook — Lawson vise Daytona pour élargir son programme au-delà de la F1 - F1 news — https://www.facebook.com/122098313661535169/posts/122122208811535169
 - meta_univers/facebook — Le PSG porte plainte contre X après des saluts nazis de supporters de la Roma — https://www.facebook.com/122098313661535169/posts/122116660041535169
 - meta_univers/facebook — Le Tour de France crée un nouveau prix pour récompenser un Français à chaque étape - Le Figaro — https://www.facebook.com/122098313661535169/posts/122116576245535169
@@ -650,6 +649,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Savio absent des fêtes de Noël avec Tottenham après une nouvelle blessure — https://www.instagram.com/p/DgQKvykHIVR/
 - meta_univers/instagram — Shinji Mikami revient avec Project Sanguis, chez le studio Unbound — https://www.instagram.com/p/Dg0N6b7jNhg/
 - meta_univers/instagram — Tomb Raider : Legacy of Atlantis proposera deux époques reliées par le manoir Croft — https://www.instagram.com/p/Dg-hEbqDU5R/
+- meta_univers/instagram — Un mod ramène Fallout 3 et New Vegas à la vue isométrique et au tour par tour — https://www.instagram.com/p/DhdamwRpbI0/
 - meta_univers/instagram — Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé - franceinfo — https://www.instagram.com/p/DgiMXIJEzEP/
 - meta_univers/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIei3CcY3/
 - meta_univers/instagram — Zelensky en visite surprise au Royaume-Uni pour renforcer la coopération avec Londres — https://www.instagram.com/p/DgnV6tYjzMO/
