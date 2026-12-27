@@ -443,16 +443,16 @@
    ]
   },
   {
-   "id": 560709,
+   "id": 560708,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Tottenham",
-   "ext": "Bournemouth",
+   "dom": "Fulham",
+   "ext": "Brighton Hove",
    "statut": "FINISHED",
    "score": [
-    1,
-    0
+    0,
+    4
    ]
   },
   {
@@ -482,16 +482,16 @@
    ]
   },
   {
-   "id": 560708,
+   "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brighton Hove",
+   "dom": "Tottenham",
+   "ext": "Bournemouth",
    "statut": "FINISHED",
    "score": [
-    0,
-    4
+    1,
+    0
    ]
   },
   {
@@ -833,6 +833,19 @@
    ]
   },
   {
+   "id": "espn-401873149",
+   "date": "2026-12-27T18:00Z",
+   "comp": "NFL",
+   "sport": "nfl",
+   "dom": "Ravens",
+   "ext": "Browns",
+   "statut": "IN_PLAY",
+   "score": [
+    20,
+    20
+   ]
+  },
+  {
    "id": "espn-401873146",
    "date": "2026-12-27T18:00Z",
    "comp": "NFL",
@@ -872,32 +885,6 @@
    ]
   },
   {
-   "id": "espn-401873144",
-   "date": "2026-12-27T18:00Z",
-   "comp": "NFL",
-   "sport": "nfl",
-   "dom": "Steelers",
-   "ext": "Panthers",
-   "statut": "FINISHED",
-   "score": [
-    6,
-    16
-   ]
-  },
-  {
-   "id": "espn-401873149",
-   "date": "2026-12-27T18:00Z",
-   "comp": "NFL",
-   "sport": "nfl",
-   "dom": "Ravens",
-   "ext": "Browns",
-   "statut": "IN_PLAY",
-   "score": [
-    20,
-    20
-   ]
-  },
-  {
    "id": "espn-401873151",
    "date": "2026-12-27T18:00Z",
    "comp": "NFL",
@@ -908,6 +895,19 @@
    "score": [
     34,
     0
+   ]
+  },
+  {
+   "id": "espn-401873144",
+   "date": "2026-12-27T18:00Z",
+   "comp": "NFL",
+   "sport": "nfl",
+   "dom": "Steelers",
+   "ext": "Panthers",
+   "statut": "FINISHED",
+   "score": [
+    6,
+    16
    ]
   },
   {
@@ -945,7 +945,7 @@
    "ext": "Thunder",
    "statut": "IN_PLAY",
    "score": [
-    31,
+    35,
     38
    ]
   },
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T21:15:16Z",
- "verifie": "2026-12-27T21:15:16Z"
+ "maj": "2026-12-27T21:19:14Z",
+ "verifie": "2026-12-27T21:19:14Z"
 }
