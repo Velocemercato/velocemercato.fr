@@ -1,36 +1,37 @@
-Passage du 2026-12-27 14:00 UTC (workflow_dispatch)
+Passage du 2026-12-27 14:20 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 25 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 25 articles conservés et 20 flashs existants.
-RSS Foot National / LIGUE_1 : 12 actualités récentes.
 RSS Foot National / NATIONAL : 7 actualités récentes.
 RSS Foot National / LIGUE_2 : 10 actualités récentes.
 RSS Foot National / NATIONAL : 2 actualités récentes.
+RSS Foot National / LIGUE_1 : 12 actualités récentes.
 RSS RMC Sport / FRANCE : 29 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 0 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 1 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 30 actualités récentes.
-RSS RMC Sport / BLEUS : 1 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
 RSS BBC Sport / FEMININ : 1 actualités récentes.
 RSS Foot01 / FRANCE : 45 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 1 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 1 actualités récentes.
 RSS franceinfo / FRANCE : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-188 titres collectés, 25 nouveaux liens, quota 2.
+188 titres collectés, 26 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : source_inaccessible_ou_trop_courte=21, sujet_deja_traite=4
-Aucune brève de qualité suffisante ; fichiers JSON inchangés.
+Brève prête : RMC Sport - Lula critique la formation des joueurs brésiliens et le manque de stars
+Bilan : brèves_rédigées=1, source_inaccessible_ou_trop_courte=21, sujet_deja_traite=4
+Publié : 1 brèves (total 26). Flash : 21.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités inchangées.
-Pages : 25 brèves avec leur propre page, sitemap à jour.
+Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Pages : 26 brèves avec leur propre page, sitemap à jour.
 Agenda : 42 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 0 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -38,26 +39,26 @@ FFF : 15 vidéos lues, 1 vidéos de buts gardées.
 UEFA : 15 vidéos lues, 3 vidéos de buts gardées.
 Premier League : 15 vidéos lues, 1 vidéos de buts gardées.
 LaLiga : 15 vidéos lues, 2 vidéos de buts gardées.
-Serie A : 15 vidéos lues, 6 vidéos de buts gardées.
+Serie A : 15 vidéos lues, 7 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
-Vidéos publiées : 0.
-Fil express : actus 200, foot 86, gaming 30
+Vidéos publiées : 1.
+Fil express : foot 90, gaming 36, actus 200
 macommune.info  : 24 titres
-L'Est Républicain haute-saone : 14 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
 L'Est Républicain territoire-de-belfort : 8 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
 L'Est Républicain www.estrepublicain.fr : 1 titres
-VM Belfort : 19 titres
+L'Est Républicain haute-saone : 14 titres
+VM Belfort : 20 titres
 Auvergne-Rhône-Alpes : 86 titres
-::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
+Bourgogne-Franche-Comté : 88 titres
 Bretagne : 76 titres
 Centre-Val de Loire : 3 titres
-Corse : 3 titres
+Corse : 2 titres
 Grand Est : 88 titres
 Hauts-de-France : 79 titres
 Île-de-France : 77 titres
 Normandie : 3 titres
-::warning::Nouvelle-Aquitaine : flux muet (HTTPError)
+Nouvelle-Aquitaine : 75 titres
 Occitanie : 94 titres
 Pays de la Loire : 93 titres
 Provence-Alpes-Côte d'Azur : 91 titres
