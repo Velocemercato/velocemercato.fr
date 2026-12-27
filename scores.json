@@ -443,19 +443,6 @@
    ]
   },
   {
-   "id": 560708,
-   "date": "2026-12-26T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Brighton Hove",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    4
-   ]
-  },
-  {
    "id": 560709,
    "date": "2026-12-26T15:00:00Z",
    "comp": "Premier League",
@@ -492,6 +479,19 @@
    "score": [
     0,
     0
+   ]
+  },
+  {
+   "id": 560708,
+   "date": "2026-12-26T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Brighton Hove",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    4
    ]
   },
   {
@@ -945,7 +945,7 @@
    "ext": "Thunder",
    "statut": "IN_PLAY",
    "score": [
-    39,
+    41,
     43
    ]
   },
@@ -969,10 +969,10 @@
    "sport": "nfl",
    "dom": "Chiefs",
    "ext": "49ers",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-27T21:23:10Z",
- "verifie": "2026-12-27T21:23:10Z"
+ "maj": "2026-12-27T21:27:05Z",
+ "verifie": "2026-12-27T21:27:05Z"
 }
