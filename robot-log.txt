@@ -1,66 +1,67 @@
-Passage du 2026-12-28 07:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 8 gardees.
+Passage du 2026-12-28 08:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 10 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 8 articles conservés et 8 flashs existants.
+Départ : 10 articles conservés et 10 flashs existants.
 RSS Foot National / LIGUE_2 : 7 actualités récentes.
-RSS Foot National / NATIONAL : 3 actualités récentes.
 RSS Foot National / LIGUE_1 : 11 actualités récentes.
 RSS Foot National / NATIONAL : 0 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 0 actualités récentes.
 RSS RMC Sport / FRANCE : 30 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 0 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 2 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 32 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 2 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 32 actualités récentes.
-RSS BBC Sport / FEMININ : 1 actualités récentes.
+RSS Foot01 / FRANCE : 40 actualités récentes.
 RSS RMC Sport / BLEUS : 0 actualités récentes.
-RSS Foot01 / FRANCE : 41 actualités récentes.
-RSS Foot Amateur / NATIONAL : 1 actualités récentes.
+RSS BBC Sport / FEMININ : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 1 actualités récentes.
+RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS franceinfo / FRANCE : 2 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-180 titres collectés, 19 nouveaux liens, quota 2.
+RSS Foot National / NATIONAL : 3 actualités récentes.
+179 titres collectés, 19 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Foot Mercato - Lionel Messi pourrait être élu « Roi d’Amérique » pour l’année 2026
-Brève prête : Foot01 - L'OL vise un avant-centre en prêt sec de six mois, avec un budget d'environ 2,1 M€
-Bilan : brèves_rédigées=2
-Publié : 2 brèves (total 10). Flash : 10.
+Brève prête : Foot Mercato - L'Inter Milan préparerait un plan pour attirer Gianluigi Donnarumma
+Brève ignorée (Foot Mercato) : ValueError - Résumé IA incomplet ou trop long : non publié
+Bilan : brèves_rédigées=1, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=15, sujet_deja_traite=2
+Publié : 1 brèves (total 11). Flash : 11.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités sourcées visibles en HTML, mises à jour.
-Pages : 10 brèves avec leur propre page, sitemap à jour.
+Pages : 11 brèves avec leur propre page, sitemap à jour.
 Agenda : 58 matchs enregistrés.
-Ligue 1 : flux illisible (HTTPError)
-Ligue 2 : flux illisible (HTTPError)
-FFF : flux illisible (HTTPError)
-UEFA : flux illisible (HTTPError)
+Ligue 1 : 15 vidéos lues, 1 vidéos de buts gardées.
+Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
+FFF : 15 vidéos lues, 1 vidéos de buts gardées.
+UEFA : 15 vidéos lues, 3 vidéos de buts gardées.
 Premier League : 15 vidéos lues, 2 vidéos de buts gardées.
-LaLiga : flux illisible (HTTPError)
-Serie A : flux illisible (HTTPError)
-Bundesliga : flux illisible (HTTPError)
+LaLiga : 15 vidéos lues, 1 vidéos de buts gardées.
+Serie A : 15 vidéos lues, 7 vidéos de buts gardées.
+Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
 Vidéos publiées : 0.
-Fil express : actus 131, gaming 19, foot 27
+Flux muet France 24 : HTTPError
+Fil express : actus 138, foot 32, gaming 21
+macommune.info  : 20 titres
 L'Est Républicain territoire-de-belfort : 9 titres
 L'Est Républicain haute-saone : 17 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 18 titres
-macommune.info  : 21 titres
 L'Est Républicain www.estrepublicain.fr : 0 titres
-VM Belfort : 5 titres
+VM Belfort : 6 titres
 Auvergne-Rhône-Alpes : 87 titres
 Bourgogne-Franche-Comté : 88 titres
 Bretagne : 78 titres
 Centre-Val de Loire : 8 titres
 Corse : 6 titres
 Grand Est : 86 titres
-Hauts-de-France : 78 titres
+::warning::Hauts-de-France : flux muet (HTTPError)
 Île-de-France : 77 titres
 Normandie : 13 titres
-::warning::Nouvelle-Aquitaine : flux muet (HTTPError)
-Occitanie : 92 titres
+Nouvelle-Aquitaine : 75 titres
+::warning::Occitanie : flux muet (HTTPError)
 Pays de la Loire : 91 titres
 Provence-Alpes-Côte d'Azur : 90 titres
 Outre-mer : 78 titres
