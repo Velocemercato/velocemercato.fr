@@ -24,18 +24,6 @@
   ]
  },
  {
-  "id": 560711,
-  "date": "2026-12-26T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Ipswich Town",
-  "exterieur": "Brentford",
-  "statut": "FINISHED",
-  "score": [
-   0,
-   0
-  ]
- },
- {
   "id": 560709,
   "date": "2026-12-26T15:00:00Z",
   "competition": "Premier League",
@@ -57,6 +45,18 @@
   "score": [
    0,
    2
+  ]
+ },
+ {
+  "id": 560711,
+  "date": "2026-12-26T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Ipswich Town",
+  "exterieur": "Brentford",
+  "statut": "FINISHED",
+  "score": [
+   0,
+   0
   ]
  },
  {
@@ -528,18 +528,6 @@
   ]
  },
  {
-  "id": 559586,
-  "date": "2027-01-03T14:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Le Mans",
-  "exterieur": "Olympique Lyon",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 558469,
   "date": "2027-01-03T14:00:00Z",
   "competition": "Serie A",
@@ -557,6 +545,18 @@
   "competition": "Premier League",
   "domicile": "Chelsea",
   "exterieur": "Newcastle",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 559586,
+  "date": "2027-01-03T14:00:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Le Mans",
+  "exterieur": "Olympique Lyon",
   "statut": "TIMED",
   "score": [
    null,
