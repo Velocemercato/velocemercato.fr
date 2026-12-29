@@ -1,5 +1,125 @@
 [
  {
+  "id": "actus-edition-20261229-1300",
+  "univers": "actus",
+  "format": "edition",
+  "moment": "midi",
+  "label": "JT 13 h",
+  "titre": "La Pastille Actus - Midi du 29 décembre",
+  "accroche": "Le JT de midi, les infos du jour, en bref.",
+  "duree": 149,
+  "date": "2026-12-29T14:03+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "actus-edition-20261229-1300.mp4",
+  "editorial_revision": "bd-sources-v2",
+  "edition_at": "2026-12-29T13:00:00+01:00",
+  "source_start": "2026-12-28T19:00:00+01:00",
+  "source_end": "2026-12-29T13:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-f72dfd3c20f30133f12ed2",
+    "titre": "Marquinhos, capitaine du PSG, victime d'un cambriolage dans les Yvelines",
+    "publishedAt": "2026-12-29T11:13:55Z",
+    "createdAt": "2026-12-29T11:31:25Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-9fa796095bb7e359fab99e",
+    "titre": "Valdoie : une voiture percute trois véhicules stationnés puis le conducteur s'enfuit",
+    "publishedAt": "2026-12-29T10:52:00Z",
+    "createdAt": "2026-12-29T11:01:30Z",
+    "references": [
+     {
+      "nom": "L'Est Républicain",
+      "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/29/il-detruit-trois-voitures-en-stationnement-et-s-enfuit-avant-l-arrivee-des-secours"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-6c4d5a8d38d742fa4440c1",
+    "titre": "Glucksmann annonce 1 000 intentions de parrainage pour la présidentielle",
+    "publishedAt": "2026-12-29T09:47:32Z",
+    "createdAt": "2026-12-29T10:01:09Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-7789e292dd01ca96b730e8",
+    "titre": "Paracétamol : un fabricant français de principe actif relance sa production à Roussillon (Isère)",
+    "publishedAt": "2026-12-29T09:23:32Z",
+    "createdAt": "2026-12-29T09:31:22Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/sante/medicament/tres-heureux-et-tres-fier-du-travail-accompli-se-felicite-le-dirigeant-du-fabricant-francais-du-principe-actif-apres-un-accord-signe-sur-le-paracetamol_8348357.html#xtor=RSS-3-%5Bsante%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-a0d1f9cacb3564974fa10e",
+    "titre": "Un TGV en panne bloque des voyageurs une partie de la nuit, trafic perturbé sur la ligne Sud-Est",
+    "publishedAt": "2026-12-29T08:49:56Z",
+    "createdAt": "2026-12-29T09:01:18Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-d917093d3f84d028d14a0b",
+    "titre": "La doyenne connue des Français, Madeleine Dellamonica, est morte à 114 ans",
+    "publishedAt": "2026-12-29T08:23:44Z",
+    "createdAt": "2026-12-29T08:31:18Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/la-doyenne-connue-des-francais-madeleine-dellamonica-est-morte-a-114-ans_8348306.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-a0f658eea1d4fcfa4f0aec",
+    "titre": "Un conseil de la simplification pour les entreprises installé en janvier, présidé par Véronique Louwagie",
+    "publishedAt": "2026-12-29T07:52:02Z",
+    "createdAt": "2026-12-29T08:01:30Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/entreprises/un-conseil-de-la-simplification-pour-les-entreprises-charge-d-evaluer-l-impact-des-nouvelles-normes-sera-mis-en-place-en-janvier_8348285.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-fc5655919a33a0a70447df",
+    "titre": "Moustique, humain, hippopotame : quels animaux causent le plus de morts ?",
+    "publishedAt": "2026-12-29T07:53:28Z",
+    "createdAt": "2026-12-29T08:01:27Z",
+    "references": [
+     {
+      "nom": "RFI",
+      "url": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261229-hippopotame-crocodile-moustique-quels-sont-les-animaux-les-plus-dangereux-pour-l-homme"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "actus-edition-20261228-1300",
   "univers": "actus",
   "format": "edition",
@@ -12698,126 +12818,6 @@
      {
       "nom": "Foot Mercato",
       "url": "https://www.footmercato.net/a6311586491861812663-vladimir-petkovic-a-une-touche-apres-sa-fin-chaotique-en-algerie"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "foot-edition-20261102-0800",
-  "univers": "foot",
-  "format": "edition",
-  "moment": "matin",
-  "label": "JT 08 h",
-  "titre": "La Pastille Foot - JT express 08h - Lundi 2 novembre",
-  "accroche": "Bonjour à tous, voici la Pastille Foot du matin, réalisée avec l'aide de l'IA.",
-  "duree": 152,
-  "date": "2026-11-02T08:23+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "foot-edition-20261102-0800.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-11-02T08:00:00+01:00",
-  "source_start": "2026-11-01T20:00:00+01:00",
-  "source_end": "2026-11-02T08:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-2451e5cc62919d0eb4e918",
-    "titre": "Santander-Real Madrid (0-3) : Mbappé chambre Tchouaméni après un tir dans la tête d'un enfant",
-    "publishedAt": "2026-11-02T05:42:30Z",
-    "createdAt": "2026-11-02T05:52:53Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/liga/santander-real-madrid-il-ne-sait-pas-tirer-mbappe-chambre-tchouameni-qui-a-touche-en-plein-visage-un-enfant-sur-une-frappe_AV-202611020119.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-8e632358b968856e5a6870",
-    "titre": "OL : Thiago Motta aurait des exigences financières élevées pour Lyon",
-    "publishedAt": "2026-11-01T11:30:00Z",
-    "createdAt": "2026-11-02T03:46:22Z",
-    "references": [
-     {
-      "nom": "Foot01",
-      "url": "https://www.foot01.com/ol/ol-thiago-motta-exige-un-trop-gros-salaire-pour-lyon"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-5fb446545fe6c65620e7bb",
-    "titre": "Emerson, décisif avec l'OM : une passe décisive à chaque match de la série",
-    "publishedAt": "2026-11-01T12:00:00Z",
-    "createdAt": "2026-11-02T02:44:52Z",
-    "references": [
-     {
-      "nom": "Foot01",
-      "url": "https://www.foot01.com/marseille/lom-la-empeche-de-partir-cest-le-jackpot"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-69a507d7ba29f66fc29f5a",
-    "titre": "Serie A : la Lazio renverse Cagliari et prend seule la tête, Frosinone bat le Torino",
-    "publishedAt": "2026-11-01T15:59:28Z",
-    "createdAt": "2026-11-02T01:56:14Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a1261463177579675143-serie-a-la-lazio-renverse-cagliari-et-prend-seul-la-tete-frosinone-etonne-encore-contre-le-torino"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-908ebbbe18d56d23a97247",
-    "titre": "Paris FC-Monaco : le PFC s'impose et grimpe à la 4e place de Ligue 1",
-    "publishedAt": "2026-11-01T18:14:22Z",
-    "createdAt": "2026-11-02T01:56:03Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-paris-fc-monaco-suivez-le-match-de-la-9e-journee-de-ligue-1-en-live_LS-202611010318.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-9b223617e32716e477d38b",
-    "titre": "Billy Sharp sort de sa retraite et signe à Rushden & Diamonds",
-    "publishedAt": "2026-11-01T16:51:07Z",
-    "createdAt": "2026-11-02T00:43:24Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c820vylvxwxlo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-3b4adb59d0e6da884f81ed",
-    "titre": "National 2 : Mulhouse - Nancy II interrompu en fin de match après des jets de fumigènes",
-    "publishedAt": "2026-11-01T17:58:00Z",
-    "createdAt": "2026-11-02T00:43:19Z",
-    "references": [
-     {
-      "nom": "Foot National",
-      "url": "https://www.foot-national.com/actus/national-2-un-match-interrompu-apres-des-jets-de-fumigenes-961752"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-c226dccbc572b4df5e84b4",
-    "titre": "Hibs lève la malédiction Hearts et file en finale de League Cup",
-    "publishedAt": "2026-11-01T18:45:49Z",
-    "createdAt": "2026-11-01T23:35:33Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxr5yjpnd31eo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
