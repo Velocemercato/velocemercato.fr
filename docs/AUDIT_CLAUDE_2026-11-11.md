@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-29T14:02:32.931014+01:00.
+État mesuré le 2026-12-29T15:58:12.522406+01:00.
 
 ## Périmètre et limites
 
-3985 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 4266 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+3992 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 4280 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -18,7 +18,7 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 59. Certaines sont gérées par JavaScript.
 - Articles à relire pour leur classement, 0.
-- Replays réellement publiés par genre, {"actus": 26, "foot": 58, "gaming": 6}.
+- Replays réellement publiés par genre, {"actus": 27, "foot": 57, "gaming": 6}.
 
 Le fichier JSON associé contient toutes les références, pages et lignes. Les chemins correspondent au commit indiqué dans ce rapport.
 

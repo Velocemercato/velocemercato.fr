@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-29T14:02+01:00.
+État établi le 2026-12-29T15:58+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,9 +35,9 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 162 |
-| Véloce Mercato · instagram | 103 |
-| VM Actus et Pronos · facebook | 127 |
+| Véloce Mercato · facebook | 161 |
+| Véloce Mercato · instagram | 102 |
+| VM Actus et Pronos · facebook | 125 |
 | VM Univers · facebook | 101 |
 | VM Univers · instagram | 33 |
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3985.
-- URL interrogées : 4266.
+- Pages HTML examinées : 3992.
+- URL interrogées : 4280.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1541.
+- Liens protégés/non vérifiables automatiquement : 1674.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -168,7 +168,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Endrick : Mourinho recadre l'agent du joueur, le Real Madrid veut le garder — https://www.facebook.com/122106465861520366/posts/122118093297520366
 - meta/facebook — Endrick, Haaland, Watkins : le point sur trois dossiers chauds du mercato — https://www.facebook.com/122106465861520366/posts/122118535179520366
 - meta/facebook — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122113060041520366
-- meta/facebook — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122112996759520366
 - meta/facebook — Ezri Konsa en difficulté face à Mbappé, Arteta défend son choix de plan de jeu — https://www.facebook.com/122106465861520366/posts/122116913043520366
 - meta/facebook — Ferrari : le moteur de la SF-27 pourrait gagner 25 chevaux en 2027 - Formula Live Pulse — https://www.facebook.com/122106465861520366/posts/122119615713520366
 - meta/facebook — Fin de la piste Snyman à Paris ? - Rugby Addict — https://www.facebook.com/122106465861520366/posts/122120034141520366
@@ -334,7 +333,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Jamal Musiala : Rummenigge doute d'un retour à son meilleur niveau au Bayern — https://www.instagram.com/p/DgAnI5-Eouu/
 - meta/instagram — Jessica Hawkins fait rouler une F1 en Corée du Sud, une première féminine - F1 news — https://www.instagram.com/p/DgZ0v_5l0oa/
 - meta/instagram — Jordie Barrett capitaine des All Blacks contre l’Angleterre - Quinze Ovalie — https://www.instagram.com/p/DgNztl2jdxR/
-- meta/instagram — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.instagram.com/p/DgAc2oukpWr/
 - meta/instagram — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.instagram.com/p/DhKv3g7j29r/
 - meta/instagram — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.instagram.com/p/DhVDDQdDz5e/
 - meta/instagram — L'ASSE intéresse le jeune défenseur marocain Adam Soudi, selon Foot01 — https://www.instagram.com/p/Dgf1QrjIbEr/
@@ -424,7 +422,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Endrick, Haaland, Watkins : le point sur trois dossiers chauds du mercato — https://www.facebook.com/1757379583055094/posts/1816945630431822
 - meta_pronos/facebook — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1783344410458611
 - meta_pronos/facebook — Europe : la droite et l'extrême droite veulent réviser les directives Oiseaux et Habitats — https://www.facebook.com/1757379583055094/posts/1790445703081815
-- meta_pronos/facebook — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.facebook.com/1757379583055094/posts/1783033177156401
 - meta_pronos/facebook — Fable : un nombre illimité de conquêtes amoureuses, avec des risques — https://www.facebook.com/1757379583055094/posts/1824289573030761
 - meta_pronos/facebook — Fallout 1 : un fan développe un remaster HD complet, seul — https://www.facebook.com/1757379583055094/posts/1783229937136725
 - meta_pronos/facebook — GP de Las Vegas de F1 - La réaction d'Isack Hadjar après les qualifications : "Ça va être la guerre demain avec toutes les lignes droites" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783106980482354
@@ -445,7 +442,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Italie et ONU : un projet pilote de formation pour réfugiés en Éthiopie — https://www.facebook.com/1757379583055094/posts/1823859816407070
 - meta_pronos/facebook — Jamal Musiala : Rummenigge doute d'un retour à son meilleur niveau au Bayern — https://www.facebook.com/1757379583055094/posts/1783119963814389
 - meta_pronos/facebook — Jordie Barrett capitaine des All Blacks contre l’Angleterre - Quinze Ovalie — https://www.facebook.com/1757379583055094/posts/1789238953202490
-- meta_pronos/facebook — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.facebook.com/1757379583055094/posts/1783023150490737
 - meta_pronos/facebook — Justin Tucker va rejouer en NFL, avec les Kansas City Chiefs - L'Équipe — https://www.facebook.com/1757379583055094/posts/1796037992522586
 - meta_pronos/facebook — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.facebook.com/1757379583055094/posts/1822647886528263
 - meta_pronos/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/1757379583055094/posts/1800982268694825
