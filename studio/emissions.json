@@ -1,5 +1,125 @@
 [
  {
+  "id": "foot-edition-20261229-2000",
+  "univers": "foot",
+  "format": "edition",
+  "moment": "soir",
+  "label": "JT 20 h",
+  "titre": "La Pastille Foot : le JT du 29 décembre",
+  "accroche": "Mercato, National, Del Piero : tout le foot en six brèves.",
+  "duree": 122,
+  "date": "2026-12-29T21:57+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "foot-edition-20261229-2000.mp4",
+  "editorial_revision": "bd-sources-v2",
+  "edition_at": "2026-12-29T20:00:00+01:00",
+  "source_start": "2026-12-29T12:00:00+01:00",
+  "source_end": "2026-12-29T20:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-9f9186580f7db48d9f7051",
+    "titre": "Del Piero veut un football plus libre et joyeux, et relance le débat sur les règles",
+    "publishedAt": "2026-12-29T18:35:31Z",
+    "createdAt": "2026-12-29T18:41:08Z",
+    "references": [
+     {
+      "nom": "RMC Sport",
+      "url": "https://rmcsport.bfmtv.com/football/certains-matchs-sont-vraiment-ennuyeux-la-folle-idee-de-la-legende-del-piero-pour-revolutionner-le-football_AV-202612290454.html"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-92ffb16613e9de78cef5a4",
+    "titre": "Kevin De Bruyne séduit par le Paris FC, selon Foot Mercato",
+    "publishedAt": "2026-12-29T18:00:22Z",
+    "createdAt": "2026-12-29T18:21:05Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a3506748222385717921-cest-tres-chaud-entre-le-paris-fc-et-kevin-de-bryune"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-ddbd1a2b9e2f51c23ab2b0",
+    "titre": "National 1 : les joueurs de Montlouis en grève faute de deux mois de salaires",
+    "publishedAt": "2026-12-29T17:28:00Z",
+    "createdAt": "2026-12-29T17:41:10Z",
+    "references": [
+     {
+      "nom": "Foot National",
+      "url": "https://www.foot-national.com/actus/national-1-plus-payes-depuis-deux-mois-les-joueurs-du-fc-montlouis-ont-debute-une-greve-971780"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-c705400be1c30a9393f439",
+    "titre": "OL : Lyon s'intéresse de près à Ludovic Ajorque, en fin de contrat avec Brest",
+    "publishedAt": "2026-12-29T17:00:34Z",
+    "createdAt": "2026-12-29T17:21:18Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a6509654740928189086-lol-a-coche-le-nom-de-ludovic-ajorque"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-bf5ee8a3775dd9a4cff90e",
+    "titre": "Mercato : Reims veut recruter Ife Ibrahim d'Arsenal lors de l'hiver",
+    "publishedAt": "2026-12-29T17:02:36Z",
+    "createdAt": "2026-12-29T17:21:14Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a8684626366978037175-arsenal-reims-veut-passer-a-laction-pour-ife-ibrahim"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-35802b45c92d7e79213431",
+    "titre": "Pavlin Zhivkov, 12 ans, marque une reprise de volée à la Zidane avec le Real Madrid",
+    "publishedAt": "2026-12-29T16:57:48Z",
+    "createdAt": "2026-12-29T17:00:59Z",
+    "references": [
+     {
+      "nom": "RMC Sport",
+      "url": "https://rmcsport.bfmtv.com/football/un-but-a-la-zidane-la-reprise-de-volee-exceptionnelle-d-un-jeune-du-real-madrid_AV-202612290377.html"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-e2b4873fab39375cb95444",
+    "titre": "Yildiz au PSG : la Juventus pourrait ne pas pouvoir le retenir, selon Enzo Palladini",
+    "publishedAt": "2026-12-29T16:30:00Z",
+    "createdAt": "2026-12-29T16:48:08Z",
+    "references": [
+     {
+      "nom": "Foot01",
+      "url": "https://www.foot01.com/paris/un-journaliste-italien-conseille-la-juve-si-luis-enrique-veut-vraiment-yildiz-ca-ne-sert-a-rien-de-negocier-"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-87fb5e81227b845f8070ad",
+    "titre": "L'OL reste intéressé par Jun-ho Bae, milieu de Stoke City",
+    "publishedAt": "2026-12-29T16:13:03Z",
+    "createdAt": "2026-12-29T16:41:09Z",
+    "references": [
+     {
+      "nom": "Foot Mercato",
+      "url": "https://www.footmercato.net/a947155654313344085-lol-sinteresse-toujours-a-jun-ho-bae"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "actus-edition-20261229-1300",
   "univers": "actus",
   "format": "edition",
@@ -12710,114 +12830,6 @@
      {
       "nom": "franceinfo",
       "url": "https://www.franceinfo.fr/economie/transports/prix-des-carburants/j-avais-besoin-de-refaire-le-plein-les-prix-du-gazole-en-baisse-ceux-du-gaz-en-hausse_8263553.html#xtor=RSS-3-%5Bgeneral%5D"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "foot-edition-20261102-1200",
-  "univers": "foot",
-  "format": "edition",
-  "moment": "midi",
-  "label": "JT 12 h",
-  "titre": "La Pastille Foot : JT du midi, lundi 2 novembre",
-  "accroche": "Le foot du lundi midi, les brèves du week-end et de ce matin.",
-  "duree": 129,
-  "date": "2026-11-02T12:33+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "foot-edition-20261102-1200.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-11-02T12:00:00+01:00",
-  "source_start": "2026-11-02T08:00:00+01:00",
-  "source_end": "2026-11-02T12:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-bcd7c0c57e2919025383b0",
-    "titre": "Un joueur amateur ivoirien de 42 ans meurt après un choc à la tête en Seine-Maritime",
-    "publishedAt": "2026-11-02T08:46:31Z",
-    "createdAt": "2026-11-02T10:51:17Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/un-joueur-amateur-ivoirien-de-42-ans-meurt-apres-une-tete-en-arriere-en-seine-maritime_AN-202611020361.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-608a50298998e7a3c4494a",
-    "titre": "Louise Fleury (OM) dénonce la polémique sur le discours d'Alexia Putellas au Ballon d'or",
-    "publishedAt": "2026-11-02T10:39:38Z",
-    "createdAt": "2026-11-02T10:51:04Z",
-    "references": [
-     {
-      "nom": "RMC Sport",
-      "url": "https://rmcsport.bfmtv.com/football/ballon-d-or/joueuse-de-l-om-louise-fleury-denonce-la-polemique-sexiste-sur-le-discours-de-putellas-au-ballon-d-or_AN-202611020446.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-4b1444d2ece96ff3ec6149",
-    "titre": "National 2 : Alès et Cannet-Rocheville se neutralisent sur un coup-franc de Makan Traoré",
-    "publishedAt": "2026-11-02T09:02:00Z",
-    "createdAt": "2026-11-02T09:53:47Z",
-    "references": [
-     {
-      "nom": "Foot National",
-      "url": "https://www.foot-national.com/actus/national-2-un-coup-franc-exceptionnel-inscrit-ce-week-end-961771"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-1252c0be11fe03ddab891d",
-    "titre": "Normandie : un joueur de 42 ans décède pendant un match de vétérans",
-    "publishedAt": "2026-11-02T09:47:10Z",
-    "createdAt": "2026-11-02T09:53:40Z",
-    "references": [
-     {
-      "nom": "Foot Amateur",
-      "url": "https://footamateur.ouest-france.fr/en-normandie-un-joueur-de-42-ans-decede-en-plein-match/"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-e81418fe8ada5c89b4d3aa",
-    "titre": "Falkirk bat le Celtic grâce à un Scott Bain impérial, Scotland pourrait y penser",
-    "publishedAt": "2026-11-02T08:22:20Z",
-    "createdAt": "2026-11-02T08:39:14Z",
-    "references": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65ynz5ve125o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-a3dd99a74c4efe214cfd37",
-    "titre": "LOSC : Olivier Létang sera rejugé après l’appel de la FFF contre son amende",
-    "publishedAt": "2026-11-02T08:30:44Z",
-    "createdAt": "2026-11-02T08:39:11Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a2980230968332881453-losc-olivier-letang-va-etre-rejuge-apres-lappel-de-la-fff-contre-son-amende-de-20-000eur"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-4cdfd5b06975106b470c3c",
-    "titre": "L'Udinese envisagerait Vladimir Petkovic pour remplacer Kosta Runjaic",
-    "publishedAt": "2026-11-02T06:32:19Z",
-    "createdAt": "2026-11-02T07:03:36Z",
-    "references": [
-     {
-      "nom": "Foot Mercato",
-      "url": "https://www.footmercato.net/a6311586491861812663-vladimir-petkovic-a-une-touche-apres-sa-fin-chaotique-en-algerie"
      }
     ]
    }
