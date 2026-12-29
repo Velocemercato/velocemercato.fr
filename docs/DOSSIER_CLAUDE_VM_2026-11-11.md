@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-29T02:07+01:00.
+État établi le 2026-12-29T14:02+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 161 |
+| Véloce Mercato · facebook | 162 |
 | Véloce Mercato · instagram | 103 |
-| VM Actus et Pronos · facebook | 126 |
-| VM Univers · facebook | 99 |
+| VM Actus et Pronos · facebook | 127 |
+| VM Univers · facebook | 101 |
 | VM Univers · instagram | 33 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,13 +103,13 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3952.
-- URL interrogées : 4268.
+- Pages HTML examinées : 3985.
+- URL interrogées : 4266.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1623.
+- Liens protégés/non vérifiables automatiquement : 1541.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
-- Classements à relire : 1.
+- Classements à relire : 0.
 
 Le détail exhaustif des contrôles effectués, avec fichiers et lignes, est dans docs/AUDIT_CLAUDE_2026-11-11.json et son résumé Markdown. Un refus 403/429 ne prouve pas un lien mort. Cet audit ne certifie pas tous les faits d’actualité, la disponibilité géographique des vidéos, les paiements ou les espaces authentifiés.
 
@@ -133,6 +133,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 ## Liens des publications confirmées
 
 - meta/facebook —  — https://www.facebook.com/122106465861520366/posts/122113259493520366
+- meta/facebook — "Je ne décide pas seul dans une salle obscure" : point sur les nouvelles règles, relation avec les staffs, Raynal fait le point à mi-saison - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122120175141520366
 - meta/facebook — AC Milan : Gonçalo Ramos traverse une passe très difficile devant le but — https://www.facebook.com/122106465861520366/posts/122113068327520366
 - meta/facebook — ASSE : Ian Cathro salue la trêve hivernale alors que l'infirmerie se remplit — https://www.facebook.com/122106465861520366/posts/122118195531520366
 - meta/facebook — Adrien Rabiot évoque à nouveau son départ de l’OM, qu’il dit avoir tourné la page — https://www.facebook.com/122106465861520366/posts/122113167927520366
@@ -195,9 +196,9 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Jamal Musiala : Rummenigge doute d'un retour à son meilleur niveau au Bayern — https://www.facebook.com/122106465861520366/posts/122113010667520366
 - meta/facebook — Johanna Puff enfin de retour : IBU Cup à Obertilliach puis Coupe du monde à Pokljuka - www.ski-nordique.net — https://www.facebook.com/122106465861520366/posts/122117936799520366
 - meta/facebook — Jokić et Morant expulsés après un incident en NBA - KarloBag.eu — https://www.facebook.com/122106465861520366/posts/122118023163520366
-- meta/facebook — Jules Koundé de retour dans le groupe du Barça face à Villarreal — https://www.facebook.com/122106465861520366/posts/122112995151520366
 - meta/facebook — Justin Tucker va rejouer en NFL, avec les Kansas City Chiefs - L'Équipe — https://www.facebook.com/122106465861520366/posts/122115406437520366
 - meta/facebook — Kevin De Bruyne sur le départ de Naples, selon RMC Sport — https://www.facebook.com/122106465861520366/posts/122118872643520366
+- meta/facebook — Konate évoque son départ de Liverpool et son ambition d'être le meilleur défenseur central — https://www.facebook.com/122106465861520366/posts/122120200821520366
 - meta/facebook — L'US Pays de Cassel menacé de quitter son terrain synthétique à Noordpeene — https://www.facebook.com/122106465861520366/posts/122117122527520366
 - meta/facebook — LFP : Gallot, Negroni et Gerlinger candidats pour deux postes vacants au conseil d'administration — https://www.facebook.com/122106465861520366/posts/122119447671520366
 - meta/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/122106465861520366/posts/122116752363520366
@@ -324,7 +325,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Formule 1 : un nouveau circuit en Europe bientôt au calendrier ? Un pays se porte candidat ! - Sports Auto Moto — https://www.instagram.com/p/DhQwZAPF_jF/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.instagram.com/p/DgAiitEF7ts/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.instagram.com/p/DgAwRwNFPE2/
-- meta/instagram — GP de Las Vegas de F1 - La réaction de Pierre Gasly après les qualifications : "La bagarre se fera avec les Racing Bulls" - Turbo.fr — https://www.instagram.com/p/DgAbrOHDQRf/
 - meta/instagram — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.instagram.com/p/DgBSm8sDY8L/
 - meta/instagram — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.instagram.com/p/DgApZ0dHNuo/
 - meta/instagram — GP du Portugal – Sprint : Bezzecchi vainqueur, Márquez au tapis ! - AutoHebdo — https://www.instagram.com/p/DgAzs2ijXwS/
@@ -386,6 +386,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Tournoi des six nations : les arbitres pour les matchs du XV de France dévoilés - Le Figaro — https://www.instagram.com/p/DhDBfcJoa_j/
 - meta/instagram — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.instagram.com/p/DhBUwIcHbA9/
 - meta/instagram — Transferts : C'est officiel pour Samuel Ezeala - Rugby Scope — https://www.instagram.com/p/DgstKtOlTzb/
+- meta/instagram — Transferts : Nathan Hughes vers un départ en Pro D2 ? - Rugby Scope — https://www.instagram.com/p/Dhh7VnkGBx5/
 - meta/instagram — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.instagram.com/p/DgAl-QVIWzT/
 - meta/instagram — Upamecano au PSG : un salaire au Bayern qui freine le transfert — https://www.instagram.com/p/DhTVKqeiUar/
 - meta/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIb2aF1HI/
@@ -448,6 +449,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Justin Tucker va rejouer en NFL, avec les Kansas City Chiefs - L'Équipe — https://www.facebook.com/1757379583055094/posts/1796037992522586
 - meta_pronos/facebook — Klopp évoque sa transformation physique : perte de poids, greffe et dents refaites — https://www.facebook.com/1757379583055094/posts/1822647886528263
 - meta_pronos/facebook — Kojima promet un OD très effrayant, mais accessible à tous les joueurs — https://www.facebook.com/1757379583055094/posts/1800982268694825
+- meta_pronos/facebook — Konate évoque son départ de Liverpool et son ambition d'être le meilleur défenseur central — https://www.facebook.com/1757379583055094/posts/1828625832597135
 - meta_pronos/facebook — L'ASSE intéresse le jeune défenseur marocain Adam Soudi, selon Foot01 — https://www.facebook.com/1757379583055094/posts/1797700052356380
 - meta_pronos/facebook — L'IBEX 35 ouvre en hausse puis revient à l'équilibre après les législatives espagnoles — https://www.facebook.com/1757379583055094/posts/1793536402772745
 - meta_pronos/facebook — L'UE et l'Indonésie signent un accord commercial visant à ouvrir leurs marchés — https://www.facebook.com/1757379583055094/posts/1783294967130222
@@ -551,6 +553,8 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Ferrari reconnaît une erreur sur la couleur de sa Luce électrique — https://www.facebook.com/122098313661535169/posts/122118218895535169
 - meta_univers/facebook — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.facebook.com/122098313661535169/posts/122117950047535169
 - meta_univers/facebook — GTA 6 : où trouver Christine, la voiture maléfique inspirée de Stephen King — https://www.facebook.com/122098313661535169/posts/122114851599535169
+- meta_univers/facebook — Gerard Deulofeu proche d'un retour à la compétition, près de quatre ans après son dernier match — https://www.facebook.com/122098313661535169/posts/122122768509535169
+- meta_univers/facebook — Glucksmann annonce 1 000 intentions de parrainage pour la présidentielle — https://www.facebook.com/122098313661535169/posts/122122808331535169
 - meta_univers/facebook — God of War Laufey : Sony annule les précommandes de l'édition collector — https://www.facebook.com/122098313661535169/posts/122121107751535169
 - meta_univers/facebook — Grenoble s'approche de l'attaquant de MLS Jules-Anthony Vilsaint — https://www.facebook.com/122098313661535169/posts/122122577883535169
 - meta_univers/facebook — Guild Wars 3 : une quatrième espèce jouable, les Vahti, dévoilée par ArenaNet — https://www.facebook.com/122098313661535169/posts/122120393967535169

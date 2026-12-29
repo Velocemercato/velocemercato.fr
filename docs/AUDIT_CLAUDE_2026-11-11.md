@@ -1,10 +1,10 @@
 # Audit du site pour Claude
 
-État mesuré le 2026-12-29T02:07:00.821352+01:00.
+État mesuré le 2026-12-29T14:02:32.931014+01:00.
 
 ## Périmètre et limites
 
-3952 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 4268 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
+3985 pages HTML inventoriées. Toutes leurs cibles internes sont contrôlées dans le dépôt. 4266 URL uniques issues des liens externes, des cibles internes absentes et des sources des articles sont interrogées en HTTP.
 
 Un statut 404 ou 410 indique une URL introuvable. Les refus 401/403, les limites 429, les erreurs serveur et les délais dépassés demandent une vérification complémentaire. Le test ne valide pas le visionnage géographique des vidéos ni la véracité des articles. Les classements signalés par mots-clés doivent être relus avant déplacement.
 
@@ -17,7 +17,7 @@ Retirer les accès transversaux aux anciennes applications et leurs invitations 
 - Liens confirmés introuvables en HTTP, 17.
 - Cibles internes absentes du dépôt, 86. Certaines peuvent être servies par Cloudflare, lire leur résultat HTTP avant correction.
 - Ancres à vérifier, 59. Certaines sont gérées par JavaScript.
-- Articles à relire pour leur classement, 1.
+- Articles à relire pour leur classement, 0.
 - Replays réellement publiés par genre, {"actus": 26, "foot": 58, "gaming": 6}.
 
 Le fichier JSON associé contient toutes les références, pages et lignes. Les chemins correspondent au commit indiqué dans ce rapport.
@@ -44,7 +44,6 @@ Le fichier JSON associé contient toutes les références, pages et lignes. Les 
 
 ## Articles à relire
 
-- articles.json — rss-v2-4721e8ab35408db613ab07 — Leticia Villar, joueuse brésilienne de beach soccer, libérée de Russie après 16 mois de prison — À relire, aucun indice net de la rubrique dans la brève
 
 ## Corrections déjà apportées dans cette reprise
 
