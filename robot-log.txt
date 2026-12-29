@@ -1,38 +1,38 @@
-Passage du 2026-12-29 09:20 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 17 gardees.
+Passage du 2026-12-29 09:40 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 19 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 17 articles conservés et 15 flashs existants.
+Départ : 19 articles conservés et 15 flashs existants.
 RSS Foot National / NATIONAL : 4 actualités récentes.
-RSS Foot National / LIGUE_1 : 13 actualités récentes.
-RSS Foot National / LIGUE_2 : 9 actualités récentes.
+RSS Foot National / LIGUE_2 : 8 actualités récentes.
 RSS Foot National / NATIONAL : 4 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 2 actualités récentes.
+RSS RMC Sport / FRANCE : 29 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 1 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 34 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 28 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
-RSS RMC Sport / FRANCE : 30 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 2 actualités récentes.
-RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS Foot01 / FRANCE : 40 actualités récentes.
 RSS BBC Sport / FEMININ : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS RMC Sport / BLEUS : 0 actualités récentes.
 RSS franceinfo / FRANCE : 1 actualités récentes.
+RSS Foot Amateur / NATIONAL : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS Foot Amateur / NATIONAL : 5 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 0 actualités récentes.
-RSS Foot01 / FRANCE : 39 actualités récentes.
-189 titres collectés, 30 nouveaux liens, quota 2.
+RSS Foot National / LIGUE_1 : 13 actualités récentes.
+182 titres collectés, 27 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Foot01 - L'ES Thaon délocalise à Nancy son match de Coupe de France contre l'OM
-Brève prête : Foot01 - Michael Olise au PSG : le Real Madrid moins sûr de vouloir recruter l'ailier
-Bilan : brèves_rédigées=2, non_pertinent=1, source_inaccessible_ou_trop_courte=16, sujet_deja_traite=7
-Publié : 2 brèves (total 19). Flash : 15.
+Brève prête : BBC Sport - Mercato hivernal : les attaquants que les clubs anglais pourraient viser en janvier
+Brève prête : Foot01 - OM : Naples veut Amine Gouiri et prépare une offre importante
+Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=10, sujet_deja_traite=2
+Publié : 2 brèves (total 21). Flash : 16.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités inchangées.
-Pages : 19 brèves avec leur propre page, sitemap à jour.
+Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Pages : 21 brèves avec leur propre page, sitemap à jour.
 Agenda : 52 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 2 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -43,23 +43,25 @@ LaLiga : 15 vidéos lues, 1 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 8 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 1 vidéos de buts gardées.
 Vidéos publiées : 0.
-Fil express : gaming 36, foot 54, actus 157
-macommune.info  : 24 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
-L'Est Républicain territoire-de-belfort : 11 titres
+Flux muet L'Est Républicain : RemoteDisconnected
+Flux muet JV France : URLError
+Fil express : actus 169, foot 57, gaming 38
+Flux muet L'Est Républicain (https://www.estrepublicain.fr/territoire-de-belfort/rss) : RemoteDisconnected
+Flux muet L'Est Républicain (https://www.estrepublicain.fr/rss) : RemoteDisconnected
 L'Est Républicain haute-saone : 15 titres
-L'Est Républicain www.estrepublicain.fr : 1 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+macommune.info  : 24 titres
 VM Belfort : 13 titres
-Auvergne-Rhône-Alpes : 85 titres
+Auvergne-Rhône-Alpes : 84 titres
 Bourgogne-Franche-Comté : 90 titres
 Bretagne : 81 titres
-Centre-Val de Loire : 5 titres
-Corse : 2 titres
+Centre-Val de Loire : 4 titres
+::warning::Corse : flux muet (HTTPError)
 Grand Est : 89 titres
-Hauts-de-France : 79 titres
+Hauts-de-France : 83 titres
 Île-de-France : 78 titres
-Normandie : 12 titres
-Nouvelle-Aquitaine : 75 titres
+Normandie : 10 titres
+Nouvelle-Aquitaine : 74 titres
 Occitanie : 92 titres
 Pays de la Loire : 91 titres
 Provence-Alpes-Côte d'Azur : 92 titres
