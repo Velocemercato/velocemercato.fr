@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-29T15:58+01:00.
+État établi le 2026-12-29T23:44+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 161 |
+| Véloce Mercato · facebook | 160 |
 | Véloce Mercato · instagram | 102 |
-| VM Actus et Pronos · facebook | 125 |
-| VM Univers · facebook | 101 |
-| VM Univers · instagram | 33 |
+| VM Actus et Pronos · facebook | 124 |
+| VM Univers · facebook | 102 |
+| VM Univers · instagram | 34 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 3992.
-- URL interrogées : 4280.
+- Pages HTML examinées : 4008.
+- URL interrogées : 4314.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1674.
+- Liens protégés/non vérifiables automatiquement : 1891.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -175,7 +175,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — France U17 : Alcocer regrette la défaite face à l'Arabie saoudite — https://www.facebook.com/122106465861520366/posts/122113286307520366
 - meta/facebook — GP d'Abu Dhabi de F1 - La réaction de Laurent Mekies après les qualifications : "Isack mérite amplement la pole" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122116098507520366
 - meta/facebook — GP de Las Vegas de F1 - La réaction d'Isack Hadjar après les qualifications : "Ça va être la guerre demain avec toutes les lignes droites" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113006089520366
-- meta/facebook — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122112998691520366
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Flavio Briatore à l'arrivée de la course : "De nombreuses raisons d'être optimistes - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113687479520366
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113023075520366
 - meta/facebook — GP de Valence de MotoGP : le classement des Essais Libres 2, Johann Zarco et Fabio Quartararo à la peine avant la Q1, Marc Marquez discret - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122114538027520366
@@ -222,6 +221,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.facebook.com/122106465861520366/posts/122113025739520366
 - meta/facebook — Losc : Ethan Mbappé de retour dans le groupe, Ancelotti lui garde sa confiance — https://www.facebook.com/122106465861520366/posts/122118439971520366
 - meta/facebook — L’Angleterre surclasse les All Blacks et met la pression sur le XV de France - Quinze Mondial — https://www.facebook.com/122106465861520366/posts/122113047603520366
+- meta/facebook — L’ancien Toulonnais Aymeric Luc pourrait faire son grand retour en Top 14 - Blog RCT — https://www.facebook.com/122106465861520366/posts/122120262567520366
 - meta/facebook — Man Utd menacé de relégation : la BBC détaille les conséquences financières et l'impact de Pochettino — https://www.facebook.com/122106465861520366/posts/122115051705520366
 - meta/facebook — Manchester City - Fulham : Anderson sauve un point d'une volée somptueuse — https://www.facebook.com/122106465861520366/posts/122113004067520366
 - meta/facebook — Manchester City : Rayan Cherki retrouve les terrains après deux matchs sans jouer — https://www.facebook.com/122106465861520366/posts/122116180017520366
@@ -284,7 +284,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Tour d'horizon des matchs du 18 décembre - NHL.com — https://www.facebook.com/122106465861520366/posts/122118510357520366
 - meta/facebook — UFC Fight Night : à quelle heure et sur quelle chaîne regarder le combat Adesanya – Kopylov ce samedi ? - Ariase — https://www.facebook.com/122106465861520366/posts/122115996759520366
 - meta/facebook — Un combattant de MMA provoque la controverse en utilisant son... aine pour mettre son adversaire KO. - Vietnam.vn — https://www.facebook.com/122106465861520366/posts/122113868553520366
-- meta/facebook — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.facebook.com/122106465861520366/posts/122113001997520366
 - meta/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/122106465861520366/posts/122113255347520366
 - meta/facebook — Vers une indemnisation des clubs formateurs de joueurs de Ligue des champions — https://www.facebook.com/122106465861520366/posts/122115370461520366
 - meta/facebook — Warren Zaïre-Emery, Senny Mayulu et les Franciliens qui font briller le PSG — https://www.facebook.com/122106465861520366/posts/122117254449520366
@@ -315,9 +314,9 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Colombie-Maroc au Mondial de personnes de petite taille : bagarre générale après le coup de sifflet final — https://www.instagram.com/p/DgHzMEjkr7C/
 - meta/instagram — Coupe de la Confédération : Farid Chaâl sauve la vie d’un adversaire — https://www.instagram.com/p/DhJB-fbjRy4/
 - meta/instagram — De retour en pleine forme, Joe Burrow peut prétendre au trophée de MVP en NFL avec les Cincinnati Bengals - L'Équipe — https://www.instagram.com/p/Dg4uRkhDU5U/
+- meta/instagram — Del Piero veut un football plus libre et joyeux, et relance le débat sur les règles — https://www.instagram.com/p/Dhix8OfDWdr/
 - meta/instagram — Dijon lance Footix+, un abonnement mensuel sans engagement pour ses matchs à domicile — https://www.instagram.com/p/DgvSDzuGIC8/
 - meta/instagram — Eric Perrot, « oui, je gagne très bien ma vie » - www.ski-nordique.net — https://www.instagram.com/p/DgBE4EkF6-V/
-- meta/instagram — Exclu Midol. Transferts/Top 14 - L’international italien, Paolo Garbisi, prolonge l’aventure avec Perpignan - Rugbyrama — https://www.instagram.com/p/DgAfGgWjbKQ/
 - meta/instagram — F1 : Hamilton dans la peau de l’arroseur arrosé à cause du GP du Rwanda ? Un gros souci pourrait se poser pour le pilote - Sports Auto Moto — https://www.instagram.com/p/DhSePBWjRaP/
 - meta/instagram — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.instagram.com/p/Dgr2WZgoaXa/
 - meta/instagram — Formule 1 : gros chamboulement en vue, la F1 pourrait revoir son calendrier 2027 - Sports Auto Moto — https://www.instagram.com/p/DhgNLbcD7io/
@@ -425,7 +424,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Fable : un nombre illimité de conquêtes amoureuses, avec des risques — https://www.facebook.com/1757379583055094/posts/1824289573030761
 - meta_pronos/facebook — Fallout 1 : un fan développe un remaster HD complet, seul — https://www.facebook.com/1757379583055094/posts/1783229937136725
 - meta_pronos/facebook — GP de Las Vegas de F1 - La réaction d'Isack Hadjar après les qualifications : "Ça va être la guerre demain avec toutes les lignes droites" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783106980482354
-- meta_pronos/facebook — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783045473821838
 - meta_pronos/facebook — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783422363784149
 - meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783156060477446
 - meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783387753787610
@@ -457,6 +455,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Le contrat de Raúl Fernández remet en question la fenêtre de transfert de MotoGP - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1826305616162490
 - meta_pronos/facebook — Le nageur britannique Lewis Pugh a nagé dans le détroit d'Ormuz pour alerter sur la guerre — https://www.facebook.com/1757379583055094/posts/1783254100467642
 - meta_pronos/facebook — Le nombre de loups en France estimé à 1 360 en 2026, en hausse de 25 % — https://www.facebook.com/1757379583055094/posts/1805988948194157
+- meta_pronos/facebook — Le président du BHV sera jugé en septembre 2027 pour travail dissimulé — https://www.facebook.com/1757379583055094/posts/1829077192551999
 - meta_pronos/facebook — Le testament de Gaudí, rendu public, révèle qu'il a légué ses biens à la Sagrada Familia — https://www.facebook.com/1757379583055094/posts/1787526366707082
 - meta_pronos/facebook — Lens s'impose 5-2 à Angers et retrouve le chemin de la victoire — https://www.facebook.com/1757379583055094/posts/1791602306299488
 - meta_pronos/facebook — Les Etats-Unis publient une nouvelle série de documents sur les ovnis et les phénomènes anormaux — https://www.facebook.com/1757379583055094/posts/1783138307145888
@@ -509,7 +508,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Transferts : Anthony Belleau vers le Stade Français - Rugby Scope — https://www.facebook.com/1757379583055094/posts/1813966524063066
 - meta_pronos/facebook — Un cargo russe attaqué par drone dans le golfe de Finlande — https://www.facebook.com/1757379583055094/posts/1783309480462104
 - meta_pronos/facebook — Un enfant aurait tiré trois Mew RGB d'un seul booster Pokémon, sans preuve vidéo — https://www.facebook.com/1757379583055094/posts/1819166306876421
-- meta_pronos/facebook — Un highside à plus de 200 km/h au MotoGP du Portugal : les images du vol plané vertigineux de Diogo Moreira - Actu.fr — https://www.facebook.com/1757379583055094/posts/1783056177154101
 - meta_pronos/facebook — Une loi sur la « réparation résiliente » après catastrophe naturelle promulguée au Journal officiel — https://www.facebook.com/1757379583055094/posts/1808958854563833
 - meta_pronos/facebook — Upamecano au PSG : un salaire au Bayern qui freine le transfert — https://www.facebook.com/1757379583055094/posts/1821969779929407
 - meta_pronos/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/1757379583055094/posts/1784251100367942
@@ -613,6 +611,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Une pellicule blanchâtre apparue sur des fresques de la chapelle Sixtine — https://www.facebook.com/122098313661535169/posts/122120895561535169
 - meta_univers/facebook — VM Studio · Votre activité en ligne — https://www.facebook.com/122098313661535169/posts/122112997491535169
 - meta_univers/facebook — VM · Bilan du 21 novembre — https://www.facebook.com/122098313661535169/posts/122112980025535169
+- meta_univers/facebook — Village in the Shade offert aux donateurs de la ville de Kakamigahara au Japon — https://www.facebook.com/122098313661535169/posts/122122887165535169
 - meta_univers/facebook — Vindictus : Defying Fate lance une bêta ouverte en janvier 2027 — https://www.facebook.com/122098313661535169/posts/122118670311535169
 - meta_univers/facebook — XV de France : William Servat, les raisons d’un départ soudain et inattendu - Rugby Scope — https://www.facebook.com/122098313661535169/posts/122118937113535169
 - meta_univers/facebook — Yoann Offredo se confie sur sa dépression et son parcours de reconstruction — https://www.facebook.com/122098313661535169/posts/122122095087535169
@@ -652,5 +651,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé - franceinfo — https://www.instagram.com/p/DgiMXIJEzEP/
 - meta_univers/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIei3CcY3/
 - meta_univers/instagram — Victor Wembanyama (31,9 pts) et Cooper Flagg (33,7 pts en décembre) : la NBA tient sa future rivalité - 懂球帝 — https://www.instagram.com/p/Dhf_cN9jSRO/
+- meta_univers/instagram — Yildiz au PSG : la Juventus pourrait ne pas pouvoir le retenir, selon Enzo Palladini — https://www.instagram.com/p/DhikND1Df1v/
 - meta_univers/instagram — Zelensky en visite surprise au Royaume-Uni pour renforcer la coopération avec Londres — https://www.instagram.com/p/DgnV6tYjzMO/
 - meta_univers/instagram — « Je n'ai reçu aucun élément de procédure » : William Servat réagit à son éviction du staff du XV de France - Rugby Scope — https://www.instagram.com/p/Dg2yskvD39T/
