@@ -1,80 +1,50 @@
 {
- "id": "2026-12-28-18",
- "date": "2026-12-28T18:00:55+01:00",
+ "id": "2026-12-29-16",
+ "date": "2026-12-29T16:16:04+01:00",
  "questions": [
   {
-   "q": "Quel club a remporté la FA Cup 1973, avec Bobby Kerr comme capitaine ?",
+   "q": "Quel club a inscrit 20 buts en championnat selon la brève sur l'US Pays du Valois ?",
    "choix": [
-    "Sunderland",
-    "Leeds United",
-    "Hull City",
-    "Blackpool"
+    "Lusitanos Saint-Maur",
+    "Le Havre",
+    "L'USLPV",
+    "FC Flinois"
    ],
    "bonne": 0,
-   "explication": "La brève indique que Sunderland, alors en deuxième division, a battu Leeds 1-0 pour remporter la FA Cup 1973.",
+   "explication": "La brève indique que l'USLPV a inscrit 20 buts, un total supérieur à celui de Lusitanos Saint-Maur, troisième et invaincu.",
    "source": {
-    "titre": "Sunderland : décès de Bobby Kerr, capitaine de la Coupe d'Angleterre 1973, à 79 ans",
-    "id": "rss-v2-92ecef68a6afe5dba648ee"
+    "titre": "US Pays du Valois : deux milieux de terrain quittent le club",
+    "id": "rss-v2-48739b7eca425cd0074a14"
    }
   },
   {
-   "q": "Quel est le score du match Tottenham - Brighton, selon le pronostic de Chris Sutton ?",
+   "q": "Quel est le score de la victoire du Havre à Lens le 5 décembre ?",
    "choix": [
     "0-1",
-    "1-2",
-    "2-2",
+    "1-0",
+    "2-0",
     "1-1"
    ],
-   "bonne": 1,
-   "explication": "Sutton annonce une victoire de Brighton sur le score de 1-2 face à Tottenham, selon BBC Sport.",
+   "bonne": 0,
+   "explication": "La brève précise que le premier succès du HAC sur la pelouse de Lens s'est joué sur le score de 0-1, but de Vincent Sasso.",
    "source": {
-    "titre": "Sutton prédit les matchs de Noël : Brighton favori contre Tottenham, Hull-Leeds serré",
-    "id": "rss-v2-c9c4510980d41b849e42cc"
+    "titre": "Le Havre relancé par Valérien Ismaël, deux victoires de suite en décembre",
+    "id": "rss-v2-2dfd1c0a8c0038e770cbd2"
    }
   },
   {
-   "q": "Combien de matchs Vendée FC La Roche-sur-Yon a-t-il marqués contre Amiens SC... Quel est le score de la victoire contre le FC Versailles 78 ?",
+   "q": "Combien de matchs Ricardo Pereira a-t-il disputés avec Leicester la saison passée ?",
    "choix": [
-    "3-2",
-    "4-2",
-    "1-0",
-    "0-3"
+    "38",
+    "31",
+    "21",
+    "24"
    ],
    "bonne": 0,
-   "explication": "La brève indique que le Vendée FC s'est imposé 3-2 contre le FC Versailles 78.",
+   "explication": "La brève indique que Ricardo Pereira avait disputé 38 matchs avec Leicester la saison passée, dont 31 comme titulaire.",
    "source": {
-    "titre": "Vendée FC La Roche-sur-Yon : leader de Ligue 3 après une année 2026 folle",
-    "id": "rss-v2-734c3ff90af274f9ab8f48"
-   }
-  },
-  {
-   "q": "Quel était le prix payé par Al-Hilal pour recruter Kader Méité ?",
-   "choix": [
-    "5 millions d'euros",
-    "15 millions d'euros",
-    "30 millions d'euros",
-    "50 millions d'euros"
-   ],
-   "bonne": 2,
-   "explication": "Selon Foot Mercato, Méité avait rejoint Al-Hilal contre un montant de 30 millions d'euros.",
-   "source": {
-    "titre": "Kader Méité, prêt à quitter Al-Hilal lors du mercato hivernal",
-    "id": "rss-v2-57ff30e54e8223ed3a4e42"
-   }
-  },
-  {
-   "q": "Quel est le numéro porté par Jean-Baptiste Bosey au Havre ?",
-   "choix": [
-    "18",
-    "10",
-    "80",
-    "7"
-   ],
-   "bonne": 2,
-   "explication": "La brève indique que Jean-Baptiste Bosey portera le numéro 80 sous les couleurs du HAC.",
-   "source": {
-    "titre": "Le HAC recrute le jeune ailier Jean-Baptiste Bosey, prêté par Strasbourg",
-    "id": "rss-v2-5bfa45a1831624840a3f66"
+    "titre": "Mercato : Ricardo Pereira, libre et à l'entraînement avec le FC Porto, suscite des intérêts",
+    "id": "rss-v2-ed742d0aa552117670f132"
    }
   }
  ]
