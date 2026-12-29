@@ -1,5 +1,24 @@
 [
  {
+  "id": "actus-edition-20261229-1300",
+  "date": "2026-12-29",
+  "moment": "midi",
+  "universes": [
+   "actus"
+  ],
+  "date_publication": "2026-12-29T13:06:05+00:00",
+  "titre": "VM Actus — JT 13 h — 29/12/2026",
+  "plateformes": {
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=7dAKK9lH4ME",
+    "status": "published"
+   }
+  },
+  "edition_at": "2026-12-29T13:00:00+01:00",
+  "source_start": "2026-12-28T19:00:00+01:00",
+  "source_end": "2026-12-29T13:00:00+01:00"
+ },
+ {
   "id": "actus-edition-20261228-1300",
   "date": "2026-12-28",
   "moment": "midi",
@@ -1683,24 +1702,5 @@
   "edition_at": "2026-11-10T08:00:00+01:00",
   "source_start": "2026-11-09T20:00:00+01:00",
   "source_end": "2026-11-10T08:00:00+01:00"
- },
- {
-  "id": "foot-edition-20261109-2000",
-  "date": "2026-11-09",
-  "moment": "soir",
-  "universes": [
-   "foot"
-  ],
-  "date_publication": "2026-11-09T19:58:47+00:00",
-  "titre": "Véloce Mercato — JT 20 h — 09/11/2026",
-  "plateformes": {
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=bG-kVDTex44",
-    "status": "published"
-   }
-  },
-  "edition_at": "2026-11-09T20:00:00+01:00",
-  "source_start": "2026-11-09T12:00:00+01:00",
-  "source_end": "2026-11-09T20:00:00+01:00"
  }
 ]
