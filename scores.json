@@ -711,8 +711,8 @@
    "ext": "Warriors",
    "statut": "IN_PLAY",
    "score": [
-    88,
-    70
+    91,
+    76
    ]
   },
   {
@@ -735,6 +735,19 @@
    "sport": "basket",
    "dom": "Nuggets",
    "ext": "Timberwolves",
+   "statut": "IN_PLAY",
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 560716,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Hull City",
+   "ext": "Leeds United",
    "statut": "TIMED",
    "score": [
     null,
@@ -748,19 +761,6 @@
    "sport": "foot",
    "dom": "Tottenham",
    "ext": "Brighton Hove",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560716,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Hull City",
-   "ext": "Leeds United",
    "statut": "TIMED",
    "score": [
     null,
@@ -1184,6 +1184,6 @@
    ]
   }
  ],
- "maj": "2026-12-29T03:42:30Z",
- "verifie": "2026-12-29T03:42:30Z"
+ "maj": "2026-12-29T03:46:29Z",
+ "verifie": "2026-12-29T03:46:29Z"
 }
