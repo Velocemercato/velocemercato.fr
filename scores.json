@@ -599,19 +599,6 @@
    ]
   },
   {
-   "id": 560716,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Hull City",
-   "ext": "Leeds United",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    5
-   ]
-  },
-  {
    "id": 560719,
    "date": "2026-12-29T19:30:00Z",
    "comp": "Premier League",
@@ -622,6 +609,19 @@
    "score": [
     1,
     1
+   ]
+  },
+  {
+   "id": 560716,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Hull City",
+   "ext": "Leeds United",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    5
    ]
   },
   {
@@ -646,8 +646,8 @@
    "ext": "Bulls",
    "statut": "IN_PLAY",
    "score": [
-    0,
-    0
+    4,
+    10
    ]
   },
   {
@@ -659,8 +659,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    0,
-    0
+    6,
+    4
    ]
   },
   {
@@ -672,8 +672,8 @@
    "ext": "Clippers",
    "statut": "IN_PLAY",
    "score": [
-    0,
-    0
+    10,
+    4
    ]
   },
   {
@@ -698,7 +698,7 @@
    "ext": "Stars",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    2,
     0
    ]
   },
@@ -711,7 +711,7 @@
    "ext": "Predators",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     0
    ]
   },
@@ -724,7 +724,7 @@
    "ext": "Red Wings",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     0
    ]
   },
@@ -898,32 +898,6 @@
    ]
   },
   {
-   "id": 560712,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560715,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Nottingham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560721,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -956,6 +930,32 @@
    "sport": "foot",
    "dom": "Coventry City",
    "ext": "Brentford",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560715,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Newcastle",
+   "ext": "Nottingham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560712,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Arsenal",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:11:28Z",
- "verifie": "2026-12-30T00:11:28Z"
+ "maj": "2026-12-30T00:15:23Z",
+ "verifie": "2026-12-30T00:15:23Z"
 }
