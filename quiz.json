@@ -1,50 +1,65 @@
 {
- "id": "2026-12-29-16",
- "date": "2026-12-29T16:16:04+01:00",
+ "id": "2026-12-30-15",
+ "date": "2026-12-30T15:34:56+01:00",
  "questions": [
   {
-   "q": "Quel club a inscrit 20 buts en championnat selon la brève sur l'US Pays du Valois ?",
+   "q": "Combien de buts Jack Moylan a-t-il inscrits en Championship cette saison ?",
    "choix": [
-    "Lusitanos Saint-Maur",
-    "Le Havre",
-    "L'USLPV",
-    "FC Flinois"
+    "15",
+    "19",
+    "22",
+    "25"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que l'USLPV a inscrit 20 buts, un total supérieur à celui de Lusitanos Saint-Maur, troisième et invaincu.",
+   "bonne": 1,
+   "explication": "Selon BBC Sport, Jack Moylan est le meilleur buteur du Championship avec 19 buts cette saison.",
    "source": {
-    "titre": "US Pays du Valois : deux milieux de terrain quittent le club",
-    "id": "rss-v2-48739b7eca425cd0074a14"
+    "titre": "Jack Moylan, triplé et 19 buts en Championnat : Cardiff City suit son attaquant",
+    "id": "rss-v2-d391e811540bd15c9b9461"
    }
   },
   {
-   "q": "Quel est le score de la victoire du Havre à Lens le 5 décembre ?",
+   "q": "Quel club de District a remporté la finale de Division 3 vétérans à 7 ?",
    "choix": [
-    "0-1",
-    "1-0",
-    "2-0",
-    "1-1"
+    "L'AS Alleins",
+    "Le SC Massay",
+    "Le FC Barinquais",
+    "Caresse-Salies"
    ],
-   "bonne": 0,
-   "explication": "La brève précise que le premier succès du HAC sur la pelouse de Lens s'est joué sur le score de 0-1, but de Vincent Sasso.",
+   "bonne": 2,
+   "explication": "Selon Foot Amateur, le FC Barinquais a remporté la finale de Division 3 vétérans à 7 face à Caresse-Salies, aux tirs au but.",
    "source": {
-    "titre": "Le Havre relancé par Valérien Ismaël, deux victoires de suite en décembre",
-    "id": "rss-v2-2dfd1c0a8c0038e770cbd2"
+    "titre": "Alleins, Massay, Barinque : trois clubs de District à la fête cette saison",
+    "id": "rss-v2-728021e48bab31be027c16"
    }
   },
   {
-   "q": "Combien de matchs Ricardo Pereira a-t-il disputés avec Leicester la saison passée ?",
+   "q": "Quel est l'âge de Mohamed Zougrana selon Foot Mercato ?",
    "choix": [
-    "38",
-    "31",
-    "21",
-    "24"
+    "23 ans",
+    "25 ans",
+    "27 ans",
+    "29 ans"
    ],
-   "bonne": 0,
-   "explication": "La brève indique que Ricardo Pereira avait disputé 38 matchs avec Leicester la saison passée, dont 31 comme titulaire.",
+   "bonne": 1,
+   "explication": "Foot Mercato présente le milieu défensif Mohamed Zougrana comme âgé de 25 ans.",
    "source": {
-    "titre": "Mercato : Ricardo Pereira, libre et à l'entraînement avec le FC Porto, suscite des intérêts",
-    "id": "rss-v2-ed742d0aa552117670f132"
+    "titre": "Mohamed Zougrana, sensation de la Ligue 1 algérienne, attire les convoitises européennes",
+    "id": "rss-v2-287465c8904779f40022a5"
+   }
+  },
+  {
+   "q": "Quel est le club qui a remporté la première place de la phase de ligue de la Ligue Conférence avec Filipe Luís ?",
+   "choix": [
+    "Le Shakhtar",
+    "Le Sassuolo",
+    "Flamengo",
+    "L'AS Monaco"
+   ],
+   "bonne": 3,
+   "explication": "Selon Foot Mercato, l'AS Monaco de Filipe Luís occupe la première place de la phase de ligue de la Ligue Conférence.",
+   "source": {
+    "titre": "AS Monaco : José Boto prédit un grand avenir européen à Filipe Luís",
+    "id": "rss-v2-3e0772f006adc06162abfa"
    }
   }
  ]
