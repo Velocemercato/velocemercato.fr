@@ -599,19 +599,6 @@
    ]
   },
   {
-   "id": 560719,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Tottenham",
-   "ext": "Brighton Hove",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
-   ]
-  },
-  {
    "id": 560716,
    "date": "2026-12-29T19:30:00Z",
    "comp": "Premier League",
@@ -622,6 +609,19 @@
    "score": [
     0,
     5
+   ]
+  },
+  {
+   "id": 560719,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Tottenham",
+   "ext": "Brighton Hove",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
    ]
   },
   {
@@ -647,7 +647,7 @@
    "statut": "IN_PLAY",
    "score": [
     4,
-    10
+    12
    ]
   },
   {
@@ -659,8 +659,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    6,
-    4
+    16,
+    8
    ]
   },
   {
@@ -672,8 +672,8 @@
    "ext": "Clippers",
    "statut": "IN_PLAY",
    "score": [
-    10,
-    4
+    12,
+    8
    ]
   },
   {
@@ -712,7 +712,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    0
+    1
    ]
   },
   {
@@ -724,7 +724,7 @@
    "ext": "Red Wings",
    "statut": "IN_PLAY",
    "score": [
-    1,
+    2,
     0
    ]
   },
@@ -737,7 +737,7 @@
    "ext": "Hurricanes",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     0
    ]
   },
@@ -898,12 +898,12 @@
    ]
   },
   {
-   "id": 560721,
+   "id": 560712,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Bournemouth",
+   "dom": "Fulham",
+   "ext": "Arsenal",
    "statut": "TIMED",
    "score": [
     null,
@@ -950,12 +950,12 @@
    ]
   },
   {
-   "id": 560712,
+   "id": 560721,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
+   "dom": "Crystal Palace",
+   "ext": "Bournemouth",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:15:23Z",
- "verifie": "2026-12-30T00:15:23Z"
+ "maj": "2026-12-30T00:19:20Z",
+ "verifie": "2026-12-30T00:19:20Z"
 }
