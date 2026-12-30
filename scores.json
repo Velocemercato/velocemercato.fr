@@ -644,10 +644,10 @@
    "sport": "basket",
    "dom": "Hawks",
    "ext": "Bulls",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -657,10 +657,10 @@
    "sport": "basket",
    "dom": "Hornets",
    "ext": "Magic",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -670,10 +670,10 @@
    "sport": "basket",
    "dom": "Pacers",
    "ext": "Clippers",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -735,10 +735,10 @@
    "sport": "hockey",
    "dom": "Penguins",
    "ext": "Hurricanes",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -911,19 +911,6 @@
    ]
   },
   {
-   "id": 560713,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Coventry City",
-   "ext": "Brentford",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560715,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -956,6 +943,19 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "Sunderland",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560713,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Coventry City",
+   "ext": "Brentford",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:07:31Z",
- "verifie": "2026-12-30T00:07:31Z"
+ "maj": "2026-12-30T00:11:28Z",
+ "verifie": "2026-12-30T00:11:28Z"
 }
