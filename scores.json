@@ -599,19 +599,6 @@
    ]
   },
   {
-   "id": 560716,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Hull City",
-   "ext": "Leeds United",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    5
-   ]
-  },
-  {
    "id": 560719,
    "date": "2026-12-29T19:30:00Z",
    "comp": "Premier League",
@@ -622,6 +609,19 @@
    "score": [
     1,
     1
+   ]
+  },
+  {
+   "id": 560716,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Hull City",
+   "ext": "Leeds United",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    5
    ]
   },
   {
@@ -646,7 +646,7 @@
    "ext": "Bulls",
    "statut": "IN_PLAY",
    "score": [
-    22,
+    25,
     28
    ]
   },
@@ -672,8 +672,8 @@
    "ext": "Clippers",
    "statut": "IN_PLAY",
    "score": [
-    25,
-    20
+    30,
+    30
    ]
   },
   {
@@ -686,7 +686,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    1
    ]
   },
   {
@@ -898,12 +898,12 @@
    ]
   },
   {
-   "id": 560712,
+   "id": 560715,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
+   "dom": "Newcastle",
+   "ext": "Nottingham",
    "statut": "TIMED",
    "score": [
     null,
@@ -950,25 +950,12 @@
    ]
   },
   {
-   "id": 560715,
+   "id": 560712,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Nottingham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560718,
-   "date": "2026-12-30T20:15:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Chelsea",
+   "dom": "Fulham",
+   "ext": "Arsenal",
    "statut": "TIMED",
    "score": [
     null,
@@ -982,6 +969,19 @@
    "sport": "foot",
    "dom": "Aston Villa",
    "ext": "Liverpool",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560718,
+   "date": "2026-12-30T20:15:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Ipswich Town",
+   "ext": "Chelsea",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:35:01Z",
- "verifie": "2026-12-30T00:35:01Z"
+ "maj": "2026-12-30T00:38:59Z",
+ "verifie": "2026-12-30T00:38:59Z"
 }
