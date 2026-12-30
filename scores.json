@@ -378,19 +378,6 @@
    ]
   },
   {
-   "id": 560719,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Tottenham",
-   "ext": "Brighton Hove",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
-   ]
-  },
-  {
    "id": 560716,
    "date": "2026-12-29T19:30:00Z",
    "comp": "Premier League",
@@ -401,6 +388,19 @@
    "score": [
     0,
     5
+   ]
+  },
+  {
+   "id": 560719,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Tottenham",
+   "ext": "Brighton Hove",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
    ]
   },
   {
@@ -677,25 +677,12 @@
    ]
   },
   {
-   "id": 560715,
+   "id": 560712,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Nottingham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560721,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Bournemouth",
+   "dom": "Fulham",
+   "ext": "Arsenal",
    "statut": "TIMED",
    "score": [
     null,
@@ -729,12 +716,25 @@
    ]
   },
   {
-   "id": 560712,
+   "id": 560715,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
+   "dom": "Newcastle",
+   "ext": "Nottingham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560721,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Crystal Palace",
+   "ext": "Bournemouth",
    "statut": "TIMED",
    "score": [
     null,
@@ -1353,6 +1353,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T06:56:12Z",
- "verifie": "2026-12-30T06:56:12Z"
+ "maj": "2026-12-30T07:00:24Z",
+ "verifie": "2026-12-30T07:00:24Z"
 }
