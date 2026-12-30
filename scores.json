@@ -599,19 +599,6 @@
    ]
   },
   {
-   "id": 560719,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Tottenham",
-   "ext": "Brighton Hove",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    1
-   ]
-  },
-  {
    "id": 560716,
    "date": "2026-12-29T19:30:00Z",
    "comp": "Premier League",
@@ -622,6 +609,19 @@
    "score": [
     0,
     5
+   ]
+  },
+  {
+   "id": 560719,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Tottenham",
+   "ext": "Brighton Hove",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    1
    ]
   },
   {
@@ -646,8 +646,8 @@
    "ext": "Bulls",
    "statut": "IN_PLAY",
    "score": [
-    15,
-    17
+    17,
+    25
    ]
   },
   {
@@ -660,7 +660,7 @@
    "statut": "IN_PLAY",
    "score": [
     25,
-    14
+    16
    ]
   },
   {
@@ -673,7 +673,7 @@
    "statut": "IN_PLAY",
    "score": [
     21,
-    14
+    16
    ]
   },
   {
@@ -699,7 +699,7 @@
    "statut": "IN_PLAY",
    "score": [
     3,
-    0
+    1
    ]
   },
   {
@@ -725,7 +725,7 @@
    "statut": "IN_PLAY",
    "score": [
     2,
-    0
+    1
    ]
   },
   {
@@ -898,6 +898,32 @@
    ]
   },
   {
+   "id": 560712,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Arsenal",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560713,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Coventry City",
+   "ext": "Brentford",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 560715,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -930,32 +956,6 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "Sunderland",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560713,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Coventry City",
-   "ext": "Brentford",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560712,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:27:10Z",
- "verifie": "2026-12-30T00:27:10Z"
+ "maj": "2026-12-30T00:31:06Z",
+ "verifie": "2026-12-30T00:31:06Z"
 }
