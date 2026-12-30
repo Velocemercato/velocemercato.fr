@@ -646,8 +646,8 @@
    "ext": "Bulls",
    "statut": "IN_PLAY",
    "score": [
-    4,
-    12
+    11,
+    14
    ]
   },
   {
@@ -659,8 +659,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    16,
-    8
+    18,
+    10
    ]
   },
   {
@@ -698,7 +698,7 @@
    "ext": "Stars",
    "statut": "IN_PLAY",
    "score": [
-    2,
+    3,
     0
    ]
   },
@@ -738,7 +738,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    0
+    1
    ]
   },
   {
@@ -911,19 +911,6 @@
    ]
   },
   {
-   "id": 560717,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Man United",
-   "ext": "Sunderland",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560713,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -956,6 +943,19 @@
    "sport": "foot",
    "dom": "Crystal Palace",
    "ext": "Bournemouth",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560717,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Man United",
+   "ext": "Sunderland",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:19:20Z",
- "verifie": "2026-12-30T00:19:20Z"
+ "maj": "2026-12-30T00:23:15Z",
+ "verifie": "2026-12-30T00:23:15Z"
 }
