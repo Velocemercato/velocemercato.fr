@@ -646,8 +646,8 @@
    "ext": "Bulls",
    "statut": "IN_PLAY",
    "score": [
-    25,
-    28
+    27,
+    31
    ]
   },
   {
@@ -659,8 +659,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    31,
-    23
+    33,
+    27
    ]
   },
   {
@@ -672,8 +672,8 @@
    "ext": "Clippers",
    "statut": "IN_PLAY",
    "score": [
-    30,
-    30
+    35,
+    32
    ]
   },
   {
@@ -686,7 +686,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    1
+    2
    ]
   },
   {
@@ -711,7 +711,7 @@
    "ext": "Predators",
    "statut": "IN_PLAY",
    "score": [
-    1,
+    2,
     1
    ]
   },
@@ -737,7 +737,7 @@
    "ext": "Hurricanes",
    "statut": "IN_PLAY",
    "score": [
-    1,
+    2,
     3
    ]
   },
@@ -898,32 +898,6 @@
    ]
   },
   {
-   "id": 560715,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Nottingham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560721,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Bournemouth",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560717,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -950,6 +924,32 @@
    ]
   },
   {
+   "id": 560715,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Newcastle",
+   "ext": "Nottingham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560721,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Crystal Palace",
+   "ext": "Bournemouth",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 560712,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -963,12 +963,12 @@
    ]
   },
   {
-   "id": 560714,
+   "id": 560718,
    "date": "2026-12-30T20:15:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "Liverpool",
+   "dom": "Ipswich Town",
+   "ext": "Chelsea",
    "statut": "TIMED",
    "score": [
     null,
@@ -976,12 +976,12 @@
    ]
   },
   {
-   "id": 560718,
+   "id": 560714,
    "date": "2026-12-30T20:15:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Chelsea",
+   "dom": "Aston Villa",
+   "ext": "Liverpool",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:38:59Z",
- "verifie": "2026-12-30T00:38:59Z"
+ "maj": "2026-12-30T00:42:56Z",
+ "verifie": "2026-12-30T00:42:56Z"
 }
