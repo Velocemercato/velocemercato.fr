@@ -1,28 +1,28 @@
-Passage du 2026-12-30 04:40 UTC (workflow_dispatch)
+Passage du 2026-12-30 05:00 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 69 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 69 articles conservés et 45 flashs existants.
-RSS Foot National / NATIONAL : 9 actualités récentes.
-RSS Foot National / LIGUE_1 : 14 actualités récentes.
 RSS Foot National / LIGUE_2 : 8 actualités récentes.
-RSS Foot National / NATIONAL : 3 actualités récentes.
-RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
+RSS Foot National / LIGUE_1 : 14 actualités récentes.
 RSS RMC Sport / FRANCE : 30 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 4 actualités récentes.
+RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 26 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 2 actualités récentes.
 RSS BBC Sport / FEMININ : 0 actualités récentes.
 RSS Foot Amateur / NATIONAL : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 2 actualités récentes.
+RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS Foot01 / FRANCE : 45 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS franceinfo / FRANCE : 2 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot01 / FRANCE : 45 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot National / NATIONAL : 9 actualités récentes.
+RSS Foot National / NATIONAL : 3 actualités récentes.
 188 titres collectés, 17 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
@@ -37,28 +37,28 @@ Ligue 2 : flux illisible (HTTPError)
 FFF : flux illisible (HTTPError)
 UEFA : flux illisible (HTTPError)
 Premier League : 15 vidéos lues, 4 vidéos de buts gardées.
-LaLiga : flux illisible (HTTPError)
+LaLiga : 15 vidéos lues, 3 vidéos de buts gardées.
 Serie A : flux illisible (HTTPError)
 Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
 Vidéos publiées : 0.
-Fil express : actus 8
-L'Est Républicain haute-saone : 19 titres
-L'Est Républicain territoire-de-belfort : 13 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
+Fil express : actus 22, foot 1
 macommune.info  : 25 titres
-L'Est Républicain www.estrepublicain.fr : 2 titres
-VM Belfort : 0 titres
+L'Est Républicain territoire-de-belfort : 13 titres
+L'Est Républicain haute-saone : 19 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
+L'Est Républicain www.estrepublicain.fr : 3 titres
+VM Belfort : 1 titres
 Auvergne-Rhône-Alpes : 85 titres
 Bourgogne-Franche-Comté : 89 titres
 Bretagne : 80 titres
 Centre-Val de Loire : 4 titres
-Corse : 1 titres
+Corse : 0 titres
 Grand Est : 87 titres
 Hauts-de-France : 77 titres
-Île-de-France : 78 titres
-Normandie : 5 titres
+::warning::Île-de-France : flux muet (HTTPError)
+Normandie : 6 titres
 Nouvelle-Aquitaine : 74 titres
-Occitanie : 92 titres
+::warning::Occitanie : flux muet (HTTPError)
 Pays de la Loire : 91 titres
 Provence-Alpes-Côte d'Azur : 90 titres
 Outre-mer : 78 titres
