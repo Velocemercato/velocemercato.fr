@@ -1,20 +1,20 @@
-Passage actus du 2026-12-30 01:30 UTC (workflow_dispatch, main)
+Passage actus du 2026-12-30 01:32 UTC (schedule, main)
 Départ : 46 articles conservés et 43 flashs existants.
-RSS franceinfo / POLITIQUE : 7 actualités récentes.
 RSS franceinfo / FRANCE : 31 actualités récentes.
+RSS franceinfo / SANTE : 11 actualités récentes.
 RSS franceinfo / CULTURE : 17 actualités récentes.
 RSS franceinfo / ECONOMIE : 19 actualités récentes.
-RSS RFI / SPORT : 0 actualités récentes.
-RSS franceinfo / SANTE : 11 actualités récentes.
-RSS France 24 / SPORT : 0 actualités récentes.
+RSS franceinfo / POLITIQUE : 7 actualités récentes.
 RSS franceinfo / SPORT : 4 actualités récentes.
+RSS RFI / SPORT : 0 actualités récentes.
+RSS France 24 / SPORT : 0 actualités récentes.
 RSS franceinfo / INTERNATIONAL : 20 actualités récentes.
 RSS France 24 / INTERNATIONAL : 24 actualités récentes.
-RSS 20 Minutes / FRANCE : 25 actualités récentes.
 RSS franceinfo / TECH : 8 actualités récentes.
 RSS RFI / INTERNATIONAL : 23 actualités récentes.
-RSS BBC News / INTERNATIONAL : 4 actualités récentes.
+RSS 20 Minutes / FRANCE : 25 actualités récentes.
 RSS The Guardian / INTERNATIONAL : 0 actualités récentes.
+RSS BBC News / INTERNATIONAL : 4 actualités récentes.
 RSS Ouest-France / REGIONS : 10 actualités récentes.
 RSS Euronews / INTERNATIONAL : 44 actualités récentes.
 RSS L'Est Républicain / REGIONS : 9 actualités récentes.
@@ -23,17 +23,18 @@ RSS L'Est Républicain / REGIONS : 18 actualités récentes.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
 Brève prête : franceinfo - Royaume-Uni : un homme condamné à 11 ans de prison après un geste d'appel à l'aide
-Brève prête : RFI - Israël: le chef de la diplomatie encadre les liens des ambassades avec les extrêmes
-Bilan : brèves_rédigées=2, non_pertinent=2, source_inaccessible_ou_trop_courte=4, sujet_deja_traite=5
+Brève ignorée (RFI) : ValueError - Résumé IA incomplet ou trop long : non publié
+Brève prête : franceinfo - Deauville vote une taxe sur les résidences secondaires vides
+Bilan : brèves_rédigées=2, non_pertinent=2, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=4, sujet_deja_traite=5
 Publié : 2 brèves (total 48). Flash : 45.
 --- Papiers Sans Galère ---
 Départ : 9 articles conservés et 9 flashs existants.
+RSS franceinfo / IMPOTS : 2 actualités récentes.
+RSS franceinfo / RETRAITE : 1 actualités récentes.
 RSS franceinfo / JUSTICE : 20 actualités récentes.
+RSS franceinfo / TRAVAIL : 12 actualités récentes.
 RSS franceinfo / LOGEMENT : 5 actualités récentes.
 RSS franceinfo / AUTRE : 19 actualités récentes.
-RSS franceinfo / TRAVAIL : 12 actualités récentes.
-RSS franceinfo / RETRAITE : 1 actualités récentes.
-RSS franceinfo / IMPOTS : 2 actualités récentes.
 59 titres collectés, 0 nouveaux liens, quota 1.
 Bilan : 
 Aucune brève de qualité suffisante ; fichiers JSON inchangés.
