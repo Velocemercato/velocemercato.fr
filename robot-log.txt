@@ -1,64 +1,62 @@
-Passage du 2026-12-30 05:21 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 69 gardees.
+Passage du 2026-12-30 05:40 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 1 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 69 articles conservés et 45 flashs existants.
+Départ : 1 articles conservés et 1 flashs existants.
 RSS Foot National / NATIONAL : 9 actualités récentes.
-RSS Foot National / NATIONAL : 3 actualités récentes.
-RSS Foot National / LIGUE_1 : 13 actualités récentes.
-RSS Foot National / LIGUE_2 : 9 actualités récentes.
-RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
+RSS Foot National / LIGUE_1 : 12 actualités récentes.
+RSS Foot National / LIGUE_2 : 10 actualités récentes.
 RSS RMC Sport / FRANCE : 29 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 4 actualités récentes.
-RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
+RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 26 actualités récentes.
+RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS RMC Sport / BLEUS : 0 actualités récentes.
+RSS Foot01 / FRANCE : 44 actualités récentes.
 RSS BBC Sport / FEMININ : 0 actualités récentes.
-RSS franceinfo / FRANCE : 3 actualités récentes.
-RSS Foot Amateur / NATIONAL : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS RMC Sport / BLEUS : 0 actualités récentes.
 RSS Foot Amateur / NATIONAL : 2 actualités récentes.
+RSS Foot Amateur / NATIONAL : 0 actualités récentes.
+RSS franceinfo / FRANCE : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot01 / FRANCE : 45 actualités récentes.
-188 titres collectés, 20 nouveaux liens, quota 2.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot National / NATIONAL : 3 actualités récentes.
+187 titres collectés, 19 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : RMC Sport - Santos : le gardien Diógenes porté disparu après un accident de bateau au Brésil
-Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=17, sujet_deja_traite=1
-Publié : 1 brèves (total 1). Flash : 1.
+Bilan : source_inaccessible_ou_trop_courte=18, sujet_deja_traite=1
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
-Accueil VM : actualités sourcées visibles en HTML, mises à jour.
+Accueil VM : actualités inchangées.
 Pages : 1 brèves avec leur propre page, sitemap à jour.
 Agenda : 57 matchs enregistrés.
-Ligue 1 : 15 vidéos lues, 3 vidéos de buts gardées.
-Ligue 2 : flux illisible (HTTPError)
+Ligue 1 : flux illisible (HTTPError)
+Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
 FFF : flux illisible (HTTPError)
-UEFA : 15 vidéos lues, 3 vidéos de buts gardées.
-Premier League : 15 vidéos lues, 4 vidéos de buts gardées.
+UEFA : flux illisible (HTTPError)
+Premier League : flux illisible (HTTPError)
 LaLiga : flux illisible (HTTPError)
 Serie A : flux illisible (HTTPError)
-Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
-Vidéos publiées : 0.
-Flux muet L'Est Républicain : RemoteDisconnected
-Fil express : actus 45, gaming 1, foot 5
-Flux muet L'Est Républicain (https://www.estrepublicain.fr/territoire-de-belfort/rss) : RemoteDisconnected
-Flux muet L'Est Républicain (https://www.estrepublicain.fr/edition-belfort-hericourt-montbeliard/rss) : RemoteDisconnected
-L'Est Républicain haute-saone : 19 titres
+Bundesliga : flux illisible (HTTPError)
+Aucune vidéo trouvée : videos.json inchangé.
+Fil express : actus 68, foot 7, gaming 1
 macommune.info  : 25 titres
+L'Est Républicain haute-saone : 19 titres
+L'Est Républicain territoire-de-belfort : 13 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
 L'Est Républicain www.estrepublicain.fr : 3 titres
-VM Belfort : 1 titres
+VM Belfort : 5 titres
 Auvergne-Rhône-Alpes : 85 titres
 Bourgogne-Franche-Comté : 89 titres
 Bretagne : 80 titres
 Centre-Val de Loire : 4 titres
-::warning::Corse : flux muet (HTTPError)
+Corse : 0 titres
 Grand Est : 87 titres
-Hauts-de-France : 77 titres
-::warning::Île-de-France : flux muet (HTTPError)
-Normandie : 5 titres
+Hauts-de-France : 76 titres
+Île-de-France : 78 titres
+Normandie : 7 titres
 Nouvelle-Aquitaine : 74 titres
 Occitanie : 92 titres
 Pays de la Loire : 91 titres
