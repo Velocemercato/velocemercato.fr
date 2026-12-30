@@ -646,8 +646,8 @@
    "ext": "Bulls",
    "statut": "IN_PLAY",
    "score": [
-    17,
-    25
+    22,
+    28
    ]
   },
   {
@@ -659,8 +659,8 @@
    "ext": "Magic",
    "statut": "IN_PLAY",
    "score": [
-    25,
-    16
+    31,
+    23
    ]
   },
   {
@@ -672,8 +672,8 @@
    "ext": "Clippers",
    "statut": "IN_PLAY",
    "score": [
-    21,
-    16
+    25,
+    20
    ]
   },
   {
@@ -698,7 +698,7 @@
    "ext": "Stars",
    "statut": "IN_PLAY",
    "score": [
-    3,
+    4,
     1
    ]
   },
@@ -738,7 +738,7 @@
    "statut": "IN_PLAY",
    "score": [
     1,
-    1
+    3
    ]
   },
   {
@@ -911,32 +911,6 @@
    ]
   },
   {
-   "id": 560713,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Coventry City",
-   "ext": "Brentford",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560715,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Nottingham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560721,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -956,6 +930,32 @@
    "sport": "foot",
    "dom": "Man United",
    "ext": "Sunderland",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560713,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Coventry City",
+   "ext": "Brentford",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560715,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Newcastle",
+   "ext": "Nottingham",
    "statut": "TIMED",
    "score": [
     null,
@@ -1366,6 +1366,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T00:31:06Z",
- "verifie": "2026-12-30T00:31:06Z"
+ "maj": "2026-12-30T00:35:01Z",
+ "verifie": "2026-12-30T00:35:01Z"
 }
