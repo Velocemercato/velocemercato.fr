@@ -378,19 +378,6 @@
    ]
   },
   {
-   "id": 560716,
-   "date": "2026-12-29T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Hull City",
-   "ext": "Leeds United",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    5
-   ]
-  },
-  {
    "id": 560719,
    "date": "2026-12-29T19:30:00Z",
    "comp": "Premier League",
@@ -401,6 +388,19 @@
    "score": [
     1,
     1
+   ]
+  },
+  {
+   "id": 560716,
+   "date": "2026-12-29T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Hull City",
+   "ext": "Leeds United",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    5
    ]
   },
   {
@@ -677,19 +677,6 @@
    ]
   },
   {
-   "id": 560712,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560715,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -742,12 +729,12 @@
    ]
   },
   {
-   "id": 560714,
-   "date": "2026-12-30T20:15:00Z",
+   "id": 560712,
+   "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Aston Villa",
-   "ext": "Liverpool",
+   "dom": "Fulham",
+   "ext": "Arsenal",
    "statut": "TIMED",
    "score": [
     null,
@@ -761,6 +748,19 @@
    "sport": "foot",
    "dom": "Ipswich Town",
    "ext": "Chelsea",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560714,
+   "date": "2026-12-30T20:15:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Aston Villa",
+   "ext": "Liverpool",
    "statut": "TIMED",
    "score": [
     null,
@@ -1353,6 +1353,6 @@
    ]
   }
  ],
- "maj": "2026-12-30T07:08:18Z",
- "verifie": "2026-12-30T07:08:18Z"
+ "maj": "2026-12-30T17:27:43Z",
+ "verifie": "2026-12-30T17:27:43Z"
 }
