@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-30T13:15+01:00.
+État établi le 2026-12-30T15:13+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,9 +35,9 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 161 |
-| Véloce Mercato · instagram | 102 |
-| VM Actus et Pronos · facebook | 125 |
+| Véloce Mercato · facebook | 160 |
+| Véloce Mercato · instagram | 101 |
+| VM Actus et Pronos · facebook | 123 |
 | VM Univers · facebook | 104 |
 | VM Univers · instagram | 34 |
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 4036.
-- URL interrogées : 4322.
+- Pages HTML examinées : 4042.
+- URL interrogées : 4333.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1888.
+- Liens protégés/non vérifiables automatiquement : 1759.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -175,7 +175,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Football amateur : Pierre Samsonoff dénonce le recul de la FFF sur le terrain — https://www.facebook.com/122106465861520366/posts/122119017339520366
 - meta/facebook — France U17 : Alcocer regrette la défaite face à l'Arabie saoudite — https://www.facebook.com/122106465861520366/posts/122113286307520366
 - meta/facebook — GP d'Abu Dhabi de F1 - La réaction de Laurent Mekies après les qualifications : "Isack mérite amplement la pole" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122116098507520366
-- meta/facebook — GP de Las Vegas de F1 - La réaction d'Isack Hadjar après les qualifications : "Ça va être la guerre demain avec toutes les lignes droites" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113006089520366
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Flavio Briatore à l'arrivée de la course : "De nombreuses raisons d'être optimistes - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113687479520366
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113023075520366
 - meta/facebook — GP de Valence de MotoGP : le classement des Essais Libres 2, Johann Zarco et Fabio Quartararo à la peine avant la Q1, Marc Marquez discret - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122114538027520366
@@ -323,7 +322,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Football amateur : la précarité des entraîneurs pose la question du temps accordé aux projets — https://www.instagram.com/p/Dgr2WZgoaXa/
 - meta/instagram — Formule 1 : gros chamboulement en vue, la F1 pourrait revoir son calendrier 2027 - Sports Auto Moto — https://www.instagram.com/p/DhgNLbcD7io/
 - meta/instagram — Formule 1 : un nouveau circuit en Europe bientôt au calendrier ? Un pays se porte candidat ! - Sports Auto Moto — https://www.instagram.com/p/DhQwZAPF_jF/
-- meta/instagram — GP de Las Vegas de F1 - La réaction de Charles Leclerc après les qualifications : "Ça va être extrêmement compliqué" - Turbo.fr — https://www.instagram.com/p/DgAiitEF7ts/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.instagram.com/p/DgAwRwNFPE2/
 - meta/instagram — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.instagram.com/p/DgBSm8sDY8L/
 - meta/instagram — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.instagram.com/p/DgApZ0dHNuo/
@@ -399,7 +397,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Affaire JonBenét Ramsey : une mini-série Netflix relance un crime non élucidé — https://www.facebook.com/1757379583055094/posts/1791160189677033
 - meta_pronos/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/1757379583055094/posts/1819599740166411
 - meta_pronos/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/1757379583055094/posts/1783428427116876
-- meta_pronos/facebook — Angers SCO : Mael Gernigon, 17 ans, déjà titulaire face à l'OM en Ligue 1 — https://www.facebook.com/1757379583055094/posts/1783077180485334
 - meta_pronos/facebook — Appareils connectés : l'Enisa met en garde contre les cyberattaques domestiques — https://www.facebook.com/1757379583055094/posts/1818083423651376
 - meta_pronos/facebook — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783202150472837
 - meta_pronos/facebook — Bahreïn accuse l'Iran d'une frappe ayant causé un incendie sur un site industriel — https://www.facebook.com/1757379583055094/posts/1783415957118123
@@ -472,7 +469,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Malaisie : hausse de la haine en ligne visant les Rohingyas et expulsions de Birmans — https://www.facebook.com/1757379583055094/posts/1785149140278138
 - meta_pronos/facebook — Marathon de Paris : la nouvelle directrice détaille ses projets pour la 50e édition — https://www.facebook.com/1757379583055094/posts/1797250732401312
 - meta_pronos/facebook — Marathon retrouve de l'affluence avec la mise à jour Symbiose — https://www.facebook.com/1757379583055094/posts/1806507924808926
-- meta_pronos/facebook — Mexique : arrestation d'un chef de cartel suivie de violences à Guasave — https://www.facebook.com/1757379583055094/posts/1783066390486413
 - meta_pronos/facebook — Monaco-Auxerre : Faivre ouvre le score pour l'AJA sur une frappe puissante — https://www.facebook.com/1757379583055094/posts/1783369863789399
 - meta_pronos/facebook — Naples : Massimiliano Allegri s'emporte après une attente en zone mixte — https://www.facebook.com/1757379583055094/posts/1810940424365676
 - meta_pronos/facebook — Nice-PSG : Désiré Doué se blesse gravement au genou après avoir marqué — https://www.facebook.com/1757379583055094/posts/1783221723804213
