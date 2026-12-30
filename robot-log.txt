@@ -1,34 +1,33 @@
-Passage du 2026-12-30 01:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 68 gardees.
+Passage du 2026-12-30 02:01 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 69 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 68 articles conservés et 45 flashs existants.
-RSS Foot National / NATIONAL : 3 actualités récentes.
+Départ : 69 articles conservés et 45 flashs existants.
 RSS Foot National / NATIONAL : 10 actualités récentes.
+RSS Foot National / NATIONAL : 3 actualités récentes.
 RSS Foot National / LIGUE_2 : 8 actualités récentes.
 RSS Foot National / LIGUE_1 : 17 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS RMC Sport / FRANCE : 30 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 4 actualités récentes.
+RSS RMC Sport / FRANCE : 30 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 28 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 0 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 28 actualités récentes.
 RSS RMC Sport / BLEUS : 0 actualités récentes.
-RSS Foot01 / FRANCE : 45 actualités récentes.
 RSS BBC Sport / FEMININ : 0 actualités récentes.
-RSS franceinfo / FRANCE : 2 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS Foot Amateur / NATIONAL : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS franceinfo / FRANCE : 2 actualités récentes.
 RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-195 titres collectés, 20 nouveaux liens, quota 2.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot01 / FRANCE : 45 actualités récentes.
+195 titres collectés, 18 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : BBC Sport - Celtic : Forrest assure que l'équipe n'est pas dans la même situation qu'en fin de saison 
-Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=17, sujet_deja_traite=1
-Publié : 1 brèves (total 69). Flash : 45.
+Bilan : source_inaccessible_ou_trop_courte=17, sujet_deja_traite=1
+Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités inchangées.
 Pages : 69 brèves avec leur propre page, sitemap à jour.
@@ -43,19 +42,19 @@ Serie A : 15 vidéos lues, 7 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 2 vidéos de buts gardées.
 Vidéos publiées : 8.
 Fil express : actus 200, foot 200, gaming 119
-L'Est Républicain haute-saone : 20 titres
+macommune.info  : 25 titres
 L'Est Républicain territoire-de-belfort : 13 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
-macommune.info  : 25 titres
+L'Est Républicain haute-saone : 20 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
 VM Belfort : 40 titres
-Auvergne-Rhône-Alpes : 86 titres
-Bourgogne-Franche-Comté : 89 titres
+::warning::Auvergne-Rhône-Alpes : flux muet (HTTPError)
+::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
 Bretagne : 81 titres
 Centre-Val de Loire : 5 titres
 Corse : 1 titres
 Grand Est : 85 titres
-Hauts-de-France : 77 titres
+::warning::Hauts-de-France : flux muet (HTTPError)
 Île-de-France : 78 titres
 Normandie : 4 titres
 Nouvelle-Aquitaine : 74 titres
@@ -67,4 +66,4 @@ Outre-mer : 78 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 18 titres
 Foot National : 15 titres
-Foot amateur : ARA 2, COR 1, CVL 4, FR 2, NOR 4, OCC 1 — 14 titres
+Foot amateur : COR 1, CVL 4, FR 2, NOR 4, OCC 1, PAC 1 — 13 titres
