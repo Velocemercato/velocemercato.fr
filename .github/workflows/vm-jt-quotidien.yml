@@ -27,13 +27,17 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: vm-studio-2026/requirements.txt
-      - name: Installer Blender, FFmpeg et les polices
+      - name: Installer FFmpeg et les dépendances Python
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           python -m pip install --upgrade pip
           python -m pip install -r vm-studio-2026/requirements.txt
-          python -m pip install 'piper-tts==1.8.0'
+      - name: Restaurer les voix françaises en cache
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: vm-piper-fr-v1-${{ runner.os }}
       - name: Construire le briefing à partir des articles du site
         run: python vm-studio-2026/build_daily_briefing.py --limit 12 --max-age-hours 36
       - name: Créer le conducteur prudent
