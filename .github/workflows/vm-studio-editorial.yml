@@ -6,13 +6,6 @@ on:
       - "vm-studio-2026/scriptpack.json"
       - "vm-studio-2026/validate_scriptpack.py"
       - ".github/workflows/vm-studio-editorial.yml"
-  push:
-    branches:
-      - main
-    paths:
-      - "vm-studio-2026/scriptpack.json"
-      - "vm-studio-2026/validate_scriptpack.py"
-      - ".github/workflows/vm-studio-editorial.yml"
   workflow_dispatch:
 
 permissions:
