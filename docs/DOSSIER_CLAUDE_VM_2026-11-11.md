@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-31T15:25+01:00.
+État établi le 2026-12-31T23:41+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,11 +35,11 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 159 |
+| Véloce Mercato · facebook | 158 |
 | Véloce Mercato · instagram | 100 |
-| VM Actus et Pronos · facebook | 121 |
-| VM Univers · facebook | 107 |
-| VM Univers · instagram | 35 |
+| VM Actus et Pronos · facebook | 120 |
+| VM Univers · facebook | 108 |
+| VM Univers · instagram | 36 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 4108.
-- URL interrogées : 4400.
-- HTTP 404/410 confirmés : 17.
+- Pages HTML examinées : 4129.
+- URL interrogées : 4441.
+- HTTP 404/410 confirmés : 18.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1677.
+- Liens protégés/non vérifiables automatiquement : 1629.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -178,7 +178,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113023075520366
 - meta/facebook — GP de Valence de MotoGP : le classement des Essais Libres 2, Johann Zarco et Fabio Quartararo à la peine avant la Q1, Marc Marquez discret - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122114538027520366
 - meta/facebook — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113076523520366
-- meta/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113015065520366
 - meta/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113066935520366
 - meta/facebook — GP du Portugal – Sprint : Bezzecchi vainqueur, Márquez au tapis ! - AutoHebdo — https://www.facebook.com/122106465861520366/posts/122113028097520366
 - meta/facebook — Grille définitive à Las Vegas : Verstappen en pole, les Ferrari 10e et 11e - F1 news — https://www.facebook.com/122106465861520366/posts/122113063137520366
@@ -196,6 +195,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Konate évoque son départ de Liverpool et son ambition d'être le meilleur défenseur central — https://www.facebook.com/122106465861520366/posts/122120200821520366
 - meta/facebook — L'US Pays de Cassel menacé de quitter son terrain synthétique à Noordpeene — https://www.facebook.com/122106465861520366/posts/122117122527520366
 - meta/facebook — LBB et les Bleus ont tout cassé, l'UBB sur le toit de l'Europe... Le récapitulatif de l'année 2026 - Rugbyrama — https://www.facebook.com/122106465861520366/posts/122120504559520366
+- meta/facebook — LEGO : un set F1 Wind Tunnel avec Audi F1 Race Car, 274 pièces, en mars 2027 - 懂球帝 — https://www.facebook.com/122106465861520366/posts/122120600613520366
 - meta/facebook — LFP : Gallot, Negroni et Gerlinger candidats pour deux postes vacants au conseil d'administration — https://www.facebook.com/122106465861520366/posts/122119447671520366
 - meta/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/122106465861520366/posts/122116752363520366
 - meta/facebook — LOSC : Tanguy Nianzou sort en pleurs lors du match face à Lyon — https://www.facebook.com/122106465861520366/posts/122113081119520366
@@ -213,7 +213,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Liga : Mourinho dénonce une « main noire » après le retard du Real sur le Barça — https://www.facebook.com/122106465861520366/posts/122118844059520366
 - meta/facebook — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.facebook.com/122106465861520366/posts/122113058619520366
 - meta/facebook — Ligue 1 : Rennes renverse Brest 4-3 dans un derby breton spectaculaire — https://www.facebook.com/122106465861520366/posts/122116277115520366
-- meta/facebook — Ligue 2 : Montpellier surpris 1-0 à Laval, Kanté décisif à la 21e minute — https://www.facebook.com/122106465861520366/posts/122113013709520366
 - meta/facebook — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.facebook.com/122106465861520366/posts/122113071543520366
 - meta/facebook — Ligue 3 : La Roche-sur-Yon prend le large, Versailles grimpe sur le podium — https://www.facebook.com/122106465861520366/posts/122113016577520366
 - meta/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/122106465861520366/posts/122113066281520366
@@ -323,7 +322,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Formule 1 : un nouveau circuit en Europe bientôt au calendrier ? Un pays se porte candidat ! - Sports Auto Moto — https://www.instagram.com/p/DhQwZAPF_jF/
 - meta/instagram — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.instagram.com/p/DgAwRwNFPE2/
 - meta/instagram — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.instagram.com/p/DgBSm8sDY8L/
-- meta/instagram — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.instagram.com/p/DgApZ0dHNuo/
 - meta/instagram — GP du Portugal – Sprint : Bezzecchi vainqueur, Márquez au tapis ! - AutoHebdo — https://www.instagram.com/p/DgAzs2ijXwS/
 - meta/instagram — Grenoble s'approche de l'attaquant de MLS Jules-Anthony Vilsaint — https://www.instagram.com/p/DhfWNJEAIr8/
 - meta/instagram — Grille définitive à Las Vegas : Verstappen en pole, les Ferrari 10e et 11e - F1 news — https://www.instagram.com/p/DgBIS9kJXlH/
@@ -365,6 +363,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.instagram.com/p/DgBBcWXDYSa/
 - meta/instagram — Real Madrid : Tchouaméni en difficulté physique et mentale selon Kiko Casilla — https://www.instagram.com/p/DgcZhyRDQzq/
 - meta/instagram — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.instagram.com/p/DgA_KA7kbpc/
+- meta/instagram — Ronaldo et Roberto Carlos prennent le contrôle de l'Inter de Limeira — https://www.instagram.com/p/Dhn7iK_jzjS/
 - meta/instagram — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.instagram.com/p/DgBQTzECX8i/
 - meta/instagram — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.instagram.com/p/DgYG0vbo1fF/
 - meta/instagram — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.instagram.com/p/DgnjqYoEWnH/
@@ -441,6 +440,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — L'ASSE intéresse le jeune défenseur marocain Adam Soudi, selon Foot01 — https://www.facebook.com/1757379583055094/posts/1797700052356380
 - meta_pronos/facebook — L'IBEX 35 ouvre en hausse puis revient à l'équilibre après les législatives espagnoles — https://www.facebook.com/1757379583055094/posts/1793536402772745
 - meta_pronos/facebook — L'UE et l'Indonésie signent un accord commercial visant à ouvrir leurs marchés — https://www.facebook.com/1757379583055094/posts/1783294967130222
+- meta_pronos/facebook — LEGO : un set F1 Wind Tunnel avec Audi F1 Race Car, 274 pièces, en mars 2027 - 懂球帝 — https://www.facebook.com/1757379583055094/posts/1831612805631771
 - meta_pronos/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/1757379583055094/posts/1804767908316261
 - meta_pronos/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/1757379583055094/posts/1783262627133456
 - meta_pronos/facebook — Le Maine-et-Loire gagne 24 572 habitants entre 2019 et 2025, selon l’Insee — https://www.facebook.com/1757379583055094/posts/1815118650614520
@@ -451,10 +451,8 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Le président du BHV sera jugé en septembre 2027 pour travail dissimulé — https://www.facebook.com/1757379583055094/posts/1829077192551999
 - meta_pronos/facebook — Le testament de Gaudí, rendu public, révèle qu'il a légué ses biens à la Sagrada Familia — https://www.facebook.com/1757379583055094/posts/1787526366707082
 - meta_pronos/facebook — Lens s'impose 5-2 à Angers et retrouve le chemin de la victoire — https://www.facebook.com/1757379583055094/posts/1791602306299488
-- meta_pronos/facebook — Les Etats-Unis publient une nouvelle série de documents sur les ovnis et les phénomènes anormaux — https://www.facebook.com/1757379583055094/posts/1783138307145888
 - meta_pronos/facebook — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.facebook.com/1757379583055094/posts/1783337330459319
 - meta_pronos/facebook — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.facebook.com/1757379583055094/posts/1783434553782930
-- meta_pronos/facebook — Ligue 3 : La Roche-sur-Yon prend le large, Versailles grimpe sur le podium — https://www.facebook.com/1757379583055094/posts/1783129243813461
 - meta_pronos/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/1757379583055094/posts/1783363037123415
 - meta_pronos/facebook — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.facebook.com/1757379583055094/posts/1783164240476628
 - meta_pronos/facebook — Livret A : les dépôts restent négatifs en novembre, selon la Caisse des dépôts — https://www.facebook.com/1757379583055094/posts/1821494073310311
@@ -568,6 +566,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Ligue 3 : le programme et les enjeux de la 15e journée — https://www.facebook.com/122098313661535169/posts/122118156651535169
 - meta_univers/facebook — Manchester United en crise : 19e de Premier League après 13 journées — https://www.facebook.com/122098313661535169/posts/122117085363535169
 - meta_univers/facebook — Mega Man Legends : un possible retour se dessine chez Capcom selon Gamekult — https://www.facebook.com/122098313661535169/posts/122121258411535169
+- meta_univers/facebook — Mercato : le Bayern Munich veut recruter Rio Ngumoha, pépite de Liverpool — https://www.facebook.com/122098313661535169/posts/122123312649535169
 - meta_univers/facebook — Mortal Shell 2 dépasse le million de ventes selon son studio — https://www.facebook.com/122098313661535169/posts/122121458355535169
 - meta_univers/facebook — MotoGP : Bezzecchi remporte la course sprint à Valence, la moto de Marquez en feu - Yahoo Actualités — https://www.facebook.com/122098313661535169/posts/122115165999535169
 - meta_univers/facebook — Mémoire cash : Unreal Tournament face à Quake III Arena à la fin de 1999 — https://www.facebook.com/122098313661535169/posts/122116530159535169
@@ -646,6 +645,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Sainz refuse de faire de Vowles le seul responsable de l’échec de Williams - F1 news — https://www.instagram.com/p/DhVsOI1jGEq/
 - meta_univers/instagram — Savio absent des fêtes de Noël avec Tottenham après une nouvelle blessure — https://www.instagram.com/p/DgQKvykHIVR/
 - meta_univers/instagram — Shinji Mikami revient avec Project Sanguis, chez le studio Unbound — https://www.instagram.com/p/Dg0N6b7jNhg/
+- meta_univers/instagram — Titan Quest 2 sort en version 1.0 le 19 janvier 2027 sur PC, PS5 et Xbox Series — https://www.instagram.com/p/DhntyStlABO/
 - meta_univers/instagram — Tomb Raider : Legacy of Atlantis proposera deux époques reliées par le manoir Croft — https://www.instagram.com/p/Dg-hEbqDU5R/
 - meta_univers/instagram — Un mod ramène Fallout 3 et New Vegas à la vue isométrique et au tour par tour — https://www.instagram.com/p/DhdamwRpbI0/
 - meta_univers/instagram — Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé - franceinfo — https://www.instagram.com/p/DgiMXIJEzEP/
