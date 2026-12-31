@@ -50,7 +50,7 @@ jobs:
           import os
           hour = datetime.now(ZoneInfo("Europe/Paris")).hour
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-              f.write("run=" + ("true" if hour == 19 else "false") + "\\n")
+              f.write("run=" + ("true" if hour == 19 else "false") + "\n")
           print(f"Heure locale Paris : {hour} h")
           PY
       - name: Générer le briefing sourcé
