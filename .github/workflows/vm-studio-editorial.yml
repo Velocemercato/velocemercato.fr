@@ -1,0 +1,32 @@
+name: VM Studio — contrôle éditorial
+
+on:
+  pull_request:
+    paths:
+      - "vm-studio-2026/scriptpack.json"
+      - "vm-studio-2026/validate_scriptpack.py"
+      - ".github/workflows/vm-studio-editorial.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "vm-studio-2026/scriptpack.json"
+      - "vm-studio-2026/validate_scriptpack.py"
+      - ".github/workflows/vm-studio-editorial.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  editorial-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bloquer les éditions périmées ou incomplètes
+        run: python vm-studio-2026/validate_scriptpack.py --max-age 1
