@@ -124,12 +124,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$TARGET"
           git commit -m "Publish VM Journal preview video for ${EDITION}"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
           VIDEO_SHA="$(git rev-parse HEAD)"
           DURATION="$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$TARGET" | cut -d. -f1)"
           VM_VIDEO_COMMIT="$VIDEO_SHA" VM_VIDEO_DURATION="$DURATION" python vm-studio-2026/publish_preview.py
           git add studio/emissions.json
           git commit -m "Add VM Journal preview to the Studio player for ${EDITION}"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
       - name: Conserver le briefing, le conducteur, les voix et la vidéo
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
