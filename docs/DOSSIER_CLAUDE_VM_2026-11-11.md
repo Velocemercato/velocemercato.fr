@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-31T13:43+01:00.
+État établi le 2026-12-31T15:25+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 4100.
-- URL interrogées : 4388.
+- Pages HTML examinées : 4108.
+- URL interrogées : 4400.
 - HTTP 404/410 confirmés : 17.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1696.
+- Liens protégés/non vérifiables automatiquement : 1677.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
