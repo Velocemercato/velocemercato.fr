@@ -89,7 +89,10 @@ def main():
                 "text": text,
                 "duration_seconds": duration,
                 "sample_rate": sample_rate,
-                "model": model_name
+                "model": model_name,
+                "source_name": item.get("source_name"),
+                "source_url": item.get("source_url"),
+                "editorial_status": item.get("editorial_status")
             })
             print(f"{filename}: {duration}s", flush=True)
             index += 1
