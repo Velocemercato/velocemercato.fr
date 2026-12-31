@@ -53,7 +53,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 16px 3
 .tv-tabs button[aria-pressed=true]{background:#f4cf55}
 .tv-player video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;border:2px solid #000}
 .tv-info{padding:10px 2px}.tv-info h3{margin:6px 0 2px;font-size:1.2rem}.tv-info p{margin:0;color:#c9d3f5;font-size:.9rem}
-.tv-badge{display:inline-block;background:#e1243a;color:#fff;font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.08em;padding:5px 9px;border-radius:999px}
+.tv-badge{display:inline-block;background:#e1243a;color:#fff;font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.08em;padding:5px 9px;border-radius:999px}.tv-warning{margin:8px 0 0!important;padding:10px 12px;border:1px solid #f4cf55;border-left:4px solid #f4cf55;border-radius:8px;background:#33280d;color:#fff0b0!important;font-size:.86rem!important;font-weight:650}
 .tv-views{margin-top:4px!important;color:#d6ff6e!important;font-weight:700}
 .tv-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
 @media(min-width:700px){.tv-list{grid-template-columns:1fr 1fr}}
@@ -138,7 +138,7 @@ main .tv{background:#172235!important;color:#fff;border:2px solid #121822!import
 <section class="tv" id="tv" aria-labelledby="t-tv"><section class="pastille-feed" data-broadcast-feed hidden aria-label="Les JT sur YouTube et Twitch"></section>
 <div class="tv-head"><h2 id="t-tv">📺 LA PASTILLE TV</h2><p>Des JT courts à partir des nouveaux articles. Émissions <b>générées par IA</b>, personnages inventés.</p><dl class="jt-hours" aria-label="Horaires des JT"><div><dt>Actus</dt><dd>7 h · 13 h · 19 h</dd></div><div><dt>Foot</dt><dd>8 h · 12 h · 20 h · 23 h</dd></div><div><dt>Gaming</dt><dd>0 h · 10 h · 18 h</dd></div></dl><p>Heure de Paris · Mise en ligne après préparation.</p></div>
 <p class="pastille-host">Avec <b>Heineguez</b> · présentateur virtuel · émission générée par IA</p><div class="vm-channels" role="group" aria-label="Nos chaînes vidéo"><a class="vm-channel vm-channel--youtube" href="https://www.youtube.com/@VeloceMercato" target="_blank" rel="noopener">▶ YouTube</a><a class="vm-channel vm-channel--twitch" href="https://www.twitch.tv/velocemercato" target="_blank" rel="noopener">Twitch ↗</a></div><div class="tv-tabs" role="group" aria-label="Univers"><button type="button" data-u="" aria-pressed="true">Tout</button><button type="button" data-u="foot" aria-pressed="false">⚽ Foot</button><button type="button" data-u="multisport" aria-pressed="false">🏆 Multisport</button><button type="button" data-u="actus" aria-pressed="false">📰 Actus</button><button type="button" data-u="gaming" aria-pressed="false">🎮 Gaming</button></div>
-<div class="tv-player" id="tvPlayer" hidden><video id="tvVideo" controls playsinline preload="none"></video><div class="tv-info"><span class="tv-badge">ENREGISTRÉ · IA</span><h3 id="tvTitle"></h3><p id="tvMeta"></p></div><details id="tvSources" class="tv-sources" hidden><summary>Sources de cette édition</summary><ul id="tvSourcesList"></ul></details></div>
+<div class="tv-player" id="tvPlayer" hidden><video id="tvVideo" controls playsinline preload="none"></video><div class="tv-info"><span class="tv-badge" id="tvBadge">ENREGISTRÉ · IA</span><h3 id="tvTitle"></h3><p id="tvMeta"></p><p class="tv-warning" id="tvWarning" hidden></p></div><details id="tvSources" class="tv-sources" hidden><summary>Sources de cette édition</summary><ul id="tvSourcesList"></ul></details></div>
 <p style="margin:10px 0 0"><a href="/radio.html" style="color:#f4cf55;font-weight:700">📻 Écouter toutes les émissions à la suite sur VM Radio →</a></p>
 <ol class="tv-list" id="tvList"><li class="tv-empty">Les premières émissions arrivent très bientôt.</li></ol>
 </section>
@@ -160,7 +160,7 @@ function ok(x){return typeof x==='string'&&/^https:\/\/cdn\.jsdelivr\.net\/gh\/V
 function mn(s){var m=Math.round(s/60);return m+' min'}
 function day(d){try{return new Date(d).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return ''}}
 var U={multisport:'🏆 Multisport',foot:'⚽ Foot',actus:'📰 Actus',gaming:'🎮 Gaming'};
-function play(e,start){$('tvPlayer').hidden=false;Pastille.mount($('tvVideo'),e,start);$('tvTitle').textContent=e.titre;$('tvMeta').textContent=(U[e.univers]||'')+' · '+e.label+' · '+day(e.date)+' · '+mn(e.duree);
+function play(e,start){$('tvPlayer').hidden=false;Pastille.mount($('tvVideo'),e,start);$('tvTitle').textContent=e.titre;$('tvMeta').textContent=(U[e.univers]||'')+' · '+e.label+' · '+day(e.date)+' · '+mn(e.duree);$('tvBadge').textContent=e.editorial_status||'ENREGISTRÉ · IA';$('tvWarning').textContent=e.editorial_warning||'';$('tvWarning').hidden=!e.editorial_warning;
  var sourceBox=$('tvSources'),sourceList=$('tvSourcesList');
  sourceList.textContent='';
  (Array.isArray(e.sources)?e.sources:[]).forEach(function(source){
