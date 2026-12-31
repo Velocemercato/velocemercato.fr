@@ -70,8 +70,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def main():
     if not MANIFEST.exists():
         raise SystemExit("Manifeste audio absent : lancer synthesize_show_draft.py.")
-    if not shutil.which("ffmpeg") or not shutil.which("ffprobe") or not shutil.which("blender"):
-        raise SystemExit("Outils requis : Blender et FFmpeg/ffprobe.")
+    if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
+        raise SystemExit("Outils requis : FFmpeg et ffprobe.")
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
     clips = data.get("clips", [])
     if not clips:
@@ -80,17 +80,38 @@ def main():
     if missing:
         raise SystemExit("Clips audio manquants : " + ", ".join(missing[:5]))
 
-    required_shots = sorted(set(SHOTS[c["speaker"]] for c in clips if c["speaker"] in SHOTS) | {"wide"})
-    if any(not (RENDERS / f"{shot}.mp4").exists() for shot in required_shots):
-        env = os.environ.copy()
-        env.update({
-            "VM_SHOTS": ",".join(required_shots),
-            "VM_RENDER_FRAMES": "48",
-            "VM_RENDER_WIDTH": "1280",
-            "VM_RENDER_HEIGHT": "720",
-            "VM_SKIP_PROJECT_SAVE": "1",
-        })
-        run(["blender", "-b", "--python", str(BASE / "build_studio.py")], env=env)
+    # Décors animés générés par FFmpeg : évite le rendu Blender long et fragile
+    # sur les runners GitHub Actions. Les personnages restent identifiés par couleur.
+    RENDERS.mkdir(parents=True, exist_ok=True)
+    palettes = {
+        "vm": ("07162e", "d8ad55", "174b82"),
+        "pablo": ("182033", "f0c66b", "7b3d58"),
+        "black": ("080d18", "36c6d3", "173e62"),
+        "scorpion": ("151326", "e5b34d", "5a2a3e"),
+        "creatrice": ("10232d", "55d5c4", "315d75"),
+        "wide": ("07162e", "d8ad55", "174b82"),
+    }
+    required_shots = sorted(set(SHOTS.get(c["speaker"], "wide") for c in clips) | {"wide"})
+    for shot in required_shots:
+        background = RENDERS / f"{shot}.mp4"
+        if background.exists() and background.stat().st_size > 10000:
+            continue
+        base, accent, secondary = palettes.get(shot, palettes["wide"])
+        vf = (
+            "drawgrid=width=96:height=96:thickness=1:color=0x" + secondary + "@0.35,"
+            "drawbox=x='mod(t*100\,1280)':y=0:w=5:h=720:color=0x" + accent + "@0.70:t=fill,"
+            "drawbox=x=0:y=70:w=1280:h=3:color=0x" + accent + "@0.65:t=fill,"
+            "drawbox=x=0:y=647:w=1280:h=3:color=0x" + accent + "@0.65:t=fill,"
+            "drawbox=x='mod(t*55\,1500)-220':y=150:w=220:h=420:color=0x" + secondary + "@0.16:t=fill"
+        )
+        run([
+            "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+            "-f", "lavfi", "-i", f"color=c=0x{base}:s=1280x720:r=24:d=8",
+            "-vf", vf, "-an", "-c:v", "libx264", "-preset", "ultrafast",
+            "-crf", "25", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
+            str(background)
+        ])
+        print(f"Décor animé prêt : {shot}", flush=True)
 
     CACHE.mkdir(parents=True, exist_ok=True)
     OUTPUT.mkdir(parents=True, exist_ok=True)
