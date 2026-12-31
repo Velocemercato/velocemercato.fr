@@ -404,19 +404,6 @@
    ]
   },
   {
-   "id": 560721,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Crystal Palace",
-   "ext": "Bournemouth",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    2
-   ]
-  },
-  {
    "id": 560717,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -439,6 +426,19 @@
    "statut": "FINISHED",
    "score": [
     1,
+    2
+   ]
+  },
+  {
+   "id": 560721,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Crystal Palace",
+   "ext": "Bournemouth",
+   "statut": "FINISHED",
+   "score": [
+    0,
     2
    ]
   },
@@ -527,7 +527,7 @@
    "sport": "hockey",
    "dom": "Bruins",
    "ext": "Oilers",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     1,
     4
@@ -555,8 +555,8 @@
    "ext": "76ers",
    "statut": "IN_PLAY",
    "score": [
-    61,
-    62
+    64,
+    65
    ]
   },
   {
@@ -594,8 +594,8 @@
    "ext": "Rockets",
    "statut": "IN_PLAY",
    "score": [
-    18,
-    16
+    23,
+    20
    ]
   },
   {
@@ -608,7 +608,7 @@
    "statut": "IN_PLAY",
    "score": [
     0,
-    0
+    1
    ]
   },
   {
@@ -1197,6 +1197,6 @@
    ]
   }
  ],
- "maj": "2026-12-31T03:26:19Z",
- "verifie": "2026-12-31T03:26:19Z"
+ "maj": "2026-12-31T03:30:19Z",
+ "verifie": "2026-12-31T03:30:19Z"
 }
