@@ -23,6 +23,9 @@ os.environ["ORT_DISABLE_TELEMETRY"] = "1"
 MODELS = {
     "upmc": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/upmc/medium/fr_FR-upmc-medium",
     "siwis": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium",
+    "tom": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium",
+    "gilles": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/gilles/medium/fr_FR-gilles-medium",
+    "mls": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/mls/medium/fr_FR-mls-medium",
 }
 
 def ensure_model(name):
@@ -47,18 +50,20 @@ def main():
     import onnxruntime
     onnxruntime.disable_telemetry_events()
 
+    # Cinq modèles/identités distincts : UPMC Pierre, Tom, Gilles, MLS
+    # (speaker 0) et SIWIS. Les réglages de jeu restent subtils.
     profiles = {
-        "VM Pronos": ("upmc", 1, 1.04, 0.55, 0.70),
-        "Pablo": ("upmc", 1, 0.91, 0.62, 0.78),
-        "Black": ("upmc", 1, 1.12, 0.50, 0.68),
-        "Scorpion": ("upmc", 1, 1.00, 0.54, 0.72),
+        "VM Pronos": ("upmc", 1, 1.02, 0.55, 0.70),
+        "Pablo": ("tom", None, 0.94, 0.62, 0.78),
+        "Black": ("gilles", None, 1.08, 0.50, 0.68),
+        "Scorpion": ("mls", 0, 1.00, 0.54, 0.72),
         "La créatrice": ("siwis", None, 1.02, 0.56, 0.72),
     }
-    models = {name: PiperVoice.load(ensure_model(name)) for name in ("upmc", "siwis")}
+    models = {name: PiperVoice.load(ensure_model(name)) for name in MODELS}
     manifest = {
         "edition_date": data.get("edition_date"),
         "status": "AUDIO DE BROUILLON — ÉCOUTE ET VALIDATION HUMAINE REQUISES",
-        "voice_note": "UPMC partagé par VM Pronos, Pablo, Black et Scorpion avec variations de débit/bruit; SIWIS pour La créatrice. Cinq identités vocales distinctes ne sont pas garanties.",
+        "voice_note": "Cinq modèles français Piper distincts : UPMC Pierre (VM Pronos), Tom (Pablo), Gilles (Black), MLS speaker 0 (Scorpion), SIWIS (La créatrice). Les timbres exacts doivent être écoutés et validés humainement.",
         "clips": []
     }
     index = 0
