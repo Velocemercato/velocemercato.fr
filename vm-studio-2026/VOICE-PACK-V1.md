@@ -6,20 +6,20 @@ Ce pack définit cinq personnages fictifs et une méthode de voix synthétiques 
 
 | Personnage | Rôle | Direction vocale |
 |---|---|---|
-| Heineguez / VM Pronos | Présentateur principal | Français standard, grave et posé, rythme clair, énergie de JT sportif |
-| Pablo | Chroniqueur comique | Plus rapide, léger, expressif, réactions et petites pauses humoristiques |
-| Black | Provocateur | Timbre plus sombre, débit lent, ironie sèche, fins de phrases appuyées |
-| Scorpion | Analyste / pronos | Stable, précis, calme, articulation nette, assurance sans surjouer |
-| Léa (nom provisoire : « la créatrice ») | Journaliste / interviews | Voix féminine chaleureuse, dynamique, débit fluide, ton professionnel |
+| Heineguez / VM Pronos | Présentateur principal | UPMC Pierre : français standard, grave et posé |
+| Pablo | Chroniqueur comique | Tom : débit plus rapide, léger et expressif |
+| Black | Provocateur | Gilles : débit lent, ironie sèche, fins de phrases appuyées |
+| Scorpion | Analyste / pronos | MLS (speaker 0) : stable, précis, calme |
+| Léa (nom provisoire : « la créatrice ») | Journaliste / interviews | SIWIS : voix féminine chaleureuse et dynamique |
 
 ## Génération locale
 
-Le script `build_voices.py` utilise Piper avec les modèles français UPMC et SIWIS. Il génère des fichiers WAV depuis `scriptpack.json`, puis produit `voice-manifest.json`.
+Le script `synthesize_show_draft.py` utilise cinq modèles français Piper distincts : UPMC Pierre, Tom, Gilles, MLS (speaker 0) et SIWIS. Il génère les WAV et un manifeste de voix pour le conducteur du JT.
 
 - Pas d'appel à un service de synthèse distant.
 - Aucun clonage de voix réelle ni référence à une célébrité.
 - Les modèles vocaux et leurs corpus ont leurs licences propres : conserver les cartes de modèles dans `licenses/` et les crédits lors de toute redistribution.
-- Les variations de vitesse / paramètres donnent des couleurs différentes, mais ne garantissent pas cinq timbres réellement indépendants. Une future V2 pourra intégrer d'autres modèles libres compatibles, après vérification des licences et du français.
+- Les cinq modèles sont distincts, mais leur rendu doit encore être écouté et validé par l'équipe avant diffusion. Vérifier la licence de chaque modèle et conserver les crédits correspondants.
 
 ## Phrase de test commune
 
