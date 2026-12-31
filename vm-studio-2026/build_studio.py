@@ -1,4 +1,4 @@
-import bpy, math, os, sys, random, time
+import bpy, math, os, sys, random, time, subprocess
 from mathutils import Vector
 ROOT=os.environ.get('VM_WORKSPACE_ROOT',os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT=ROOT+'/vm-studio-2026/renders'
@@ -262,6 +262,19 @@ elif 'preview' in args:
 else:
  for SHOT in os.getenv('VM_SHOTS','wide,vm,pablo,black,scorpion,creatrice,portrait').split(','):
   scene.render.resolution_x=540 if SHOT=='portrait' else int(os.getenv('VM_RENDER_WIDTH','1280'));scene.render.resolution_y=960 if SHOT=='portrait' else int(os.getenv('VM_RENDER_HEIGHT','720'))
-  scene.render.image_settings.file_format='FFMPEG';scene.render.ffmpeg.format='MPEG4';scene.render.ffmpeg.codec='H264';scene.render.ffmpeg.constant_rate_factor='HIGH';scene.render.ffmpeg.ffmpeg_preset='GOOD'
-  scene.frame_set(1);scene.render.filepath=OUT+'/'+SHOT+'.mp4';bpy.ops.render.render(animation=True)
+  formats={item.identifier for item in scene.render.image_settings.bl_rna.properties['file_format'].enum_items}
+  scene.frame_set(1)
+  if 'FFMPEG' in formats:
+   scene.render.image_settings.file_format='FFMPEG';scene.render.ffmpeg.format='MPEG4';scene.render.ffmpeg.codec='H264';scene.render.ffmpeg.constant_rate_factor='HIGH';scene.render.ffmpeg.ffmpeg_preset='GOOD'
+   scene.render.filepath=OUT+'/'+SHOT+'.mp4';bpy.ops.render.render(animation=True)
+  else:
+   # Blender 5.x removed FFMPEG from ImageFormatSettings; render PNG frames
+   # and encode them with the system FFmpeg binary instead.
+   scene.render.image_settings.file_format='PNG'
+   prefix=OUT+'/'+SHOT+'-frame-'
+   scene.render.filepath=prefix
+   bpy.ops.render.render(animation=True)
+   subprocess.run(['ffmpeg','-y','-hide_banner','-loglevel','error','-framerate','12','-i',prefix+'%04d.png','-c:v','libx264','-preset','fast','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',OUT+'/'+SHOT+'.mp4'],check=True)
+   for filename in os.listdir(OUT):
+    if filename.startswith(SHOT+'-frame-') and filename.endswith('.png'):os.remove(os.path.join(OUT,filename))
  save_project()
