@@ -254,7 +254,7 @@ def save_project():
  bpy.ops.file.pack_all()
  bpy.ops.wm.save_as_mainfile(filepath=ROOT+'/vm-studio-2026/VM-plateau-3D.blend')
 if 'project' in args:
- save_project()
+ if os.getenv('VM_SKIP_PROJECT_SAVE') != '1':save_project()
 elif 'preview' in args:
  for SHOT in ['wide','vm','pablo','portrait']:
   scene.render.resolution_x=540 if SHOT=='portrait' else 1280;scene.render.resolution_y=960 if SHOT=='portrait' else 720
