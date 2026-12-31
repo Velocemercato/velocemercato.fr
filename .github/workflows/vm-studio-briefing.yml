@@ -87,7 +87,7 @@ jobs:
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         run: |
           sudo apt-get update
-          sudo apt-get install -y blender ffmpeg fonts-dejavu-core
+          sudo apt-get install -y blender ffmpeg fonts-dejavu-core libegl1 libgl1 libxkbcommon0 libsm6 libxrender1 libxext6
       - name: Monter la vidéo animée de brouillon
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         run: python vm-studio-2026/render_show_draft.py
