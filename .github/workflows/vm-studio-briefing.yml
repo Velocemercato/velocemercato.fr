@@ -115,8 +115,6 @@ jobs:
           test "$SIZE" -lt 49000000
       - name: Mettre l'aperçu en ligne dans VM Studio
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
-        env:
-          VM_VIDEO_DURATION: ${{ steps.video-meta.outputs.duration }}
         shell: bash
         run: |
           set -euo pipefail
