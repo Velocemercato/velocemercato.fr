@@ -1,6 +1,13 @@
 name: VM Studio — générer le briefing
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "articles.json"
+      - "vm-studio-2026/build_daily_briefing.py"
+      - ".github/workflows/vm-studio-briefing.yml"
   workflow_dispatch:
     inputs:
       limit:
@@ -28,10 +35,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Générer le briefing sourcé
-        run: >-
-          python vm-studio-2026/build_daily_briefing.py
-          --limit "${{ inputs.limit }}"
-          --max-age-hours "${{ inputs.max_age_hours }}"
+        run: |
+          LIMIT="${{ inputs.limit || '12' }}"
+          AGE="${{ inputs.max_age_hours || '36' }}"
+          python vm-studio-2026/build_daily_briefing.py --limit "$LIMIT" --max-age-hours "$AGE"
       - name: Conserver le briefing
         uses: actions/upload-artifact@v4
         with:
