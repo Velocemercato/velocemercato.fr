@@ -70,8 +70,7 @@ def main():
             "category": article.get("categorie", "ACTUALITES"),
             "tag": article.get("tag", ""),
             "source_name": source["nom"],
-            "source_url": source["url"],
-            "article_url": "https://velocemercato.fr/a/" + str(article.get("id", "")) + "/"
+            "source_url": source["url"]
         })
 
     selected.sort(key=lambda item: item["published_at"], reverse=True)
