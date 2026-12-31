@@ -34,7 +34,7 @@ permissions:
 
 concurrency:
   group: vm-studio-editorial-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   briefing:
