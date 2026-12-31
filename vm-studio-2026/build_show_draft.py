@@ -43,6 +43,7 @@ def build_item(item, index):
         "dialogue": [
             {"character": "VM Pronos", "text": intro},
             {"character": "Scorpion", "text": attribution},
+            {"character": "La créatrice", "text": "Avant de passer à la suite, quel point doit encore être confirmé sur ce sujet ?"},
             {"character": "Black", "text": "Notre analyse de plateau reste à compléter après vérification indépendante des faits et du contexte. Nous séparons clairement les faits rapportés de notre opinion."},
             {"character": "Pablo", "text": "Je vérifie mes notes avant de vérifier mon micro. Priorités de rédaction !"}
         ],
