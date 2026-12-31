@@ -4,6 +4,10 @@ name: Publier Véloce Mercato sur Cloudflare
 # et publie seulement si le site a changé. Les accès manquants sont signalés en erreur.
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["VM Studio — briefing et conducteur quotidien"]
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '*/20 * * * *'
   push:
