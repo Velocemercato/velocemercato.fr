@@ -1,5 +1,125 @@
 [
  {
+  "id": "actus-edition-20261231-1900",
+  "univers": "actus",
+  "format": "edition",
+  "moment": "soir",
+  "label": "JT 19 h",
+  "titre": "La Pastille Actus - Édition du soir",
+  "accroche": "Fin d'année, nouvelles du jour, on fait le point.",
+  "duree": 147,
+  "date": "2026-12-31T19:24+01:00",
+  "publie": false,
+  "voix": [
+   "piper"
+  ],
+  "speech_rate": 1.12,
+  "fichier": "actus-edition-20261231-1900.mp4",
+  "editorial_revision": "bd-sources-v2",
+  "edition_at": "2026-12-31T19:00:00+01:00",
+  "source_start": "2026-12-31T13:00:00+01:00",
+  "source_end": "2026-12-31T19:00:00+01:00",
+  "sources": [
+   {
+    "id": "rss-v2-cec77ef34abb9cd51f66d8",
+    "titre": "Le Sud-Coréen Gene Yoon, qui a mondialisé la marque Fila, est mort à Séoul",
+    "publishedAt": "2026-12-31T16:56:10Z",
+    "createdAt": "2026-12-31T17:01:16Z",
+    "references": [
+     {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/31/lentrepreneur-sud-coreen-gene-yoon-qui-a-mondialise-fila-est-mort-a-seoul"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-f629c96ea7f6095dffa876",
+    "titre": "Un ressortissant nord-coréen arrêté au Cambodge pour escroquerie aux cryptomonnaies",
+    "publishedAt": "2026-12-31T15:50:53Z",
+    "createdAt": "2026-12-31T16:01:18Z",
+    "references": [
+     {
+      "nom": "RFI",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-un-nord-cor%C3%A9en-arr%C3%AAt%C3%A9-au-cambodge-pour-escroquerie-aux-cryptomonnaies"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-83609febc32bff75c418d7",
+    "titre": "Des projets européens primés au World Architecture Festival 2026",
+    "publishedAt": "2026-12-31T15:28:59Z",
+    "createdAt": "2026-12-31T15:31:33Z",
+    "references": [
+     {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/31/les-projets-europeens-primes-au-world-architecture-festival-reinventent-larchitecture"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-3ad588ac705b34609742bd",
+    "titre": "Fléchettes : un orteil amputé de Bobby George vendu près de 6 000 euros aux enchères",
+    "publishedAt": "2026-12-31T14:26:35Z",
+    "createdAt": "2026-12-31T14:31:32Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/royaume-uni/une-legende-des-flechettes-vend-aux-encheres-son-orteil-ampute-conserve-dans-de-la-vodka_8351345.html#xtor=RSS-3-%5Bmonde%5D"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-a042394d13de2bc96cc7dd",
+    "titre": "Ligue 2 : Vincent Hognon attend un match important face à Sochaux à Grenoble",
+    "publishedAt": "2026-12-31T13:56:00Z",
+    "createdAt": "2026-12-31T14:01:28Z",
+    "references": [
+     {
+      "nom": "L'Est Républicain",
+      "url": "https://www.estrepublicain.fr/sport/2026/12/31/c-est-une-equipe-a-notre-portee-mais-ils-se-disent-surement-la-meme-chose-les-mots-de-vincent-hognon-avant-grenoble-sochaux"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-73468c8c72c8abc367e0f6",
+    "titre": "Deux maladies rares ajoutées au dépistage néonatal à partir de septembre 2027",
+    "publishedAt": "2026-12-31T13:24:23Z",
+    "createdAt": "2026-12-31T13:31:16Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-bb8a173c87649b4587da96",
+    "titre": "Mers-CoV à Urumqi : un seul décès confirmé, les rumeurs d'épidémie démenties",
+    "publishedAt": "2026-12-31T12:47:26Z",
+    "createdAt": "2026-12-31T13:01:23Z",
+    "references": [
+     {
+      "nom": "France 24",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine"
+     }
+    ]
+   },
+   {
+    "id": "rss-v2-4a83a35ce0b1adc67b7421",
+    "titre": "Parcoursup indisponible après une revendication de vol de données par un cybercriminel",
+    "publishedAt": "2026-12-31T11:57:48Z",
+    "createdAt": "2026-12-31T12:01:30Z",
+    "references": [
+     {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html#xtor=RSS-3-%5Binternet%5D"
+     }
+    ]
+   }
+  ],
+  "diffusion": "youtube"
+ },
+ {
   "id": "foot-edition-20261230-0800",
   "univers": "foot",
   "format": "edition",
@@ -12650,114 +12770,6 @@
      {
       "nom": "franceinfo",
       "url": "https://www.franceinfo.fr/monde/l-aventurier-britannique-karl-bushby-accueilli-en-heros-dans-sa-ville-natale-de-hull-apres-28-ans-de-marche-autour-du-monde_8264063.html#xtor=RSS-3-[lestitres]"
-     }
-    ]
-   }
-  ],
-  "diffusion": "youtube"
- },
- {
-  "id": "gaming-edition-20261102-1800",
-  "univers": "gaming",
-  "format": "edition",
-  "moment": "soir",
-  "label": "JT 18 h",
-  "titre": "La Pastille Gaming : le JT du 2 novembre 2026",
-  "accroche": "Moteur, jeux, matériel : le point gaming du soir.",
-  "duree": 152,
-  "date": "2026-11-02T18:00+01:00",
-  "publie": false,
-  "voix": [
-   "piper"
-  ],
-  "speech_rate": 1.12,
-  "fichier": "gaming-edition-20261102-1800.mp4",
-  "editorial_revision": "court-v1",
-  "edition_at": "2026-11-02T18:00:00+01:00",
-  "source_start": "2026-11-01T18:00:00+01:00",
-  "source_end": "2026-11-02T18:00:00+01:00",
-  "sources": [
-   {
-    "id": "rss-v2-12c3574f48dd768da35e43",
-    "titre": "id Software et MachineGames se rapprochent pour faire évoluer l'id Tech",
-    "publishedAt": "2026-11-02T16:06:00Z",
-    "createdAt": "2026-11-02T16:10:18Z",
-    "references": [
-     {
-      "nom": "Gamekult",
-      "url": "https://www.gamekult.com/actualite/apres-les-licenciements-id-software-doom-et-machinegames-wolfenstein-se-rapprochent-pour-ecrire-l-avenir-de-l-id-tech-3050872699.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-1d8bd6b65c9bcccb4e05b5",
-    "titre": "Alterium Shift, le JRPG indé de Drattzy Games, quittera l'accès anticipé en février 2027",
-    "publishedAt": "2026-11-02T13:16:00Z",
-    "createdAt": "2026-11-02T13:51:47Z",
-    "references": [
-     {
-      "nom": "Gamekult",
-      "url": "https://www.gamekult.com/actualite/le-jrpg-inde-alterium-shift-quittera-son-long-acces-anticipe-des-le-mois-de-fevrier-prochain-3050872703.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-904c268b71bb0c759f5149",
-    "titre": "Killzone, vingt ans après : retour sur le « Halo Killer » de PlayStation",
-    "publishedAt": "2026-11-02T08:00:00Z",
-    "createdAt": "2026-11-02T12:36:41Z",
-    "references": [
-     {
-      "nom": "Gamekult",
-      "url": "https://www.gamekult.com/actualite/killzone-ou-la-quete-o-combien-revolue-du-halo-killer-101-3050866478.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-9e6cbb0b4875a87728b60a",
-    "titre": "Une RTX 2080 Ti passée à 22 Go de VRAM : des gains réels en 4K",
-    "publishedAt": "2026-11-02T08:17:00Z",
-    "createdAt": "2026-11-02T11:33:19Z",
-    "references": [
-     {
-      "nom": "Tom’s Hardware",
-      "url": "https://www.tomshardware.fr/ils-doublent-la-memoire-dune-rtx-2080-ti-les-resultats-en-4k-sont-impressionnants/"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-07bf3fa5329614ec3f5d4f",
-    "titre": "Dune Awakening : l'extension gratuite Blood and Ice arrive le 1er décembre",
-    "publishedAt": "2026-11-02T10:36:00Z",
-    "createdAt": "2026-11-02T10:38:34Z",
-    "references": [
-     {
-      "nom": "Gamekult",
-      "url": "https://www.gamekult.com/actualite/dune-awakening-arrakis-troque-le-sable-pour-la-neige-avec-l-extension-gratuite-blood-and-ice-3050872696.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-40cfadf521992b2987be82",
-    "titre": "Black Friday 2026 : l'écran AOC Q27G4ZR 27 pouces 240 Hz à 149,99 €",
-    "publishedAt": "2026-11-02T09:10:00Z",
-    "createdAt": "2026-11-02T09:17:23Z",
-    "references": [
-     {
-      "nom": "Les Numériques",
-      "url": "https://www.lesnumeriques.com/moniteur/black-friday-2026-le-moniteur-aoc-q27g4zr-a-149-99-15-n266647.html"
-     }
-    ]
-   },
-   {
-    "id": "rss-v2-54354481e2b53275ec6f85",
-    "titre": "Yacht Club Games : Mina The Hollower relance le studio, un nouveau jeu 3D en préparation",
-    "publishedAt": "2026-11-02T07:03:00Z",
-    "createdAt": "2026-11-02T07:46:32Z",
-    "references": [
-     {
-      "nom": "Gamekult",
-      "url": "https://www.gamekult.com/actualite/il-semblerait-que-mina-the-hollower-ait-sauve-yacht-club-games-dont-l-equipe-travaille-deja-sur-un-nouveau-projet-3050872692.html"
      }
     ]
    }
