@@ -52,7 +52,7 @@ record = {
     "label": "APERÇU · JT 19 h",
     "titre": f"VM Journal — édition pilote du {edition}",
     "accroche": "Aperçu de production : les informations et rumeurs de cette édition restent à vérifier.",
-    "duree": int(round(float(draft.get("duration_seconds", 488)))),
+    "duree": int(round(float(os.environ.get("VM_VIDEO_DURATION", 488)))),
     "date": now,
     "publie": True,
     "video": video_url,
