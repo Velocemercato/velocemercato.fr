@@ -378,45 +378,6 @@
    ]
   },
   {
-   "id": 560713,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Coventry City",
-   "ext": "Brentford",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    3
-   ]
-  },
-  {
-   "id": 560715,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Newcastle",
-   "ext": "Nottingham",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    2
-   ]
-  },
-  {
-   "id": 560717,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Man United",
-   "ext": "Sunderland",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    0
-   ]
-  },
-  {
    "id": 560712,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -443,16 +404,42 @@
    ]
   },
   {
-   "id": 560718,
-   "date": "2026-12-30T20:15:00Z",
+   "id": 560717,
+   "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Ipswich Town",
-   "ext": "Chelsea",
+   "dom": "Man United",
+   "ext": "Sunderland",
    "statut": "FINISHED",
    "score": [
-    0,
-    4
+    2,
+    0
+   ]
+  },
+  {
+   "id": 560713,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Coventry City",
+   "ext": "Brentford",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 560715,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Newcastle",
+   "ext": "Nottingham",
+   "statut": "FINISHED",
+   "score": [
+    2,
+    2
    ]
   },
   {
@@ -466,6 +453,19 @@
    "score": [
     2,
     5
+   ]
+  },
+  {
+   "id": 560718,
+   "date": "2026-12-30T20:15:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Ipswich Town",
+   "ext": "Chelsea",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    4
    ]
   },
   {
@@ -556,7 +556,7 @@
    "statut": "IN_PLAY",
    "score": [
     64,
-    65
+    69
    ]
   },
   {
@@ -566,9 +566,9 @@
    "sport": "basket",
    "dom": "Jazz",
    "ext": "Knicks",
-   "statut": "PAUSED",
+   "statut": "IN_PLAY",
    "score": [
-    57,
+    61,
     67
    ]
   },
@@ -595,7 +595,7 @@
    "statut": "IN_PLAY",
    "score": [
     23,
-    20
+    23
    ]
   },
   {
@@ -1197,6 +1197,6 @@
    ]
   }
  ],
- "maj": "2026-12-31T03:30:19Z",
- "verifie": "2026-12-31T03:30:19Z"
+ "maj": "2026-12-31T03:34:17Z",
+ "verifie": "2026-12-31T03:34:17Z"
 }
