@@ -131,7 +131,7 @@ def text3(name,value,loc,size,material,align='CENTER'):
 text3('brand wall','VÉLOCE MERCATO',(0,2.85,4.23),.39,gold)
 text3('wall headline','LE JOURNAL',(0,2.83,3.55),.82,white)
 text3('wall strap','SPORT  /  CULTURE  /  GAMING',(0,2.82,2.86),.23,teal)
-text3('wall date','16 NOVEMBRE 2026',(0,2.81,2.45),.19,gold)
+text3('wall date','ÉDITION DU JOUR',(0,2.81,2.45),.19,gold)
 for side in [-1,1]:
  rod('wall underline',(side*.2,2.8,3.0),(side*3.8,2.8,3.0),.016,gold)
 # Halo central et grandes lames architecturales.
