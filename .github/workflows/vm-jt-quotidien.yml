@@ -49,7 +49,7 @@ jobs:
         timeout-minutes: 20
         run: python vm-studio-2026/synthesize_show_draft.py
       - name: Rendre le journal animé sans Blender
-        timeout-minutes: 25
+        timeout-minutes: 35
         run: python vm-studio-2026/render_show_draft.py
       - name: Contrôler le fichier vidéo final
         run: |
