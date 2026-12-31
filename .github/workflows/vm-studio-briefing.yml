@@ -30,7 +30,11 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: vm-studio-editorial-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   briefing:
@@ -82,7 +86,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: vm-studio-2026/renders
-          key: vm-studio-renders-v1
+          key: vm-studio-renders-v2
       - name: Installer Blender et FFmpeg
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         run: |
@@ -91,6 +95,44 @@ jobs:
       - name: Monter la vidéo animée de brouillon
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         run: python vm-studio-2026/render_show_draft.py
+      - name: Optimiser la vidéo pour le lecteur public
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          EDITION="$(python -c "import json; print(json.load(open('vm-studio-2026/show-draft-latest.json'))['edition_date'].replace('-', ''))")"
+          SOURCE="output/VM-Journal-Brouillon-${EDITION:0:4}-${EDITION:4:2}-${EDITION:6:2}.mp4"
+          TARGET="studio/episodes/vm-journal-apercu-${EDITION}.mp4"
+          test -s "$SOURCE"
+          mkdir -p studio/episodes
+          ffmpeg -y -hide_banner -loglevel error -i "$SOURCE" -vf "scale=960:-2:flags=lanczos" -c:v libx264 -preset slow -crf 29 -maxrate 620k -bufsize 1240k -pix_fmt yuv420p -c:a aac -b:a 64k -ac 2 -movflags +faststart "$TARGET"
+          if [ "$(stat -c%s "$TARGET")" -ge 49000000 ]; then
+            rm -f "$TARGET"
+            ffmpeg -y -hide_banner -loglevel error -i "$SOURCE" -vf "scale=960:-2:flags=lanczos" -c:v libx264 -preset slow -crf 31 -maxrate 520k -bufsize 1040k -pix_fmt yuv420p -c:a aac -b:a 64k -ac 2 -movflags +faststart "$TARGET"
+          fi
+          SIZE="$(stat -c%s "$TARGET")"
+          echo "Vidéo web : $TARGET ($SIZE octets)"
+          test "$SIZE" -lt 49000000
+      - name: Mettre l'aperçu en ligne dans VM Studio
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        env:
+          VM_VIDEO_DURATION: ${{ steps.video-meta.outputs.duration }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          EDITION="$(python -c "import json; print(json.load(open('vm-studio-2026/show-draft-latest.json'))['edition_date'].replace('-', ''))")"
+          TARGET="studio/episodes/vm-journal-apercu-${EDITION}.mp4"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$TARGET"
+          git commit -m "Publish VM Journal preview video for ${EDITION}"
+          git push origin HEAD:main
+          VIDEO_SHA="$(git rev-parse HEAD)"
+          DURATION="$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$TARGET" | cut -d. -f1)"
+          VM_VIDEO_COMMIT="$VIDEO_SHA" VM_VIDEO_DURATION="$DURATION" python vm-studio-2026/publish_preview.py
+          git add studio/emissions.json
+          git commit -m "Add VM Journal preview to the Studio player for ${EDITION}"
+          git push origin HEAD:main
       - name: Conserver le briefing, le conducteur, les voix et la vidéo
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         uses: actions/upload-artifact@v4
