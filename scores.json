@@ -378,6 +378,19 @@
    ]
   },
   {
+   "id": 560712,
+   "date": "2026-12-30T19:30:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Fulham",
+   "ext": "Arsenal",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
    "id": 560721,
    "date": "2026-12-30T19:30:00Z",
    "comp": "Premier League",
@@ -401,19 +414,6 @@
    "score": [
     2,
     0
-   ]
-  },
-  {
-   "id": 560712,
-   "date": "2026-12-30T19:30:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Fulham",
-   "ext": "Arsenal",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    2
    ]
   },
   {
@@ -553,10 +553,10 @@
    "sport": "basket",
    "dom": "Suns",
    "ext": "76ers",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    107,
-    101
+    123,
+    117
    ]
   },
   {
@@ -566,10 +566,10 @@
    "sport": "basket",
    "dom": "Jazz",
    "ext": "Knicks",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    89,
-    84
+    111,
+    115
    ]
   },
   {
@@ -579,9 +579,9 @@
    "sport": "hockey",
    "dom": "Canucks",
    "ext": "Kraken",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    2,
+    3,
     1
    ]
   },
@@ -592,10 +592,10 @@
    "sport": "basket",
    "dom": "Warriors",
    "ext": "Rockets",
-   "statut": "PAUSED",
+   "statut": "FINISHED",
    "score": [
-    57,
-    54
+    106,
+    105
    ]
   },
   {
@@ -605,9 +605,9 @@
    "sport": "hockey",
    "dom": "Kings",
    "ext": "Maple Leafs",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    0,
+    3,
     2
    ]
   },
@@ -1197,6 +1197,6 @@
    ]
   }
  ],
- "maj": "2026-12-31T04:10:05Z",
- "verifie": "2026-12-31T04:10:05Z"
+ "maj": "2026-12-31T11:26:48Z",
+ "verifie": "2026-12-31T11:26:48Z"
 }
