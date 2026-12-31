@@ -1,4 +1,4 @@
-name: VM Studio — fabriquer le JT animé
+name: VM Studio — fabriquer le JT animé (rendu rapide)
 on:
   push:
     branches: [main]
@@ -30,7 +30,7 @@ jobs:
       - name: Installer Blender, FFmpeg et les polices
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq blender ffmpeg fonts-dejavu-core libegl1 libgl1 libxrender1 libxext6
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           python -m pip install --upgrade pip
           python -m pip install -r vm-studio-2026/requirements.txt
           python -m pip install 'piper-tts==1.8.0'
@@ -40,7 +40,7 @@ jobs:
         run: python vm-studio-2026/build_show_draft.py --max-items 8
       - name: Générer les voix françaises
         run: python vm-studio-2026/synthesize_show_draft.py
-      - name: Rendre le journal animé
+      - name: Rendre le journal animé sans Blender
         run: python vm-studio-2026/render_show_draft.py
       - name: Contrôler le fichier vidéo final
         run: |
