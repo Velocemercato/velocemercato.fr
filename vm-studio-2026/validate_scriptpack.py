@@ -9,6 +9,7 @@ import json
 import re
 import sys
 from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,7 +27,7 @@ def main():
     parser.add_argument("--max-age", type=int, default=1, help="âge maximal de l'édition en jours (défaut : 1)")
     parser.add_argument("--today", help="date ISO de référence pour test (YYYY-MM-DD)")
     args = parser.parse_args()
-    today = date.fromisoformat(args.today) if args.today else date.today()
+    today = date.fromisoformat(args.today) if args.today else datetime.now(ZoneInfo('Europe/Paris')).date()
     errors, warnings = [], []
 
     if not PACK.exists():
@@ -53,7 +54,27 @@ def main():
     if timezone != "Europe/Paris":
         fail(errors, f"Fuseau attendu Europe/Paris, reçu : {timezone!r}")
 
+    source_rows = data.get("sources", [])
+    source_ids = set()
+    if not isinstance(source_rows, list) or not source_rows:
+        fail(errors, "Références sources absentes.")
+        source_rows = []
+    for i, source in enumerate(source_rows, 1):
+        if not isinstance(source, list) or len(source) != 4:
+            fail(errors, f"Source {i}: format attendu [ID, média, titre, URL].")
+            continue
+        sid, outlet, label, url = source
+        if not all(isinstance(x, str) and x.strip() for x in (sid, outlet, label, url)):
+            fail(errors, f"Source {i}: champ vide.")
+            continue
+        if sid in source_ids:
+            fail(errors, f"Identifiant de source dupliqué : {sid}.")
+        source_ids.add(sid)
+        if not url.startswith("https://"):
+            fail(errors, f"Source {sid}: URL HTTPS requise.")
+
     total = 0
+    used_source_ids = set()
     jt = data.get("jt", [])
     if not isinstance(jt, list) or not jt:
         fail(errors, "Rubrique JT absente ou vide.")
@@ -64,8 +85,13 @@ def main():
         title, plan, screen, sources, lines = section
         if not str(title).strip() or not str(plan).strip() or not str(screen).strip():
             fail(errors, f"Rubrique JT {section_no}: titre, plan ou carton vide.")
-        if not str(sources).strip():
+        ids = re.findall(r"\bS[0-9]+\b", str(sources))
+        if not ids:
             fail(errors, f"Rubrique JT {section_no} ({title}): aucune référence de source.")
+        for sid in ids:
+            used_source_ids.add(sid)
+            if sid not in source_ids:
+                fail(errors, f"Rubrique JT {section_no} ({title}): source inconnue {sid}.")
         if not isinstance(lines, list) or not lines:
             fail(errors, f"Rubrique JT {section_no} ({title}): aucun dialogue.")
             continue
@@ -79,6 +105,10 @@ def main():
                 fail(errors, f"Intervenant inconnu : {speaker!r} (JT {section_no}).")
             if not isinstance(spoken, str) or len(spoken.strip()) < 12:
                 fail(errors, f"Réplique trop courte ou vide (JT {section_no}, {speaker}).")
+
+    unused = sorted(source_ids - used_source_ids)
+    if unused:
+        warnings.append("Sources non rattachées à une rubrique JT : " + ", ".join(unused))
 
     for key in ("pastille", "reel"):
         rows = data.get(key, [])
