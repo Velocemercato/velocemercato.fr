@@ -9,6 +9,8 @@ on:
       - "vm-studio-2026/build_daily_briefing.py"
       - "vm-studio-2026/build_show_draft.py"
       - "vm-studio-2026/synthesize_show_draft.py"
+      - "vm-studio-2026/render_show_draft.py"
+      - "vm-studio-2026/build_studio.py"
       - ".github/workflows/vm-studio-briefing.yml"
   schedule:
     # GitHub cron is UTC. Run at both possible UTC hours; the Paris-time guard
@@ -33,6 +35,7 @@ permissions:
 jobs:
   briefing:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -74,7 +77,21 @@ jobs:
       - name: Générer les pistes vocales de brouillon
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         run: python vm-studio-2026/synthesize_show_draft.py
-      - name: Conserver le briefing, le conducteur et les voix
+      - name: Restaurer les plans 3D en cache
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        uses: actions/cache@v4
+        with:
+          path: vm-studio-2026/renders
+          key: vm-studio-renders-v1
+      - name: Installer Blender et FFmpeg
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender ffmpeg fonts-dejavu-core
+      - name: Monter la vidéo animée de brouillon
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        run: python vm-studio-2026/render_show_draft.py
+      - name: Conserver le briefing, le conducteur, les voix et la vidéo
         if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
         uses: actions/upload-artifact@v4
         with:
@@ -84,5 +101,6 @@ jobs:
             vm-studio-2026/show-draft-latest.json
             vm-studio-2026/show-draft-latest.md
             vm-studio-2026/audio/show/
+            output/VM-Journal-Brouillon-*.mp4
           if-no-files-found: error
           retention-days: 14
