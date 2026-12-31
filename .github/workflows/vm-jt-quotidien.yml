@@ -27,10 +27,12 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: vm-studio-2026/requirements.txt
-      - name: Vérifier FFmpeg et installer uniquement Piper
+      - name: Installer FFmpeg puis Piper
         timeout-minutes: 15
         run: |
           set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           ffmpeg -version | head -n 1
           ffprobe -version | head -n 1
           python -m pip install --disable-pip-version-check --no-cache-dir -r vm-studio-2026/requirements.txt
