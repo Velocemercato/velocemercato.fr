@@ -1,0 +1,41 @@
+name: VM Studio — générer le briefing
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Nombre maximum de sujets"
+        required: true
+        default: "12"
+        type: string
+      max_age_hours:
+        description: "Âge maximal des sujets (heures)"
+        required: true
+        default: "36"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Générer le briefing sourcé
+        run: >-
+          python vm-studio-2026/build_daily_briefing.py
+          --limit "${{ inputs.limit }}"
+          --max-age-hours "${{ inputs.max_age_hours }}"
+      - name: Conserver le briefing
+        uses: actions/upload-artifact@v4
+        with:
+          name: vm-studio-briefing-${{ github.run_id }}
+          path: vm-studio-2026/briefing-latest.json
+          if-no-files-found: error
+          retention-days: 14
