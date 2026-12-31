@@ -88,6 +88,7 @@ def main():
             "VM_RENDER_FRAMES": "48",
             "VM_RENDER_WIDTH": "1280",
             "VM_RENDER_HEIGHT": "720",
+            "VM_SKIP_PROJECT_SAVE": "1",
         })
         run(["blender", "-b", "--python", str(BASE / "build_studio.py")], env=env)
 
