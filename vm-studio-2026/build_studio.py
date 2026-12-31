@@ -277,4 +277,4 @@ else:
    subprocess.run(['ffmpeg','-y','-hide_banner','-loglevel','error','-framerate','12','-i',prefix+'%04d.png','-c:v','libx264','-preset','fast','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',OUT+'/'+SHOT+'.mp4'],check=True)
    for filename in os.listdir(OUT):
     if filename.startswith(SHOT+'-frame-') and filename.endswith('.png'):os.remove(os.path.join(OUT,filename))
- save_project()
+ if os.getenv('VM_SKIP_PROJECT_SAVE') != '1':save_project()
