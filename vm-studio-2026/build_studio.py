@@ -262,9 +262,8 @@ elif 'preview' in args:
 else:
  for SHOT in os.getenv('VM_SHOTS','wide,vm,pablo,black,scorpion,creatrice,portrait').split(','):
   scene.render.resolution_x=540 if SHOT=='portrait' else int(os.getenv('VM_RENDER_WIDTH','1280'));scene.render.resolution_y=960 if SHOT=='portrait' else int(os.getenv('VM_RENDER_HEIGHT','720'))
-  formats={item.identifier for item in scene.render.image_settings.bl_rna.properties['file_format'].enum_items}
   scene.frame_set(1)
-  if 'FFMPEG' in formats:
+  if bpy.app.version < (5,0,0):
    scene.render.image_settings.file_format='FFMPEG';scene.render.ffmpeg.format='MPEG4';scene.render.ffmpeg.codec='H264';scene.render.ffmpeg.constant_rate_factor='HIGH';scene.render.ffmpeg.ffmpeg_preset='GOOD'
    scene.render.filepath=OUT+'/'+SHOT+'.mp4';bpy.ops.render.render(animation=True)
   else:
