@@ -436,7 +436,7 @@
    "sport": "hockey",
    "dom": "Ducks",
    "ext": "Devils",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     3,
     1
@@ -586,12 +586,12 @@
    ]
   },
   {
-   "id": 558474,
+   "id": 558478,
    "date": "2027-01-02T14:00:00Z",
    "comp": "Serie A",
    "sport": "foot",
-   "dom": "Torino",
-   "ext": "Venezia FC",
+   "dom": "Fiorentina",
+   "ext": "Lazio",
    "statut": "TIMED",
    "score": [
     null,
@@ -599,12 +599,12 @@
    ]
   },
   {
-   "id": 558478,
+   "id": 558474,
    "date": "2027-01-02T14:00:00Z",
    "comp": "Serie A",
    "sport": "foot",
-   "dom": "Fiorentina",
-   "ext": "Lazio",
+   "dom": "Torino",
+   "ext": "Venezia FC",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-01T23:34:40Z",
- "verifie": "2027-01-01T23:34:40Z"
+ "maj": "2027-01-01T23:38:37Z",
+ "verifie": "2027-01-01T23:38:37Z"
 }
