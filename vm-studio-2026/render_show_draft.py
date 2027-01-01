@@ -98,11 +98,17 @@ def main():
             continue
         base, accent, secondary = palettes.get(shot, palettes["wide"])
         vf = (
-            "drawgrid=width=96:height=96:thickness=1:color=0x" + secondary + "@0.35,"
-            "drawbox=x='mod(t*100\,1280)':y=0:w=5:h=720:color=0x" + accent + "@0.70:t=fill,"
+            "drawgrid=width=96:height=96:thickness=1:color=0x" + secondary + "@0.30,"
+            "drawbox=x='mod(t*100\\,1280)':y=0:w=5:h=720:color=0x" + accent + "@0.70:t=fill,"
             "drawbox=x=0:y=70:w=1280:h=3:color=0x" + accent + "@0.65:t=fill,"
             "drawbox=x=0:y=647:w=1280:h=3:color=0x" + accent + "@0.65:t=fill,"
-            "drawbox=x='mod(t*55\,1500)-220':y=150:w=220:h=420:color=0x" + secondary + "@0.16:t=fill"
+            "drawbox=x='mod(t*55\\,1500)-220':y=150:w=220:h=420:color=0x" + secondary + "@0.16:t=fill,"
+            "drawbox=x=78:y=174:w=330:h=420:color=0x" + secondary + "@0.42:t=fill,"
+            "drawbox=x=150:y=222:w=190:h=190:color=0x" + accent + "@0.95:t=fill,"
+            "drawbox=x=118:y=398:w=254:h=170:color=0x" + secondary + "@0.95:t=fill,"
+            "drawbox=x=192:y=286:w=22:h=22:color=0x07111f:t=fill,"
+            "drawbox=x=274:y=286:w=22:h=22:color=0x07111f:t=fill,"
+            "drawbox=x=222:y=348:w=70:h='8+10*abs(sin(t*8))':color=0x07111f:t=fill"
         )
         run([
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
@@ -165,7 +171,7 @@ def main():
         "-of", "default=noprint_wrappers=1:nokey=1", str(destination)
     ], text=True).strip()
     print(f"VIDÉO BROUILLON CRÉÉE : {destination}", flush=True)
-    print(f"Durée : {float(duration):.1f} secondes ; {len(clips)} répliques ; 3D animée en boucle, sans lip-sync phonème.", flush=True)
+    print(f"Durée : {float(duration):.1f} secondes ; {len(clips)} répliques ; avatars cartoon géométriques avec bouche animée, sans lip-sync phonème.", flush=True)
 
 
 if __name__ == "__main__":
