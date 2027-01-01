@@ -1,39 +1,38 @@
-Passage du 2027-01-01 10:40 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 17 gardees.
+Passage du 2027-01-01 11:00 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 19 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 17 articles conservés et 12 flashs existants.
+Départ : 19 articles conservés et 13 flashs existants.
 RSS Foot National / LIGUE_1 : 12 actualités récentes.
 RSS Foot National / NATIONAL : 3 actualités récentes.
 RSS Foot National / LIGUE_2 : 10 actualités récentes.
-RSS Foot National / NATIONAL : 6 actualités récentes.
 RSS RMC Sport / FRANCE : 30 actualités récentes.
-RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 39 actualités récentes.
 RSS RMC Sport / LIGUE_1 : 5 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 38 actualités récentes.
+RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 5 actualités récentes.
-RSS RMC Sport / BLEUS : 1 actualités récentes.
-RSS BBC Sport / FEMININ : 0 actualités récentes.
 RSS Foot01 / FRANCE : 40 actualités récentes.
-RSS Foot Amateur / NATIONAL : 1 actualités récentes.
+RSS BBC Sport / FEMININ : 0 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 1 actualités récentes.
+RSS franceinfo / FRANCE : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS Foot Amateur / NATIONAL : 3 actualités récentes.
+RSS Foot Amateur / NATIONAL : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS franceinfo / FRANCE : 1 actualités récentes.
-202 titres collectés, 28 nouveaux liens, quota 2.
+RSS Foot National / NATIONAL : 6 actualités récentes.
+201 titres collectés, 28 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Foot01 - Rennes : Regragui freine sur Ben Seghir, le mercato d'hiver en suspens
-Brève ignorée (Foot Mercato) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : BBC Sport - Troy Deeney dévoile son équipe de la semaine en Premier League
-Bilan : brèves_rédigées=2, rejet_lecture_ou_ia=1, source_inaccessible_ou_trop_courte=14, sujet_deja_traite=7
-Publié : 2 brèves (total 19). Flash : 13.
+Brève prête : Foot Mercato - Rennes : plusieurs cadres pourraient quitter le club en janvier
+Brève prête : RMC Sport - Arnautovic raconte le vol de la Bentley prêtée par Eto'o à l'Inter
+Bilan : brèves_rédigées=2, source_inaccessible_ou_trop_courte=1
+Publié : 2 brèves (total 21). Flash : 15.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités sourcées visibles en HTML, mises à jour.
-Pages : 19 brèves avec leur propre page, sitemap à jour.
+Pages : 21 brèves avec leur propre page, sitemap à jour.
 Agenda : 66 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 2 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -44,23 +43,23 @@ LaLiga : 15 vidéos lues, 3 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 5 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 3 vidéos de buts gardées.
 Vidéos publiées : 1.
-Fil express : actus 172, foot 54, gaming 22
+Fil express : actus 182, foot 58, gaming 24
 macommune.info  : 25 titres
 L'Est Républicain haute-saone : 20 titres
-L'Est Républicain territoire-de-belfort : 15 titres
-L'Est Républicain www.estrepublicain.fr : 2 titres
+L'Est Républicain territoire-de-belfort : 13 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
-VM Belfort : 13 titres
-Auvergne-Rhône-Alpes : 85 titres
+L'Est Républicain www.estrepublicain.fr : 2 titres
+VM Belfort : 14 titres
+::warning::Auvergne-Rhône-Alpes : flux muet (HTTPError)
 Bourgogne-Franche-Comté : 89 titres
 Bretagne : 79 titres
-Centre-Val de Loire : 7 titres
+Centre-Val de Loire : 5 titres
 Corse : 4 titres
-Grand Est : 88 titres
+Grand Est : 87 titres
 Hauts-de-France : 81 titres
 Île-de-France : 79 titres
-Normandie : 10 titres
-Nouvelle-Aquitaine : 73 titres
+Normandie : 11 titres
+Nouvelle-Aquitaine : 74 titres
 Occitanie : 91 titres
 Pays de la Loire : 89 titres
 Provence-Alpes-Côte d'Azur : 93 titres
