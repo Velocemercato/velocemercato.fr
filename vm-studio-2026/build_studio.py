@@ -15,7 +15,9 @@ sh=scene.display.shading
 sh.light='STUDIO';sh.studiolight_rotate_z=.4;sh.studiolight_background_alpha=0
 sh.color_type='MATERIAL';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH'
 sh.curvature_ridge_factor=1.4;sh.curvature_valley_factor=1.1
-sh.show_specular_highlight=True;sh.show_object_outline=False
+sh.show_specular_highlight=True;sh.show_object_outline=True
+try: sh.object_outline_color=(.006,.009,.02)
+except (AttributeError, TypeError): pass
 sh.background_type='WORLD'
 scene.display.render_aa=os.getenv('VM_RENDER_AA','8')
 scene.view_settings.view_transform='Standard'
@@ -219,11 +221,11 @@ def update(sc):
   m.scale.z=.016+.038*abs(math.sin(t*(10+i)))
  orb.rotation_euler=(t*.3,t*.1,t*.25)
  if SHOT=='wide':
-  cam.location=(2.1+.18*math.sin(t*.7),-13,5.4);aim(cam,(0,.65,2.24));cam.data.ortho_scale=11.9
+  cam.location=(2.1+.30*math.sin(t*.7),-13,5.4);aim(cam,(0,.65,2.24));cam.data.ortho_scale=11.9*(1+.018*math.sin(t*1.3))
  elif SHOT=='portrait':
-  cam.location=(-2.65+.06*math.sin(t),-12,4.6);aim(cam,(-2.45,.3,2.03));cam.data.ortho_scale=6.7
+  cam.location=(-2.65+.12*math.sin(t),-12,4.6);aim(cam,(-2.45,.3,2.03));cam.data.ortho_scale=6.7*(1+.025*math.sin(t*1.5))
  else:
-  x=positions[SHOT];cam.location=(x+.45+.08*math.sin(t),-11,4.1);aim(cam,(x,.15,2.00));cam.data.ortho_scale=5.9
+  x=positions[SHOT];cam.location=(x+.45+.16*math.sin(t*1.1),-11,4.1);aim(cam,(x,.15,2.00));cam.data.ortho_scale=5.9*(1+.022*math.sin(t*1.4))
 bpy.app.handlers.frame_change_pre.clear();bpy.app.handlers.frame_change_pre.append(update)
 def save_project():
  global SHOT
