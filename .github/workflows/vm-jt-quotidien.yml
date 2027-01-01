@@ -1,4 +1,4 @@
-name: VM Studio — fabriquer le JT animé (rendu rapide)
+name: VM Studio — fabriquer le JT en vraie 3D
 on:
   push:
     branches: [main]
@@ -32,9 +32,10 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core blender
           ffmpeg -version | head -n 1
           ffprobe -version | head -n 1
+          blender --version | head -n 1
           python -m pip install --disable-pip-version-check --no-cache-dir -r vm-studio-2026/requirements.txt
       - name: Restaurer les voix françaises en cache
         uses: actions/cache@v4
@@ -48,7 +49,21 @@ jobs:
       - name: Générer les voix françaises
         timeout-minutes: 20
         run: python vm-studio-2026/synthesize_show_draft.py
-      - name: Rendre le journal animé sans Blender
+      - name: Construire les sept plans 3D avec Blender
+        timeout-minutes: 35
+        env:
+          VM_RENDER_FRAMES: '24'
+          VM_RENDER_WIDTH: '1280'
+          VM_RENDER_HEIGHT: '720'
+          VM_SKIP_PROJECT_SAVE: '1'
+        run: |
+          set -euo pipefail
+          blender -b --python vm-studio-2026/build_studio.py
+          for shot in wide vm pablo black scorpion creatrice portrait; do
+            test -s "vm-studio-2026/renders/$shot.mp4"
+            ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height -of csv=p=0 "vm-studio-2026/renders/$shot.mp4"
+          done
+      - name: Monter le journal avec les plans 3D, voix et sous-titres
         timeout-minutes: 35
         run: python vm-studio-2026/render_show_draft.py
       - name: Contrôler le fichier vidéo final
