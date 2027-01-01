@@ -53,7 +53,7 @@ jobs:
       - name: Construire les sept plans 3D avec Blender
         timeout-minutes: 35
         env:
-          VM_RENDER_FRAMES: '24'
+          VM_RENDER_FRAMES: '96'
           VM_RENDER_WIDTH: '1280'
           VM_RENDER_HEIGHT: '720'
           VM_SKIP_PROJECT_SAVE: '1'
