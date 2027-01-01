@@ -1,38 +1,40 @@
-Passage du 2027-01-01 06:40 UTC (workflow_dispatch)
+Passage du 2027-01-01 07:00 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 49 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 49 articles conservés et 45 flashs existants.
-RSS Foot National / LIGUE_1 : 12 actualités récentes.
-RSS Foot National / NATIONAL : 2 actualités récentes.
+RSS Foot National / LIGUE_1 : 13 actualités récentes.
 RSS Foot National / NATIONAL : 4 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 2 actualités récentes.
-RSS RMC Sport / FRANCE : 30 actualités récentes.
+RSS Foot National / NATIONAL : 2 actualités récentes.
+RSS Foot National / LIGUE_2 : 11 actualités récentes.
 RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 44 actualités récentes.
+RSS RMC Sport / FRANCE : 30 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 2 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 1 actualités récentes.
-RSS BBC Sport / FEMININ : 0 actualités récentes.
-RSS RMC Sport / BLEUS : 3 actualités récentes.
-RSS Foot01 / FRANCE : 41 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 44 actualités récentes.
+RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS Foot Amateur / NATIONAL : 2 actualités récentes.
-RSS franceinfo / FRANCE : 1 actualités récentes.
+RSS BBC Sport / FEMININ : 0 actualités récentes.
+RSS Foot01 / FRANCE : 40 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 1 actualités récentes.
+RSS franceinfo / FRANCE : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / LIGUE_2 : 11 actualités récentes.
-202 titres collectés, 25 nouveaux liens, quota 2.
+200 titres collectés, 26 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : source_inaccessible_ou_trop_courte=22, sujet_deja_traite=3
+Claude indisponible (Foot Mercato) : HTTP 429
+Brève ignorée (BBC Sport) : ValueError - Résumé IA incomplet ou trop long : non publié
+Bilan : rejet_lecture_ou_ia=2, source_inaccessible_ou_trop_courte=21, sujet_deja_traite=3
 Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités inchangées.
 Pages : 49 brèves avec leur propre page, sitemap à jour.
 Agenda : 66 matchs enregistrés.
-Ligue 1 : 15 vidéos lues, 2 vidéos de buts gardées.
+Ligue 1 : flux illisible (HTTPError)
 Ligue 2 : flux illisible (HTTPError)
 FFF : flux illisible (HTTPError)
 UEFA : flux illisible (HTTPError)
@@ -40,25 +42,25 @@ Premier League : flux illisible (HTTPError)
 LaLiga : flux illisible (HTTPError)
 Serie A : flux illisible (HTTPError)
 Bundesliga : flux illisible (HTTPError)
-Vidéos publiées : 0.
-Fil express : actus 81, gaming 3, foot 8
-Flux muet L'Est Républicain (https://www.estrepublicain.fr/rss) : RemoteDisconnected
+Aucune vidéo trouvée : videos.json inchangé.
+Fil express : actus 101, foot 9, gaming 3
 macommune.info  : 25 titres
 L'Est Républicain territoire-de-belfort : 16 titres
-L'Est Républicain haute-saone : 20 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
-VM Belfort : 3 titres
+L'Est Républicain haute-saone : 20 titres
+L'Est Républicain www.estrepublicain.fr : 3 titres
+VM Belfort : 4 titres
 Auvergne-Rhône-Alpes : 85 titres
-Bourgogne-Franche-Comté : 89 titres
+Bourgogne-Franche-Comté : 87 titres
 Bretagne : 80 titres
-Centre-Val de Loire : 6 titres
+Centre-Val de Loire : 7 titres
 Corse : 4 titres
 Grand Est : 87 titres
 Hauts-de-France : 78 titres
-Île-de-France : 79 titres
+::warning::Île-de-France : flux muet (HTTPError)
 Normandie : 9 titres
 Nouvelle-Aquitaine : 73 titres
-Occitanie : 90 titres
+::warning::Occitanie : flux muet (HTTPError)
 Pays de la Loire : 89 titres
 Provence-Alpes-Côte d'Azur : 93 titres
 Outre-mer : 78 titres
