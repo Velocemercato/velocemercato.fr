@@ -67,6 +67,10 @@ jobs:
         if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 20
         run: python vm-studio-2026/synthesize_show_draft.py
+      - name: Générer les répliques du pilote fictionnel
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
+        timeout-minutes: 20
+        run: python vm-studio-2026/synthesize_pilot.py
       - name: Construire les sept plans 3D avec Blender
         if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 35
@@ -82,6 +86,12 @@ jobs:
             test -s "vm-studio-2026/renders/$shot.mp4"
             ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height -of csv=p=0 "vm-studio-2026/renders/$shot.mp4"
           done
+      - name: Monter le pilote animé à partir des plans 3D et des voix
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
+        timeout-minutes: 25
+        env:
+          VM_REQUIRE_BLENDER_3D: '1'
+        run: python vm-studio-2026/render_pilot.py
       - name: Monter le journal avec les plans 3D, voix et sous-titres
         if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 35
@@ -104,6 +114,8 @@ jobs:
           path: |
             output/VM-Journal-Brouillon-*.mp4
             output/controle-video.json
+            output/VM-Pilote-01-Brouillon-*.mp4
+            output/controle-pilote-01.json
             vm-studio-2026/show-draft-latest.md
             vm-studio-2026/show-draft-latest.json
           retention-days: 14
