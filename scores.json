@@ -464,8 +464,8 @@
    "ext": "Spurs",
    "statut": "IN_PLAY",
    "score": [
-    62,
-    83
+    64,
+    89
    ]
   },
   {
@@ -612,19 +612,6 @@
    ]
   },
   {
-   "id": 560725,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Arsenal",
-   "ext": "Ipswich Town",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560727,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
@@ -644,6 +631,19 @@
    "sport": "foot",
    "dom": "Brentford",
    "ext": "Crystal Palace",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560725,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Arsenal",
+   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -833,12 +833,12 @@
    ]
   },
   {
-   "id": 559588,
+   "id": 559590,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Troyes",
-   "ext": "Stade Rennais",
+   "dom": "Monaco",
+   "ext": "Nice",
    "statut": "TIMED",
    "score": [
     null,
@@ -846,12 +846,12 @@
    ]
   },
   {
-   "id": 559590,
+   "id": 559588,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Nice",
+   "dom": "Troyes",
+   "ext": "Stade Rennais",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-01T23:38:37Z",
- "verifie": "2027-01-01T23:38:37Z"
+ "maj": "2027-01-01T23:42:33Z",
+ "verifie": "2027-01-01T23:42:33Z"
 }
