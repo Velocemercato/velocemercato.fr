@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2027-01-01T15:55+01:00.
+État établi le 2027-01-01T23:45+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -36,10 +36,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
 | Véloce Mercato · facebook | 157 |
-| Véloce Mercato · instagram | 100 |
-| VM Actus et Pronos · facebook | 119 |
-| VM Univers · facebook | 110 |
-| VM Univers · instagram | 36 |
+| Véloce Mercato · instagram | 99 |
+| VM Actus et Pronos · facebook | 118 |
+| VM Univers · facebook | 111 |
+| VM Univers · instagram | 37 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
 
@@ -103,13 +103,13 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 4168.
-- URL interrogées : 4460.
+- Pages HTML examinées : 4184.
+- URL interrogées : 4494.
 - HTTP 404/410 confirmés : 18.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1653.
+- Liens protégés/non vérifiables automatiquement : 1997.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
-- Classements à relire : 1.
+- Classements à relire : 2.
 
 Le détail exhaustif des contrôles effectués, avec fichiers et lignes, est dans docs/AUDIT_CLAUDE_2026-11-11.json et son résumé Markdown. Un refus 403/429 ne prouve pas un lien mort. Cet audit ne certifie pas tous les faits d’actualité, la disponibilité géographique des vidéos, les paiements ou les espaces authentifiés.
 
@@ -176,7 +176,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — France U17 : Alcocer regrette la défaite face à l'Arabie saoudite — https://www.facebook.com/122106465861520366/posts/122113286307520366
 - meta/facebook — GP d'Abu Dhabi de F1 - La réaction de Laurent Mekies après les qualifications : "Isack mérite amplement la pole" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122116098507520366
 - meta/facebook — GP de Las Vegas de F1 - La réaction de Flavio Briatore à l'arrivée de la course : "De nombreuses raisons d'être optimistes - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113687479520366
-- meta/facebook — GP de Las Vegas de F1 - La réaction de Frédéric Vasseur après les qualifications : "On s'attendait à souffrir, mais pas à ce point-là" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113023075520366
 - meta/facebook — GP de Valence de MotoGP : le classement des Essais Libres 2, Johann Zarco et Fabio Quartararo à la peine avant la Q1, Marc Marquez discret - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122114538027520366
 - meta/facebook — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113076523520366
 - meta/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/122106465861520366/posts/122113066935520366
@@ -262,6 +261,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Real Madrid-Celta Vigo : Mbappé et les Merengues reprennent la Liga ce samedi — https://www.facebook.com/122106465861520366/posts/122113042497520366
 - meta/facebook — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.facebook.com/122106465861520366/posts/122113055673520366
 - meta/facebook — Rennes : Mathieu Le Scornet pourrait rejoindre le staff de Walid Regragui — https://www.facebook.com/122106465861520366/posts/122116026225520366
+- meta/facebook — Samir Nasri défend Rayan Cherki et critique la gestion d'Enzo Maresca — https://www.facebook.com/122106465861520366/posts/122120755077520366
 - meta/facebook — Santos : Neymar critique sévèrement l'arbitre après la défaite face à Grêmio — https://www.facebook.com/122106465861520366/posts/122113646103520366
 - meta/facebook — Seahawks-Cowboys (36-10) : Charbonnet et Seattle roulent sur Dallas - DAZN — https://www.facebook.com/122106465861520366/posts/122116577541520366
 - meta/facebook — Senna Agius prend la pole au Portugal en Moto2 alors que Guevara devance González - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113035849520366
@@ -291,7 +291,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Équipes russes : l’UCI rouvre la porte dès janvier 2027 - TodayCycling — https://www.facebook.com/122106465861520366/posts/122119521195520366
 - meta/instagram — AS Rome : Matias Soulé s'offre un doublé face à Monza — https://www.instagram.com/p/DgViD2_DZbc/
 - meta/instagram — Andy Delort rejoint le FC Eccica Suarella en Régional 2, comme joueur et directeur sportif — https://www.instagram.com/p/DgQYfUpo9WZ/
-- meta/instagram — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.instagram.com/p/DgAs2BPlybq/
 - meta/instagram — Auxerre : Will Still salue la réaction de ses joueurs après le nul à Monaco — https://www.instagram.com/p/DgCpkiElfGy/
 - meta/instagram — Auxerre : le stade Abbé-Deschamps rouvre avec la nouvelle tribune Louault pour Troyes — https://www.instagram.com/p/DhdoWk0jUbI/
 - meta/instagram — Aymeric Laporte se félicite d'avoir choisi l'Espagne plutôt que la France — https://www.instagram.com/p/Dg-uzmImCpB/
@@ -341,7 +340,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Les Hawks d'Atlanta s'imposent face aux Pistons de Detroit en NBA, match manqué pour Cade Cunningham - L'Équipe — https://www.instagram.com/p/DgFOX5iF29a/
 - meta/instagram — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.instagram.com/p/DgBClckH-yp/
 - meta/instagram — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.instagram.com/p/DgBM4R2GoyE/
-- meta/instagram — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.instagram.com/p/DgAt_ebjSW5/
 - meta/instagram — Lorient-Lille : Alexsandro jette le crampon d'Isaak Touré, carton jaune insolite — https://www.instagram.com/p/Dg5lNvNjbeZ/
 - meta/instagram — L’Angleterre surclasse les All Blacks et met la pression sur le XV de France - Quinze Mondial — https://www.instagram.com/p/DgA-AlqF1UL/
 - meta/instagram — Mbappé éblouit face à Arsenal, Le Parisien pointe trois cadres du PSG — https://www.instagram.com/p/Dgw_5yVoEAB/
@@ -369,6 +367,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Ski de fond : Linn Svahn intouchable à Davos, premier podium pour Sonjaa Schmidt - ski-nordique.net — https://www.instagram.com/p/Dg3AaOnGm82/
 - meta/instagram — Sunday Night Football : Gibbs et la défense des Lions font plier les Vikings (27-24) - DAZN — https://www.instagram.com/p/DhNUpYCjUh8/
 - meta/instagram — Tenerife dédie sa qualification en Coupe du Roi à Jesus de Miguel — https://www.instagram.com/p/DhFmR61nlC_/
+- meta/instagram — Top 14 : Couilloud face à Machenaud… les compositions de Lyon – Racing 92 - Rugby Scope — https://www.instagram.com/p/DhqgToJAOTK/
 - meta/instagram — Top 14 : Lyon a-t-il un vrai coup à jouer cette saison ? - Rugby Scope — https://www.instagram.com/p/DgPhikKDmW3/
 - meta/instagram — Top 14 : expulsé pour avoir craché sur un adversaire, que risque Lucien Richardis ? - Rugby Scope — https://www.instagram.com/p/DgUsSZxiXmF/
 - meta/instagram — Top 14 : l’UBB avec Jalibert, Poirot et Woki pour préparer le déplacement à Toulon - Sud Ouest — https://www.instagram.com/p/DgdQeScGhs3/
@@ -401,7 +400,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Bonne année de la part de la famille MotoGP ! - MotoGP — https://www.facebook.com/1757379583055094/posts/1832506712209047
 - meta_pronos/facebook — Brésil : une quinzaine d'Awás-Guajás sort de l'isolement en Amazonie, selon franceinfo — https://www.facebook.com/1757379583055094/posts/1783329560460096
 - meta_pronos/facebook — Budget 2027 : le Sénat adopte la partie recettes, avant des négociations à Matignon — https://www.facebook.com/1757379583055094/posts/1792789859514066
-- meta_pronos/facebook — Bundesliga : Dortmund prend la tête, Leverkusen écrase Paderborn avec un doublé de Moreira — https://www.facebook.com/1757379583055094/posts/1783173330475719
 - meta_pronos/facebook — CAF Awards 2026 : Roger Milla critique l'organisation et s'interroge sur les votes — https://www.facebook.com/1757379583055094/posts/1798457485613970
 - meta_pronos/facebook — CAN 2025 : le TAS attribue le titre au Sénégal, le Maroc va contester — https://www.facebook.com/1757379583055094/posts/1786777323448653
 - meta_pronos/facebook — Carlos Alcaraz s'impose au tie-break contre Ben Shelton et rallie la finale des Finales ATP - L'Équipe — https://www.facebook.com/1757379583055094/posts/1783395153786870
@@ -452,7 +450,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.facebook.com/1757379583055094/posts/1783337330459319
 - meta_pronos/facebook — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.facebook.com/1757379583055094/posts/1783434553782930
 - meta_pronos/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/1757379583055094/posts/1783363037123415
-- meta_pronos/facebook — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.facebook.com/1757379583055094/posts/1783164240476628
 - meta_pronos/facebook — Livret A : les dépôts restent négatifs en novembre, selon la Caisse des dépôts — https://www.facebook.com/1757379583055094/posts/1821494073310311
 - meta_pronos/facebook — Lorient-Lille : Alexsandro jette le crampon d'Isaak Touré, carton jaune insolite — https://www.facebook.com/1757379583055094/posts/1810193337773718
 - meta_pronos/facebook — Losc : Ethan Mbappé de retour dans le groupe, Ancelotti lui garde sa confiance — https://www.facebook.com/1757379583055094/posts/1816251953834523
@@ -483,6 +480,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Salah Abdeslam mis en examen pour recel après une clé USB remise en prison — https://www.facebook.com/1757379583055094/posts/1796536155806103
 - meta_pronos/facebook — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.facebook.com/1757379583055094/posts/1783408097118909
 - meta_pronos/facebook — Ski de fond : 115 victoires, Johannes Klæbo seul au sommet – le palmarès des rois de la Coupe du monde - www.ski-nordique.net — https://www.facebook.com/1757379583055094/posts/1801466838646368
+- meta_pronos/facebook — Sochaux : avances de subventions et aides à des projets scolaires votées — https://www.facebook.com/1757379583055094/posts/1832969585496093
 - meta_pronos/facebook — Soupçonné de fuites liées au RN, le préfet Hugues Moutouh demande à être relevé de ses fonctions — https://www.facebook.com/1757379583055094/posts/1783380007121718
 - meta_pronos/facebook — Sports d’hiver : le programme complet des Français du 30 novembre au 6 décembre 2026 - Dicodusport — https://www.facebook.com/1757379583055094/posts/1795272932599092
 - meta_pronos/facebook — Struffoli et mostaccioli : le Noël gourmand de Naples — https://www.facebook.com/1757379583055094/posts/1817402613719457
@@ -547,6 +545,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Grenoble s'approche de l'attaquant de MLS Jules-Anthony Vilsaint — https://www.facebook.com/122098313661535169/posts/122122577883535169
 - meta_univers/facebook — Guild Wars 3 : une quatrième espèce jouable, les Vahti, dévoilée par ArenaNet — https://www.facebook.com/122098313661535169/posts/122120393967535169
 - meta_univers/facebook — Hockey sur glace : Kölner Haie s'incline 1:3 face au EHC Red Bull München - 懂球帝 — https://www.facebook.com/122098313661535169/posts/122123426865535169
+- meta_univers/facebook — Incendie de Crans-Montana : un an après, personne n'a encore été jugé — https://www.facebook.com/122098313661535169/posts/122123519049535169
 - meta_univers/facebook — Israël annonce avoir tué le chef militaire du Hamas à Gaza — https://www.facebook.com/122098313661535169/posts/122117336355535169
 - meta_univers/facebook — Italie et ONU : un projet pilote de formation pour réfugiés en Éthiopie — https://www.facebook.com/122098313661535169/posts/122121916917535169
 - meta_univers/facebook — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.facebook.com/122098313661535169/posts/122120824287535169
@@ -647,6 +646,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/instagram — Shinji Mikami revient avec Project Sanguis, chez le studio Unbound — https://www.instagram.com/p/Dg0N6b7jNhg/
 - meta_univers/instagram — Titan Quest 2 sort en version 1.0 le 19 janvier 2027 sur PC, PS5 et Xbox Series — https://www.instagram.com/p/DhntyStlABO/
 - meta_univers/instagram — Tomb Raider : Legacy of Atlantis proposera deux époques reliées par le manoir Croft — https://www.instagram.com/p/Dg-hEbqDU5R/
+- meta_univers/instagram — Transferts : Annoncé en France, Gregor Brown a fait son choix - Rugby Scope — https://www.instagram.com/p/DhqSkmfjhS7/
 - meta_univers/instagram — Un mod ramène Fallout 3 et New Vegas à la vue isométrique et au tour par tour — https://www.instagram.com/p/DhdamwRpbI0/
 - meta_univers/instagram — Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé - franceinfo — https://www.instagram.com/p/DgiMXIJEzEP/
 - meta_univers/instagram — VM · Bilan du 21 novembre — https://www.instagram.com/p/DgDIei3CcY3/
