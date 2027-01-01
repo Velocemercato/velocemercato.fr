@@ -6,6 +6,9 @@ on:
       - '.github/workflows/vm-jt-quotidien.yml'
       - 'articles.json'
       - 'vm-studio-2026/**'
+  schedule:
+    # GitHub Actions utilise UTC : 18 h UTC = 19 h en France en hiver.
+    - cron: '0 18 * * *'
   workflow_dispatch:
 permissions:
   contents: read
