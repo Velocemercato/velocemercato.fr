@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2026-12-31T23:41+01:00.
+État établi le 2027-01-01T14:11+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 158 |
+| Véloce Mercato · facebook | 157 |
 | Véloce Mercato · instagram | 100 |
-| VM Actus et Pronos · facebook | 120 |
-| VM Univers · facebook | 108 |
+| VM Actus et Pronos · facebook | 119 |
+| VM Univers · facebook | 110 |
 | VM Univers · instagram | 36 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,11 +103,11 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 4129.
-- URL interrogées : 4441.
+- Pages HTML examinées : 4161.
+- URL interrogées : 4447.
 - HTTP 404/410 confirmés : 18.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1629.
+- Liens protégés/non vérifiables automatiquement : 1658.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
 - Classements à relire : 0.
 
@@ -140,12 +140,12 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Adrien Rabiot évoque à nouveau son départ de l’OM, qu’il dit avoir tourné la page — https://www.facebook.com/122106465861520366/posts/122113167927520366
 - meta/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/122106465861520366/posts/122118941583520366
 - meta/facebook — Aguerd assure n'avoir jamais voulu quitter l'OM l'été dernier — https://www.facebook.com/122106465861520366/posts/122117447463520366
+- meta/facebook — Akcel Aouadene, viré par Lille, s'engage à l'OM — https://www.facebook.com/122106465861520366/posts/122120672103520366
 - meta/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/122106465861520366/posts/122113079799520366
 - meta/facebook — Analyse : Larkin découvre l’autre côté de la médaille - NHL.com — https://www.facebook.com/122106465861520366/posts/122117837889520366
 - meta/facebook — Andy Delort revient sur sa mise au point avec Islam Slimani autour des binationaux — https://www.facebook.com/122106465861520366/posts/122117007717520366
 - meta/facebook — Anthony Le Tallec : « Un attaquant doit avoir une part d’égoïsme » — https://www.facebook.com/122106465861520366/posts/122120330631520366
 - meta/facebook — Antonio Nusa : le RB Leipzig fixerait son prix à 100 M€ pour un départ cet hiver — https://www.facebook.com/122106465861520366/posts/122117872131520366
-- meta/facebook — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122113018137520366
 - meta/facebook — Arsenal : Ezri Konsa salue le retour de William Saliba — https://www.facebook.com/122106465861520366/posts/122115496725520366
 - meta/facebook — Atlético : Diego Simeone fête ses 15 ans sur le banc du club madrilène — https://www.facebook.com/122106465861520366/posts/122119341993520366
 - meta/facebook — Barcelone-Manchester City : les Catalans favoris au Camp Nou, sans Yamal ni Pedri — https://www.facebook.com/122106465861520366/posts/122116649703520366
@@ -153,6 +153,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Barça : Joao Cancelo exclu pour un geste envers l'arbitre à Saragosse — https://www.facebook.com/122106465861520366/posts/122117998185520366
 - meta/facebook — Barça : nouvelle inquiétude physique pour Jules Koundé face à l'Atlético — https://www.facebook.com/122106465861520366/posts/122115635973520366
 - meta/facebook — Basket : porté par Victor Wembanyama, San Antonio se hisse en finale de la NBA Cup et affrontera Boston - Le Figaro — https://www.facebook.com/122106465861520366/posts/122116724439520366
+- meta/facebook — Bonne année de la part de la famille MotoGP ! - MotoGP — https://www.facebook.com/122106465861520366/posts/122120699991520366
 - meta/facebook — Botman suspendu six mois du permis après une utilisation de téléphone au volant — https://www.facebook.com/122106465861520366/posts/122114313693520366
 - meta/facebook — Boxing Day : le Top 14 se mobilise pour offrir des vacances aux enfants - Rugby Scope — https://www.facebook.com/122106465861520366/posts/122119849371520366
 - meta/facebook — Brighton : Luka Vušković, la recrue à 55 M€ qui s'impose en Premier League — https://www.facebook.com/122106465861520366/posts/122113038219520366
@@ -204,7 +205,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — La franchise de Newark poursuit son impressionnante série en NHL avec un nouveau succès, décroché samedi à Boston (3-5). Timo Meier a été l'homme du match. - Facebook — https://www.facebook.com/122106465861520366/posts/122117416869520366
 - meta/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/122106465861520366/posts/122113046115520366
 - meta/facebook — Lamouchi raconte son éviction express de la Tunisie après le Mondial 2026 — https://www.facebook.com/122106465861520366/posts/122114191875520366
-- meta/facebook — Le Mans : Sébastien Sirot annonce son départ du club après sept saisons — https://www.facebook.com/122106465861520366/posts/122113020237520366
 - meta/facebook — Le PSG veut recruter le défenseur U17 Mohamed Sylla, qui évolue au Paris FC — https://www.facebook.com/122106465861520366/posts/122120427969520366
 - meta/facebook — Lens s'impose 5-2 à Angers et retrouve le chemin de la victoire — https://www.facebook.com/122106465861520366/posts/122114624259520366
 - meta/facebook — Les Hawks d'Atlanta s'imposent face aux Pistons de Detroit en NBA, match manqué pour Cade Cunningham - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113406931520366
@@ -214,7 +214,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Liga : Séville arrache le nul dans le derby face au Betis (1-1) — https://www.facebook.com/122106465861520366/posts/122113058619520366
 - meta/facebook — Ligue 1 : Rennes renverse Brest 4-3 dans un derby breton spectaculaire — https://www.facebook.com/122106465861520366/posts/122116277115520366
 - meta/facebook — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.facebook.com/122106465861520366/posts/122113071543520366
-- meta/facebook — Ligue 3 : La Roche-sur-Yon prend le large, Versailles grimpe sur le podium — https://www.facebook.com/122106465861520366/posts/122113016577520366
 - meta/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/122106465861520366/posts/122113066281520366
 - meta/facebook — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.facebook.com/122106465861520366/posts/122113025739520366
 - meta/facebook — Losc : Ethan Mbappé de retour dans le groupe, Ancelotti lui garde sa confiance — https://www.facebook.com/122106465861520366/posts/122118439971520366
@@ -335,7 +334,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — L1 : Canal+ a bien participé aux discussions sur les droits TV de la Ligue 1 — https://www.instagram.com/p/DhD4Zf9CWXh/
 - meta/instagram — LOSC : Tanguy Nianzou sort en pleurs lors du match face à Lyon — https://www.instagram.com/p/DgBTwgpkocj/
 - meta/instagram — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.instagram.com/p/DgA4SP-oz4E/
-- meta/instagram — Le Mans : Sébastien Sirot annonce son départ du club après sept saisons — https://www.instagram.com/p/DgAqjwgF3Ff/
 - meta/instagram — Le Tour de France crée un nouveau prix pour récompenser un Français à chaque étape - Le Figaro — https://www.instagram.com/p/Dge-VHlEQUZ/
 - meta/instagram — Le contrat de Raúl Fernández remet en question la fenêtre de transfert de MotoGP - Motorcycle Sports — https://www.instagram.com/p/DhcxcPDmO1R/
 - meta/instagram — Leandro Paredes élu sportif argentin de l'année 2026, devant Messi — https://www.instagram.com/p/DhP5b7gD7fN/
@@ -363,6 +361,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Raul Fernandez prend la deuxième place dans le Sprint MotoGP du Portugal à Portimão - Motorcycle Sports — https://www.instagram.com/p/DgBBcWXDYSa/
 - meta/instagram — Real Madrid : Tchouaméni en difficulté physique et mentale selon Kiko Casilla — https://www.instagram.com/p/DgcZhyRDQzq/
 - meta/instagram — Reims-ASSE : près de 1.000 supporters stéphanois empêchés d'entrer au stade — https://www.instagram.com/p/DgA_KA7kbpc/
+- meta/instagram — Rennes : Regragui freine sur Ben Seghir, le mercato d'hiver en suspens — https://www.instagram.com/p/DhppYQwEUvk/
 - meta/instagram — Ronaldo et Roberto Carlos prennent le contrôle de l'Inter de Limeira — https://www.instagram.com/p/Dhn7iK_jzjS/
 - meta/instagram — Serie A : le Napoli s'impose 1-0 face au Torino grâce à McTominay — https://www.instagram.com/p/DgBQTzECX8i/
 - meta/instagram — Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV - Univers Tennis — https://www.instagram.com/p/DgYG0vbo1fF/
@@ -399,6 +398,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Bahreïn accuse l'Iran d'une frappe ayant causé un incendie sur un site industriel — https://www.facebook.com/1757379583055094/posts/1783415957118123
 - meta_pronos/facebook — Barcelone-Manchester City : les Catalans favoris au Camp Nou, sans Yamal ni Pedri — https://www.facebook.com/1757379583055094/posts/1803975251728860
 - meta_pronos/facebook — Belgique : après la démission du gouvernement De Wever, vers de nouvelles élections ? — https://www.facebook.com/1757379583055094/posts/1809720897820962
+- meta_pronos/facebook — Bonne année de la part de la famille MotoGP ! - MotoGP — https://www.facebook.com/1757379583055094/posts/1832506712209047
 - meta_pronos/facebook — Brésil : une quinzaine d'Awás-Guajás sort de l'isolement en Amazonie, selon franceinfo — https://www.facebook.com/1757379583055094/posts/1783329560460096
 - meta_pronos/facebook — Budget 2027 : le Sénat adopte la partie recettes, avant des négociations à Matignon — https://www.facebook.com/1757379583055094/posts/1792789859514066
 - meta_pronos/facebook — Bundesliga : Dortmund prend la tête, Leverkusen écrase Paderborn avec un doublé de Moreira — https://www.facebook.com/1757379583055094/posts/1783173330475719
@@ -420,9 +420,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — Fable : un nombre illimité de conquêtes amoureuses, avec des risques — https://www.facebook.com/1757379583055094/posts/1824289573030761
 - meta_pronos/facebook — Fallout 1 : un fan développe un remaster HD complet, seul — https://www.facebook.com/1757379583055094/posts/1783229937136725
 - meta_pronos/facebook — GP du Portugal de MotoGP - La réaction de Johann Zarco à l'arrivée de la course Sprint : "Sans cette chute, nous aurions pu terminer 6e" - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783422363784149
-- meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, Fabio Quartararo dans les points - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783156060477446
 - meta_pronos/facebook — GP du Portugal de MotoGP : le classement final de la course Sprint, Johann Zarco part à la faute, la solide remontée de Fabio Quartararo - Turbo.fr — https://www.facebook.com/1757379583055094/posts/1783387753787610
-- meta_pronos/facebook — GTA 6 : un OVNI et un mystère extraterrestre à découvrir à Kelly County — https://www.facebook.com/1757379583055094/posts/1783147673811618
 - meta_pronos/facebook — GTA 6 : un easter egg Super Mario Bros permet de gagner deux casquettes exclusives — https://www.facebook.com/1757379583055094/posts/1793993612727024
 - meta_pronos/facebook — GTA 6 et Zelda visés par une guerre de notes sur Metacritic — https://www.facebook.com/1757379583055094/posts/1783193793807006
 - meta_pronos/facebook — GTA 6 sur PC : aucune annonce officielle à ce jour, selon JV France — https://www.facebook.com/1757379583055094/posts/1783316800461372
@@ -548,6 +546,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — God of War Laufey : Sony annule les précommandes de l'édition collector — https://www.facebook.com/122098313661535169/posts/122121107751535169
 - meta_univers/facebook — Grenoble s'approche de l'attaquant de MLS Jules-Anthony Vilsaint — https://www.facebook.com/122098313661535169/posts/122122577883535169
 - meta_univers/facebook — Guild Wars 3 : une quatrième espèce jouable, les Vahti, dévoilée par ArenaNet — https://www.facebook.com/122098313661535169/posts/122120393967535169
+- meta_univers/facebook — Hockey sur glace : Kölner Haie s'incline 1:3 face au EHC Red Bull München - 懂球帝 — https://www.facebook.com/122098313661535169/posts/122123426865535169
 - meta_univers/facebook — Israël annonce avoir tué le chef militaire du Hamas à Gaza — https://www.facebook.com/122098313661535169/posts/122117336355535169
 - meta_univers/facebook — Italie et ONU : un projet pilote de formation pour réfugiés en Éthiopie — https://www.facebook.com/122098313661535169/posts/122121916917535169
 - meta_univers/facebook — Juventus : Spalletti refuse de s'enflammer après la victoire contre la Roma — https://www.facebook.com/122098313661535169/posts/122120824287535169
@@ -587,6 +586,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — Préformation : hausse des indemnités pour les clubs amateurs, selon Foot Amateur — https://www.facebook.com/122098313661535169/posts/122119939371535169
 - meta_univers/facebook — Pérou : une coulée de boue fait au moins 25 morts, selon un nouveau bilan — https://www.facebook.com/122098313661535169/posts/122121222747535169
 - meta_univers/facebook — Quinze Français détenus en RDC : l'ambassade de France assure la protection consulaire — https://www.facebook.com/122098313661535169/posts/122115752937535169
+- meta_univers/facebook — Rennes : Regragui freine sur Ben Seghir, le mercato d'hiver en suspens — https://www.facebook.com/122098313661535169/posts/122123456925535169
 - meta_univers/facebook — Roger Craig Smith serait aussi la voix de Batman dans le prochain Arkham — https://www.facebook.com/122098313661535169/posts/122119303005535169
 - meta_univers/facebook — Salt and Sacrilege : le troisième opus annoncé pour 2027 sur PC et consoles — https://www.facebook.com/122098313661535169/posts/122118470643535169
 - meta_univers/facebook — Serbie : Radomir Saicic désigné candidat du mouvement étudiant à la présidentielle — https://www.facebook.com/122098313661535169/posts/122115021093535169
