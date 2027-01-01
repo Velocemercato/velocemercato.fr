@@ -31,7 +31,16 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: vm-studio-2026/requirements.txt
+      - name: Vérifier le créneau de 19 h à Paris
+        id: slot
+        run: |
+          if [ "$(TZ=Europe/Paris date +%H)" = "19" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Installer FFmpeg puis Piper
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 15
         run: |
           set -euo pipefail
@@ -42,18 +51,23 @@ jobs:
           blender --version | head -n 1
           python -m pip install --disable-pip-version-check --no-cache-dir -r vm-studio-2026/requirements.txt
       - name: Restaurer les voix françaises en cache
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         uses: actions/cache@v4
         with:
           path: voices
           key: vm-piper-fr-v1-${{ runner.os }}
       - name: Construire le briefing à partir des articles du site
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         run: python vm-studio-2026/build_daily_briefing.py --limit 12 --max-age-hours 36
       - name: Créer le conducteur prudent
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         run: python vm-studio-2026/build_show_draft.py --max-items 8
       - name: Générer les voix françaises
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 20
         run: python vm-studio-2026/synthesize_show_draft.py
       - name: Construire les sept plans 3D avec Blender
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 35
         env:
           VM_RENDER_FRAMES: '96'
@@ -68,11 +82,13 @@ jobs:
             ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height -of csv=p=0 "vm-studio-2026/renders/$shot.mp4"
           done
       - name: Monter le journal avec les plans 3D, voix et sous-titres
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 35
         env:
           VM_REQUIRE_BLENDER_3D: '1'
         run: python vm-studio-2026/render_show_draft.py
       - name: Contrôler le fichier vidéo final
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         run: |
           set -euo pipefail
           video=$(find output -maxdepth 1 -type f -name 'VM-Journal-Brouillon-*.mp4' -print -quit)
@@ -80,6 +96,7 @@ jobs:
           ffprobe -v error -show_entries format=duration,size -of json "$video" | tee output/controle-video.json
           test "$(stat -c%s "$video")" -gt 100000
       - name: Publier le MP4 comme artefact téléchargeable
+        if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: VM-JT-anime-a-controler
