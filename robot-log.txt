@@ -1,7 +1,7 @@
-Passage du 2027-01-01 12:20 UTC (workflow_dispatch)
-Nettoyage : 0 breves vides retirees, 26 gardees.
+Passage du 2027-01-01 12:40 UTC (workflow_dispatch)
+Nettoyage : 0 breves vides retirees, 28 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
-Départ : 26 articles conservés et 20 flashs existants.
+Départ : 28 articles conservés et 22 flashs existants.
 RSS Foot National / LIGUE_1 : 13 actualités récentes.
 RSS Foot National / NATIONAL : 6 actualités récentes.
 RSS Foot National / LIGUE_2 : 10 actualités récentes.
@@ -11,13 +11,13 @@ RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 25 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 5 actualités récentes.
 RSS Foot Mercato / INTERNATIONAL : 45 actualités récentes.
-RSS Foot01 / FRANCE : 44 actualités récentes.
 RSS BBC Sport / FEMININ : 0 actualités récentes.
+RSS Foot01 / FRANCE : 44 actualités récentes.
+RSS Foot Amateur / NATIONAL : 1 actualités récentes.
 RSS RMC Sport / BLEUS : 1 actualités récentes.
 RSS franceinfo / FRANCE : 1 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
-RSS Foot Amateur / NATIONAL : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 1 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
@@ -26,14 +26,12 @@ RSS Foot National / NATIONAL : 3 actualités récentes.
 195 titres collectés, 23 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Brève prête : Foot Mercato - Manchester United serait sur les rangs pour Ruben van Bommel, selon Foot Mercato
-Brève ignorée (Foot National) : ValueError - Résumé IA incomplet ou trop long : non publié
-Brève prête : Foot01 - Yaremchuk pourrait quitter l'Olympiakos : trois clubs belges seraient sur le coup
-Bilan : brèves_rédigées=2, rejet_lecture_ou_ia=1
-Publié : 2 brèves (total 28). Flash : 22.
+Brève prête : RMC Sport - Maignan et Rabiot évoquent leurs bagarres et leurs coups de colère passés
+Bilan : brèves_rédigées=1, non_pertinent=1, source_inaccessible_ou_trop_courte=14, sujet_deja_traite=7
+Publié : 1 brèves (total 29). Flash : 23.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités sourcées visibles en HTML, mises à jour.
-Pages : 28 brèves avec leur propre page, sitemap à jour.
+Pages : 29 brèves avec leur propre page, sitemap à jour.
 Agenda : 66 matchs enregistrés.
 Ligue 1 : 15 vidéos lues, 1 vidéos de buts gardées.
 Ligue 2 : 0 vidéos lues, 0 vidéos de buts gardées.
@@ -44,22 +42,22 @@ LaLiga : 15 vidéos lues, 3 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 5 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 3 vidéos de buts gardées.
 Vidéos publiées : 1.
-Fil express : actus 200, foot 75, gaming 32
+Fil express : foot 82, actus 200, gaming 32
 macommune.info  : 25 titres
-L'Est Républicain haute-saone : 20 titres
 L'Est Républicain territoire-de-belfort : 12 titres
-L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+L'Est Républicain haute-saone : 20 titres
 L'Est Républicain www.estrepublicain.fr : 2 titres
-VM Belfort : 18 titres
-Auvergne-Rhône-Alpes : 84 titres
+L'Est Républicain edition-belfort-hericourt-montbeliard : 20 titres
+VM Belfort : 19 titres
+Auvergne-Rhône-Alpes : 85 titres
 Bourgogne-Franche-Comté : 89 titres
 Bretagne : 79 titres
-Centre-Val de Loire : 6 titres
+Centre-Val de Loire : 5 titres
 Corse : 4 titres
-::warning::Grand Est : flux muet (HTTPError)
+Grand Est : 86 titres
 Hauts-de-France : 81 titres
 Île-de-France : 79 titres
-Normandie : 12 titres
+Normandie : 11 titres
 Nouvelle-Aquitaine : 73 titres
 Occitanie : 91 titres
 Pays de la Loire : 89 titres
@@ -69,4 +67,4 @@ Outre-mer : 78 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)
 Foot National : 18 titres
 Foot National : 15 titres
-Foot amateur : CVL 2, FR 1, NOR 1, PAC 2 — 6 titres
+Foot amateur : CVL 2, FR 1, GES 1, NOR 1, PAC 1 — 6 titres
