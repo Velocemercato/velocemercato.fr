@@ -65,6 +65,8 @@ jobs:
           done
       - name: Monter le journal avec les plans 3D, voix et sous-titres
         timeout-minutes: 35
+        env:
+          VM_REQUIRE_BLENDER_3D: '1'
         run: python vm-studio-2026/render_show_draft.py
       - name: Contrôler le fichier vidéo final
         run: |
