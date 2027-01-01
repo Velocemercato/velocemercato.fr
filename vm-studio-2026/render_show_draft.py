@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Render a review-only animated VM news draft from the local Piper audio clips.
+"""Render a review-only animated VM news draft from local Piper audio clips.
 
-The 3D characters use looping Blender animation and illustrative mouth motion;
-there is no phoneme-level lip sync. This output is an editorial draft, not a
-verified or automatically published news broadcast.
+The five speaker looks are original geometric cartoon treatments with simple
+looping mouth motion. They are not 3D and do not use phoneme-level lip sync.
+This output is an editorial draft, not a verified or published broadcast.
 """
 import json
 import os
@@ -110,6 +110,16 @@ def main():
             "drawbox=x=274:y=286:w=22:h=22:color=0x07111f:t=fill,"
             "drawbox=x=222:y=348:w=70:h='8+10*abs(sin(t*8))':color=0x07111f:t=fill"
         )
+        # Signatures graphiques distinctes pour reconnaître le casting.
+        signatures = {
+            "vm": ",drawbox=x=180:y=266:w=120:h=9:color=0x07111f:t=fill,drawbox=x=252:y=266:w=90:h=9:color=0x07111f:t=fill",
+            "pablo": ",drawbox=x=174:y=278:w=58:h=48:color=0x07111f@0.95:t=5,drawbox=x=256:y=278:w=58:h=48:color=0x07111f@0.95:t=5,drawbox=x=232:y=296:w=24:h=6:color=0x07111f:t=fill",
+            "black": ",drawbox=x=172:y=278:w=145:h=42:color=0x07111f@0.95:t=fill,drawbox=x=184:y=289:w=120:h=8:color=0x36c6d3@0.95:t=fill",
+            "scorpion": ",drawbox=x=166:y=266:w=150:h=18:color=0x07111f@0.95:t=fill,drawbox=x=192:y=296:w=104:h=12:color=0xe5b34d@0.95:t=fill",
+            "creatrice": ",drawbox=x=166:y=248:w=22:h=100:color=0x07111f@0.95:t=fill,drawbox=x=304:y=248:w=22:h=100:color=0x07111f@0.95:t=fill,drawbox=x=154:y=340:w=12:h=12:color=0x55d5c4:t=fill,drawbox=x=326:y=340:w=12:h=12:color=0x55d5c4:t=fill",
+            "wide": "",
+        }
+        vf += signatures.get(shot, "")
         run([
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
             "-f", "lavfi", "-i", f"color=c=0x{base}:s=1280x720:r=24:d=8",
