@@ -1,0 +1,144 @@
+{
+  "id": "vm-pilote-01",
+  "title": "La réunion qui devait durer deux minutes",
+  "duration_target_seconds": 150,
+  "status": "SCRIPT ORIGINAL — NON ENREGISTRÉ — NON ANIMÉ",
+  "fiction": true,
+  "characters": [
+    "VM Pronos",
+    "Pablo",
+    "Black",
+    "Scorpion",
+    "La créatrice"
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 12,
+      "shot": "vm_closeup",
+      "action": "Compte à rebours rouge ; travelling rapide vers VM ; Pablo intervient hors champ.",
+      "lines": [
+        {
+          "speaker": "VM Pronos",
+          "text": "Ce soir, une annonce, une seule. Deux minutes de direct. On respire, on reste simples."
+        },
+        {
+          "speaker": "Pablo",
+          "text": "J'ai préparé un PowerPoint."
+        }
+      ]
+    },
+    {
+      "start": 12,
+      "end": 38,
+      "shot": "group_wide",
+      "action": "Plan de groupe ; zoom sec sur Scorpion après sa réaction.",
+      "lines": [
+        {
+          "speaker": "La créatrice",
+          "text": "Pablo, on t'a demandé une phrase."
+        },
+        {
+          "speaker": "Pablo",
+          "text": "Exactement. Une phrase d'introduction, une phrase de contexte, une phrase de transition…"
+        },
+        {
+          "speaker": "Black",
+          "text": "Ça fait déjà trois phrases."
+        },
+        {
+          "speaker": "Scorpion",
+          "text": "TROIS ?! On a perdu le contrôle de la rédaction !"
+        }
+      ]
+    },
+    {
+      "start": 38,
+      "end": 65,
+      "shot": "alternating_closeups",
+      "action": "Champs-contrechamps ; Pablo consulte ses feuilles.",
+      "lines": [
+        {
+          "speaker": "VM Pronos",
+          "text": "Le sujet est simple : on annonce uniquement ce qui est confirmé."
+        },
+        {
+          "speaker": "Pablo",
+          "text": "Bien sûr. J'ai juste ajouté une hypothèse, deux scénarios et un tableau des probabilités."
+        },
+        {
+          "speaker": "Black",
+          "text": "Donc tu n'as pas une annonce. Tu as un tableur qui cherche une annonce."
+        }
+      ]
+    },
+    {
+      "start": 65,
+      "end": 94,
+      "shot": "pablo_push_in",
+      "action": "Lumière rouge du direct ; zoom progressif ; recul caméra sur la dernière phrase.",
+      "lines": [
+        {
+          "speaker": "Scorpion",
+          "text": "On lance ! Trois, deux, un !"
+        },
+        {
+          "speaker": "Pablo",
+          "text": "Mesdames et messieurs, avant toute chose, permettez-moi de revenir au début de la saison…"
+        },
+        {
+          "speaker": "VM Pronos",
+          "text": "Pablo, la phrase !"
+        },
+        {
+          "speaker": "Pablo",
+          "text": "J'y arrive. Il faut d'abord comprendre le contexte historique…"
+        }
+      ]
+    },
+    {
+      "start": 94,
+      "end": 122,
+      "shot": "creator_then_black",
+      "action": "La Créatrice lève la main ; Black reste immobile et répond sans hausser le ton.",
+      "lines": [
+        {
+          "speaker": "La créatrice",
+          "text": "On va faire simple. Black, donne le fait vérifié. Scorpion, une réaction. VM, la conclusion. Pablo…"
+        },
+        {
+          "speaker": "Pablo",
+          "text": "Oui ?"
+        },
+        {
+          "speaker": "La créatrice",
+          "text": "Tu tiens le clap."
+        },
+        {
+          "speaker": "Black",
+          "text": "C'est le premier rôle qu'il peut tenir sans ajouter de paragraphe."
+        }
+      ]
+    },
+    {
+      "start": 122,
+      "end": 150,
+      "shot": "group_freeze",
+      "action": "Pablo claque le clap ; son micro se coupe, il continue à parler sans son ; freeze final et logo VM.",
+      "lines": [
+        {
+          "speaker": "Scorpion",
+          "text": "ON A RÉUSSI !"
+        },
+        {
+          "speaker": "VM Pronos",
+          "text": "Une annonce, deux minutes. À demain !"
+        },
+        {
+          "speaker": "La créatrice",
+          "text": "Si Pablo a fini."
+        }
+      ]
+    }
+  ]
+}
