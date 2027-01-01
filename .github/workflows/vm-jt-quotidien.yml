@@ -73,9 +73,9 @@ jobs:
         run: python vm-studio-2026/synthesize_pilot.py
       - name: Construire les sept plans 3D avec Blender
         if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
-        timeout-minutes: 35
+        timeout-minutes: 60
         env:
-          VM_RENDER_FRAMES: '96'
+          VM_RENDER_FRAMES: '24'
           VM_RENDER_WIDTH: '1280'
           VM_RENDER_HEIGHT: '720'
           VM_SKIP_PROJECT_SAVE: '1'
