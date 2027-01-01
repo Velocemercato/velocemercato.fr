@@ -57,7 +57,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Brand,DejaVu Sans,28,&H00FFFFFF,&H000000FF,&H00101520,&HAA000000,-1,0,0,0,100,100,1,0,1,2,1,8,35,35,20,1
-Style: Headline,DejaVu Sans,38,&H00FFFFFF,&H000000FF,&H00101520,&HAA000000,-1,0,0,0,100,100,0,0,1,2,1,8,45,45,90,1
+Style: Headline,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00101520,&HAA000000,-1,0,0,0,100,100,0,0,1,2,1,8,45,45,132,1
 Style: Speaker,DejaVu Sans,25,&H00D7C18A,&H000000FF,&H00101520,&HAA000000,-1,0,0,0,100,100,1,0,1,2,1,7,60,45,155,1
 Style: Caption,DejaVu Sans,25,&H00FFFFFF,&H000000FF,&H00101520,&HCC000000,0,0,0,0,100,100,0,0,1,2,1,2,70,70,78,1
 Style: Source,DejaVu Sans,16,&H00E6D7B5,&H000000FF,&H00101520,&HAA000000,0,0,0,0,100,100,0,0,1,1,0,2,45,45,18,1
