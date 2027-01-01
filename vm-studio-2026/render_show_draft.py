@@ -80,9 +80,15 @@ def main():
     if missing:
         raise SystemExit("Clips audio manquants : " + ", ".join(missing[:5]))
 
-    # Décors animés générés par FFmpeg : évite le rendu Blender long et fragile
-    # sur les runners GitHub Actions. Les personnages restent identifiés par couleur.
+    # Le workflow officiel doit fournir les sept plans réellement rendus par Blender.
+    # En mode strict, refuser tout remplacement par un décor 2D de secours.
     RENDERS.mkdir(parents=True, exist_ok=True)
+    if os.getenv("VM_REQUIRE_BLENDER_3D") == "1":
+        required = sorted(set(SHOTS.get(c["speaker"], "wide") for c in clips) | {"wide"})
+        missing_3d = [shot for shot in required if not (RENDERS / f"{shot}.mp4").is_file() or (RENDERS / f"{shot}.mp4").stat().st_size < 10000]
+        if missing_3d:
+            raise SystemExit("Plans Blender 3D absents ou incomplets : " + ", ".join(missing_3d))
+        print("MODE STRICT : plans Blender 3D vérifiés pour " + ", ".join(required), flush=True)
     palettes = {
         "vm": ("07162e", "d8ad55", "174b82"),
         "pablo": ("182033", "f0c66b", "7b3d58"),
