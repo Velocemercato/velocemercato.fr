@@ -12,10 +12,14 @@ scene.render.fps=12;scene.frame_start=1;scene.frame_end=720
 scene.render.threads_mode='FIXED';scene.render.threads=8
 scene.world.color=(.012,.022,.055)
 sh=scene.display.shading
-sh.light='STUDIO';sh.studiolight_rotate_z=.4;sh.studiolight_background_alpha=0
-sh.color_type='MATERIAL';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH'
-sh.curvature_ridge_factor=1.85;sh.curvature_valley_factor=1.45
-sh.show_specular_highlight=True;sh.show_object_outline=True
+# Direction artistique configurable : FLAT donne des aplats plus proches du cel-shading.
+toon_mode=os.getenv('VM_TOON_MODE','FLAT').upper()
+sh.light='FLAT' if toon_mode=='FLAT' else 'STUDIO'
+sh.studiolight_rotate_z=.4;sh.studiolight_background_alpha=0
+sh.color_type='MATERIAL';sh.show_shadows=(toon_mode!='FLAT');sh.show_cavity=True;sh.cavity_type='BOTH'
+sh.curvature_ridge_factor=2.2 if toon_mode=='FLAT' else 1.85
+sh.curvature_valley_factor=1.8 if toon_mode=='FLAT' else 1.45
+sh.show_specular_highlight=(toon_mode!='FLAT');sh.show_object_outline=True
 try: sh.object_outline_color=(.006,.009,.02)
 except (AttributeError, TypeError): pass
 sh.background_type='WORLD'
