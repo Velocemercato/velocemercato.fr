@@ -94,7 +94,7 @@ jobs:
           VM_RENDER_FRAMES: '48'
           VM_RENDER_WIDTH: '640'
           VM_RENDER_HEIGHT: '360'
-          VM_RENDER_AA: '4'
+          VM_RENDER_AA: '5'
           VM_SKIP_PROJECT_SAVE: '1'
         run: |
           set -euo pipefail
