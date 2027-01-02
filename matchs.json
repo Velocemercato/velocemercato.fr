@@ -72,18 +72,6 @@
   ]
  },
  {
-  "id": 560729,
-  "date": "2027-01-02T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Nottingham",
-  "exterieur": "Fulham",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 560725,
   "date": "2027-01-02T15:00:00Z",
   "competition": "Premier League",
@@ -113,6 +101,18 @@
   "competition": "Premier League",
   "domicile": "Brentford",
   "exterieur": "Crystal Palace",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560729,
+  "date": "2027-01-02T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Nottingham",
+  "exterieur": "Fulham",
   "statut": "TIMED",
   "score": [
    null,
@@ -348,11 +348,11 @@
   ]
  },
  {
-  "id": 559593,
+  "id": 559591,
   "date": "2027-01-03T16:15:00Z",
   "competition": "Ligue 1",
-  "domicile": "Lille",
-  "exterieur": "Strasbourg",
+  "domicile": "Paris FC",
+  "exterieur": "Le Havre",
   "statut": "TIMED",
   "score": [
    null,
@@ -360,11 +360,11 @@
   ]
  },
  {
-  "id": 559591,
+  "id": 559593,
   "date": "2027-01-03T16:15:00Z",
   "competition": "Ligue 1",
-  "domicile": "Paris FC",
-  "exterieur": "Le Havre",
+  "domicile": "Lille",
+  "exterieur": "Strasbourg",
   "statut": "TIMED",
   "score": [
    null,
