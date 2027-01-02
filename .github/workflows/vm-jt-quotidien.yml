@@ -75,9 +75,9 @@ jobs:
         if: github.event_name != 'schedule' || steps.slot.outputs.run == 'true'
         timeout-minutes: 60
         env:
-          VM_RENDER_FRAMES: '24'
-          VM_RENDER_WIDTH: '1280'
-          VM_RENDER_HEIGHT: '720'
+          VM_RENDER_FRAMES: '48'
+          VM_RENDER_WIDTH: '640'
+          VM_RENDER_HEIGHT: '360'
           VM_SKIP_PROJECT_SAVE: '1'
         run: |
           set -euo pipefail
