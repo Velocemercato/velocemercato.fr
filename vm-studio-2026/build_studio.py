@@ -204,7 +204,7 @@ for rot in [(0,0,0),(math.pi/2,0,0),(0,math.pi/2,0)]:tor('globe meridian',(0,0,0
 robotmouth=uv('animated robot mouth',(0,-.481,-.205),(.13,.015,.035),gold,head)
 cam_data=bpy.data.cameras.new('VM editorial camera');cam=bpy.data.objects.new('VM editorial camera',cam_data);scene.collection.objects.link(cam);scene.camera=cam
 cam.data.type='ORTHO';cam.data.lens=50
-scene.render.resolution_x=1280;scene.render.resolution_y=720;scene.render.resolution_percentage=100
+scene.render.resolution_x=int(os.getenv('VM_RENDER_WIDTH','1280'));scene.render.resolution_y=int(os.getenv('VM_RENDER_HEIGHT','720'));scene.render.resolution_percentage=100
 scene.render.fps=12;scene.frame_start=1;scene.frame_end=int(os.getenv('VM_RENDER_FRAMES','48'))
 scene.display.shading.studiolight_rotate_z=.25
 scene.display.shading.show_cavity=True
