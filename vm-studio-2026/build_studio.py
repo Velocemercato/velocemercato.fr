@@ -12,12 +12,20 @@ scene.render.fps=12;scene.frame_start=1;scene.frame_end=720
 scene.render.threads_mode='FIXED';scene.render.threads=8
 scene.world.color=(.012,.022,.055)
 sh=scene.display.shading
-sh.light='STUDIO';sh.studiolight_rotate_z=.4;sh.studiolight_background_alpha=0
-sh.color_type='MATERIAL';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH'
-sh.curvature_ridge_factor=1.4;sh.curvature_valley_factor=1.1
-sh.show_specular_highlight=True;sh.show_object_outline=False
+# Direction artistique configurable : FLAT donne des aplats plus proches du cel-shading.
+toon_mode=os.getenv('VM_TOON_MODE','FLAT').upper()
+sh.light='FLAT' if toon_mode=='FLAT' else 'STUDIO'
+sh.studiolight_rotate_z=.4;sh.studiolight_background_alpha=0
+sh.color_type='MATERIAL';sh.show_shadows=(toon_mode!='FLAT');sh.show_cavity=True;sh.cavity_type='BOTH'
+sh.curvature_ridge_factor=2.2 if toon_mode=='FLAT' else 1.85
+sh.curvature_valley_factor=1.8 if toon_mode=='FLAT' else 1.45
+sh.show_specular_highlight=(toon_mode!='FLAT');sh.show_object_outline=True
+try: sh.object_outline_color=(.006,.009,.02)
+except (AttributeError, TypeError): pass
 sh.background_type='WORLD'
-scene.display.render_aa=os.getenv('VM_RENDER_AA','8')
+aa_requested=os.getenv('VM_RENDER_AA','8')
+aa_allowed={'OFF','FXAA','5','8','11','16','32'}
+scene.display.render_aa=aa_requested if aa_requested in aa_allowed else '5'
 scene.view_settings.view_transform='Standard'
 def mat(name,c,metal=0):
  m=bpy.data.materials.new(name);m.diffuse_color=(*c,1);m.metallic=metal;m.roughness=.25;return m
@@ -156,9 +164,10 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
   uv(name+' lapel',(.17*side,-.235,1.5),(.09,.05,.23),navy,p)
   rod(name+' sleeve',(.38*side,0,1.49),(.50*side,-.19,1.17),.105,jacket,p)
   uv(name+' hand',(.5*side,-.31,1.17),(.12,.16,.09),skin,p)
- uv(name+' face',(0,0,0),(.38,.29,.43),skin,h)
- uv(name+' neck',(0,0,-.36),(.14,.13,.2),skin,h)
- uv(name+' hair',(0,.015,.245),(.4,.3,.28),hair,h)
+ # Proportions cartoon : tête agrandie, silhouette plus lisible à l'écran.
+ uv(name+' face',(0,0,0),(.43,.31,.49),skin,h)
+ uv(name+' neck',(0,0,-.39),(.15,.14,.21),skin,h)
+ uv(name+' hair',(0,.015,.285),(.45,.33,.31),hair,h)
  if curls:
   for j in range(17):
    a=2*math.pi*j/17;uv(name+' curl',(.35*math.cos(a),-.02,.24+.25*math.sin(a)),(.14,.14,.14),hair,h)
@@ -167,9 +176,11 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
   uv(name+' quiff',(-.08,-.05,.37),(.31,.24,.15),hair,h)
  for side in [-1,1]:
   uv(name+' ear',(.38*side,0,-.015),(.075,.095,.12),skin,h)
-  uv(name+' eye white',(.145*side,-.265,.055),(.09,.035,.10),white,h)
-  uv(name+' pupil',(.145*side,-.298,.055),(.043,.014,.065),dark,h)
-  brow=uv(name+' eyebrow',(.145*side,-.267,.18),(.1,.025,.023),hair,h)
+  # Yeux manga plus grands : blanc visible, iris coloré et pupille contrastée.
+  uv(name+' sclera',(.155*side,-.294,.075),(.105,.026,.125),white,h)
+  uv(name+' iris',(.155*side,-.321,.071),(.060,.018,.080),blue,h)
+  uv(name+' pupil',(.155*side,-.338,.071),(.030,.012,.052),dark,h)
+  uv(name+' eye glint',(.138*side,-.351,.105),(.018,.009,.023),white,h)
   if glasses:
    tor(name+' glasses',(.145*side,-.31,.055),.112,.018,gold,(math.pi/2,0,0),h)
  if glasses:rod(name+' spectacle bridge',(-.035,-.325,.055),(.035,-.325,.055),.014,gold,h)
@@ -177,12 +188,19 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
  if beard:
   uv(name+' beard',(0,-.04,-.255),(.285,.255,.16),hair,h)
   uv(name+' chin skin',(0,-.23,-.19),(.195,.06,.10),skin,h)
- mouth=uv(name+' animated mouth',(0,-.286,-.19),(.095,.012,.022),dark,h)
+ mouth=uv(name+' animated mouth',(0,-.304,-.225),(.125,.018,.032),dark,h)
  curve(name+' microphone',[(.37,-.08,-.1),(.37,-.33,-.18),(.19,-.34,-.22)],.012,gold,h)
  uv(name+' microphone tip',(.17,-.34,-.22),(.035,.025,.025),dark,h)
  cube(name+' tablet',(0,-.42,1.48),(.48,.31,.025),navy,p,bevel=.025)
  text3(name+' nameplate',name.upper(),(x,-1.50,1.20),.105,white)
- crew.append((p,h,mouth));return p
+ eyes=[];brows=[];gestures=[]
+ for side in [-1,1]:
+  eye=uv(name+' blink eye',(.145*side,-.265,.055),(.09,.035,.10),white,h);eyes.append(eye)
+  brow=uv(name+' expressive brow',(.145*side,-.267,.18),(.1,.025,.023),hair,h);brows.append(brow)
+  shoulder=empty(name+' gesture shoulder',(.38*side,0,1.48),p);gestures.append(shoulder)
+  rod(name+' articulated sleeve',(0,0,0),(.15*side,-.12,-.31),.105,jacket,shoulder)
+  uv(name+' gesture hand',(.15*side,-.12,-.31),(.12,.12,.1),skin,shoulder)
+ crew.append((p,h,mouth,eyes,brows,gestures));return p
 human('Pablo',-1.35,peach,cream,True,True)
 human('Black',.30,bronze,navy,False,True)
 human('Scorpion',1.95,peach,gold,False,False)
@@ -195,7 +213,7 @@ for rot in [(0,0,0),(math.pi/2,0,0),(0,math.pi/2,0)]:tor('globe meridian',(0,0,0
 robotmouth=uv('animated robot mouth',(0,-.481,-.205),(.13,.015,.035),gold,head)
 cam_data=bpy.data.cameras.new('VM editorial camera');cam=bpy.data.objects.new('VM editorial camera',cam_data);scene.collection.objects.link(cam);scene.camera=cam
 cam.data.type='ORTHO';cam.data.lens=50
-scene.render.resolution_x=1280;scene.render.resolution_y=720;scene.render.resolution_percentage=100
+scene.render.resolution_x=int(os.getenv('VM_RENDER_WIDTH','1280'));scene.render.resolution_y=int(os.getenv('VM_RENDER_HEIGHT','720'));scene.render.resolution_percentage=100
 scene.render.fps=12;scene.frame_start=1;scene.frame_end=int(os.getenv('VM_RENDER_FRAMES','48'))
 scene.display.shading.studiolight_rotate_z=.25
 scene.display.shading.show_cavity=True
@@ -214,22 +232,29 @@ def update(sc):
   arms[i].rotation_euler.x=-.45+.12*math.sin(t*3+i)
   arms[i].rotation_euler.y=side*.26
   forearms[i].rotation_euler.x=-.72+.14*math.sin(t*2+i)
- for i,(p,h,m) in enumerate(crew):
-  h.rotation_euler=(.025*math.sin(t*3+i),.025*math.sin(t*2+i),.018*math.sin(t*2.7+i))
-  m.scale.z=.016+.038*abs(math.sin(t*(10+i)))
+ for i,(p,h,m,eye_set,brow_set,gesture_set) in enumerate(crew):
+  h.rotation_euler=(.075*math.sin(t*3+i),.045*math.sin(t*2+i),.055*math.sin(t*2.7+i))
+  m.scale.z=.014+.052*abs(math.sin(t*(10+i)))
+  blink=0.018 if (t*1.7+i*.73)%3.8<.10 else .10
+  for eye in eye_set: eye.scale.z=blink
+  for j,brow in enumerate(brow_set):
+   brow.location.z=.18+.035*math.sin(t*3.4+i+j)
+  for j,gesture in enumerate(gesture_set):
+   gesture.rotation_euler.x=-.20+.48*abs(math.sin(t*2.1+i+j*.8))
+   gesture.rotation_euler.y=(-1 if j==0 else 1)*(.12+.12*math.sin(t*2.8+i))
  orb.rotation_euler=(t*.3,t*.1,t*.25)
  if SHOT=='wide':
-  cam.location=(2.1+.18*math.sin(t*.7),-13,5.4);aim(cam,(0,.65,2.24));cam.data.ortho_scale=11.9
+  cam.location=(2.1+.30*math.sin(t*.7),-13,5.4);aim(cam,(0,.65,2.24));cam.data.ortho_scale=11.9*(1+.018*math.sin(t*1.3))
  elif SHOT=='portrait':
-  cam.location=(-2.65+.06*math.sin(t),-12,4.6);aim(cam,(-2.45,.3,2.03));cam.data.ortho_scale=6.7
+  cam.location=(-2.65+.12*math.sin(t),-12,4.6);aim(cam,(-2.45,.3,2.03));cam.data.ortho_scale=6.7*(1+.025*math.sin(t*1.5))
  else:
-  x=positions[SHOT];cam.location=(x+.45+.08*math.sin(t),-11,4.1);aim(cam,(x,.15,2.00));cam.data.ortho_scale=5.9
+  x=positions[SHOT];cam.location=(x+.45+.16*math.sin(t*1.1),-11,4.1);aim(cam,(x,.15,2.00));cam.data.ortho_scale=5.9*(1+.022*math.sin(t*1.4))
 bpy.app.handlers.frame_change_pre.clear();bpy.app.handlers.frame_change_pre.append(update)
 def save_project():
  global SHOT
  scene.frame_start=1;scene.frame_end=48;SHOT='wide'
  animated=[root,head,robotmouth,orb,cam]+eyes+arms+forearms
- for p,h,m in crew:animated.extend([p,h,m])
+ for p,h,m,eye_set,brow_set,gesture_set in crew:animated.extend([p,h,m,*eye_set,*brow_set,*gesture_set])
  for frame in range(1,49):
   scene.frame_set(frame);update(scene)
   for obj in animated:
