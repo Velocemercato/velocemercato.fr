@@ -29,7 +29,7 @@
   "competition": "Premier League",
   "domicile": "Brighton Hove",
   "exterieur": "Man United",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    4,
    2
@@ -44,6 +44,18 @@
   "statut": "IN_PLAY",
   "score": [
    1,
+   2
+  ]
+ },
+ {
+  "id": 558478,
+  "date": "2027-01-02T14:00:00Z",
+  "competition": "Serie A",
+  "domicile": "Fiorentina",
+  "exterieur": "Lazio",
+  "statut": "IN_PLAY",
+  "score": [
+   2,
    1
   ]
  },
@@ -56,19 +68,7 @@
   "statut": "IN_PLAY",
   "score": [
    1,
-   0
-  ]
- },
- {
-  "id": 558478,
-  "date": "2027-01-02T14:00:00Z",
-  "competition": "Serie A",
-  "domicile": "Fiorentina",
-  "exterieur": "Lazio",
-  "statut": "IN_PLAY",
-  "score": [
-   2,
-   0
+   1
   ]
  },
  {
@@ -77,30 +77,6 @@
   "competition": "Premier League",
   "domicile": "Sunderland",
   "exterieur": "Hull City",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 560727,
-  "date": "2027-01-02T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Coventry City",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 560723,
-  "date": "2027-01-02T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Brentford",
-  "exterieur": "Crystal Palace",
   "statut": "TIMED",
   "score": [
    null,
@@ -125,6 +101,30 @@
   "competition": "Premier League",
   "domicile": "Arsenal",
   "exterieur": "Ipswich Town",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560727,
+  "date": "2027-01-02T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Liverpool",
+  "exterieur": "Coventry City",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560723,
+  "date": "2027-01-02T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Brentford",
+  "exterieur": "Crystal Palace",
   "statut": "TIMED",
   "score": [
    null,
@@ -204,6 +204,18 @@
   ]
  },
  {
+  "id": 559590,
+  "date": "2027-01-02T20:00:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Monaco",
+  "exterieur": "Nice",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
   "id": 559592,
   "date": "2027-01-02T20:00:00Z",
   "competition": "Ligue 1",
@@ -228,11 +240,11 @@
   ]
  },
  {
-  "id": 559590,
+  "id": 559589,
   "date": "2027-01-02T20:00:00Z",
   "competition": "Ligue 1",
-  "domicile": "Monaco",
-  "exterieur": "Nice",
+  "domicile": "Toulouse",
+  "exterieur": "Angers SCO",
   "statut": "TIMED",
   "score": [
    null,
@@ -245,18 +257,6 @@
   "competition": "Liga",
   "domicile": "Espanyol",
   "exterieur": "Barça",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 559589,
-  "date": "2027-01-02T20:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Toulouse",
-  "exterieur": "Angers SCO",
   "statut": "TIMED",
   "score": [
    null,
