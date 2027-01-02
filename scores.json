@@ -542,8 +542,8 @@
    "ext": "Celtics",
    "statut": "IN_PLAY",
    "score": [
-    79,
-    85
+    81,
+    88
    ]
   },
   {
@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 558478,
-   "date": "2027-01-02T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Fiorentina",
-   "ext": "Lazio",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 558474,
    "date": "2027-01-02T14:00:00Z",
    "comp": "Serie A",
@@ -612,12 +599,12 @@
    ]
   },
   {
-   "id": 560727,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
+   "id": 558478,
+   "date": "2027-01-02T14:00:00Z",
+   "comp": "Serie A",
    "sport": "foot",
-   "dom": "Liverpool",
-   "ext": "Coventry City",
+   "dom": "Fiorentina",
+   "ext": "Lazio",
    "statut": "TIMED",
    "score": [
     null,
@@ -651,12 +638,12 @@
    ]
   },
   {
-   "id": 560726,
+   "id": 560727,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Hull City",
+   "dom": "Liverpool",
+   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -670,6 +657,19 @@
    "sport": "foot",
    "dom": "Nottingham",
    "ext": "Fulham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560726,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Hull City",
    "statut": "TIMED",
    "score": [
     null,
@@ -833,12 +833,12 @@
    ]
   },
   {
-   "id": 559590,
+   "id": 559588,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Nice",
+   "dom": "Troyes",
+   "ext": "Stade Rennais",
    "statut": "TIMED",
    "score": [
     null,
@@ -846,12 +846,12 @@
    ]
   },
   {
-   "id": 559588,
+   "id": 559590,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Troyes",
-   "ext": "Stade Rennais",
+   "dom": "Monaco",
+   "ext": "Nice",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T04:12:43Z",
- "verifie": "2027-01-02T04:12:43Z"
+ "maj": "2027-01-02T04:16:40Z",
+ "verifie": "2027-01-02T04:16:40Z"
 }
