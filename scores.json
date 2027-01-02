@@ -540,10 +540,10 @@
    "sport": "basket",
    "dom": "Jazz",
    "ext": "Celtics",
-   "statut": "PAUSED",
+   "statut": "IN_PLAY",
    "score": [
-    64,
-    74
+    69,
+    76
    ]
   },
   {
@@ -586,6 +586,19 @@
    ]
   },
   {
+   "id": 558478,
+   "date": "2027-01-02T14:00:00Z",
+   "comp": "Serie A",
+   "sport": "foot",
+   "dom": "Fiorentina",
+   "ext": "Lazio",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 558474,
    "date": "2027-01-02T14:00:00Z",
    "comp": "Serie A",
@@ -599,12 +612,12 @@
    ]
   },
   {
-   "id": 558478,
-   "date": "2027-01-02T14:00:00Z",
-   "comp": "Serie A",
+   "id": 560725,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
    "sport": "foot",
-   "dom": "Fiorentina",
-   "ext": "Lazio",
+   "dom": "Arsenal",
+   "ext": "Ipswich Town",
    "statut": "TIMED",
    "score": [
     null,
@@ -638,12 +651,12 @@
    ]
   },
   {
-   "id": 560725,
+   "id": 560726,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Arsenal",
-   "ext": "Ipswich Town",
+   "dom": "Sunderland",
+   "ext": "Hull City",
    "statut": "TIMED",
    "score": [
     null,
@@ -657,19 +670,6 @@
    "sport": "foot",
    "dom": "Nottingham",
    "ext": "Fulham",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560726,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Hull City",
    "statut": "TIMED",
    "score": [
     null,
@@ -807,12 +807,12 @@
    ]
   },
   {
-   "id": 559592,
+   "id": 559589,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Lorient",
-   "ext": "Auxerre",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
    "statut": "TIMED",
    "score": [
     null,
@@ -820,12 +820,12 @@
    ]
   },
   {
-   "id": 559589,
+   "id": 559592,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
+   "dom": "Lorient",
+   "ext": "Auxerre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T03:56:50Z",
- "verifie": "2027-01-02T03:56:50Z"
+ "maj": "2027-01-02T04:00:47Z",
+ "verifie": "2027-01-02T04:00:47Z"
 }
