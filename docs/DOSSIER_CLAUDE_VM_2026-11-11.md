@@ -1,6 +1,6 @@
 # Dossier Claude — Véloce Mercato, site et réseaux
 
-État établi le 2027-01-01T23:45+01:00.
+État établi le 2027-01-02T12:46+01:00.
 
 Ce dossier remplace les anciennes consignes de restauration intégrale et les anciennes cadences. Il décrit le travail autorisé par Romain dans cette conversation. Les accès et conversations de ChatGPT ne sont pas automatiquement accessibles dans Claude.
 
@@ -35,10 +35,10 @@ Sur vmunivers.fr, Romain a demandé : première case à gauche Facebook https://
 
 | Destination | Nombre relevé dans les reçus de cette reprise |
 |---|---|
-| Véloce Mercato · facebook | 157 |
-| Véloce Mercato · instagram | 99 |
+| Véloce Mercato · facebook | 158 |
+| Véloce Mercato · instagram | 100 |
 | VM Actus et Pronos · facebook | 118 |
-| VM Univers · facebook | 111 |
+| VM Univers · facebook | 113 |
 | VM Univers · instagram | 37 |
 
 Ces nombres comptent les identifiants uniques avec confirmation et URL publique. Un statut programmé, envoi ou workflow réussi ne suffit pas. Les reçus détaillés sont dans studio/editorial-status.json et dans le kit https://velocemercato.fr/studio/kit-automatique.html.
@@ -103,13 +103,13 @@ Pour Multisport, les flux français validés Sports.fr et Le Monde Sport sont ra
 
 ## Audit des pages, liens et classements
 
-- Pages HTML examinées : 4184.
-- URL interrogées : 4494.
+- Pages HTML examinées : 4214.
+- URL interrogées : 4499.
 - HTTP 404/410 confirmés : 18.
 - Cibles internes absentes du dépôt : 86.
-- Liens protégés/non vérifiables automatiquement : 1997.
+- Liens protégés/non vérifiables automatiquement : 1676.
 - Ancres à relire : 59. Certaines existent seulement après chargement JavaScript.
-- Classements à relire : 2.
+- Classements à relire : 0.
 
 Le détail exhaustif des contrôles effectués, avec fichiers et lignes, est dans docs/AUDIT_CLAUDE_2026-11-11.json et son résumé Markdown. Un refus 403/429 ne prouve pas un lien mort. Cet audit ne certifie pas tous les faits d’actualité, la disponibilité géographique des vidéos, les paiements ou les espaces authentifiés.
 
@@ -205,6 +205,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/122106465861520366/posts/122113046115520366
 - meta/facebook — Lamouchi raconte son éviction express de la Tunisie après le Mondial 2026 — https://www.facebook.com/122106465861520366/posts/122114191875520366
 - meta/facebook — Le PSG veut recruter le défenseur U17 Mohamed Sylla, qui évolue au Paris FC — https://www.facebook.com/122106465861520366/posts/122120427969520366
+- meta/facebook — LeBron James, 42 ans, signe un triple-double record, les 76ers battent Milwaukee 113-101 - 懂球帝 — https://www.facebook.com/122106465861520366/posts/122120814939520366
 - meta/facebook — Lens s'impose 5-2 à Angers et retrouve le chemin de la victoire — https://www.facebook.com/122106465861520366/posts/122114624259520366
 - meta/facebook — Les Hawks d'Atlanta s'imposent face aux Pistons de Detroit en NBA, match manqué pour Cade Cunningham - L'Équipe — https://www.facebook.com/122106465861520366/posts/122113406931520366
 - meta/facebook — Les espoirs de MotoGP de Toprak Razgatlioglu tempérés par Nicolò Bulega - Motorcycle Sports — https://www.facebook.com/122106465861520366/posts/122116209813520366
@@ -214,7 +215,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — Ligue 1 : Rennes renverse Brest 4-3 dans un derby breton spectaculaire — https://www.facebook.com/122106465861520366/posts/122116277115520366
 - meta/facebook — Ligue 2 : Saint-Étienne s'impose à Reims et reste leader — https://www.facebook.com/122106465861520366/posts/122113071543520366
 - meta/facebook — Lille-Lyon : l'OL prend les devants avant la pause grâce à Bidstrup — https://www.facebook.com/122106465861520366/posts/122113066281520366
-- meta/facebook — Liverpool : Hugo Ekitike devrait revenir en janvier, selon Foot Mercato — https://www.facebook.com/122106465861520366/posts/122113025739520366
 - meta/facebook — Losc : Ethan Mbappé de retour dans le groupe, Ancelotti lui garde sa confiance — https://www.facebook.com/122106465861520366/posts/122118439971520366
 - meta/facebook — L’Angleterre surclasse les All Blacks et met la pression sur le XV de France - Quinze Mondial — https://www.facebook.com/122106465861520366/posts/122113047603520366
 - meta/facebook — L’ancien Toulonnais Aymeric Luc pourrait faire son grand retour en Top 14 - Blog RCT — https://www.facebook.com/122106465861520366/posts/122120262567520366
@@ -228,6 +228,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/facebook — MotoGP 2027 : les nouvelles motos 850cc déjà plus rapides que le record du tour en course des 1000cc à Valence - Le Mag Sport Auto — https://www.facebook.com/122106465861520366/posts/122116359765520366
 - meta/facebook — NFL : Monangai (Bears) évite la grave blessure - PenseBet — https://www.facebook.com/122106465861520366/posts/122119939755520366
 - meta/facebook — NFL : quand Noël doit attendre le retour des joueurs - DAZN — https://www.facebook.com/122106465861520366/posts/122119271661520366
+- meta/facebook — National 1 : des matchs reprogrammés fin janvier dans les poules A et B — https://www.facebook.com/122106465861520366/posts/122120842101520366
 - meta/facebook — National 2 : Noham Bensoula offre la victoire à l'AS Vitré face à Saint-Brieuc — https://www.facebook.com/122106465861520366/posts/122117630565520366
 - meta/facebook — National 2 : le FC Bourgoin-Jallieu ne s'inquiète pas après sa première défaite de la saison — https://www.facebook.com/122106465861520366/posts/122114720145520366
 - meta/facebook — Neymar atteint les 500 buts en carrière selon son propre décompte — https://www.facebook.com/122106465861520366/posts/122114919063520366
@@ -309,6 +310,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta/instagram — Chargers : pourquoi Justin Herbert teste ses anciens appuis - DAZN — https://www.instagram.com/p/DgzkssGjLTb/
 - meta/instagram — Colombie-Maroc au Mondial de personnes de petite taille : bagarre générale après le coup de sifflet final — https://www.instagram.com/p/DgHzMEjkr7C/
 - meta/instagram — Coupe de la Confédération : Farid Chaâl sauve la vie d’un adversaire — https://www.instagram.com/p/DhJB-fbjRy4/
+- meta/instagram — Dates de lancement des motos MotoGP 2027 : Ducati, Honda, Aprilia et plus encore - Motorcycle Sports — https://www.instagram.com/p/DhsOLmpjRGa/
 - meta/instagram — De retour en pleine forme, Joe Burrow peut prétendre au trophée de MVP en NFL avec les Cincinnati Bengals - L'Équipe — https://www.instagram.com/p/Dg4uRkhDU5U/
 - meta/instagram — Del Piero veut un football plus libre et joyeux, et relance le débat sur les règles — https://www.instagram.com/p/Dhix8OfDWdr/
 - meta/instagram — Dijon lance Footix+, un abonnement mensuel sans engagement pour ses matchs à domicile — https://www.instagram.com/p/DgvSDzuGIC8/
@@ -391,6 +393,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook —  — https://www.facebook.com/1757379583055094/posts/1784276200365432
 - meta_pronos/facebook — Affaire JonBenét Ramsey : une mini-série Netflix relance un crime non élucidé — https://www.facebook.com/1757379583055094/posts/1791160189677033
 - meta_pronos/facebook — Affluence 2026 de la F1 : record de 7,2 millions de spectateurs - Formula Live Pulse — https://www.facebook.com/1757379583055094/posts/1819599740166411
+- meta_pronos/facebook — Air France suspend ses vols vers plusieurs villes du Moyen-Orient après de nouvelles frappes — https://www.facebook.com/1757379583055094/posts/1833685148757870
 - meta_pronos/facebook — Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin - franceinfo — https://www.facebook.com/1757379583055094/posts/1783428427116876
 - meta_pronos/facebook — Appareils connectés : l'Enisa met en garde contre les cyberattaques domestiques — https://www.facebook.com/1757379583055094/posts/1818083423651376
 - meta_pronos/facebook — Aprilia Racing remporte le Championnat des Équipes MotoGP grâce à la victoire de Bezzecchi lors du sprint au Portugal - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1783202150472837
@@ -440,7 +443,6 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_pronos/facebook — LOSC : Maxima Goffi, 18 ans, suivi par plusieurs clubs de Premier League — https://www.facebook.com/1757379583055094/posts/1804767908316261
 - meta_pronos/facebook — Lamine Camara : Liverpool prépare une offre de 70 M€ à Monaco — https://www.facebook.com/1757379583055094/posts/1783262627133456
 - meta_pronos/facebook — Le Maine-et-Loire gagne 24 572 habitants entre 2019 et 2025, selon l’Insee — https://www.facebook.com/1757379583055094/posts/1815118650614520
-- meta_pronos/facebook — Le Real Madrid dépasse le Bayern avec plus de 1,2 milliard d'euros de revenus — https://www.facebook.com/1757379583055094/posts/1783184523807933
 - meta_pronos/facebook — Le contrat de Raúl Fernández remet en question la fenêtre de transfert de MotoGP - Motorcycle Sports — https://www.facebook.com/1757379583055094/posts/1826305616162490
 - meta_pronos/facebook — Le nageur britannique Lewis Pugh a nagé dans le détroit d'Ormuz pour alerter sur la guerre — https://www.facebook.com/1757379583055094/posts/1783254100467642
 - meta_pronos/facebook — Le nombre de loups en France estimé à 1 360 en 2026, en hausse de 25 % — https://www.facebook.com/1757379583055094/posts/1805988948194157
@@ -510,6 +512,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — "Sale boulot", leaders appelés à s'imposer... Le MHR passe un test au Michelin - Rugbyrama — https://www.facebook.com/122098313661535169/posts/122120469741535169
 - meta_univers/facebook — 61 % des joueurs Steam jugent Valve en situation de monopole — https://www.facebook.com/122098313661535169/posts/122116077057535169
 - meta_univers/facebook — Adrien Bouisset, 24 ans, vulgarise l'Histoire sur YouTube — https://www.facebook.com/122098313661535169/posts/122122650915535169
+- meta_univers/facebook — Air France suspend ses vols vers plusieurs villes du Moyen-Orient après de nouvelles frappes — https://www.facebook.com/122098313661535169/posts/122123644539535169
 - meta_univers/facebook — Arsenal-Manchester City (2-2) : Manchester City demande des explications à la Ligue après plusieurs décisions arbitrales — https://www.facebook.com/122098313661535169/posts/122115668781535169
 - meta_univers/facebook — Atomic Heart : The CUBE, un spin-off connecté dans un monde en rotation — https://www.facebook.com/122098313661535169/posts/122119687065535169
 - meta_univers/facebook — Au Japon, GTA VI élu jeu de l'année 2026 par les créateurs de 4Gamer — https://www.facebook.com/122098313661535169/posts/122123217351535169
@@ -522,6 +525,7 @@ Lire docs/CLAUDE_VIDEO_VM_2026-11-11.md : référence fournie, storyboard, parol
 - meta_univers/facebook — CAF Awards 2026 : Roger Milla critique l'organisation et s'interroge sur les votes — https://www.facebook.com/122098313661535169/posts/122116849401535169
 - meta_univers/facebook — Celtic : Camilo Duran décisif face à Torreense, mais des doutes persistent — https://www.facebook.com/122098313661535169/posts/122114687643535169
 - meta_univers/facebook — Cesc Fabregas s'explique après ses propos sur les élections en Espagne — https://www.facebook.com/122098313661535169/posts/122115935403535169
+- meta_univers/facebook — Cesc Fabregas, de l'Arsenal des années 2000 à l'entraîneur prometteur de Côme — https://www.facebook.com/122098313661535169/posts/122123613555535169
 - meta_univers/facebook — Chargers : pourquoi Justin Herbert teste ses anciens appuis - DAZN — https://www.facebook.com/122098313661535169/posts/122118720729535169
 - meta_univers/facebook — Chine : la noix de bétel, classée cancérigène par l'OMS, fait l'objet de restrictions de vente — https://www.facebook.com/122098313661535169/posts/122117127813535169
 - meta_univers/facebook — Clair Obscur : Expedition 33 annonce une seconde date au Stade de France en 2028 — https://www.facebook.com/122098313661535169/posts/122120237313535169
