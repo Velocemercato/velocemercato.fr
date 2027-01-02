@@ -51,7 +51,7 @@ jobs:
       - name: Vérifier le créneau de 19 h à Paris
         id: slot
         run: |
-          if [ "$(TZ=Europe/Paris date +%H)" = "19" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ] || [ "$(TZ=Europe/Paris date +%H)" = "19" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
@@ -95,6 +95,7 @@ jobs:
           VM_RENDER_WIDTH: '640'
           VM_RENDER_HEIGHT: '360'
           VM_RENDER_AA: '5'
+          VM_TOON_MODE: 'FLAT'
           VM_SKIP_PROJECT_SAVE: '1'
         run: |
           set -euo pipefail
