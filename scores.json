@@ -586,19 +586,6 @@
    ]
   },
   {
-   "id": 558474,
-   "date": "2027-01-02T14:00:00Z",
-   "comp": "Serie A",
-   "sport": "foot",
-   "dom": "Torino",
-   "ext": "Venezia FC",
-   "statut": "FINISHED",
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": 558478,
    "date": "2027-01-02T14:00:00Z",
    "comp": "Serie A",
@@ -612,15 +599,41 @@
    ]
   },
   {
-   "id": 560725,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
+   "id": 558474,
+   "date": "2027-01-02T14:00:00Z",
+   "comp": "Serie A",
    "sport": "foot",
-   "dom": "Arsenal",
-   "ext": "Ipswich Town",
+   "dom": "Torino",
+   "ext": "Venezia FC",
    "statut": "FINISHED",
    "score": [
     2,
+    1
+   ]
+  },
+  {
+   "id": 560726,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Hull City",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 560729,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Fulham",
+   "statut": "FINISHED",
+   "score": [
+    1,
     0
    ]
   },
@@ -651,28 +664,15 @@
    ]
   },
   {
-   "id": 560726,
+   "id": 560725,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Hull City",
+   "dom": "Arsenal",
+   "ext": "Ipswich Town",
    "statut": "FINISHED",
    "score": [
-    0,
-    1
-   ]
-  },
-  {
-   "id": 560729,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Fulham",
-   "statut": "FINISHED",
-   "score": [
-    1,
+    2,
     0
    ]
   },
@@ -807,25 +807,12 @@
    ]
   },
   {
-   "id": 559589,
+   "id": 559590,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559592,
-   "date": "2027-01-02T20:00:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Lorient",
-   "ext": "Auxerre",
+   "dom": "Monaco",
+   "ext": "Nice",
    "statut": "TIMED",
    "score": [
     null,
@@ -846,12 +833,25 @@
    ]
   },
   {
-   "id": 559590,
+   "id": 559589,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Nice",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559592,
+   "date": "2027-01-02T20:00:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Lorient",
+   "ext": "Auxerre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T17:31:26Z",
- "verifie": "2027-01-02T17:31:26Z"
+ "maj": "2027-01-02T17:35:25Z",
+ "verifie": "2027-01-02T17:35:25Z"
 }
