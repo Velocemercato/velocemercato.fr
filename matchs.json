@@ -72,18 +72,6 @@
   ]
  },
  {
-  "id": 560727,
-  "date": "2027-01-02T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Liverpool",
-  "exterieur": "Coventry City",
-  "statut": "IN_PLAY",
-  "score": [
-   1,
-   1
-  ]
- },
- {
   "id": 560723,
   "date": "2027-01-02T15:00:00Z",
   "competition": "Premier League",
@@ -91,8 +79,8 @@
   "exterieur": "Crystal Palace",
   "statut": "IN_PLAY",
   "score": [
-   3,
-   2
+   4,
+   3
   ]
  },
  {
@@ -101,7 +89,7 @@
   "competition": "Premier League",
   "domicile": "Nottingham",
   "exterieur": "Fulham",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    1,
    0
@@ -113,10 +101,22 @@
   "competition": "Premier League",
   "domicile": "Arsenal",
   "exterieur": "Ipswich Town",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
-   1,
+   2,
    0
+  ]
+ },
+ {
+  "id": 560727,
+  "date": "2027-01-02T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Liverpool",
+  "exterieur": "Coventry City",
+  "statut": "FINISHED",
+  "score": [
+   2,
+   1
   ]
  },
  {
@@ -125,7 +125,7 @@
   "competition": "Premier League",
   "domicile": "Sunderland",
   "exterieur": "Hull City",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    0,
    1
@@ -204,18 +204,6 @@
   ]
  },
  {
-  "id": 564805,
-  "date": "2027-01-02T20:00:00Z",
-  "competition": "Liga",
-  "domicile": "Espanyol",
-  "exterieur": "Barça",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 559589,
   "date": "2027-01-02T20:00:00Z",
   "competition": "Ligue 1",
@@ -228,11 +216,11 @@
   ]
  },
  {
-  "id": 559590,
+  "id": 564805,
   "date": "2027-01-02T20:00:00Z",
-  "competition": "Ligue 1",
-  "domicile": "Monaco",
-  "exterieur": "Nice",
+  "competition": "Liga",
+  "domicile": "Espanyol",
+  "exterieur": "Barça",
   "statut": "TIMED",
   "score": [
    null,
@@ -257,6 +245,18 @@
   "competition": "Ligue 1",
   "domicile": "Troyes",
   "exterieur": "Stade Rennais",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 559590,
+  "date": "2027-01-02T20:00:00Z",
+  "competition": "Ligue 1",
+  "domicile": "Monaco",
+  "exterieur": "Nice",
   "statut": "TIMED",
   "score": [
    null,
@@ -300,6 +300,18 @@
   ]
  },
  {
+  "id": 560728,
+  "date": "2027-01-03T14:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Chelsea",
+  "exterieur": "Newcastle",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
   "id": 558469,
   "date": "2027-01-03T14:00:00Z",
   "competition": "Serie A",
@@ -324,18 +336,6 @@
   ]
  },
  {
-  "id": 560728,
-  "date": "2027-01-03T14:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Chelsea",
-  "exterieur": "Newcastle",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 564798,
   "date": "2027-01-03T15:15:00Z",
   "competition": "Liga",
@@ -348,11 +348,11 @@
   ]
  },
  {
-  "id": 559591,
+  "id": 559593,
   "date": "2027-01-03T16:15:00Z",
   "competition": "Ligue 1",
-  "domicile": "Paris FC",
-  "exterieur": "Le Havre",
+  "domicile": "Lille",
+  "exterieur": "Strasbourg",
   "statut": "TIMED",
   "score": [
    null,
@@ -360,11 +360,11 @@
   ]
  },
  {
-  "id": 559593,
+  "id": 559591,
   "date": "2027-01-03T16:15:00Z",
   "competition": "Ligue 1",
-  "domicile": "Lille",
-  "exterieur": "Strasbourg",
+  "domicile": "Paris FC",
+  "exterieur": "Le Havre",
   "statut": "TIMED",
   "score": [
    null,
@@ -504,6 +504,18 @@
   ]
  },
  {
+  "id": 560738,
+  "date": "2027-01-05T19:30:00Z",
+  "competition": "Premier League",
+  "domicile": "Everton",
+  "exterieur": "Aston Villa",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
   "id": 560736,
   "date": "2027-01-05T19:30:00Z",
   "competition": "Premier League",
@@ -521,18 +533,6 @@
   "competition": "Premier League",
   "domicile": "Arsenal",
   "exterieur": "Brentford",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
-  "id": 560738,
-  "date": "2027-01-05T19:30:00Z",
-  "competition": "Premier League",
-  "domicile": "Everton",
-  "exterieur": "Aston Villa",
   "statut": "TIMED",
   "score": [
    null,
