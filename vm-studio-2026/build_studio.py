@@ -245,7 +245,7 @@ def save_project():
  global SHOT
  scene.frame_start=1;scene.frame_end=48;SHOT='wide'
  animated=[root,head,robotmouth,orb,cam]+eyes+arms+forearms
- for p,h,m in crew:animated.extend([p,h,m])
+ for p,h,m,eye_set,brow_set,gesture_set in crew:animated.extend([p,h,m,*eye_set,*brow_set,*gesture_set])
  for frame in range(1,49):
   scene.frame_set(frame);update(scene)
   for obj in animated:
