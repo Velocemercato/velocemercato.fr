@@ -46,3 +46,8 @@ Le script conserve un reçu avant chaque envoi et ne renvoie pas une vidéo déj
 ## Crédits
 
 Scène, personnages, animation, musique instrumentale et habillage : création originale pour VM. Voix de synthèse Piper : modèle UPMC, corpus sous CC BY-SA 4.0 ; modèle SIWIS, corpus sous CC BY 4.0. Rythme et hauteur modifiés pour distinguer les personnages. Cartes de modèles dans `licenses/`. Respecter ces crédits lors de la réutilisation des voix. Les sources des faits sont dans `scriptpack.json` et la description des publications.
+
+
+## Direction artistique — itération manga (2 janvier 2027)
+
+Les personnages du plateau ont désormais des proportions de tête plus caricaturales, des yeux agrandis avec iris et reflets, des bouches plus lisibles et un relief de contours renforcé. Cette passe reste un rendu 3D stylisé ; elle ne doit pas être présentée comme une animation 2D traditionnelle ni comme une synchronisation phonétique. Valider le nouveau rendu visuel avant toute publication.
