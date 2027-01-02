@@ -529,8 +529,8 @@
    "ext": "Mavericks",
    "statut": "IN_PLAY",
    "score": [
-    97,
-    109
+    102,
+    110
    ]
   },
   {
@@ -638,19 +638,6 @@
    ]
   },
   {
-   "id": 560727,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Liverpool",
-   "ext": "Coventry City",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560723,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
@@ -670,6 +657,19 @@
    "sport": "foot",
    "dom": "Arsenal",
    "ext": "Ipswich Town",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560727,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Liverpool",
+   "ext": "Coventry City",
    "statut": "TIMED",
    "score": [
     null,
@@ -833,12 +833,12 @@
    ]
   },
   {
-   "id": 559592,
+   "id": 559589,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Lorient",
-   "ext": "Auxerre",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
    "statut": "TIMED",
    "score": [
     null,
@@ -846,12 +846,12 @@
    ]
   },
   {
-   "id": 559589,
+   "id": 559592,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
+   "dom": "Lorient",
+   "ext": "Auxerre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T03:44:57Z",
- "verifie": "2027-01-02T03:44:57Z"
+ "maj": "2027-01-02T03:48:54Z",
+ "verifie": "2027-01-02T03:48:54Z"
 }
