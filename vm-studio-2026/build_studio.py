@@ -14,7 +14,7 @@ scene.world.color=(.012,.022,.055)
 sh=scene.display.shading
 sh.light='STUDIO';sh.studiolight_rotate_z=.4;sh.studiolight_background_alpha=0
 sh.color_type='MATERIAL';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH'
-sh.curvature_ridge_factor=1.4;sh.curvature_valley_factor=1.1
+sh.curvature_ridge_factor=1.85;sh.curvature_valley_factor=1.45
 sh.show_specular_highlight=True;sh.show_object_outline=True
 try: sh.object_outline_color=(.006,.009,.02)
 except (AttributeError, TypeError): pass
@@ -160,9 +160,10 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
   uv(name+' lapel',(.17*side,-.235,1.5),(.09,.05,.23),navy,p)
   rod(name+' sleeve',(.38*side,0,1.49),(.50*side,-.19,1.17),.105,jacket,p)
   uv(name+' hand',(.5*side,-.31,1.17),(.12,.16,.09),skin,p)
- uv(name+' face',(0,0,0),(.38,.29,.43),skin,h)
- uv(name+' neck',(0,0,-.36),(.14,.13,.2),skin,h)
- uv(name+' hair',(0,.015,.245),(.4,.3,.28),hair,h)
+ # Proportions cartoon : tête agrandie, silhouette plus lisible à l'écran.
+ uv(name+' face',(0,0,0),(.43,.31,.49),skin,h)
+ uv(name+' neck',(0,0,-.39),(.15,.14,.21),skin,h)
+ uv(name+' hair',(0,.015,.285),(.45,.33,.31),hair,h)
  if curls:
   for j in range(17):
    a=2*math.pi*j/17;uv(name+' curl',(.35*math.cos(a),-.02,.24+.25*math.sin(a)),(.14,.14,.14),hair,h)
@@ -171,7 +172,11 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
   uv(name+' quiff',(-.08,-.05,.37),(.31,.24,.15),hair,h)
  for side in [-1,1]:
   uv(name+' ear',(.38*side,0,-.015),(.075,.095,.12),skin,h)
-  uv(name+' pupil',(.145*side,-.298,.055),(.043,.014,.065),dark,h)
+  # Yeux manga plus grands : blanc visible, iris coloré et pupille contrastée.
+  uv(name+' sclera',(.155*side,-.294,.075),(.105,.026,.125),white,h)
+  uv(name+' iris',(.155*side,-.321,.071),(.060,.018,.080),blue,h)
+  uv(name+' pupil',(.155*side,-.338,.071),(.030,.012,.052),dark,h)
+  uv(name+' eye glint',(.138*side,-.351,.105),(.018,.009,.023),white,h)
   if glasses:
    tor(name+' glasses',(.145*side,-.31,.055),.112,.018,gold,(math.pi/2,0,0),h)
  if glasses:rod(name+' spectacle bridge',(-.035,-.325,.055),(.035,-.325,.055),.014,gold,h)
@@ -179,7 +184,7 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
  if beard:
   uv(name+' beard',(0,-.04,-.255),(.285,.255,.16),hair,h)
   uv(name+' chin skin',(0,-.23,-.19),(.195,.06,.10),skin,h)
- mouth=uv(name+' animated mouth',(0,-.286,-.19),(.095,.012,.022),dark,h)
+ mouth=uv(name+' animated mouth',(0,-.304,-.225),(.125,.018,.032),dark,h)
  curve(name+' microphone',[(.37,-.08,-.1),(.37,-.33,-.18),(.19,-.34,-.22)],.012,gold,h)
  uv(name+' microphone tip',(.17,-.34,-.22),(.035,.025,.025),dark,h)
  cube(name+' tablet',(0,-.42,1.48),(.48,.31,.025),navy,p,bevel=.025)
