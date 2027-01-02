@@ -612,6 +612,32 @@
    ]
   },
   {
+   "id": 560726,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Hull City",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 560729,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Fulham",
+   "statut": "FINISHED",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
    "id": 560725,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
@@ -648,32 +674,6 @@
    "score": [
     4,
     4
-   ]
-  },
-  {
-   "id": 560726,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Hull City",
-   "statut": "FINISHED",
-   "score": [
-    0,
-    1
-   ]
-  },
-  {
-   "id": 560729,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Fulham",
-   "statut": "FINISHED",
-   "score": [
-    1,
-    0
    ]
   },
   {
@@ -807,25 +807,12 @@
    ]
   },
   {
-   "id": 559589,
+   "id": 559590,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559592,
-   "date": "2027-01-02T20:00:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Lorient",
-   "ext": "Auxerre",
+   "dom": "Monaco",
+   "ext": "Nice",
    "statut": "TIMED",
    "score": [
     null,
@@ -846,12 +833,25 @@
    ]
   },
   {
-   "id": 559590,
+   "id": 559589,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Nice",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559592,
+   "date": "2027-01-02T20:00:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Lorient",
+   "ext": "Auxerre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T17:43:19Z",
- "verifie": "2027-01-02T17:43:19Z"
+ "maj": "2027-01-02T17:47:17Z",
+ "verifie": "2027-01-02T17:47:17Z"
 }
