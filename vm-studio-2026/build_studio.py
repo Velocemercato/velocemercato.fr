@@ -184,7 +184,14 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
  uv(name+' microphone tip',(.17,-.34,-.22),(.035,.025,.025),dark,h)
  cube(name+' tablet',(0,-.42,1.48),(.48,.31,.025),navy,p,bevel=.025)
  text3(name+' nameplate',name.upper(),(x,-1.50,1.20),.105,white)
- crew.append((p,h,mouth));return p
+ eyes=[];brows=[];gestures=[]
+ for side in [-1,1]:
+  eye=uv(name+' blink eye',(.145*side,-.265,.055),(.09,.035,.10),white,h);eyes.append(eye)
+  brow=uv(name+' expressive brow',(.145*side,-.267,.18),(.1,.025,.023),hair,h);brows.append(brow)
+  shoulder=empty(name+' gesture shoulder',(.38*side,0,1.48),p);gestures.append(shoulder)
+  rod(name+' articulated sleeve',(0,0,0),(.15*side,-.12,-.31),.105,jacket,shoulder)
+  uv(name+' gesture hand',(.15*side,-.12,-.31),(.12,.12,.1),skin,shoulder)
+ crew.append((p,h,mouth,eyes,brows,gestures));return p
 human('Pablo',-1.35,peach,cream,True,True)
 human('Black',.30,bronze,navy,False,True)
 human('Scorpion',1.95,peach,gold,False,False)
@@ -216,9 +223,16 @@ def update(sc):
   arms[i].rotation_euler.x=-.45+.12*math.sin(t*3+i)
   arms[i].rotation_euler.y=side*.26
   forearms[i].rotation_euler.x=-.72+.14*math.sin(t*2+i)
- for i,(p,h,m) in enumerate(crew):
-  h.rotation_euler=(.025*math.sin(t*3+i),.025*math.sin(t*2+i),.018*math.sin(t*2.7+i))
-  m.scale.z=.016+.038*abs(math.sin(t*(10+i)))
+ for i,(p,h,m,eye_set,brow_set,gesture_set) in enumerate(crew):
+  h.rotation_euler=(.075*math.sin(t*3+i),.045*math.sin(t*2+i),.055*math.sin(t*2.7+i))
+  m.scale.z=.014+.052*abs(math.sin(t*(10+i)))
+  blink=0.018 if (t*1.7+i*.73)%3.8<.10 else .10
+  for eye in eye_set: eye.scale.z=blink
+  for j,brow in enumerate(brow_set):
+   brow.location.z=.18+.035*math.sin(t*3.4+i+j)
+  for j,gesture in enumerate(gesture_set):
+   gesture.rotation_euler.x=-.20+.48*abs(math.sin(t*2.1+i+j*.8))
+   gesture.rotation_euler.y=(-1 if j==0 else 1)*(.12+.12*math.sin(t*2.8+i))
  orb.rotation_euler=(t*.3,t*.1,t*.25)
  if SHOT=='wide':
   cam.location=(2.1+.30*math.sin(t*.7),-13,5.4);aim(cam,(0,.65,2.24));cam.data.ortho_scale=11.9*(1+.018*math.sin(t*1.3))
