@@ -1,32 +1,32 @@
-Passage du 2027-01-02 14:40 UTC (workflow_dispatch)
+Passage du 2027-01-02 15:00 UTC (workflow_dispatch)
 Nettoyage : 0 breves vides retirees, 24 gardees.
 Secret ANTHROPIC_API_KEY present (106 caracteres).
 Départ : 24 articles conservés et 24 flashs existants.
+RSS Foot National / LIGUE_1 : 9 actualités récentes.
 RSS Foot National / NATIONAL : 10 actualités récentes.
-RSS Foot National / LIGUE_2 : 12 actualités récentes.
-RSS RMC Sport / FRANCE : 26 actualités récentes.
-RSS RMC Sport / LIGUE_1 : 11 actualités récentes.
-RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 0 actualités récentes.
-RSS Foot Amateur / NATIONAL : 3 actualités récentes.
-RSS BBC Sport / INTERNATIONAL : 4 actualités récentes.
-RSS BBC Sport / FEMININ : 0 actualités récentes.
-RSS Foot01 / FRANCE : 44 actualités récentes.
 RSS Foot National / NATIONAL : 5 actualités récentes.
+RSS Foot National / LIGUE_2 : 12 actualités récentes.
+RSS RMC Sport / FRANCE : 28 actualités récentes.
+RSS RMC Sport / LIGUE_1 : 12 actualités récentes.
+RSS RMC Sport / INTERNATIONAL : 0 actualités récentes.
 RSS BBC Sport / INTERNATIONAL : 21 actualités récentes.
+RSS BBC Sport / INTERNATIONAL : 4 actualités récentes.
+RSS Foot Mercato / INTERNATIONAL : 44 actualités récentes.
 RSS RMC Sport / BLEUS : 1 actualités récentes.
+RSS BBC Sport / FEMININ : 0 actualités récentes.
+RSS The Guardian / ETRANGER : 0 actualités récentes.
+RSS Foot01 / FRANCE : 44 actualités récentes.
 RSS franceinfo / FRANCE : 2 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS Foot National / LIGUE_1 : 9 actualités récentes.
+RSS Foot Amateur / NATIONAL : 0 actualités récentes.
+RSS Foot Amateur / NATIONAL : 3 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
 RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS The Guardian / ETRANGER : 0 actualités récentes.
-RSS inaccessible Foot Mercato : HTTPError - HTTP Error 429: Too Many Requests
-148 titres collectés, 19 nouveaux liens, quota 2.
+195 titres collectés, 19 nouveaux liens, quota 2.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
   warnings.warn(
-Bilan : non_pertinent=2, source_inaccessible_ou_trop_courte=14, sujet_deja_traite=3
+Bilan : source_inaccessible_ou_trop_courte=16, sujet_deja_traite=3
 Aucune brève de qualité suffisante ; fichiers JSON inchangés.
 RQ Pronos : page d'actualités publiques actualisée.
 Accueil VM : actualités inchangées.
@@ -41,27 +41,26 @@ LaLiga : 15 vidéos lues, 0 vidéos de buts gardées.
 Serie A : 15 vidéos lues, 5 vidéos de buts gardées.
 Bundesliga : 15 vidéos lues, 4 vidéos de buts gardées.
 Vidéos publiées : 2.
-Flux muet France 24 : HTTPError
-Fil express : actus 200, foot 143, gaming 42
-L'Est Républicain territoire-de-belfort : 14 titres
-L'Est Républicain haute-saone : 20 titres
+Fil express : actus 200, foot 151, gaming 43
 macommune.info  : 25 titres
+L'Est Républicain territoire-de-belfort : 14 titres
 L'Est Républicain edition-belfort-hericourt-montbeliard : 19 titres
+L'Est Républicain haute-saone : 20 titres
 L'Est Républicain www.estrepublicain.fr : 4 titres
 VM Belfort : 17 titres
-Auvergne-Rhône-Alpes : 83 titres
-Bourgogne-Franche-Comté : 89 titres
+Auvergne-Rhône-Alpes : 82 titres
+::warning::Bourgogne-Franche-Comté : flux muet (HTTPError)
 Bretagne : 83 titres
-Centre-Val de Loire : 5 titres
+Centre-Val de Loire : 4 titres
 Corse : 4 titres
-::warning::Grand Est : flux muet (HTTPError)
-Hauts-de-France : 81 titres
+Grand Est : 87 titres
+::warning::Hauts-de-France : flux muet (HTTPError)
 Île-de-France : 79 titres
 ::warning::Normandie : flux muet (HTTPError)
 Nouvelle-Aquitaine : 74 titres
 Occitanie : 89 titres
-Pays de la Loire : 86 titres
-Provence-Alpes-Côte d'Azur : 92 titres
+Pays de la Loire : 85 titres
+::warning::Provence-Alpes-Côte d'Azur : flux muet (HTTPError)
 Outre-mer : 77 titres
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/feed/) : flux muet (ParseError)
 ::warning::Ouest-France Foot Amateur (https://footamateur.ouest-france.fr/categories/nationaux/feed) : flux muet (ParseError)

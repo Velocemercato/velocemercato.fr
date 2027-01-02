@@ -41,7 +41,7 @@
   "competition": "Liga",
   "domicile": "Rayo Vallecano",
   "exterieur": "Atleti",
-  "statut": "IN_PLAY",
+  "statut": "FINISHED",
   "score": [
    1,
    2
@@ -84,18 +84,6 @@
   ]
  },
  {
-  "id": 560729,
-  "date": "2027-01-02T15:00:00Z",
-  "competition": "Premier League",
-  "domicile": "Nottingham",
-  "exterieur": "Fulham",
-  "statut": "TIMED",
-  "score": [
-   null,
-   null
-  ]
- },
- {
   "id": 560725,
   "date": "2027-01-02T15:00:00Z",
   "competition": "Premier League",
@@ -125,6 +113,18 @@
   "competition": "Premier League",
   "domicile": "Brentford",
   "exterieur": "Crystal Palace",
+  "statut": "TIMED",
+  "score": [
+   null,
+   null
+  ]
+ },
+ {
+  "id": 560729,
+  "date": "2027-01-02T15:00:00Z",
+  "competition": "Premier League",
+  "domicile": "Nottingham",
+  "exterieur": "Fulham",
   "statut": "TIMED",
   "score": [
    null,
