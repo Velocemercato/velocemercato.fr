@@ -612,16 +612,29 @@
    ]
   },
   {
-   "id": 560725,
+   "id": 560729,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Arsenal",
-   "ext": "Ipswich Town",
+   "dom": "Nottingham",
+   "ext": "Fulham",
    "statut": "FINISHED",
    "score": [
-    2,
+    1,
     0
+   ]
+  },
+  {
+   "id": 560726,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Hull City",
+   "statut": "FINISHED",
+   "score": [
+    0,
+    1
    ]
   },
   {
@@ -651,28 +664,15 @@
    ]
   },
   {
-   "id": 560726,
+   "id": 560725,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Hull City",
+   "dom": "Arsenal",
+   "ext": "Ipswich Town",
    "statut": "FINISHED",
    "score": [
-    0,
-    1
-   ]
-  },
-  {
-   "id": 560729,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Fulham",
-   "statut": "FINISHED",
-   "score": [
-    1,
+    2,
     0
    ]
   },
@@ -750,7 +750,7 @@
    "ext": "Aston Villa",
    "statut": "IN_PLAY",
    "score": [
-    0,
+    1,
     0
    ]
   },
@@ -807,12 +807,25 @@
    ]
   },
   {
-   "id": 559589,
+   "id": 559588,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
+   "dom": "Troyes",
+   "ext": "Stade Rennais",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559590,
+   "date": "2027-01-02T20:00:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Monaco",
+   "ext": "Nice",
    "statut": "TIMED",
    "score": [
     null,
@@ -833,25 +846,12 @@
    ]
   },
   {
-   "id": 559588,
+   "id": 559589,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Troyes",
-   "ext": "Stade Rennais",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559590,
-   "date": "2027-01-02T20:00:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Monaco",
-   "ext": "Nice",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T17:51:15Z",
- "verifie": "2027-01-02T17:51:15Z"
+ "maj": "2027-01-02T17:55:15Z",
+ "verifie": "2027-01-02T17:55:15Z"
 }
