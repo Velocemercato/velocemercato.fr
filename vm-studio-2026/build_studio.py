@@ -169,9 +169,7 @@ def human(name,x,skin,jacket,glasses=False,beard=False,curls=False):
   uv(name+' quiff',(-.08,-.05,.37),(.31,.24,.15),hair,h)
  for side in [-1,1]:
   uv(name+' ear',(.38*side,0,-.015),(.075,.095,.12),skin,h)
-  uv(name+' eye white',(.145*side,-.265,.055),(.09,.035,.10),white,h)
   uv(name+' pupil',(.145*side,-.298,.055),(.043,.014,.065),dark,h)
-  brow=uv(name+' eyebrow',(.145*side,-.267,.18),(.1,.025,.023),hair,h)
   if glasses:
    tor(name+' glasses',(.145*side,-.31,.055),.112,.018,gold,(math.pi/2,0,0),h)
  if glasses:rod(name+' spectacle bridge',(-.035,-.325,.055),(.035,-.325,.055),.014,gold,h)
