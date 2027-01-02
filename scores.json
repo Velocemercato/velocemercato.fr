@@ -410,10 +410,10 @@
    "sport": "foot",
    "dom": "Leeds United",
    "ext": "Everton",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    3,
+    1
    ]
   },
   {
@@ -462,10 +462,10 @@
    "sport": "basket",
    "dom": "Wizards",
    "ext": "Spurs",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
-    80,
-    111
+    101,
+    120
    ]
   },
   {
@@ -475,10 +475,10 @@
    "sport": "hockey",
    "dom": "Penguins",
    "ext": "Wild",
-   "statut": "IN_PLAY",
+   "statut": "FINISHED",
    "score": [
     2,
-    1
+    5
    ]
   },
   {
@@ -488,10 +488,10 @@
    "sport": "basket",
    "dom": "Pistons",
    "ext": "Magic",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    119,
+    104
    ]
   },
   {
@@ -501,10 +501,10 @@
    "sport": "basket",
    "dom": "Raptors",
    "ext": "Clippers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    130,
+    95
    ]
   },
   {
@@ -514,10 +514,10 @@
    "sport": "basket",
    "dom": "Bucks",
    "ext": "76ers",
-   "statut": "TIMED",
+   "statut": "FINISHED",
    "score": [
-    null,
-    null
+    101,
+    113
    ]
   },
   {
@@ -527,10 +527,10 @@
    "sport": "basket",
    "dom": "Rockets",
    "ext": "Mavericks",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    90,
+    103
    ]
   },
   {
@@ -540,10 +540,10 @@
    "sport": "basket",
    "dom": "Jazz",
    "ext": "Celtics",
-   "statut": "TIMED",
+   "statut": "IN_PLAY",
    "score": [
-    null,
-    null
+    60,
+    66
    ]
   },
   {
@@ -612,6 +612,32 @@
    ]
   },
   {
+   "id": 560726,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Sunderland",
+   "ext": "Hull City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560729,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Fulham",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
    "id": 560725,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
@@ -644,32 +670,6 @@
    "sport": "foot",
    "dom": "Brentford",
    "ext": "Crystal Palace",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560726,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Sunderland",
-   "ext": "Hull City",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 560729,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Fulham",
    "statut": "TIMED",
    "score": [
     null,
@@ -807,32 +807,6 @@
    ]
   },
   {
-   "id": 559589,
-   "date": "2027-01-02T20:00:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": 559592,
-   "date": "2027-01-02T20:00:00Z",
-   "comp": "Ligue 1",
-   "sport": "foot",
-   "dom": "Lorient",
-   "ext": "Auxerre",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 559588,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
@@ -852,6 +826,32 @@
    "sport": "foot",
    "dom": "Monaco",
    "ext": "Nice",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559589,
+   "date": "2027-01-02T20:00:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 559592,
+   "date": "2027-01-02T20:00:00Z",
+   "comp": "Ligue 1",
+   "sport": "foot",
+   "dom": "Lorient",
+   "ext": "Auxerre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T00:06:16Z",
- "verifie": "2027-01-02T00:06:16Z"
+ "maj": "2027-01-02T03:36:59Z",
+ "verifie": "2027-01-02T03:36:59Z"
 }
