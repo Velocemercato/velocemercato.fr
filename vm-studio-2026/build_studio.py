@@ -19,7 +19,9 @@ sh.show_specular_highlight=True;sh.show_object_outline=True
 try: sh.object_outline_color=(.006,.009,.02)
 except (AttributeError, TypeError): pass
 sh.background_type='WORLD'
-scene.display.render_aa=os.getenv('VM_RENDER_AA','8')
+aa_requested=os.getenv('VM_RENDER_AA','8')
+aa_allowed={'OFF','FXAA','5','8','11','16','32'}
+scene.display.render_aa=aa_requested if aa_requested in aa_allowed else '5'
 scene.view_settings.view_transform='Standard'
 def mat(name,c,metal=0):
  m=bpy.data.materials.new(name);m.diffuse_color=(*c,1);m.metallic=metal;m.roughness=.25;return m
