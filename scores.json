@@ -542,8 +542,8 @@
    "ext": "Celtics",
    "statut": "IN_PLAY",
    "score": [
-    81,
-    88
+    88,
+    92
    ]
   },
   {
@@ -612,19 +612,6 @@
    ]
   },
   {
-   "id": 560723,
-   "date": "2027-01-02T15:00:00Z",
-   "comp": "Premier League",
-   "sport": "foot",
-   "dom": "Brentford",
-   "ext": "Crystal Palace",
-   "statut": "TIMED",
-   "score": [
-    null,
-    null
-   ]
-  },
-  {
    "id": 560725,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
@@ -651,12 +638,12 @@
    ]
   },
   {
-   "id": 560729,
+   "id": 560723,
    "date": "2027-01-02T15:00:00Z",
    "comp": "Premier League",
    "sport": "foot",
-   "dom": "Nottingham",
-   "ext": "Fulham",
+   "dom": "Brentford",
+   "ext": "Crystal Palace",
    "statut": "TIMED",
    "score": [
     null,
@@ -670,6 +657,19 @@
    "sport": "foot",
    "dom": "Sunderland",
    "ext": "Hull City",
+   "statut": "TIMED",
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 560729,
+   "date": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "sport": "foot",
+   "dom": "Nottingham",
+   "ext": "Fulham",
    "statut": "TIMED",
    "score": [
     null,
@@ -807,12 +807,12 @@
    ]
   },
   {
-   "id": 559592,
+   "id": 559589,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Lorient",
-   "ext": "Auxerre",
+   "dom": "Toulouse",
+   "ext": "Angers SCO",
    "statut": "TIMED",
    "score": [
     null,
@@ -820,12 +820,12 @@
    ]
   },
   {
-   "id": 559589,
+   "id": 559592,
    "date": "2027-01-02T20:00:00Z",
    "comp": "Ligue 1",
    "sport": "foot",
-   "dom": "Toulouse",
-   "ext": "Angers SCO",
+   "dom": "Lorient",
+   "ext": "Auxerre",
    "statut": "TIMED",
    "score": [
     null,
@@ -1509,6 +1509,6 @@
    ]
   }
  ],
- "maj": "2027-01-02T04:16:40Z",
- "verifie": "2027-01-02T04:16:40Z"
+ "maj": "2027-01-02T04:20:38Z",
+ "verifie": "2027-01-02T04:20:38Z"
 }
